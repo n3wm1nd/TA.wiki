@@ -1,0 +1,1 @@
+<put FFA maps you'd want on a dedicated FFA TA host here>
