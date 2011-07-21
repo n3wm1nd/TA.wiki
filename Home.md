@@ -5,7 +5,7 @@ Please, help us improve the factions characteristics
 Here are some ideas we've got so far
 ##ARM##
 ###ECO###
-* Some cloaking capable pplants/makers
+* Some cloaking capable power plants/metal makers
 * Similar to CORE ?
 
 ###BATTLE UNITS###
@@ -15,7 +15,7 @@ Here are some ideas we've got so far
 
 ##CORE##
 ###ECO###
-* Some durable plants/makers
+* Some durable power plants/metal makers
 * Similar to ARM ?
 
 ###BATTLE UNITS###
