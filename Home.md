@@ -1,9 +1,34 @@
-Welcome to the TA wiki!
+Please, help us improve the factions characteristics
+***
 
-Add idea for faction characteristics below
 
-Arm
+Here are some ideas we've got so far
+##ARM##
+###ECO###
+* Some cloaking capable pplants/makers
+* Similar to CORE ?
 
-Core
+###BATTLE UNITS###
+* Plasma 
+* Cloak
+* Tachyon (blue laser)
 
-The lost legacy 
+##CORE##
+###ECO###
+* Some durable pplants/makers
+* Similar to ARM ?
+
+###BATTLE UNITS###
+* Less plasma
+* Green lasers
+* Orange lasers
+
+##TLL##
+###ECO###
+* Better pplants in T1, worse in t2 (vs ARM/COR)
+* Cheap on energy
+* Inefficient, low cost makers
+
+###BATTLE UNITS###
+* Stronger per era than Arm/core (more like T1.3, T2.3 and T3.3 units)
+* Teslas cannons
