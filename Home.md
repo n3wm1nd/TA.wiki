@@ -32,3 +32,4 @@ Here are some ideas we've got so far
 ###BATTLE UNITS###
 * Stronger per era than Arm/core (more like T1.3, T2.3 and T3.3 units)
 * Teslas cannons
+* Startburst launchers should use vpulse weapon
