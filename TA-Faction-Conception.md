@@ -1,4 +1,4 @@
-Help us improve the factions characteristics
+Please, help us improve the factions characteristics
 ##ARM##
 ###ECO###
 * Some cloaking capable pplants/makers
@@ -17,7 +17,8 @@ Help us improve the factions characteristics
 ###BATTLE UNITS###
 * Less plasma
 * Green lasers
-* Orange lasers ?
+* Orange lasers
+
 ##TLL##
 ###ECO###
 * Better pplants in T1, worse in t2 (vs ARM/COR)
