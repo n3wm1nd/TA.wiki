@@ -15,7 +15,7 @@ Here are some ideas we've got so far
 
 ##CORE##
 ###ECO###
-* Some durable pplants/makers
+* Some durable plants/makers
 * Similar to ARM ?
 
 ###BATTLE UNITS###
