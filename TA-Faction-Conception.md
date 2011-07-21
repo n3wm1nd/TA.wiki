@@ -1,29 +1,29 @@
 Help us improve the factions characteristics
 ##ARM##
-#ECO#
+###ECO###
 * Some cloaking capable pplants/makers
 * Similar to CORE ?
 
-#BATTLE UNITS#
+###BATTLE UNITS###
 * Plasma 
 * Cloak
 * Tachyon (blue laser)
 
 ##CORE##
-#ECO#
+###ECO###
 * Some durable pplants/makers
 * Similar to ARM ?
 
-#BATTLE UNITS#
+###BATTLE UNITS###
 * Less plasma
 * Green lasers
 * Orange lasers ?
 ##TLL##
-#ECO#
+###ECO###
 * Better pplants in T1, worse in t2 (vs ARM/COR)
 * Cheap on energy
 * Inefficient, low cost makers
 
-#BATTLE UNITS#
+###BATTLE UNITS###
 * Stronger per era than Arm/core (more like T1.3, T2.3 and T3.3 units)
 * Teslas cannons
