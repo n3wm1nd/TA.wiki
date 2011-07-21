@@ -28,6 +28,8 @@ Here are some ideas we've got so far
 * Better pplants in T1, worse in t2 (vs ARM/COR)
 * Cheap on energy
 * Inefficient, low cost makers
+* Doesn't have Research Center and consequently T4 units (beside Mega Fusion Reactor)
+* Doesn't have Eco Commander 
 
 ###BATTLE UNITS###
 * Stronger per era than Arm/core (more like T1.3, T2.3 and T3.3 units)
