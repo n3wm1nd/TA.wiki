@@ -17,6 +17,7 @@ Here are some ideas we've got so far
 ###ECO###
 * Some durable power plants/metal makers
 * Similar to ARM ?
+* Has got armed metal extractors (T1 Exploiter, T2 Moho Exploiter)
 
 ###BATTLE UNITS###
 * Less plasma
