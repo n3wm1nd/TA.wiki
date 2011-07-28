@@ -1,7 +1,7 @@
+[[TA Polls]]
+
 Please, help us improve the factions characteristics
 ***
-
-
 Here are some ideas we've got so far
 ##ARM##
 ###ECO###
