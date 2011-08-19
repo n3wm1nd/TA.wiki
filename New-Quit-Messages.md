@@ -7,3 +7,5 @@ Team%i (%s) hasn't read changelog;
  Team%i (%s) learned the true meaning of fail;
 
  Team%i (%s) porc for too long;
+
+ Team%i (%s) has been taught by Senna;
