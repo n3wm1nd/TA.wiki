@@ -1,1 +1,1 @@
-****Add you new quit messages below you would like to see ingame****
+****Add you're  new quit messages below you would like to see ingame****
