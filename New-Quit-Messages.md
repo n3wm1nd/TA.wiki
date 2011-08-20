@@ -10,4 +10,6 @@ Example : _"Team%i (%s) has forgotten to disable clanbalance",_
 
 "Team%i (%s) should learn how2play!",
 
-"Team%i (%s) should stop trolling the game and stealing free time",
+"Team%i (%s) should stop trolling the game and stealing free time.",
+
+"Team%i (%s) attracted too much attention.",
