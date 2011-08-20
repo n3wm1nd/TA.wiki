@@ -1,4 +1,4 @@
-****Add you're  new quit messages below you would like to see ingame****
+****Add you're  new quit messages below you would like to see ingame, please keep them funny, but inoffensive****
 ***
 Example : _"Team%i (%s) has forgotten to disable clanbalance",_
 ***
@@ -7,8 +7,6 @@ Example : _"Team%i (%s) has forgotten to disable clanbalance",_
 "Team%i (%s) learned the true meaning of fail",
 
 "Team%i (%s) porc for too long",
-
-"Team%i (%s) has been taught by Senna",
 
 "Team%i (%s) should learn how2play!",
 
