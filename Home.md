@@ -26,12 +26,12 @@ Here are some ideas we've got so far
 
 ##TLL##
 ###ECO###
-* Better pplants in T1, worse in t2 (vs ARM/COR)
+* Better plants in T1, worse in t2 (vs ARM/COR)
 * Cheap on energy
 * Inefficient, low cost makers
 * Doesn't have Research Center and consequently T4 units (beside Mega Fusion Reactor)
 * Doesn't have Eco Commander 
-* making the building builder themselfs with very limited buildrange and no buildpower that can build extension modules  with a bit of hacking this could actually work like adding a missile defense to a shield
+* making the building builder themselves with very limited buildrange and no buildpower that can build extension modules  with a bit of hacking this could actually work like adding a missile defense to a shield
 
 ###BATTLE UNITS###
 * Stronger per era than Arm/core (more like T1.3, T2.3 and T3.3 units)
