@@ -14,10 +14,12 @@ Example : _"Team%i (%s) has forgotten to disable clanbalance",_
 
 "Team%i (%s) attracted too much attention.",
 
-"Team%i (%s) Is still using Internet Explorer.",
+"Team%i (%s) is still using Internet Explorer.",
 
 "Team%i (%s) will be back with admin rights and a lesson on how to abuse without getting caught.",
 
 "Team%i (%s) will have better luck next time.",
 
 "Team%i (%s) didn't pray hard enough.",
+
+"Team%i (%s) thought this was a suicide match.",
