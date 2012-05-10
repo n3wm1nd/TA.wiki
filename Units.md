@@ -1,5240 +1,7517 @@
 <table>
 <tr>
 <td>
-<a href="units/corpt"><img src="unitpics/CORPT.png" /> </a>
+<a href="corpt"><img src="unitpics/CORPT.png" /> </a>
 </td><td>
+[[corpt]]
+</td><td>
+Scout Boat/Light Anti-Air
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armap"><img src="unitpics/ARMAP.png" /> </a>
+<a href="armap"><img src="unitpics/ARMAP.png" /> </a>
 </td><td>
+[[armap]]
+</td><td>
+Produces T1 Aircraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllcsa]]
 </td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coratidal"><img src="unitpics/CORATIDAL.PNG" /> </a>
+<a href="coratidal"><img src="unitpics/CORATIDAL.PNG" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/consul"><img src="unitpics/CONSUL.png" /> </a>
+[[coratidal]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+<a href="consul"><img src="unitpics/CONSUL.png" /> </a>
+</td><td>
+[[consul]]
+</td><td>
+Combat Engineer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllorc]]
 </td><td>
+Battle Sub
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corplat"><img src="unitpics/CORPLAT.png" /> </a>
+<a href="corplat"><img src="unitpics/CORPLAT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/monkeylord"><img src="unitpics/ML_Rampage_Wotan.png" /> </a>
+[[corplat]]
 </td><td>
+Builds Seaplanes
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armorco"><img src="unitpics/ARMORCO.png" /> </a>
+<a href="monkeylord"><img src="unitpics/ML_Rampage_Wotan.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgate"><img src="unitpics/CORGATE.png" /> </a>
+[[monkeylord]]
 </td><td>
+Experimental Siege Unit
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cafus"><img src="unitpics/CAFUS.png" /> </a>
+<a href="armorco"><img src="unitpics/ARMORCO.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armah"><img src="unitpics/ARMAH.png" /> </a>
+[[armorco]]
 </td><td>
+Experimental Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormakr"><img src="unitpics/CORMAKR.png" /> </a>
+<a href="corgate"><img src="unitpics/CORGATE.png" /> </a>
 </td><td>
+[[corgate]]
+</td><td>
+Plasma Deflector
 </td>
 </tr>
 <tr>
 <td>
+<a href="cafus"><img src="unitpics/CAFUS.png" /> </a>
+</td><td>
+[[cafus]]
+</td><td>
+Enhanced Energy Output / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="armah"><img src="unitpics/ARMAH.png" /> </a>
+</td><td>
+[[armah]]
+</td><td>
+Anti-Air Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormakr"><img src="unitpics/CORMAKR.png" /> </a>
+</td><td>
+[[cormakr]]
+</td><td>
+Converts upto 64 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllplasma]]
 </td><td>
+Pop-Up Heavy Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/packo"><img src="unitpics/PACKO.png" /> </a>
+<a href="packo"><img src="unitpics/PACKO.png" /> </a>
 </td><td>
+[[packo]]
+</td><td>
+Pop-Up Missile Battery
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cahp]]
 </td><td>
+Builds T2 Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armgmm"><img src="unitpics/ARMGMM.png" /> </a>
+<a href="armgmm"><img src="unitpics/ARMGMM.png" /> </a>
 </td><td>
+[[armgmm]]
+</td><td>
+Safe Geothermal Powerplant
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsy]]
 </td><td>
+Produces T1 Ships
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corlab"><img src="unitpics/CORLAB.png" /> </a>
+<a href="corlab"><img src="unitpics/CORLAB.png" /> </a>
 </td><td>
+[[corlab]]
+</td><td>
+Produces T1 Kbots
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cach]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsub"><img src="unitpics/ARMSUB.png" /> </a>
+<a href="armsub"><img src="unitpics/ARMSUB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corint1"><img src="unitpics/CORINT.png" /> </a>
+[[armsub]]
 </td><td>
+Submarine
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cordoom"><img src="unitpics/CORDOOM.png" /> </a>
+<a href="corint1"><img src="unitpics/CORINT.png" /> </a>
 </td><td>
+[[corint1]]
+</td><td>
+Heavy Long Range Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
+<a href="cordoom"><img src="unitpics/CORDOOM.png" /> </a>
+</td><td>
+[[cordoom]]
+</td><td>
+Energy Weapon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllgeo]]
 </td><td>
+Produces Energy/Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfmd2"><img src="unitpics/CORFMD.png" /> </a>
+<a href="corfmd2"><img src="unitpics/CORFMD.png" /> </a>
 </td><td>
+[[corfmd2]]
+</td><td>
+T3 Anti-Nuke System
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[speeder]]
 </td><td>
+Heavy Laser Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfatf"><img src="unitpics/ARMFATF.png" /> </a>
+<a href="armfatf"><img src="unitpics/ARMFATF.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armbanth1"><img src="unitpics/ARMBANTH.png" /> </a>
+[[armfatf]]
 </td><td>
+Enhanced Radar Targeting
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfav"><img src="unitpics/ARMFAV.png" /> </a>
+<a href="armbanth1"><img src="unitpics/ARMBANTH.png" /> </a>
 </td><td>
+[[armbanth1]]
+</td><td>
+Heavy Assault Mech
 </td>
 </tr>
 <tr>
 <td>
+<a href="armfav"><img src="unitpics/ARMFAV.png" /> </a>
+</td><td>
+[[armfav]]
+</td><td>
+Light Scout Vehicle
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllwmconv]]
 </td><td>
+Converts upto 100 Energy into Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armseer"><img src="unitpics/ARMSEER.png" /> </a>
+<a href="armseer"><img src="unitpics/ARMSEER.png" /> </a>
 </td><td>
+[[armseer]]
+</td><td>
+Radar Vehicle
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsquid]]
 </td><td>
+Sonar Jamming Sub
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corroach"><img src="unitpics/CORROACH.png" /> </a>
+<a href="corroach"><img src="unitpics/CORROACH.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmin"><img src="unitpics/armmin.png" /> </a>
+[[corroach]]
 </td><td>
+Crawling Bomb
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsptk"><img src="unitpics/ARMSPTK.png" /> </a>
+<a href="armmin"><img src="unitpics/armmin.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armvulc"><img src="unitpics/ARMVULC.png" /> </a>
+[[armmin]]
 </td><td>
+Air Mine Layer
 </td>
 </tr>
 <tr>
 <td>
+<a href="armsptk"><img src="unitpics/ARMSPTK.png" /> </a>
+</td><td>
+[[armsptk]]
+</td><td>
+All-Terrain Rocket Spider
+</td>
+</tr>
+<tr>
+<td>
+<a href="armvulc"><img src="unitpics/ARMVULC.png" /> </a>
+</td><td>
+[[armvulc]]
+</td><td>
+Medium-Fire Long-Range Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corevp]]
 </td><td>
+Produces T3 Vehicles
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllrlrpc]]
 </td><td>
+Rapid-Fire Long Range Laser Cannon
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[nsacbehe]]
 </td><td>
+Very Heavy Assault Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corlightfus"><img src="unitpics/corlightfus.png" /> </a>
+<a href="corlightfus"><img src="unitpics/corlightfus.png" /> </a>
 </td><td>
+[[corlightfus]]
+</td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllnssam]]
 </td><td>
+Floating SAM Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cornanotc1"><img src="unitpics/CORNANOTC1.png" /> </a>
+<a href="cornanotc1"><img src="unitpics/CORNANOTC1.png" /> </a>
 </td><td>
+[[cornanotc1]]
+</td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllviolator]]
 </td><td>
+Destroyer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corehpad]]
 </td><td>
+Produces Helicopters
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cornanotc2"><img src="unitpics/CORNANOTC2.png" /> </a>
+<a href="cornanotc2"><img src="unitpics/CORNANOTC2.png" /> </a>
 </td><td>
+[[cornanotc2]]
+</td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllrpt]]
 </td><td>
+Long Range Plasma Canon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coreter"><img src="unitpics/CORETER.png" /> </a>
+<a href="coreter"><img src="unitpics/CORETER.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corshark"><img src="unitpics/CORSHARK.png" /> </a>
+[[coreter]]
 </td><td>
+Radar Jammer Vehicle
 </td>
 </tr>
 <tr>
 <td>
+<a href="corshark"><img src="unitpics/CORSHARK.png" /> </a>
+</td><td>
+[[corshark]]
+</td><td>
+Submarine Killer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllarad]]
 </td><td>
+Long Range Radar Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armtick]]
 </td><td>
+All-Terrain Resurrection Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armgate2"><img src="unitpics/ARMGATE.png" /> </a>
+<a href="armgate2"><img src="unitpics/ARMGATE.png" /> </a>
 </td><td>
+[[armgate2]]
+</td><td>
+Small Plasma Deflector
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllradar]]
 </td><td>
+Early Warning System
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corrl1"><img src="unitpics/CORRL.png" /> </a>
+<a href="corrl1"><img src="unitpics/CORRL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armbrtha"><img src="unitpics/ARMBRTHA.png" /> </a>
+[[corrl1]]
 </td><td>
+Boosted Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsfig"><img src="unitpics/CORSFIG.png" /> </a>
+<a href="armbrtha"><img src="unitpics/ARMBRTHA.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armthovr"><img src="unitpics/ARMTHOVR.png" /> </a>
+[[armbrtha]]
 </td><td>
+Long Range Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
+<a href="corsfig"><img src="unitpics/CORSFIG.png" /> </a>
+</td><td>
+[[corsfig]]
+</td><td>
+Seaplane Swarmer
+</td>
+</tr>
+<tr>
+<td>
+<a href="armthovr"><img src="unitpics/ARMTHOVR.png" /> </a>
+</td><td>
+[[armthovr]]
+</td><td>
+Transport Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsting]]
 </td><td>
+Anti-Air Ship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsub"><img src="unitpics/CORSUB.png" /> </a>
+<a href="corsub"><img src="unitpics/CORSUB.png" /> </a>
 </td><td>
+[[corsub]]
+</td><td>
+Submarine
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[coredauber]]
 </td><td>
+Heavy Laser Escort
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrectr"><img src="unitpics/ARMRECTR.png" /> </a>
+<a href="armrectr"><img src="unitpics/ARMRECTR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coruwes"><img src="unitpics/CORUWES.png" /> </a>
+[[armrectr]]
 </td><td>
+Stealthy Rez Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="coruwes"><img src="unitpics/CORUWES.png" /> </a>
+</td><td>
+[[coruwes]]
+</td><td>
+Increases Energy Storage (16000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armtabi]]
 </td><td>
+Total Annihilation TSAR bomber (ARMS)
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armtys]]
 </td><td>
+Land Attack Helicopter
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armvhlt"><img src="unitpics/ARMVHLT.png" /> </a>
+<a href="armvhlt"><img src="unitpics/ARMVHLT.png" /> </a>
 </td><td>
+[[armvhlt]]
+</td><td>
+Very Heavy Laser Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhtml]]
 </td><td>
+Heavy Combat Mechbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cortoast"><img src="unitpics/CORTOAST.png" /> </a>
+<a href="cortoast"><img src="unitpics/CORTOAST.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcom7"><img src="unitpics/CORCOM.png" /> </a>
+[[cortoast]]
 </td><td>
+Heavy Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corhrk"><img src="unitpics/CORHRK.png" /> </a>
+<a href="corcom7"><img src="unitpics/CORCOM.png" /> </a>
 </td><td>
+[[corcom7]]
+</td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="corhrk"><img src="unitpics/CORHRK.png" /> </a>
+</td><td>
+[[corhrk]]
+</td><td>
+Heavy Rocket Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllhltns]]
 </td><td>
+Heavy Laser Tower - Naval Series
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllchover]]
 </td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armflak"><img src="unitpics/ARMFLAK.png" /> </a>
+<a href="armflak"><img src="unitpics/ARMFLAK.png" /> </a>
 </td><td>
+[[armflak]]
+</td><td>
+Anti-Air Flak Gun
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tankanotor]]
 </td><td>
+Heavy Rocket Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armbull"><img src="unitpics/ARMBULL.png" /> </a>
+<a href="armbull"><img src="unitpics/ARMBULL.png" /> </a>
 </td><td>
+[[armbull]]
+</td><td>
+Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllgladius]]
 </td><td>
+Fast Scout Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armbeaver"><img src="unitpics/ARMBEAVER.png" /> </a>
+<a href="armbeaver"><img src="unitpics/ARMBEAVER.png" /> </a>
 </td><td>
+[[armbeaver]]
+</td><td>
+Amphibious Construction Vehicle
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllcoyote]]
 </td><td>
+Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corlevlr"><img src="unitpics/CORLEVLR.png" /> </a>
+<a href="corlevlr"><img src="unitpics/CORLEVLR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corasp"><img src="unitpics/CORASP.png" /> </a>
+[[corlevlr]]
 </td><td>
+Riot Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corraid"><img src="unitpics/CORRAID.png" /> </a>
+<a href="corasp"><img src="unitpics/CORASP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/asubpen"><img src="unitpics/ASUBPEN.png" /> </a>
+[[corasp]]
 </td><td>
+Automatically Repairs Aircraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfred"><img src="unitpics/corfred.png" /> </a>
+<a href="corraid"><img src="unitpics/CORRAID.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcsa"><img src="unitpics/ARMCSA.png" /> </a>
+[[corraid]]
 </td><td>
+Medium Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+<a href="asubpen"><img src="unitpics/ASUBPEN.png" /> </a>
+</td><td>
+[[asubpen]]
+</td><td>
+Produces Amphibious/Underwater Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfred"><img src="unitpics/corfred.png" /> </a>
+</td><td>
+[[corfred]]
+</td><td>
+Advanced T1 Amphibious Construction Vehicle
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcsa"><img src="unitpics/ARMCSA.png" /> </a>
+</td><td>
+[[armcsa]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllvp]]
 </td><td>
+Produces T1 Vehicles
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsealock]]
 </td><td>
+Floating Gate With Medium Defenses
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armlaspd]]
 </td><td>
+All-terrain Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corbt]]
 </td><td>
+Heavy Weapons Platform
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[ananotower]]
 </td><td>
+Hardened Nanotower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armmlspd]]
 </td><td>
+Tech level 1
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcarry"><img src="unitpics/ARMCARRY.png" /> </a>
+<a href="armcarry"><img src="unitpics/ARMCARRY.png" /> </a>
 </td><td>
+[[armcarry]]
+</td><td>
+Aircraft Carrier with Anti-Nuke
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhplasma]]
 </td><td>
+Hover Plasma Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmerl"><img src="unitpics/ARMMERL.png" /> </a>
+<a href="armmerl"><img src="unitpics/ARMMERL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormine3"><img src="unitpics/CORMINE3.png" /> </a>
+[[armmerl]]
 </td><td>
+Mobile Rocket Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormine2"><img src="unitpics/CORMINE2.png" /> </a>
+<a href="cormine3"><img src="unitpics/CORMINE3.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormine1"><img src="unitpics/CORMINE1.png" /> </a>
+[[cormine3]]
 </td><td>
+Heavy Mine
 </td>
 </tr>
 <tr>
 <td>
+<a href="cormine2"><img src="unitpics/CORMINE2.png" /> </a>
+</td><td>
+[[cormine2]]
+</td><td>
+Medium Mine
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormine1"><img src="unitpics/CORMINE1.png" /> </a>
+</td><td>
+[[cormine1]]
+</td><td>
+Light Mine
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllauwmex]]
 </td><td>
+Advanced Metal Extractor/ Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormine6"><img src="unitpics/CORMINE6.png" /> </a>
+<a href="cormine6"><img src="unitpics/CORMINE6.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormine5"><img src="unitpics/CORMINE5.png" /> </a>
+[[cormine6]]
 </td><td>
+Camouflaged Nuke Warhead
 </td>
 </tr>
 <tr>
 <td>
+<a href="cormine5"><img src="unitpics/CORMINE5.png" /> </a>
+</td><td>
+[[cormine5]]
+</td><td>
+EMP Mine
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corflu]]
 </td><td>
+Total Annihilation TSAR Bomber (CORE)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormexp"><img src="unitpics/CORMEXP.png" /> </a>
+<a href="cormexp"><img src="unitpics/CORMEXP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armflea1"><img src="unitpics/ARMFLEA.png" /> </a>
+[[cormexp]]
 </td><td>
+Convertible Metal Extractor
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coratl"><img src="unitpics/CORATL.png" /> </a>
+<a href="armflea1"><img src="unitpics/ARMFLEA.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armaca"><img src="unitpics/ARMACA.png" /> </a>
+[[armflea1]]
 </td><td>
+Fast Scout Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corpyro"><img src="unitpics/CORPYRO.png" /> </a>
+<a href="coratl"><img src="unitpics/CORATL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/blackdawn"><img src="unitpics/blackdawn.png" /> </a>
+[[coratl]]
 </td><td>
+Advanced Torpedo Launcher
 </td>
 </tr>
 <tr>
 <td>
+<a href="armaca"><img src="unitpics/ARMACA.png" /> </a>
+</td><td>
+[[armaca]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+<a href="corpyro"><img src="unitpics/CORPYRO.png" /> </a>
+</td><td>
+[[corpyro]]
+</td><td>
+Fast Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="blackdawn"><img src="unitpics/blackdawn.png" /> </a>
+</td><td>
+[[blackdawn]]
+</td><td>
+Advanced Gunship [Anti T3/T4
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[apache]]
 </td><td>
+Helicopter Resistant Gunship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhoverrocket]]
 </td><td>
+Hovercraft Vpulse Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armack"><img src="unitpics/ARMACK.png" /> </a>
+<a href="armack"><img src="unitpics/ARMACK.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coreap"><img src="unitpics/COREAP.PNG" /> </a>
+[[armack]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
+<a href="coreap"><img src="unitpics/COREAP.PNG" /> </a>
+</td><td>
+[[coreap]]
+</td><td>
+Produces T3 Aircraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllweb]]
 </td><td>
+Lightning Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsjam"><img src="unitpics/CORSJAM.png" /> </a>
+<a href="corsjam"><img src="unitpics/CORSJAM.png" /> </a>
 </td><td>
+[[corsjam]]
+</td><td>
+Radar Jammer Ship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[anvil]]
 </td><td>
+Ultimate Unit Paralyser
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armllt1"><img src="unitpics/armllt1.png" /> </a>
+<a href="armllt1"><img src="unitpics/armllt1.png" /> </a>
 </td><td>
+[[armllt1]]
+</td><td>
+Boosted Light Laser Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllrobber]]
 </td><td>
+Heavy Armored Air Transport
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corech18"><img src="unitpics/corech3.png" /> </a>
+<a href="corech18"><img src="unitpics/corech3.png" /> </a>
 </td><td>
+[[corech18]]
+</td><td>
+Unlock's Advanced Units
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllthumper]]
 </td><td>
+Very Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armesy]]
 </td><td>
+Produces T3 Ships, water depth 86 or more required
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corbuzz1"><img src="unitpics/CORBUZZ.png" /> </a>
+<a href="corbuzz1"><img src="unitpics/CORBUZZ.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corbuzz2"><img src="unitpics/CORBUZZ.png" /> </a>
+[[corbuzz1]]
 </td><td>
+T3 Rapid-Fire Long-Range Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormist1"><img src="unitpics/CORMIST.png" /> </a>
+<a href="corbuzz2"><img src="unitpics/CORBUZZ.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcut"><img src="unitpics/CORCUT.png" /> </a>
+[[corbuzz2]]
 </td><td>
+Rapid-Fire Long-Range Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armorion"><img src="unitpics/armorion.png" /> </a>
+<a href="cormist1"><img src="unitpics/CORMIST.png" /> </a>
 </td><td>
+[[cormist1]]
+</td><td>
+Missile Truck
 </td>
 </tr>
 <tr>
 <td>
+<a href="corcut"><img src="unitpics/CORCUT.png" /> </a>
+</td><td>
+[[corcut]]
+</td><td>
+Seaplane Gunship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armorion"><img src="unitpics/armorion.png" /> </a>
+</td><td>
+[[armorion]]
+</td><td>
+Heavy Carpet Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cbuilderlvl1]]
 </td><td>
+Combar Engineer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armeyes"><img src="unitpics/ARMEYES.png" /> </a>
+<a href="armeyes"><img src="unitpics/ARMEYES.png" /> </a>
 </td><td>
+[[armeyes]]
+</td><td>
+Perimeter Camera
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllwhale]]
 </td><td>
+Missile Sub
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cortl"><img src="unitpics/CORTL.png" /> </a>
+<a href="cortl"><img src="unitpics/CORTL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/avtr"><img src="unitpics/avtr.png" /> </a>
+[[cortl]]
 </td><td>
+Torpedo Launcher
 </td>
 </tr>
 <tr>
 <td>
+<a href="avtr"><img src="unitpics/avtr.png" /> </a>
+</td><td>
+[[avtr]]
+</td><td>
+Mobile LRPC
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tlljam]]
 </td><td>
+Radar Jammer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corstorm"><img src="unitpics/CORSTORM.png" /> </a>
+<a href="corstorm"><img src="unitpics/CORSTORM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgator1"><img src="unitpics/CORGATOR1.png" /> </a>
+[[corstorm]]
 </td><td>
+Rocket Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="corgator1"><img src="unitpics/CORGATOR1.png" /> </a>
+</td><td>
+[[corgator1]]
+</td><td>
+Light Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllasonar]]
 </td><td>
+Locates Water Units
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhovergauss]]
 </td><td>
+Laser Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corbhmth"><img src="unitpics/CORBHMTH.png" /> </a>
+<a href="corbhmth"><img src="unitpics/CORBHMTH.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsilo"><img src="unitpics/ARMSILO.png" /> </a>
+[[corbhmth]]
 </td><td>
+Geothermal Plasma Battery
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmlv"><img src="unitpics/ARMMLV.png" /> </a>
+<a href="armsilo"><img src="unitpics/ARMSILO.png" /> </a>
 </td><td>
+[[armsilo]]
+</td><td>
+Nuclear ICBM Launcher
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmlv"><img src="unitpics/ARMMLV.png" /> </a>
+</td><td>
+[[armmlv]]
+</td><td>
+Stealthy Minelayer/Minesweeper
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllalab]]
 </td><td>
+Produces T2 Kbots
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmls"><img src="unitpics/ARMMLS.png" /> </a>
+<a href="armmls"><img src="unitpics/ARMMLS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armscab1"><img src="unitpics/ARMSCAB.png" /> </a>
+[[armmls]]
 </td><td>
+Naval Engineer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfmkr"><img src="unitpics/CORFMKR.png" /> </a>
+<a href="armscab1"><img src="unitpics/ARMSCAB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgen"><img src="unitpics/CORGEN.png" /> </a>
+[[armscab1]]
 </td><td>
+Mobile Fast Anti-Missile Defense
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmanni"><img src="unitpics/ARMMANNI.png" /> </a>
+<a href="corfmkr"><img src="unitpics/CORFMKR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwes"><img src="unitpics/ARMUWES.png" /> </a>
+[[corfmkr]]
 </td><td>
+Converts upto 128 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
+<a href="corgen"><img src="unitpics/CORGEN.png" /> </a>
+</td><td>
+[[corgen]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+<a href="armmanni"><img src="unitpics/ARMMANNI.png" /> </a>
+</td><td>
+[[armmanni]]
+</td><td>
+Mobile Tachyon Weapon
+</td>
+</tr>
+<tr>
+<td>
+<a href="armuwes"><img src="unitpics/ARMUWES.png" /> </a>
+</td><td>
+[[armuwes]]
+</td><td>
+Increases Energy Storage (18000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corhcar]]
 </td><td>
+Command Carrier
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormship"><img src="unitpics/CORMSHIP.png" /> </a>
+<a href="cormship"><img src="unitpics/CORMSHIP.png" /> </a>
 </td><td>
+[[cormship]]
+</td><td>
+Cruise Missile Ship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllroaster]]
 </td><td>
+Mobile Energy Weapon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/core_intimidator"><img src="unitpics/core_intimidator.png" /> </a>
+<a href="core_intimidator"><img src="unitpics/core_intimidator.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coraak"><img src="unitpics/CORAAK.png" /> </a>
+[[core_intimidator]]
 </td><td>
+Long Range EMP Paralizer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armham"><img src="unitpics/ARMHAM.png" /> </a>
+<a href="coraak"><img src="unitpics/CORAAK.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coraap"><img src="unitpics/CORAAP.png" /> </a>
+[[coraak]]
 </td><td>
+Heavy Amphibious Anti-Air Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armham"><img src="unitpics/ARMHAM.png" /> </a>
+</td><td>
+[[armham]]
+</td><td>
+Light Plasma Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="coraap"><img src="unitpics/CORAAP.png" /> </a>
+</td><td>
+[[coraap]]
+</td><td>
+Produces T2 Aircraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tlluwestorage]]
 </td><td>
+Increases Energy Storage (21000)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cortarg"><img src="unitpics/CORTARG.png" /> </a>
+<a href="cortarg"><img src="unitpics/CORTARG.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfark1"><img src="unitpics/ARMFARK.png" /> </a>
+[[cortarg]]
 </td><td>
+Enhanced Radar Targeting, more facilities enhance accuracy
 </td>
 </tr>
 <tr>
 <td>
+<a href="armfark1"><img src="unitpics/ARMFARK.png" /> </a>
+</td><td>
+[[armfark1]]
+</td><td>
+Fast Assist Engineer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armmedt]]
 </td><td>
+Medium Battle Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corenaa"><img src="unitpics/CORENAA.png" /> </a>
+<a href="corenaa"><img src="unitpics/CORENAA.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armbanth"><img src="unitpics/ARMBANTH.png" /> </a>
+[[corenaa]]
 </td><td>
+Anti-Air Flak Gun - Naval Series
 </td>
 </tr>
 <tr>
 <td>
+<a href="armbanth"><img src="unitpics/ARMBANTH.png" /> </a>
+</td><td>
+[[armbanth]]
+</td><td>
+Assault Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllmixer]]
 </td><td>
+Radar Jammer Ship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllmm]]
 </td><td>
+Converts upto 100 Energy into Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/blade"><img src="unitpics/BLADE.png" /> </a>
+<a href="blade"><img src="unitpics/BLADE.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmmkr"><img src="unitpics/ARMMMKR.png" /> </a>
+[[blade]]
 </td><td>
+Rapid Assault Flak-Resistant Gunship
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmmkr"><img src="unitpics/ARMMMKR.png" /> </a>
+</td><td>
+[[armmmkr]]
+</td><td>
+Converts upto 800 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armcav]]
 </td><td>
+All-Terrain - Multipurpose Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfmd1"><img src="unitpics/CORFMD.png" /> </a>
+<a href="corfmd1"><img src="unitpics/CORFMD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armrl1"><img src="unitpics/ARMRL.png" /> </a>
+[[corfmd1]]
 </td><td>
+Fast Anti-Nuke System
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corllt1"><img src="unitpics/CORLLT.png" /> </a>
+<a href="armrl1"><img src="unitpics/ARMRL.png" /> </a>
 </td><td>
+[[armrl1]]
+</td><td>
+Boosted Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
+<a href="corllt1"><img src="unitpics/CORLLT.png" /> </a>
+</td><td>
+[[corllt1]]
+</td><td>
+Rapid-fire Light Laser Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[nebraska]]
 </td><td>
+Anti Experimental Cannon
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsonpl]]
 </td><td>
+Sonar Aircraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[r75-v]]
 </td><td>
+Battlefield Intelligence Hover Radar and Sonar
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corawin"><img src="unitpics/CORAWIN.PNG" /> </a>
+<a href="corawin"><img src="unitpics/CORAWIN.PNG" /> </a>
 </td><td>
+[[corawin]]
+</td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corcrab]]
 </td><td>
+All-Terrain Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllpulaser]]
 </td><td>
+Pop-Up Heavy Laser
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsktl"><img src="unitpics/CORSKTL.png" /> </a>
+<a href="corsktl"><img src="unitpics/CORSKTL.png" /> </a>
 </td><td>
+[[corsktl]]
+</td><td>
+Advanced Crawling Bomb
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[akmech]]
 </td><td>
+AK X-1 General Heavy Assault Vengence
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armpw"><img src="unitpics/ARMPW.png" /> </a>
+<a href="armpw"><img src="unitpics/ARMPW.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armpt"><img src="unitpics/ARMPT.png" /> </a>
+[[armpw]]
 </td><td>
+Infantry Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armpt"><img src="unitpics/ARMPT.png" /> </a>
+</td><td>
+[[armpt]]
+</td><td>
+Scout Boat/Light Anti-Air Ship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[macross]]
 </td><td>
+Krogoth Class All-Terrain Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlldtns]]
 </td><td>
+Shark's Teeth
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfmkr"><img src="unitpics/ARMFMKR.png" /> </a>
+<a href="armfmkr"><img src="unitpics/ARMFMKR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armpb"><img src="unitpics/ARMPB.png" /> </a>
+[[armfmkr]]
 </td><td>
+Converts upto 100 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsjam"><img src="unitpics/ARMSJAM.png" /> </a>
+<a href="armpb"><img src="unitpics/ARMPB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsolar"><img src="unitpics/CORSOLAR.png" /> </a>
+[[armpb]]
 </td><td>
+Pop-Up Gauss Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armarad"><img src="unitpics/ARMARAD.png" /> </a>
+<a href="armsjam"><img src="unitpics/ARMSJAM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armamd2"><img src="unitpics/ARMAMD.png" /> </a>
+[[armsjam]]
 </td><td>
+Radar Jammer Ship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armamd1"><img src="unitpics/ARMAMD.png" /> </a>
+<a href="corsolar"><img src="unitpics/CORSOLAR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armthund"><img src="unitpics/ARMTHUND.png" /> </a>
+[[corsolar]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corwolv"><img src="unitpics/CORWOLV.png" /> </a>
+<a href="armarad"><img src="unitpics/ARMARAD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgate2"><img src="unitpics/CORGATE.png" /> </a>
+[[armarad]]
 </td><td>
+Long-Range Radar
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corgate1"><img src="unitpics/CORGATE.png" /> </a>
+<a href="armamd2"><img src="unitpics/ARMAMD.png" /> </a>
 </td><td>
+[[armamd2]]
+</td><td>
+T3  Anti-Nuke System
 </td>
 </tr>
 <tr>
 <td>
+<a href="armamd1"><img src="unitpics/ARMAMD.png" /> </a>
+</td><td>
+[[armamd1]]
+</td><td>
+Fast Anti-Nuke System
+</td>
+</tr>
+<tr>
+<td>
+<a href="armthund"><img src="unitpics/ARMTHUND.png" /> </a>
+</td><td>
+[[armthund]]
+</td><td>
+Bomber
+</td>
+</tr>
+<tr>
+<td>
+<a href="corwolv"><img src="unitpics/CORWOLV.png" /> </a>
+</td><td>
+[[corwolv]]
+</td><td>
+Light Mobile Artillery
+</td>
+</tr>
+<tr>
+<td>
+<a href="corgate2"><img src="unitpics/CORGATE.png" /> </a>
+</td><td>
+[[corgate2]]
+</td><td>
+Small Plasma Deflector
+</td>
+</tr>
+<tr>
+<td>
+<a href="corgate1"><img src="unitpics/CORGATE.png" /> </a>
+</td><td>
+[[corgate1]]
+</td><td>
+Long Range Plasma Deflector
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllequalizer]]
 </td><td>
+Cruiser
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfig"><img src="unitpics/ARMFIG.png" /> </a>
+<a href="armfig"><img src="unitpics/ARMFIG.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormex"><img src="unitpics/CORMEX.png" /> </a>
+[[armfig]]
 </td><td>
+Fighter
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrad1"><img src="unitpics/ARMRAD.png" /> </a>
+<a href="cormex"><img src="unitpics/CORMEX.png" /> </a>
 </td><td>
+[[cormex]]
+</td><td>
+Extracts Metal
 </td>
 </tr>
 <tr>
 <td>
+<a href="armrad1"><img src="unitpics/ARMRAD.png" /> </a>
+</td><td>
+[[armrad1]]
+</td><td>
+Medium Warning System
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armdragf]]
 </td><td>
+Medium Amphibious Air Transport
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[aahp]]
 </td><td>
+Builds T2 Hovercrafts
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/ajuno"><img src="unitpics/AJUNO.png" /> </a>
+<a href="ajuno"><img src="unitpics/AJUNO.png" /> </a>
 </td><td>
+[[ajuno]]
+</td><td>
+Anti Radar/Jammer/Minefield Weapon
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[nsacskv]]
 </td><td>
+Skirmish Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllongshot]]
 </td><td>
+Medium Artillary Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllacs]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsolarns]]
 </td><td>
+Produce Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormh"><img src="unitpics/CORMH.png" /> </a>
+<a href="cormh"><img src="unitpics/CORMH.png" /> </a>
 </td><td>
+[[cormh]]
+</td><td>
+Hovercraft Rocket Launcher
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armlashover]]
 </td><td>
+Lightning Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlluwfusion]]
 </td><td>
+Produces Metal and Energy/ Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armestor"><img src="unitpics/ARMESTOR.png" /> </a>
+<a href="armestor"><img src="unitpics/ARMESTOR.png" /> </a>
 </td><td>
+[[armestor]]
+</td><td>
+Increases Energy Storage (15000)
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corjeag]]
 </td><td>
+Anti-Air Vehicle
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllasp]]
 </td><td>
+Automatically Repairs Aircraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/requ1"><img src="unitpics/REQU1.png" /> </a>
+<a href="requ1"><img src="unitpics/REQU1.png" /> </a>
 </td><td>
+[[requ1]]
+</td><td>
+Tactical Mobile Nuclear Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhtcb]]
 </td><td>
+Tech Level 3
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armcbomb]]
 </td><td>
+Fast Bomber
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cslicer]]
 </td><td>
+Fast Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corraid1"><img src="unitpics/CORRAID1.png" /> </a>
+<a href="corraid1"><img src="unitpics/CORRAID1.png" /> </a>
 </td><td>
+[[corraid1]]
+</td><td>
+Medium Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllasy]]
 </td><td>
+Produces T2 Ships
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[ashipyardlvl3]]
 </td><td>
+Produces AeroShips
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armwin"><img src="unitpics/ARMWIN.png" /> </a>
+<a href="armwin"><img src="unitpics/ARMWIN.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corrag"><img src="unitpics/corrag.png" /> </a>
+[[armwin]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coralab"><img src="unitpics/CORALAB.png" /> </a>
+<a href="corrag"><img src="unitpics/corrag.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corrad"><img src="unitpics/CORRAD.png" /> </a>
+[[corrag]]
 </td><td>
+Anit-Air Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cornecro"><img src="unitpics/CORNECRO.png" /> </a>
+<a href="coralab"><img src="unitpics/CORALAB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armflosh"><img src="unitpics/armflosh.png" /> </a>
+[[coralab]]
 </td><td>
+Produces T2 Kbots
 </td>
 </tr>
 <tr>
 <td>
+<a href="corrad"><img src="unitpics/CORRAD.png" /> </a>
+</td><td>
+[[corrad]]
+</td><td>
+Early Warning System
+</td>
+</tr>
+<tr>
+<td>
+<a href="cornecro"><img src="unitpics/CORNECRO.png" /> </a>
+</td><td>
+[[cornecro]]
+</td><td>
+Stealthy Rez Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armflosh"><img src="unitpics/armflosh.png" /> </a>
+</td><td>
+[[armflosh]]
+</td><td>
+Floating Plasma Deflector
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllasship]]
 </td><td>
+Sub Exterminator
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormmkr"><img src="unitpics/CORMMKR.png" /> </a>
+<a href="cormmkr"><img src="unitpics/CORMMKR.png" /> </a>
 </td><td>
+[[cormmkr]]
+</td><td>
+Converts upto 1024 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[taipan]]
 </td><td>
+Cloakable Assault KBot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armiguana]]
 </td><td>
+Heavy Flak Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormoho"><img src="unitpics/CORMOHO.png" /> </a>
+<a href="cormoho"><img src="unitpics/CORMOHO.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcrabe"><img src="unitpics/ARMCRABE.png" /> </a>
+[[cormoho]]
 </td><td>
+Advanced Metal Extractor / Storage
 </td>
 </tr>
 <tr>
 <td>
+<a href="armcrabe"><img src="unitpics/ARMCRABE.png" /> </a>
+</td><td>
+[[armcrabe]]
+</td><td>
+All-Terrain Kbot Biomechanics
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllcrawlb]]
 </td><td>
+Heavy Crawling Bomb
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlltide]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllbug]]
 </td><td>
+Fast Scout Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllbt]]
 </td><td>
+Plasma Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[nsaatorph]]
 </td><td>
+Anti-Submarine HoverCraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armanac"><img src="unitpics/ARMANAC.png" /> </a>
+<a href="armanac"><img src="unitpics/ARMANAC.png" /> </a>
 </td><td>
+[[armanac]]
+</td><td>
+Hovertank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllacid]]
 </td><td>
+Long Range Vertical Missile Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfast"><img src="unitpics/ARMFAST.png" /> </a>
+<a href="armfast"><img src="unitpics/ARMFAST.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfdrag"><img src="unitpics/ARMFDRAG.png" /> </a>
+[[armfast]]
 </td><td>
+Fast Raider Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coruwlightfus"><img src="unitpics/CORUWLIGHTFUS.png" /> </a>
+<a href="armfdrag"><img src="unitpics/ARMFDRAG.png" /> </a>
 </td><td>
+[[armfdrag]]
+</td><td>
+Perimeter Defense
 </td>
 </tr>
 <tr>
 <td>
+<a href="coruwlightfus"><img src="unitpics/CORUWLIGHTFUS.png" /> </a>
+</td><td>
+[[coruwlightfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[troman]]
 </td><td>
+Experimental Sniper Gaus Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armeap"><img src="unitpics/ARMEAP.PNG" /> </a>
+<a href="armeap"><img src="unitpics/ARMEAP.PNG" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armwar"><img src="unitpics/ARMWAR.png" /> </a>
+[[armeap]]
 </td><td>
+Produces T3 Aircraft
 </td>
 </tr>
 <tr>
 <td>
+<a href="armwar"><img src="unitpics/ARMWAR.png" /> </a>
+</td><td>
+[[armwar]]
+</td><td>
+Medium Infantry Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armhplasma]]
 </td><td>
+Hover Plasma Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cdevastator]]
 </td><td>
+Hero (Core)
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllaap]]
 </td><td>
+Produces T2 Aircraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/clb"><img src="unitpics/clb.png" /> </a>
+<a href="clb"><img src="unitpics/clb.png" /> </a>
 </td><td>
+[[clb]]
+</td><td>
+Mobile LRPC
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllaca]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armspy"><img src="unitpics/ARMSPY.png" /> </a>
+<a href="armspy"><img src="unitpics/ARMSPY.png" /> </a>
 </td><td>
+[[armspy]]
+</td><td>
+Radar-Invisible Spy Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllaak]]
 </td><td>
+Advanced Amphibious Anti-Air Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corassis"><img src="unitpics/CORASSIS.PNG" /> </a>
+<a href="corassis"><img src="unitpics/CORASSIS.PNG" /> </a>
 </td><td>
+[[corassis]]
+</td><td>
+Combat Engineer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllemstor]]
 </td><td>
+Increases Energy & Metal Storage [250000/50000
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhtcp]]
 </td><td>
+Produces High Tech Units
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsonar"><img src="unitpics/ARMSONAR.png" /> </a>
+<a href="armsonar"><img src="unitpics/ARMSONAR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corerad1"><img src="unitpics/CORERAD.png" /> </a>
+[[armsonar]]
 </td><td>
+Locates Water Units
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armuwadvms"><img src="unitpics/ARMUWADVMS.png" /> </a>
+<a href="corerad1"><img src="unitpics/CORERAD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmine1"><img src="unitpics/ARMMINE1.png" /> </a>
+[[corerad1]]
 </td><td>
+Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmine3"><img src="unitpics/ARMMINE3.png" /> </a>
+<a href="armuwadvms"><img src="unitpics/ARMUWADVMS.png" /> </a>
 </td><td>
+[[armuwadvms]]
+</td><td>
+Increases Metal Storage (10000)
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmine1"><img src="unitpics/ARMMINE1.png" /> </a>
+</td><td>
+[[armmine1]]
+</td><td>
+Light Mine
+</td>
+</tr>
+<tr>
+<td>
+<a href="armmine3"><img src="unitpics/ARMMINE3.png" /> </a>
+</td><td>
+[[armmine3]]
+</td><td>
+Heavy Mine
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[dao]]
 </td><td>
+Medium Laser Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmine5"><img src="unitpics/ARMMINE5.png" /> </a>
+<a href="armmine5"><img src="unitpics/ARMMINE5.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmine7"><img src="unitpics/ARMMINE7.png" /> </a>
+[[armmine5]]
 </td><td>
+EMP Mine
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmine7"><img src="unitpics/ARMMINE7.png" /> </a>
+</td><td>
+[[armmine7]]
+</td><td>
+Singularity Bomb
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsolar]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corkrog1"><img src="unitpics/CORKROG.png" /> </a>
+<a href="corkrog1"><img src="unitpics/CORKROG.png" /> </a>
 </td><td>
+[[corkrog1]]
+</td><td>
+Prototype Super-Heavy Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllburner]]
 </td><td>
+Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corak"><img src="unitpics/CORAK.png" /> </a>
+<a href="corak"><img src="unitpics/CORAK.png" /> </a>
 </td><td>
+[[corak]]
+</td><td>
+Infantry Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[coremech]]
 </td><td>
+Hunter Mech
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corupmex]]
 </td><td>
+Enables jumps on large radius
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armflea"><img src="unitpics/ARMFLEA.png" /> </a>
+<a href="armflea"><img src="unitpics/ARMFLEA.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corkrog"><img src="unitpics/CORKROG.png" /> </a>
+[[armflea]]
 </td><td>
+Fast Scout Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="corkrog"><img src="unitpics/CORKROG.png" /> </a>
+</td><td>
+[[corkrog]]
+</td><td>
+Experimental Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllariman]]
 </td><td>
+Medium Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corspy"><img src="unitpics/CORSPY.png" /> </a>
+<a href="corspy"><img src="unitpics/CORSPY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cornanotc3"><img src="unitpics/CORNANOTC3.png" /> </a>
+[[corspy]]
 </td><td>
+Radar-Invisible Spy Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armhevsenan"><img src="unitpics/armhevsenan.png" /> </a>
+<a href="cornanotc3"><img src="unitpics/CORNANOTC3.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corint"><img src="unitpics/CORINT.png" /> </a>
+[[cornanotc3]]
 </td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armraven1"><img src="unitpics/ARMRAVEN.png" /> </a>
+<a href="armhevsenan"><img src="unitpics/armhevsenan.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corshroud"><img src="unitpics/CORSHROUD.png" /> </a>
+[[armhevsenan]]
 </td><td>
+Repairs and builds in big radius
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmship"><img src="unitpics/ARMMSHIP.png" /> </a>
+<a href="corint"><img src="unitpics/CORINT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmakr"><img src="unitpics/ARMMAKR.png" /> </a>
+[[corint]]
 </td><td>
+Long Range Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/tllcom6"><img src="unitpics/TLLCOM.png" /> </a>
+<a href="armraven1"><img src="unitpics/ARMRAVEN.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllcom7"><img src="unitpics/TLLCOM.png" /> </a>
+[[armraven1]]
 </td><td>
+Rocket Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/tllcom5"><img src="unitpics/TLLCOM.png" /> </a>
+<a href="corshroud"><img src="unitpics/CORSHROUD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllcom3"><img src="unitpics/tllcom.png" /> </a>
+[[corshroud]]
 </td><td>
+Long-Range Jamming Tower
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmship"><img src="unitpics/ARMMSHIP.png" /> </a>
+</td><td>
+[[armmship]]
+</td><td>
+Cruise Missile Ship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armmakr"><img src="unitpics/ARMMAKR.png" /> </a>
+</td><td>
+[[armmakr]]
+</td><td>
+Converts upto 50 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllcom6"><img src="unitpics/TLLCOM.png" /> </a>
+</td><td>
+[[tllcom6]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllcom7"><img src="unitpics/TLLCOM.png" /> </a>
+</td><td>
+[[tllcom7]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllcom5"><img src="unitpics/TLLCOM.png" /> </a>
+</td><td>
+[[tllcom5]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllcom3"><img src="unitpics/tllcom.png" /> </a>
+</td><td>
+[[tllcom3]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armpod]]
 </td><td>
+Montros Killer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armason"><img src="unitpics/ARMASON.png" /> </a>
+<a href="armason"><img src="unitpics/ARMASON.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/avtr"><img src="unitpics/tllmlrpc.png" /> </a>
+[[armason]]
 </td><td>
+Extended Sonar
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsent"><img src="unitpics/CORSENT.png" /> </a>
+<a href="avtr"><img src="unitpics/tllmlrpc.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corspec"><img src="unitpics/corspec.png" /> </a>
+[[avtr]]
 </td><td>
+Mobile LRPC
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corgant1"><img src="unitpics/CORGANT.png" /> </a>
+<a href="corsent"><img src="unitpics/CORSENT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coreyes"><img src="unitpics/COREYES.png" /> </a>
+[[corsent]]
 </td><td>
+Anti-Air Flak Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armatlas"><img src="unitpics/ARMATLAS.png" /> </a>
+<a href="corspec"><img src="unitpics/corspec.png" /> </a>
 </td><td>
+[[corspec]]
+</td><td>
+Radar Jammer Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="corgant1"><img src="unitpics/CORGANT.png" /> </a>
+</td><td>
+[[corgant1]]
+</td><td>
+Produces T4 Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="coreyes"><img src="unitpics/COREYES.png" /> </a>
+</td><td>
+[[coreyes]]
+</td><td>
+Perimeter Camera
+</td>
+</tr>
+<tr>
+<td>
+<a href="armatlas"><img src="unitpics/ARMATLAS.png" /> </a>
+</td><td>
+[[armatlas]]
+</td><td>
+Air Transport
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armah256]]
 </td><td>
+Heavy Helicopter Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/correcl"><img src="unitpics/CORRECL.png" /> </a>
+<a href="correcl"><img src="unitpics/CORRECL.png" /> </a>
 </td><td>
+[[correcl]]
+</td><td>
+Ressurection Sub
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cormas]]
 </td><td>
+Planet Crust Deep Penetration Mine, Amphibious
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armor"><img src="unitpics/armor.png" /> </a>
+<a href="armor"><img src="unitpics/armor.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corbtrans"><img src="unitpics/corbtrans.png" /> </a>
+[[armor]]
 </td><td>
+Very Heavy Air Transport, Min load 2000 - Max Load 14000
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armpeep"><img src="unitpics/ARMPEEP.png" /> </a>
+<a href="corbtrans"><img src="unitpics/corbtrans.png" /> </a>
 </td><td>
+[[corbtrans]]
+</td><td>
+Very Heavy Air Transport, Min load 2000 - Max Load 14000
 </td>
 </tr>
 <tr>
 <td>
+<a href="armpeep"><img src="unitpics/ARMPEEP.png" /> </a>
+</td><td>
+[[armpeep]]
+</td><td>
+Scout Plane
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllavp]]
 </td><td>
+Produces T2 Vehicles
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armckmakr"><img src="unitpics/armckmakr.png" /> </a>
+<a href="armckmakr"><img src="unitpics/armckmakr.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corhevsenan"><img src="unitpics/corhevsenan.png" /> </a>
+[[armckmakr]]
 </td><td>
+Converts upto 500 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armpnix"><img src="unitpics/ARMPNIX.png" /> </a>
+<a href="corhevsenan"><img src="unitpics/corhevsenan.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corarad"><img src="unitpics/CORARAD.png" /> </a>
+[[corhevsenan]]
 </td><td>
+Repairs and builds in big radius
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armspid"><img src="unitpics/ARMSPID.png" /> </a>
+<a href="armpnix"><img src="unitpics/ARMPNIX.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armjanus"><img src="unitpics/ARMJANUS.png" /> </a>
+[[armpnix]]
 </td><td>
+Strategic Bomber
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armuwmme"><img src="unitpics/ARMUWMME.png" /> </a>
+<a href="corarad"><img src="unitpics/CORARAD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwmmm"><img src="unitpics/ARMUWMMM.png" /> </a>
+[[corarad]]
 </td><td>
+Long-Range Radar
 </td>
 </tr>
 <tr>
 <td>
+<a href="armspid"><img src="unitpics/ARMSPID.png" /> </a>
+</td><td>
+[[armspid]]
+</td><td>
+All-Terrain EMP Bot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armjanus"><img src="unitpics/ARMJANUS.png" /> </a>
+</td><td>
+[[armjanus]]
+</td><td>
+Twin Medium Rocket Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="armuwmme"><img src="unitpics/ARMUWMME.png" /> </a>
+</td><td>
+[[armuwmme]]
+</td><td>
+Advanced Metal Extractor / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="armuwmmm"><img src="unitpics/ARMUWMMM.png" /> </a>
+</td><td>
+[[armuwmmm]]
+</td><td>
+Converts upto 1000 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corboucher]]
 </td><td>
+Anti Experimental Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armamaker"><img src="unitpics/ARMAMAKER.png" /> </a>
+<a href="armamaker"><img src="unitpics/ARMAMAKER.png" /> </a>
 </td><td>
+[[armamaker]]
+</td><td>
+Converts upto 200 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllobserver]]
 </td><td>
+Mobile Radar Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cbuilderlvl2]]
 </td><td>
+Makes Advanced T1 Economy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/intruder"><img src="unitpics/INTRUDER.png" /> </a>
+<a href="intruder"><img src="unitpics/INTRUDER.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corbhmth1"><img src="unitpics/CORBHMTH.png" /> </a>
+[[intruder]]
 </td><td>
+Amphibious Heavy Assault Transport
 </td>
 </tr>
 <tr>
 <td>
+<a href="corbhmth1"><img src="unitpics/CORBHMTH.png" /> </a>
+</td><td>
+[[corbhmth1]]
+</td><td>
+Geothermal Long Range Plasma Battery
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllpbot]]
 </td><td>
+Rapid Plasma Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armmcv]]
 </td><td>
+Mobile Command Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coradvsol"><img src="unitpics/CORADVSOL.png" /> </a>
+<a href="coradvsol"><img src="unitpics/CORADVSOL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcom5"><img src="unitpics/ARMCOM.png" /> </a>
+[[coradvsol]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corch"><img src="unitpics/CORCH.png" /> </a>
+<a href="armcom5"><img src="unitpics/ARMCOM.png" /> </a>
 </td><td>
+[[armcom5]]
+</td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="corch"><img src="unitpics/CORCH.png" /> </a>
+</td><td>
+[[corch]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cormddm]]
 </td><td>
+Mobile Energy Weapon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armckfus"><img src="unitpics/ARMCKFUS.png" /> </a>
+<a href="armckfus"><img src="unitpics/ARMCKFUS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfink"><img src="unitpics/CORFINK.png" /> </a>
+[[armckfus]]
 </td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfus"><img src="unitpics/ARMFUS.png" /> </a>
+<a href="corfink"><img src="unitpics/CORFINK.png" /> </a>
 </td><td>
+[[corfink]]
+</td><td>
+Scout Plane
 </td>
 </tr>
 <tr>
 <td>
+<a href="armfus"><img src="unitpics/ARMFUS.png" /> </a>
+</td><td>
+[[armfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllobliterator]]
 </td><td>
+Energy weapon
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllasbot]]
 </td><td>
+Laser Raider Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllannouncer]]
 </td><td>
+Missile Truck
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/consul1"><img src="unitpics/CONSUL.png" /> </a>
+<a href="consul1"><img src="unitpics/CONSUL.png" /> </a>
 </td><td>
+[[consul1]]
+</td><td>
+Combat Engineer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[chopper]]
 </td><td>
+Heavy Helicopter Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corvroc"><img src="unitpics/CORVROC.png" /> </a>
+<a href="corvroc"><img src="unitpics/CORVROC.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfboy"><img src="unitpics/ARMFBOY.png" /> </a>
+[[corvroc]]
 </td><td>
+Mobile Rocket Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/mercury"><img src="unitpics/MERCURY.png" /> </a>
+<a href="armfboy"><img src="unitpics/ARMFBOY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corech3"><img src="unitpics/corech3.png" /> </a>
+[[armfboy]]
 </td><td>
+Heavy Plasma Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armraptor"><img src="unitpics/armraptor.png" /> </a>
+<a href="mercury"><img src="unitpics/MERCURY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armatl"><img src="unitpics/ARMATL.png" /> </a>
+[[mercury]]
 </td><td>
+Long-Range Missile Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corpun"><img src="unitpics/CORPUN.png" /> </a>
+<a href="corech3"><img src="unitpics/corech3.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armlatnk"><img src="unitpics/ARMLATNK.png" /> </a>
+[[corech3]]
 </td><td>
+Unlock's Advanced Units
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corcrash"><img src="unitpics/CORCRASH.png" /> </a>
+<a href="armraptor"><img src="unitpics/armraptor.png" /> </a>
 </td><td>
+[[armraptor]]
+</td><td>
+All-Terrain Siege Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armatl"><img src="unitpics/ARMATL.png" /> </a>
+</td><td>
+[[armatl]]
+</td><td>
+Advanced Torpedo Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="corpun"><img src="unitpics/CORPUN.png" /> </a>
+</td><td>
+[[corpun]]
+</td><td>
+Medium Range Plasma Battery
+</td>
+</tr>
+<tr>
+<td>
+<a href="armlatnk"><img src="unitpics/ARMLATNK.png" /> </a>
+</td><td>
+[[armlatnk]]
+</td><td>
+Lightning Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcrash"><img src="unitpics/CORCRASH.png" /> </a>
+</td><td>
+[[corcrash]]
+</td><td>
+Amphibious Anti-Air Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cnanotower]]
 </td><td>
+Hardened Nanotower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlluwjam]]
 </td><td>
+Sonar Jammer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armbull2]]
 </td><td>
+Very Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corgol1"><img src="unitpics/CORGOL1.png" /> </a>
+<a href="corgol1"><img src="unitpics/CORGOL1.png" /> </a>
 </td><td>
+[[corgol1]]
+</td><td>
+Master Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[ccovertopscentre]]
 </td><td>
+Produces T4 Con
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armguard"><img src="unitpics/ARMGUARD.png" /> </a>
+<a href="armguard"><img src="unitpics/ARMGUARD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corjurgen"><img src="unitpics/corjurgen.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tawf0131"><img src="unitpics/TAWF0131.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllgate"><img src="unitpics/tllgate.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armpaspd]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllacsub]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[corfrog]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corhunt"><img src="unitpics/CORHUNT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormex1"><img src="unitpics/CORMEX1.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[vaporiser]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corblackhy"><img src="unitpics/CORBLACKHY.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlltorpcop]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsonar"><img src="unitpics/CORSONAR.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfmine3"><img src="unitpics/CORFMINE3.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/nsaagriz"><img src="unitpics/krypto-blaster.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armadvsol"><img src="unitpics/ARMADVSOL.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armtl"><img src="unitpics/ARMTL.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllmegacoldfus]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corck"><img src="unitpics/CORCK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlladvsolar]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcir1"><img src="unitpics/ARMCIR.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corca"><img src="unitpics/CORCA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/madsam"><img src="unitpics/MADSAM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgala"><img src="unitpics/corgala.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllhpns]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cortide"><img src="unitpics/CORTIDE.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[cortyrnt]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armnanotc3"><img src="unitpics/ARMNANOTC3.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armnanotc2"><img src="unitpics/ARMNANOTC2.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armroy"><img src="unitpics/ARMROY.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[shrike]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcs"><img src="unitpics/CORCS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armgate"><img src="unitpics/ARMGATE.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllammaker]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armck"><img src="unitpics/ARMCK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsehak"><img src="unitpics/ARMSEHAK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armcd]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormort"><img src="unitpics/CORMORT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armca"><img src="unitpics/ARMCA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlltarg]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tawf001"><img src="unitpics/TAWF001.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armevp]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcv"><img src="unitpics/ARMCV.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlltower]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tawf009"><img src="unitpics/TAWF009.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlluwmstorage]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armcp]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coresupp"><img src="unitpics/CORESUPP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armvisit]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armemp"><img src="unitpics/ARMEMP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armamex"><img src="unitpics/ARMAMEX.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corvrad"><img src="unitpics/corvrad.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcroc"><img src="unitpics/ARMCROC.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllobscurer]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllmex]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfhlt"><img src="unitpics/CORFHLT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armplat"><img src="unitpics/ARMPLAT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/krogtaar"><img src="unitpics/krogtaar.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsubk"><img src="unitpics/ARMSUBK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfrad"><img src="unitpics/ARMFRAD.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/bladew"><img src="unitpics/BLADEW.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armgor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/hllt"><img src="unitpics/HLLT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllstuner]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armrech18"><img src="unitpics/armrech.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corestor"><img src="unitpics/CORESTOR.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corpunk"><img src="unitpics/CORPUNK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[cordem]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armshltx"><img src="unitpics/ARMSHLTX.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corexp"><img src="unitpics/COREXP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coruwfus"><img src="unitpics/CORUWFUS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armrottweiler]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwadves"><img src="unitpics/ARMUWADVES.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/core_immolator"><img src="unitpics/core_immolator.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllambassador]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlladt]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cjuno"><img src="unitpics/CJUNO.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cortron"><img src="unitpics/CORTRON.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcom"><img src="unitpics/ARMCOM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armclaw"><img src="unitpics/ARMCLAW.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armkam"><img src="unitpics/ARMKAM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllplat]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corvipe"><img src="unitpics/CORVIPE.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/csubpen"><img src="unitpics/CSUBPEN.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfhlt"><img src="unitpics/ARMFHLT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[cmortor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armflash"><img src="unitpics/ARMFLASH.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[cbuilderlvl3]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armacsub"><img src="unitpics/ARMACSUB.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/aseadragon"><img src="unitpics/ASEADRAGON.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[corerex]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllmstor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armyork"><img src="unitpics/ARMYORK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllwindtrap]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armraven"><img src="unitpics/ARMRAVEN.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armdf"><img src="unitpics/ARMDF.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armhawk"><img src="unitpics/ARMHAWK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corasy"><img src="unitpics/CORASY.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armpers]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/decade"><img src="unitpics/DECADE.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllhrk]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cortermite"><img src="unitpics/CORTERMITE.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armbrtha1"><img src="unitpics/ARMBRTHA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllcs]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armstump1"><img src="unitpics/ARMSTUMP1.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfatf"><img src="unitpics/CORFATF.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armrech3"><img src="unitpics/armrech.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllgiant]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllmono]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsam"><img src="unitpics/ARMSAM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armrech21]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllhoverlight]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[abroadside]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllarchnano]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armsonic]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllblind]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armjeth"><img src="unitpics/ARMJETH.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllvisitor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armaas"><img src="unitpics/ARMAAS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armaap"><img src="unitpics/ARMAAP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armaaspd]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/heavyimpact"><img src="unitpics/heavyimpact.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[arm_furie]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcan"><img src="unitpics/CORCAN.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[ferret]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armamspd]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllbats2]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllhovermissile]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armeman]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armhcar]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armaak"><img src="unitpics/ARMAAK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllcsub]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armhp"><img src="unitpics/ARMHP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armjugg]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armtem]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllfireraiser]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coravp"><img src="unitpics/CORAVP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/arm_big_bertha"><img src="unitpics/arm_big_bertha.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[corhover3g]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armsh175]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormabm"><img src="unitpics/CORMABM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armhh]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[hyperion]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgator"><img src="unitpics/CORGATOR.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armshock"><img src="unitpics/ARMSHOCK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormin"><img src="unitpics/cormin.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armdfly"><img src="unitpics/ARMDFLY.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcsa"><img src="unitpics/CORCSA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armbrawl"><img src="unitpics/ARMBRAWL.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armstump"><img src="unitpics/ARMSTUMP.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsfus"><img src="unitpics/CORSFUS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfrt"><img src="unitpics/CORFRT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armzeus1"><img src="unitpics/ARMZEUS1.png" /> </a>
+[[armguard]]
 </td><td>
+Medium Range Plasma Battery
 </td>
 </tr>
 <tr>
 <td>
-[[tlldcsta]]
+<a href="corjurgen"><img src="unitpics/corjurgen.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormine7"><img src="unitpics/CORMINE7.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armcspid]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllprob]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[gladiator]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corrl"><img src="unitpics/CORRL.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armvulc2"><img src="unitpics/ARMVULC.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllestor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllamex]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllbomber]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/shiva"><img src="unitpics/SHIVA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllares]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllfight]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armorca]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwmex"><img src="unitpics/ARMUWMEX.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corhmakr"><img src="unitpics/corhmakr.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armtigre2]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfus"><img src="unitpics/CORFUS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlldt]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corjamt"><img src="unitpics/CORJAMT.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armfor]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coraca"><img src="unitpics/CORACA.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllnanotc1"><img src="unitpics/CORNANOTC.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlltorp]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfark"><img src="unitpics/ARMFARK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllconfuser]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corack"><img src="unitpics/CORACK.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[crnns]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/helepolis"><img src="unitpics/helepolis.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corhurc"><img src="unitpics/CORHURC.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corbuzz"><img src="unitpics/CORBUZZ.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcrus"><img src="unitpics/ARMCRUS.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tlldb]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armnanotc1"><img src="unitpics/ARMNANOTC1.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsumo1"><img src="unitpics/CORSUMO1.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllantinuke]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coracv"><img src="unitpics/CORACV.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllartybot]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllriot]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllck]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[devastator]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllatorp]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corveng"><img src="unitpics/CORVENG.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coruwmmm"><img src="unitpics/CORUWMMM.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcarry"><img src="unitpics/CORCARRY.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllcv]]
+[[corjurgen]]
 </td><td>
+Pro Football Kbot
 </td>
 </tr>
 <tr>
 <td>
-[[spiderlab]]
+<a href="tawf0131"><img src="unitpics/TAWF0131.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coruwmme"><img src="unitpics/CORUWMME.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cmgeo"><img src="unitpics/CMGEO.png" /> </a>
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[cormonsta]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[tllmedfusion]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllion"><img src="unitpics/tllion.png" /> </a>
+[[tawf0131]]
 </td><td>
+Light Artillery Vehicle
 </td>
 </tr>
 <tr>
 <td>
-[[aach]]
+<a href="tllgate"><img src="unitpics/tllgate.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-[[armkrmi]]
-</td><td>
-</td>
-</tr>
-<tr>
-<td>
 [[tllgate]]
 </td><td>
+High Strength Plasma Deflector
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
+[[armpaspd]]
+</td><td>
+Paralysis Sniper
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllacsub]]
+</td><td>
+Build Underwater Structures
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[corfrog]]
+</td><td>
+Heavy Flak Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="corhunt"><img src="unitpics/CORHUNT.png" /> </a>
+</td><td>
+[[corhunt]]
+</td><td>
+Advanced Radar/Sonar Plane
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormex1"><img src="unitpics/CORMEX1.png" /> </a>
+</td><td>
+[[cormex1]]
+</td><td>
+Overcharged Metal Extractor, Amphibious
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[vaporiser]]
+</td><td>
+High Energy Laser Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="corblackhy"><img src="unitpics/CORBLACKHY.png" /> </a>
+</td><td>
+[[corblackhy]]
+</td><td>
+Flagship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlltorpcop]]
+</td><td>
+Anti Sub Copter
+</td>
+</tr>
+<tr>
+<td>
+<a href="corsonar"><img src="unitpics/CORSONAR.png" /> </a>
+</td><td>
+[[corsonar]]
+</td><td>
+Locates Water Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfmine3"><img src="unitpics/CORFMINE3.png" /> </a>
+</td><td>
+[[corfmine3]]
+</td><td>
+Heavy Mine
+</td>
+</tr>
+<tr>
+<td>
+<a href="nsaagriz"><img src="unitpics/krypto-blaster.png" /> </a>
+</td><td>
+[[nsaagriz]]
+</td><td>
+Armored Mobile Blaster
+</td>
+</tr>
+<tr>
+<td>
+<a href="armadvsol"><img src="unitpics/ARMADVSOL.png" /> </a>
+</td><td>
+[[armadvsol]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+<a href="armtl"><img src="unitpics/ARMTL.png" /> </a>
+</td><td>
+[[armtl]]
+</td><td>
+Torpedo Launcher
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllmegacoldfus]]
+</td><td>
+Produces Metal and Energy/ Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="corck"><img src="unitpics/CORCK.png" /> </a>
+</td><td>
+[[corck]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlladvsolar]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcir1"><img src="unitpics/ARMCIR.png" /> </a>
+</td><td>
+[[armcir1]]
+</td><td>
+Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
+</td>
+</tr>
+<tr>
+<td>
+<a href="corca"><img src="unitpics/CORCA.png" /> </a>
+</td><td>
+[[corca]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+<a href="madsam"><img src="unitpics/MADSAM.png" /> </a>
+</td><td>
+[[madsam]]
+</td><td>
+Hardened Missile Battery
+</td>
+</tr>
+<tr>
+<td>
+<a href="corgala"><img src="unitpics/corgala.png" /> </a>
+</td><td>
+[[corgala]]
+</td><td>
+Very Heavy Demolition Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllhpns]]
+</td><td>
+Builds Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="cortide"><img src="unitpics/CORTIDE.png" /> </a>
+</td><td>
+[[cortide]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[cortyrnt]]
+</td><td>
+Super Battleship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armnanotc3"><img src="unitpics/ARMNANOTC3.png" /> </a>
+</td><td>
+[[armnanotc3]]
+</td><td>
+Repairs and builds in large radius
+</td>
+</tr>
+<tr>
+<td>
+<a href="armnanotc2"><img src="unitpics/ARMNANOTC2.png" /> </a>
+</td><td>
+[[armnanotc2]]
+</td><td>
+Repairs and builds in large radius
+</td>
+</tr>
+<tr>
+<td>
+<a href="armroy"><img src="unitpics/ARMROY.png" /> </a>
+</td><td>
+[[armroy]]
+</td><td>
+Destroyer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[shrike]]
+</td><td>
+Stealth Fighter
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcs"><img src="unitpics/CORCS.png" /> </a>
+</td><td>
+[[corcs]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+<a href="armgate"><img src="unitpics/ARMGATE.png" /> </a>
+</td><td>
+[[armgate]]
+</td><td>
+Plasma Deflector
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllammaker]]
+</td><td>
+Converts upto 1000 Energy into Metal
+</td>
+</tr>
+<tr>
+<td>
+<a href="armck"><img src="unitpics/ARMCK.png" /> </a>
+</td><td>
+[[armck]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+<a href="armsehak"><img src="unitpics/ARMSEHAK.png" /> </a>
+</td><td>
+[[armsehak]]
+</td><td>
+Advanced Radar/Sonar Plane
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armcd]]
+</td><td>
+Heavy Laser Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormort"><img src="unitpics/CORMORT.png" /> </a>
+</td><td>
+[[cormort]]
+</td><td>
+Mobile Mortar Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armca"><img src="unitpics/ARMCA.png" /> </a>
+</td><td>
+[[armca]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlltarg]]
+</td><td>
+Automatic Targeting, Very Long Range Radar/Sonar
+</td>
+</tr>
+<tr>
+<td>
+<a href="tawf001"><img src="unitpics/TAWF001.png" /> </a>
+</td><td>
+[[tawf001]]
+</td><td>
+Beam Laser Turret
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armevp]]
+</td><td>
+Produces T3 Vehicles
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcv"><img src="unitpics/ARMCV.png" /> </a>
+</td><td>
+[[armcv]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlltower]]
+</td><td>
+Watch Tower
+</td>
+</tr>
+<tr>
+<td>
+<a href="tawf009"><img src="unitpics/TAWF009.png" /> </a>
+</td><td>
+[[tawf009]]
+</td><td>
+Battle Submarine
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlluwmstorage]]
+</td><td>
+Increases Metal Storage (4100)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armcp]]
+</td><td>
+Produces Helicopters
+</td>
+</tr>
+<tr>
+<td>
+<a href="coresupp"><img src="unitpics/CORESUPP.png" /> </a>
+</td><td>
+[[coresupp]]
+</td><td>
+Corvette
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armvisit]]
+</td><td>
+Assault Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="armemp"><img src="unitpics/ARMEMP.png" /> </a>
+</td><td>
+[[armemp]]
+</td><td>
+EMP Missile Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="armamex"><img src="unitpics/ARMAMEX.png" /> </a>
+</td><td>
+[[armamex]]
+</td><td>
+Stealthy Cloakable Metal Extractor
+</td>
+</tr>
+<tr>
+<td>
+<a href="corvrad"><img src="unitpics/corvrad.png" /> </a>
+</td><td>
+[[corvrad]]
+</td><td>
+Radar Vehicle
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcroc"><img src="unitpics/ARMCROC.png" /> </a>
+</td><td>
+[[armcroc]]
+</td><td>
+Heavy Amphibious Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllobscurer]]
+</td><td>
+Mobile Radar Jammer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllmex]]
+</td><td>
+Extracts Metal
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfhlt"><img src="unitpics/CORFHLT.png" /> </a>
+</td><td>
+[[corfhlt]]
+</td><td>
+Floating Heavy Laser Tower
+</td>
+</tr>
+<tr>
+<td>
+<a href="armplat"><img src="unitpics/ARMPLAT.png" /> </a>
+</td><td>
+[[armplat]]
+</td><td>
+Builds Seaplanes
+</td>
+</tr>
+<tr>
+<td>
+<a href="krogtaar"><img src="unitpics/krogtaar.png" /> </a>
+</td><td>
+[[krogtaar]]
+</td><td>
+Heavy Weapons Mech
+</td>
+</tr>
+<tr>
+<td>
+<a href="armsubk"><img src="unitpics/ARMSUBK.png" /> </a>
+</td><td>
+[[armsubk]]
+</td><td>
+Submarine Killer
+</td>
+</tr>
+<tr>
+<td>
+<a href="armfrad"><img src="unitpics/ARMFRAD.png" /> </a>
+</td><td>
+[[armfrad]]
+</td><td>
+Early Warning System
+</td>
+</tr>
+<tr>
+<td>
+<a href="bladew"><img src="unitpics/BLADEW.png" /> </a>
+</td><td>
+[[bladew]]
+</td><td>
+Light Paralyzer Drone
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armgor]]
+</td><td>
+Experimental Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="hllt"><img src="unitpics/HLLT.png" /> </a>
+</td><td>
+[[hllt]]
+</td><td>
+Anti-Swarm Double LLT
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllstuner]]
+</td><td>
+Stuner Cannon
+</td>
+</tr>
+<tr>
+<td>
+<a href="armrech18"><img src="unitpics/armrech.png" /> </a>
+</td><td>
+[[armrech18]]
+</td><td>
+Unlocks Advanced Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="corestor"><img src="unitpics/CORESTOR.png" /> </a>
+</td><td>
+[[corestor]]
+</td><td>
+Increases Energy Storage (16000)
+</td>
+</tr>
+<tr>
+<td>
+<a href="corpunk"><img src="unitpics/CORPUNK.png" /> </a>
+</td><td>
+[[corpunk]]
+</td><td>
+Stealthy Scout Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[cordem]]
+</td><td>
+Experimental Flame Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armshltx"><img src="unitpics/ARMSHLTX.png" /> </a>
+</td><td>
+[[armshltx]]
+</td><td>
+Produces Heavy T3 Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="corexp"><img src="unitpics/COREXP.png" /> </a>
+</td><td>
+[[corexp]]
+</td><td>
+Armed Metal Extractor
+</td>
+</tr>
+<tr>
+<td>
+<a href="coruwfus"><img src="unitpics/CORUWFUS.png" /> </a>
+</td><td>
+[[coruwfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armrottweiler]]
+</td><td>
+Medium Combat Riot Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="armuwadves"><img src="unitpics/ARMUWADVES.png" /> </a>
+</td><td>
+[[armuwadves]]
+</td><td>
+Increases Energy Storage (75000)
+</td>
+</tr>
+<tr>
+<td>
+<a href="core_immolator"><img src="unitpics/core_immolator.png" /> </a>
+</td><td>
+[[core_immolator]]
+</td><td>
+Plasma Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllambassador]]
+</td><td>
+Armored Transport Ship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlladt]]
+</td><td>
+Perimeter Defense
+</td>
+</tr>
+<tr>
+<td>
+<a href="cjuno"><img src="unitpics/CJUNO.png" /> </a>
+</td><td>
+[[cjuno]]
+</td><td>
+Anti Radar/Jammer/Minefield Weapon
+</td>
+</tr>
+<tr>
+<td>
+<a href="cortron"><img src="unitpics/CORTRON.png" /> </a>
+</td><td>
+[[cortron]]
+</td><td>
+Tactical Nuke Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcom"><img src="unitpics/ARMCOM.png" /> </a>
+</td><td>
+[[armcom]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+<a href="armclaw"><img src="unitpics/ARMCLAW.png" /> </a>
+</td><td>
+[[armclaw]]
+</td><td>
+Pop-Up Lightning Turret
+</td>
+</tr>
+<tr>
+<td>
+<a href="armkam"><img src="unitpics/ARMKAM.png" /> </a>
+</td><td>
+[[armkam]]
+</td><td>
+Light Gunship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllplat]]
+</td><td>
+Builds Seaplanes
+</td>
+</tr>
+<tr>
+<td>
+<a href="corvipe"><img src="unitpics/CORVIPE.png" /> </a>
+</td><td>
+[[corvipe]]
+</td><td>
+Pop-Up Sabot Battery
+</td>
+</tr>
+<tr>
+<td>
+<a href="csubpen"><img src="unitpics/CSUBPEN.png" /> </a>
+</td><td>
+[[csubpen]]
+</td><td>
+Produces Amphibious/Underwater Units
+</td>
+</tr>
+<tr>
+<td>
+<a href="armfhlt"><img src="unitpics/ARMFHLT.png" /> </a>
+</td><td>
+[[armfhlt]]
+</td><td>
+Floating Heavy Laser Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[cmortor]]
+</td><td>
+Range Mortar Cannon
+</td>
+</tr>
+<tr>
+<td>
+<a href="armflash"><img src="unitpics/ARMFLASH.png" /> </a>
+</td><td>
+[[armflash]]
+</td><td>
+Fast Assault Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[cbuilderlvl3]]
+</td><td>
+Cruiser
+</td>
+</tr>
+<tr>
+<td>
+<a href="armacsub"><img src="unitpics/ARMACSUB.png" /> </a>
+</td><td>
+[[armacsub]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+<a href="aseadragon"><img src="unitpics/ASEADRAGON.png" /> </a>
+</td><td>
+[[aseadragon]]
+</td><td>
+Flagship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[corerex]]
+</td><td>
+All-Terrain Assault Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllmstor]]
+</td><td>
+Increases Metal Storage (4000)
+</td>
+</tr>
+<tr>
+<td>
+<a href="armyork"><img src="unitpics/ARMYORK.png" /> </a>
+</td><td>
+[[armyork]]
+</td><td>
+Anti-Air Flak Vehicle
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllwindtrap]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+<a href="armraven"><img src="unitpics/ARMRAVEN.png" /> </a>
+</td><td>
+[[armraven]]
+</td><td>
+Heavy Rocket Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armdf"><img src="unitpics/ARMDF.png" /> </a>
+</td><td>
+[[armdf]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="armhawk"><img src="unitpics/ARMHAWK.png" /> </a>
+</td><td>
+[[armhawk]]
+</td><td>
+Stealth Fighter
+</td>
+</tr>
+<tr>
+<td>
+<a href="corasy"><img src="unitpics/CORASY.png" /> </a>
+</td><td>
+[[corasy]]
+</td><td>
+Produces Advanced Ships
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armpers]]
+</td><td>
+Advanced Gunship [Anti T3/T4
+</td>
+</tr>
+<tr>
+<td>
+<a href="decade"><img src="unitpics/DECADE.png" /> </a>
+</td><td>
+[[decade]]
+</td><td>
+Corvette
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllhrk]]
+</td><td>
+All-Terrain Heavy Rocket Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="cortermite"><img src="unitpics/CORTERMITE.png" /> </a>
+</td><td>
+[[cortermite]]
+</td><td>
+All-Terrain Assault Vehicle
+</td>
+</tr>
+<tr>
+<td>
+<a href="armbrtha1"><img src="unitpics/ARMBRTHA.png" /> </a>
+</td><td>
+[[armbrtha1]]
+</td><td>
+Heavy Long Range Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllcs]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+<a href="armstump1"><img src="unitpics/ARMSTUMP1.png" /> </a>
+</td><td>
+[[armstump1]]
+</td><td>
+Medium Assault Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfatf"><img src="unitpics/CORFATF.png" /> </a>
+</td><td>
+[[corfatf]]
+</td><td>
+Enhanced Radar Targeting
+</td>
+</tr>
+<tr>
+<td>
+<a href="armrech3"><img src="unitpics/armrech.png" /> </a>
+</td><td>
+[[armrech3]]
+</td><td>
+Unlocks Advanced Units
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllgiant]]
+</td><td>
+Aircraft Carrier with Anti-Nuke
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllmono]]
+</td><td>
+Heavy Assault Mech
+</td>
+</tr>
+<tr>
+<td>
+<a href="armsam"><img src="unitpics/ARMSAM.png" /> </a>
+</td><td>
+[[armsam]]
+</td><td>
+Missile Truck
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armrech21]]
+</td><td>
+Unlocks Advanced Units
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllhoverlight]]
+</td><td>
+Scout Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[abroadside]]
+</td><td>
+Hero (Arm)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllarchnano]]
+</td><td>
+Ampibious Repair Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armsonic]]
+</td><td>
+Sonic Riot Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllblind]]
+</td><td>
+Heavy Armored Riot Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="armjeth"><img src="unitpics/ARMJETH.png" /> </a>
+</td><td>
+[[armjeth]]
+</td><td>
+Amphibious Anti-air Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllvisitor]]
+</td><td>
+Missile Ship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armaas"><img src="unitpics/ARMAAS.png" /> </a>
+</td><td>
+[[armaas]]
+</td><td>
+Anti-Air Ship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armaap"><img src="unitpics/ARMAAP.png" /> </a>
+</td><td>
+[[armaap]]
+</td><td>
+Produces T2 Aircraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armaaspd]]
+</td><td>
+All-terrain Anti-Air Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="heavyimpact"><img src="unitpics/heavyimpact.png" /> </a>
+</td><td>
+[[heavyimpact]]
+</td><td>
+Heavy Artillery Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[arm_furie]]
+</td><td>
+The Legendary Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcan"><img src="unitpics/CORCAN.png" /> </a>
+</td><td>
+[[corcan]]
+</td><td>
+Armored Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[ferret]]
+</td><td>
+Land Atack  Helicopter
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armamspd]]
+</td><td>
+All-Terrain Battle Amphibious Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllbats2]]
+</td><td>
+Laser Battleship
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllhovermissile]]
+</td><td>
+Anti-Air Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armeman]]
+</td><td>
+Support Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armhcar]]
+</td><td>
+Command Carrier
+</td>
+</tr>
+<tr>
+<td>
+<a href="armaak"><img src="unitpics/ARMAAK.png" /> </a>
+</td><td>
+[[armaak]]
+</td><td>
+Advanced Amphibious Anti-Air Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllcsub]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+<a href="armhp"><img src="unitpics/ARMHP.png" /> </a>
+</td><td>
+[[armhp]]
+</td><td>
+Builds Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armjugg]]
+</td><td>
+Experimental Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armtem]]
+</td><td>
+Heavy Battle Hovertank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllfireraiser]]
+</td><td>
+Rocket Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="coravp"><img src="unitpics/CORAVP.png" /> </a>
+</td><td>
+[[coravp]]
+</td><td>
+Produces T2 Vehicles
+</td>
+</tr>
+<tr>
+<td>
+<a href="arm_big_bertha"><img src="unitpics/arm_big_bertha.png" /> </a>
+</td><td>
+[[arm_big_bertha]]
+</td><td>
+Long Range EMP Paralizer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[corhover3g]]
+</td><td>
+Heavy Laser Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armsh175]]
+</td><td>
+Scout Helicopter
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormabm"><img src="unitpics/CORMABM.png" /> </a>
+</td><td>
+[[cormabm]]
+</td><td>
+Mobile Anti-missile Defense
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armhh]]
+</td><td>
+Heavy Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[hyperion]]
+</td><td>
+Gigantic Siege Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="corgator"><img src="unitpics/CORGATOR.png" /> </a>
+</td><td>
+[[corgator]]
+</td><td>
+Light Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="armshock"><img src="unitpics/ARMSHOCK.png" /> </a>
+</td><td>
+[[armshock]]
+</td><td>
+All-Terrain Heavy Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormin"><img src="unitpics/cormin.png" /> </a>
+</td><td>
+[[cormin]]
+</td><td>
+Air Mine Layer
+</td>
+</tr>
+<tr>
+<td>
+<a href="armdfly"><img src="unitpics/ARMDFLY.png" /> </a>
+</td><td>
+[[armdfly]]
+</td><td>
+Stealthy Armed Transport
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcsa"><img src="unitpics/CORCSA.png" /> </a>
+</td><td>
+[[corcsa]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+<a href="armbrawl"><img src="unitpics/ARMBRAWL.png" /> </a>
+</td><td>
+[[armbrawl]]
+</td><td>
+Gunship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armstump"><img src="unitpics/ARMSTUMP.png" /> </a>
+</td><td>
+[[armstump]]
+</td><td>
+Medium Assault Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="corsfus"><img src="unitpics/CORSFUS.png" /> </a>
+</td><td>
+[[corsfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfrt"><img src="unitpics/CORFRT.png" /> </a>
+</td><td>
+[[corfrt]]
+</td><td>
+Floating Anti-Air Tower
+</td>
+</tr>
+<tr>
+<td>
+<a href="armzeus1"><img src="unitpics/ARMZEUS1.png" /> </a>
+</td><td>
+[[armzeus1]]
+</td><td>
+Heavy Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlldcsta]]
+</td><td>
+Depth Charge Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormine7"><img src="unitpics/CORMINE7.png" /> </a>
+</td><td>
+[[cormine7]]
+</td><td>
+Singularity Bomb
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armcspid]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllprob]]
+</td><td>
+Air Scout
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[gladiator]]
+</td><td>
+Medium Infantry Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="corrl"><img src="unitpics/CORRL.png" /> </a>
+</td><td>
+[[corrl]]
+</td><td>
+Anti-Air Tower
+</td>
+</tr>
+<tr>
+<td>
+<a href="armvulc2"><img src="unitpics/ARMVULC.png" /> </a>
+</td><td>
+[[armvulc2]]
+</td><td>
+Rapid-Fire Long-Range Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllestor]]
+</td><td>
+Increases Energy Storage (20000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllamex]]
+</td><td>
+Advanced Metal Extractor/ Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllbomber]]
+</td><td>
+Bomber
+</td>
+</tr>
+<tr>
+<td>
+<a href="shiva"><img src="unitpics/SHIVA.png" /> </a>
+</td><td>
+[[shiva]]
+</td><td>
+Amphibious Siege Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllares]]
+</td><td>
+Fast Assault Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllfight]]
+</td><td>
+Fighter
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armorca]]
+</td><td>
+Amphibious Siege Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="armuwmex"><img src="unitpics/ARMUWMEX.png" /> </a>
+</td><td>
+[[armuwmex]]
+</td><td>
+Extracts Metal
+</td>
+</tr>
+<tr>
+<td>
+<a href="corhmakr"><img src="unitpics/corhmakr.png" /> </a>
+</td><td>
+[[corhmakr]]
+</td><td>
+Converts upto 1536 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armtigre2]]
+</td><td>
+All-Terrain Assault evo Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="corfus"><img src="unitpics/CORFUS.png" /> </a>
+</td><td>
+[[corfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlldt]]
+</td><td>
+Dragon's Teeth
+</td>
+</tr>
+<tr>
+<td>
+<a href="corjamt"><img src="unitpics/CORJAMT.png" /> </a>
+</td><td>
+[[corjamt]]
+</td><td>
+Short-Range Jamming Device
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armfor]]
+</td><td>
+Advanced Geothermical reactor
+</td>
+</tr>
+<tr>
+<td>
+<a href="coraca"><img src="unitpics/CORACA.png" /> </a>
+</td><td>
+[[coraca]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllnanotc1"><img src="unitpics/CORNANOTC.png" /> </a>
+</td><td>
+[[tllnanotc1]]
+</td><td>
+Repairs and builds in large radius
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlltorp]]
+</td><td>
+Torpedo Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="armfark"><img src="unitpics/ARMFARK.png" /> </a>
+</td><td>
+[[armfark]]
+</td><td>
+Combat Engineer
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllconfuser]]
+</td><td>
+Radar Jammer Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="corack"><img src="unitpics/CORACK.png" /> </a>
+</td><td>
+[[corack]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[crnns]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="helepolis"><img src="unitpics/helepolis.png" /> </a>
+</td><td>
+[[helepolis]]
+</td><td>
+Mini Mobile Fortress
+</td>
+</tr>
+<tr>
+<td>
+<a href="corhurc"><img src="unitpics/CORHURC.png" /> </a>
+</td><td>
+[[corhurc]]
+</td><td>
+Heavy Strategic Bomber
+</td>
+</tr>
+<tr>
+<td>
+<a href="corbuzz"><img src="unitpics/CORBUZZ.png" /> </a>
+</td><td>
+[[corbuzz]]
+</td><td>
+Medium-Fire Long-Range Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+<a href="armcrus"><img src="unitpics/ARMCRUS.png" /> </a>
+</td><td>
+[[armcrus]]
+</td><td>
+Cruiser
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tlldb]]
+</td><td>
+Very Heavy Anti-Air Hybrid Gun
+</td>
+</tr>
+<tr>
+<td>
+<a href="armnanotc1"><img src="unitpics/ARMNANOTC1.png" /> </a>
+</td><td>
+[[armnanotc1]]
+</td><td>
+Repairs and builds in large radius
+</td>
+</tr>
+<tr>
+<td>
+<a href="corsumo1"><img src="unitpics/CORSUMO1.png" /> </a>
+</td><td>
+[[corsumo1]]
+</td><td>
+Very Heavily Armored Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllantinuke]]
+</td><td>
+Anti-Nuke System
+</td>
+</tr>
+<tr>
+<td>
+<a href="coracv"><img src="unitpics/CORACV.png" /> </a>
+</td><td>
+[[coracv]]
+</td><td>
+Tech Level 3
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllartybot]]
+</td><td>
+Heavy Gauss Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllriot]]
+</td><td>
+Medium Riot Tank
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllck]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[devastator]]
+</td><td>
+Mobile Tachyon Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllatorp]]
+</td><td>
+Torpedo & Depth Charge Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="corveng"><img src="unitpics/CORVENG.png" /> </a>
+</td><td>
+[[corveng]]
+</td><td>
+Fighter
+</td>
+</tr>
+<tr>
+<td>
+<a href="coruwmmm"><img src="unitpics/CORUWMMM.png" /> </a>
+</td><td>
+[[coruwmmm]]
+</td><td>
+Converts upto 1280 Energy to Metal
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcarry"><img src="unitpics/CORCARRY.png" /> </a>
+</td><td>
+[[corcarry]]
+</td><td>
+Aircraft Carrier with Anti-Nuke
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllcv]]
+</td><td>
+Tech Level 1
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[spiderlab]]
+</td><td>
+Produces All-terrain Kbots
+</td>
+</tr>
+<tr>
+<td>
+<a href="coruwmme"><img src="unitpics/CORUWMME.png" /> </a>
+</td><td>
+[[coruwmme]]
+</td><td>
+Advanced Metal Extractor / Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="cmgeo"><img src="unitpics/CMGEO.png" /> </a>
+</td><td>
+[[cmgeo]]
+</td><td>
+Hazardous Energy Source
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[cormonsta]]
+</td><td>
+Defiler Assault
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllmedfusion]]
+</td><td>
+Produces Metal and Energy/ Storage
+</td>
+</tr>
+<tr>
+<td>
+<a href="tllion"><img src="unitpics/tllion.png" /> </a>
+</td><td>
+[[tllion]]
+</td><td>
+Control station for the orbital Ion Cannon - 200,000 E / Shot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[aach]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[armkrmi]]
+</td><td>
+Fast Assault Experimental Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
+[[tllgate]]
+</td><td>
+Plasma Deflector
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armmagneto]]
 </td><td>
+FerroMagnet Paralyzer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armarty]]
 </td><td>
+Level 1 Artillery
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmoho"><img src="unitpics/ARMMOHO.png" /> </a>
+<a href="armmoho"><img src="unitpics/ARMMOHO.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfast"><img src="unitpics/CORFAST.png" /> </a>
+[[armmoho]]
 </td><td>
+Advanced Metal Extractor / Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corhp"><img src="unitpics/CORHP.png" /> </a>
+<a href="corfast"><img src="unitpics/CORFAST.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armrl"><img src="unitpics/ARMRL.png" /> </a>
+[[corfast]]
 </td><td>
+Combat Engineer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armestor"><img src="unitpics/armt4store.png" /> </a>
+<a href="corhp"><img src="unitpics/CORHP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corshad"><img src="unitpics/CORSHAD.png" /> </a>
+[[corhp]]
 </td><td>
+Builds Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsaber"><img src="unitpics/ARMSABER.png" /> </a>
+<a href="armrl"><img src="unitpics/ARMRL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armaser"><img src="unitpics/ARMASER.png" /> </a>
+[[armrl]]
 </td><td>
+Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
+<a href="armestor"><img src="unitpics/armt4store.png" /> </a>
+</td><td>
+[[armestor]]
+</td><td>
+Increases Energy Storage (1M)
+</td>
+</tr>
+<tr>
+<td>
+<a href="corshad"><img src="unitpics/CORSHAD.png" /> </a>
+</td><td>
+[[corshad]]
+</td><td>
+Bomber
+</td>
+</tr>
+<tr>
+<td>
+<a href="armsaber"><img src="unitpics/ARMSABER.png" /> </a>
+</td><td>
+[[armsaber]]
+</td><td>
+Seaplane Gunship
+</td>
+</tr>
+<tr>
+<td>
+<a href="armaser"><img src="unitpics/ARMASER.png" /> </a>
+</td><td>
+[[armaser]]
+</td><td>
+Radar Jammer Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllabomber]]
 </td><td>
+Advanced Bomber
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corssub"><img src="unitpics/CORSSUB.png" /> </a>
+<a href="corssub"><img src="unitpics/CORSSUB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armch"><img src="unitpics/ARMCH.png" /> </a>
+[[corssub]]
 </td><td>
+Battle Submarine
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/amgeo"><img src="unitpics/AMGEO.png" /> </a>
+<a href="armch"><img src="unitpics/ARMCH.png" /> </a>
 </td><td>
+[[armch]]
+</td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
+<a href="amgeo"><img src="unitpics/AMGEO.png" /> </a>
+</td><td>
+[[amgeo]]
+</td><td>
+Hazardous Energy Source
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllcoldfus]]
 </td><td>
+Produces Metal and Energy/ Storage
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlltraq]]
 </td><td>
+Inflitration Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[aspdbunk]]
 </td><td>
+Multiple Energy Defense
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfort"><img src="unitpics/CORFORT.png" /> </a>
+<a href="corfort"><img src="unitpics/CORFORT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coreclipse"><img src="unitpics/coreclipse.png" /> </a>
+[[corfort]]
 </td><td>
+Perimeter Defense
 </td>
 </tr>
 <tr>
 <td>
+<a href="coreclipse"><img src="unitpics/coreclipse.png" /> </a>
+</td><td>
+[[coreclipse]]
+</td><td>
+Very Heavy Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllca]]
 </td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cortotal]]
 </td><td>
+Salvo Fire Artillery
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlltelsatnk]]
 </td><td>
+Telsa Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corrock"><img src="unitpics/CORROCK.png" /> </a>
+<a href="corrock"><img src="unitpics/CORROCK.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllcom"><img src="unitpics/TLLCOM.png" /> </a>
+[[corrock]]
 </td><td>
+Rocket Artillery Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corthovr"><img src="unitpics/CORTHOVR.png" /> </a>
+<a href="tllcom"><img src="unitpics/TLLCOM.png" /> </a>
 </td><td>
+[[tllcom]]
+</td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="corthovr"><img src="unitpics/CORTHOVR.png" /> </a>
+</td><td>
+[[corthovr]]
+</td><td>
+Transport Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllhlt]]
 </td><td>
+Heavy Laser Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corwolv1"><img src="unitpics/CORWOLV1.png" /> </a>
+<a href="corwolv1"><img src="unitpics/CORWOLV1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormstor"><img src="unitpics/CORMSTOR.png" /> </a>
+[[corwolv1]]
 </td><td>
+Light Mobile Artillery
 </td>
 </tr>
 <tr>
 <td>
+<a href="cormstor"><img src="unitpics/CORMSTOR.png" /> </a>
+</td><td>
+[[cormstor]]
+</td><td>
+Increases Metal Storage (3000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corfalc]]
 </td><td>
+Medium Amphibious Air Transport
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armscpion]]
 </td><td>
+Very Heavy Stealth Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllmanta]]
 </td><td>
+Submarine Killer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cfusionplant]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corcom3"><img src="unitpics/CORCOM.png" /> </a>
+<a href="corcom3"><img src="unitpics/CORCOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcom1"><img src="unitpics/CORCOM.png" /> </a>
+[[corcom3]]
 </td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corcom6"><img src="unitpics/CORCOM.png" /> </a>
+<a href="corcom1"><img src="unitpics/CORCOM.png" /> </a>
 </td><td>
+[[corcom1]]
+</td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="corcom6"><img src="unitpics/CORCOM.png" /> </a>
+</td><td>
+[[corcom6]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tlldemon]]
 </td><td>
+Heavy Prototype Anti-Kbot Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corcom5"><img src="unitpics/CORCOM.png" /> </a>
+<a href="corcom5"><img src="unitpics/CORCOM.png" /> </a>
 </td><td>
+[[corcom5]]
+</td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlldivine]]
 </td><td>
+Mobile Radar
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[corfsilo]]
 </td><td>
+Ultimate Nuclear Missile Launcher
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllseaf]]
 </td><td>
+Seaplane Fighter
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllturtle]]
 </td><td>
+Mobile Anti-Missile Defense
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllseab]]
 </td><td>
+Torpedo Seaplane
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corthud"><img src="unitpics/CORTHUD.png" /> </a>
+<a href="corthud"><img src="unitpics/CORTHUD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armtarg"><img src="unitpics/ARMTARG.png" /> </a>
+[[corthud]]
 </td><td>
+Light Plasma Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armtarg"><img src="unitpics/ARMTARG.png" /> </a>
+</td><td>
+[[armtarg]]
+</td><td>
+Enhanced Radar Targeting, more facilities enhance accuracy
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllshoretorp]]
 </td><td>
+Shore Torpedo Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/correap"><img src="unitpics/CORREAP.png" /> </a>
+<a href="correap"><img src="unitpics/CORREAP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgeo"><img src="unitpics/CORGEO.png" /> </a>
+[[correap]]
 </td><td>
+Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmex"><img src="unitpics/ARMMEX.png" /> </a>
+<a href="corgeo"><img src="unitpics/CORGEO.png" /> </a>
 </td><td>
+[[corgeo]]
+</td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmex"><img src="unitpics/ARMMEX.png" /> </a>
+</td><td>
+[[armmex]]
+</td><td>
+Extracts Metal
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[aexxec]]
 </td><td>
+Heavy Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cmetalmakerlvl1]]
 </td><td>
+Converts upto 256 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corvhlt"><img src="unitpics/CORVHLT.png" /> </a>
+<a href="corvhlt"><img src="unitpics/CORVHLT.png" /> </a>
 </td><td>
+[[corvhlt]]
+</td><td>
+Very Heavy Laser Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllmtns]]
 </td><td>
+Light Anti-Air Tower - Naval Series
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armpw1"><img src="unitpics/ARMPW1.png" /> </a>
+<a href="armpw1"><img src="unitpics/ARMPW1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armhevsenan"><img src="unitpics/armhevsenan.png" /> </a>
+[[armpw1]]
 </td><td>
+Infantry Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armhevsenan"><img src="unitpics/armhevsenan.png" /> </a>
+</td><td>
+[[armhevsenan]]
+</td><td>
+Repairs and builds on big radius
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armscar]]
 </td><td>
+Fusilage Combat Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfboy1"><img src="unitpics/ARMFBOY1.png" /> </a>
+<a href="armfboy1"><img src="unitpics/ARMFBOY1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsilo1"><img src="unitpics/ARMSILO.png" /> </a>
+[[armfboy1]]
 </td><td>
+Very Heavy Plasma Kbot (heavy boost)
 </td>
 </tr>
 <tr>
 <td>
+<a href="armsilo1"><img src="unitpics/ARMSILO.png" /> </a>
+</td><td>
+[[armsilo1]]
+</td><td>
+Advanced Nuclear ICBM Launcher
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cordrag1]]
 </td><td>
+The Sky Krogoth
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armjaspd]]
 </td><td>
+All-Terrain Jammer Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armscab"><img src="unitpics/ARMSCAB.png" /> </a>
+<a href="armscab"><img src="unitpics/ARMSCAB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfrt"><img src="unitpics/ARMFRT.png" /> </a>
+[[armscab]]
 </td><td>
+Mobile Anti-Missile Defense
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armasp"><img src="unitpics/ARMASP.png" /> </a>
+<a href="armfrt"><img src="unitpics/ARMFRT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armjamt"><img src="unitpics/ARMJAMT.png" /> </a>
+[[armfrt]]
 </td><td>
+Floating Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
+<a href="armasp"><img src="unitpics/ARMASP.png" /> </a>
+</td><td>
+[[armasp]]
+</td><td>
+Automatically Repairs Aircraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="armjamt"><img src="unitpics/ARMJAMT.png" /> </a>
+</td><td>
+[[armjamt]]
+</td><td>
+Cloakable Jammer Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllpuncher]]
 </td><td>
+Mobile Flak Vehicle
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllacv]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllotter]]
 </td><td>
+Scout Ship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfast1"><img src="unitpics/CORFAST.png" /> </a>
+<a href="corfast1"><img src="unitpics/CORFAST.png" /> </a>
 </td><td>
+[[corfast1]]
+</td><td>
+Fast Assist Engineer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllboat2]]
 </td><td>
+Laser Destroyer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armgate1"><img src="unitpics/ARMGATE.png" /> </a>
+<a href="armgate1"><img src="unitpics/ARMGATE.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcv"><img src="unitpics/CORCV.png" /> </a>
+[[armgate1]]
 </td><td>
+Long Range Plasma Deflector
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armlance"><img src="unitpics/ARMLANCE.png" /> </a>
+<a href="corcv"><img src="unitpics/CORCV.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/commando"><img src="unitpics/COMMANDO.png" /> </a>
+[[corcv]]
 </td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsumo"><img src="unitpics/CORSUMO.png" /> </a>
+<a href="armlance"><img src="unitpics/ARMLANCE.png" /> </a>
 </td><td>
+[[armlance]]
+</td><td>
+Torpedo Bomber
 </td>
 </tr>
 <tr>
 <td>
+<a href="commando"><img src="unitpics/COMMANDO.png" /> </a>
+</td><td>
+[[commando]]
+</td><td>
+Stealthy Capture Kbot
+</td>
+</tr>
+<tr>
+<td>
+<a href="corsumo"><img src="unitpics/CORSUMO.png" /> </a>
+</td><td>
+[[corsumo]]
+</td><td>
+Heavily Armored Assault Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsalamander]]
 </td><td>
+Medium Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corech21"><img src="unitpics/corech3.png" /> </a>
+<a href="corech21"><img src="unitpics/corech3.png" /> </a>
 </td><td>
+[[corech21]]
+</td><td>
+Unlock's Advanced Units
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlladvfight]]
 </td><td>
+Stealth Fighter
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllack]]
 </td><td>
+Tech Level 2
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cornanotc"><img src="unitpics/CORNANOTC.png" /> </a>
+<a href="cornanotc"><img src="unitpics/CORNANOTC.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corstorm1"><img src="unitpics/CORSTORM1.png" /> </a>
+[[cornanotc]]
 </td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmine2"><img src="unitpics/ARMMINE2.png" /> </a>
+<a href="corstorm1"><img src="unitpics/CORSTORM1.png" /> </a>
 </td><td>
+[[corstorm1]]
+</td><td>
+Rocket Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmine2"><img src="unitpics/ARMMINE2.png" /> </a>
+</td><td>
+[[armmine2]]
+</td><td>
+Medium Mine
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[amortor]]
 </td><td>
+Range Mortar Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcom4"><img src="unitpics/ARMCOM.png" /> </a>
+<a href="armcom4"><img src="unitpics/ARMCOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tawf013"><img src="unitpics/TAWF013.png" /> </a>
+[[armcom4]]
 </td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="tawf013"><img src="unitpics/TAWF013.png" /> </a>
+</td><td>
+[[tawf013]]
+</td><td>
+Light Artillery Vehicle
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tawf010]]
 </td><td>
+Heavy Rocket Defense Weapon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcom7"><img src="unitpics/ARMCOM.png" /> </a>
+<a href="armcom7"><img src="unitpics/ARMCOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcom1"><img src="unitpics/ARMCOM.png" /> </a>
+[[armcom7]]
 </td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
+<a href="armcom1"><img src="unitpics/ARMCOM.png" /> </a>
+</td><td>
+[[armcom1]]
+</td><td>
+Commander
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tawf014]]
 </td><td>
+Very Heavy Missile Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/tawf015"><img src="unitpics/TAWF015.png" /> </a>
+<a href="tawf015"><img src="unitpics/TAWF015.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/trem"><img src="unitpics/TREM.png" /> </a>
+[[tawf015]]
 </td><td>
+Anti-Air/Universal Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsfig"><img src="unitpics/ARMSFIG.png" /> </a>
+<a href="trem"><img src="unitpics/TREM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmine6"><img src="unitpics/ARMMINE6.png" /> </a>
+[[trem]]
 </td><td>
+Heavy Artillery Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsam1"><img src="unitpics/ARMSAM1.png" /> </a>
+<a href="armsfig"><img src="unitpics/ARMSFIG.png" /> </a>
 </td><td>
+[[armsfig]]
+</td><td>
+Seaplane Swarmer
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmine6"><img src="unitpics/ARMMINE6.png" /> </a>
+</td><td>
+[[armmine6]]
+</td><td>
+Camouflaged Nuke Warhead
+</td>
+</tr>
+<tr>
+<td>
+<a href="armsam1"><img src="unitpics/ARMSAM1.png" /> </a>
+</td><td>
+[[armsam1]]
+</td><td>
+Missile Truck
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsilo]]
 </td><td>
+Nuclear Missile Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corerad"><img src="unitpics/CORERAD.png" /> </a>
+<a href="corerad"><img src="unitpics/CORERAD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cortitan"><img src="unitpics/CORTITAN.png" /> </a>
+[[corerad]]
 </td><td>
+Bomb-Resistant Medium-Range Missile Battery
 </td>
 </tr>
 <tr>
 <td>
+<a href="cortitan"><img src="unitpics/CORTITAN.png" /> </a>
+</td><td>
+[[cortitan]]
+</td><td>
+Torpedo Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[blotter]]
 </td><td>
+Radar-Jamming Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armrezspd]]
 </td><td>
+All-Terrain Resurrection Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coramaker"><img src="unitpics/coramaker.png" /> </a>
+<a href="coramaker"><img src="unitpics/coramaker.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armham1"><img src="unitpics/ARMHAM1.png" /> </a>
+[[coramaker]]
 </td><td>
+Converts upto 256 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armawac"><img src="unitpics/ARMAWAC.png" /> </a>
+<a href="armham1"><img src="unitpics/ARMHAM1.png" /> </a>
 </td><td>
+[[armham1]]
+</td><td>
+Light Plasma Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armawac"><img src="unitpics/ARMAWAC.png" /> </a>
+</td><td>
+[[armawac]]
+</td><td>
+Radar/Sonar Plane
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllplunger]]
 </td><td>
+Submarine
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[nsacanglr]]
 </td><td>
+Anti-Submarine HoverCraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllrichter]]
 </td><td>
+Seismic System
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsam]]
 </td><td>
+SAM Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corvamp"><img src="unitpics/CORVAMP.png" /> </a>
+<a href="corvamp"><img src="unitpics/CORVAMP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwms"><img src="unitpics/ARMUWMS.png" /> </a>
+[[corvamp]]
 </td><td>
+Stealth Fighter
 </td>
 </tr>
 <tr>
 <td>
+<a href="armuwms"><img src="unitpics/ARMUWMS.png" /> </a>
+</td><td>
+[[armuwms]]
+</td><td>
+Increases Metal Storage (3000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armhdpw]]
 </td><td>
+The Hunter Hell
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armamph"><img src="unitpics/ARMAMPH.png" /> </a>
+<a href="armamph"><img src="unitpics/ARMAMPH.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corthud1"><img src="unitpics/CORTHUD1.png" /> </a>
+[[armamph]]
 </td><td>
+Amphibious Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armvulc1"><img src="unitpics/ARMVULC.png" /> </a>
+<a href="corthud1"><img src="unitpics/CORTHUD1.png" /> </a>
 </td><td>
+[[corthud1]]
+</td><td>
+Light Plasma Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armvulc1"><img src="unitpics/ARMVULC.png" /> </a>
+</td><td>
+[[armvulc1]]
+</td><td>
+T3 Rapid-Fire Long-Range Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllmohogeo]]
 </td><td>
+Hazardous Geothermal Foundry Produces Energy/Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corvoyr"><img src="unitpics/CORVOYR.png" /> </a>
+<a href="corvoyr"><img src="unitpics/CORVOYR.png" /> </a>
 </td><td>
+[[corvoyr]]
+</td><td>
+Radar Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlluwmex]]
 </td><td>
+Extracts Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corawac"><img src="unitpics/CORAWAC.png" /> </a>
+<a href="corawac"><img src="unitpics/CORAWAC.png" /> </a>
 </td><td>
+[[corawac]]
+</td><td>
+Radar/Sonar Plane
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[abuilderlvl1]]
 </td><td>
+Combat Engineer
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[abuilderlvl2]]
 </td><td>
+Makes Advanced T1 Economy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[abuilderlvl3]]
 </td><td>
+Cruiser
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllatidal]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfdrag"><img src="unitpics/CORFDRAG.png" /> </a>
+<a href="corfdrag"><img src="unitpics/CORFDRAG.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armnanotc"><img src="unitpics/ARMNANOTC.png" /> </a>
+[[corfdrag]]
 </td><td>
+Perimeter Defense
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armraz1"><img src="unitpics/ARMRAZ.png" /> </a>
+<a href="armnanotc"><img src="unitpics/ARMNANOTC.png" /> </a>
 </td><td>
+[[armnanotc]]
+</td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
+<a href="armraz1"><img src="unitpics/ARMRAZ.png" /> </a>
+</td><td>
+[[armraz1]]
+</td><td>
+Very Heavy Battle Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsham]]
 </td><td>
+Resurrection Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corkarg1"><img src="unitpics/CORKARG.png" /> </a>
+<a href="corkarg1"><img src="unitpics/CORKARG.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcyclone"><img src="unitpics/armcyclone.png" /> </a>
+[[corkarg1]]
 </td><td>
+All-Terrain Very Heavy Assault Mech
 </td>
 </tr>
 <tr>
 <td>
+<a href="armcyclone"><img src="unitpics/armcyclone.png" /> </a>
+</td><td>
+[[armcyclone]]
+</td><td>
+Cyclone Precise Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armsiege]]
 </td><td>
+Mobile Siege Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfflak"><img src="unitpics/ARMFFLAK.png" /> </a>
+<a href="armfflak"><img src="unitpics/ARMFFLAK.png" /> </a>
 </td><td>
+[[armfflak]]
+</td><td>
+Anti-Air Flak Gun - Naval Series
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armfsilo]]
 </td><td>
+Ultimate Nuclear Missile Launcher
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armblz]]
 </td><td>
+Napalm Bomber
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmex1"><img src="unitpics/ARMMEX1.png" /> </a>
+<a href="armmex1"><img src="unitpics/ARMMEX1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllnanotc2"><img src="unitpics/CORNANOTC.png" /> </a>
+[[armmex1]]
 </td><td>
+Overcharged Metal Extractor, Amphibious
 </td>
 </tr>
 <tr>
 <td>
+<a href="tllnanotc2"><img src="unitpics/CORNANOTC.png" /> </a>
+</td><td>
+[[tllnanotc2]]
+</td><td>
+Repairs and builds in large radius
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armbc]]
 </td><td>
+Heavy Artillery Batleship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcrack"><img src="unitpics/armcrack.png" /> </a>
+<a href="armcrack"><img src="unitpics/armcrack.png" /> </a>
 </td><td>
+[[armcrack]]
+</td><td>
+Rocket Artillery Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlltplane]]
 </td><td>
+Air Transport
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corarch"><img src="unitpics/CORARCH.png" /> </a>
+<a href="corarch"><img src="unitpics/CORARCH.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcrw"><img src="unitpics/CORCRW.png" /> </a>
+[[corarch]]
 </td><td>
+Anti-Air Ship
 </td>
 </tr>
 <tr>
 <td>
+<a href="corcrw"><img src="unitpics/CORCRW.png" /> </a>
+</td><td>
+[[corcrw]]
+</td><td>
+Flying Fortress
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corgfbt]]
 </td><td>
+Magnesium FireBall Tank (anti spam)
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cmetalmakerlvl2]]
 </td><td>
+Converts upto 20480 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cordoom1"><img src="unitpics/CORDOOM.png" /> </a>
+<a href="cordoom1"><img src="unitpics/CORDOOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/aafus"><img src="unitpics/AAFUS.png" /> </a>
+[[cordoom1]]
 </td><td>
+Hight Energy Weapon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armatidal"><img src="unitpics/ARMATIDAL.PNG" /> </a>
+<a href="aafus"><img src="unitpics/AAFUS.png" /> </a>
 </td><td>
+[[aafus]]
+</td><td>
+Enhanced Energy Output / Storage
 </td>
 </tr>
 <tr>
 <td>
+<a href="armatidal"><img src="unitpics/ARMATIDAL.PNG" /> </a>
+</td><td>
+[[armatidal]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllvaliant]]
 </td><td>
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormlv"><img src="unitpics/CORMLV.png" /> </a>
+<a href="cormlv"><img src="unitpics/CORMLV.png" /> </a>
 </td><td>
+[[cormlv]]
+</td><td>
+Stealthy Minelayer/Minesweeper
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormls"><img src="unitpics/CORMLS.png" /> </a>
+<a href="cormls"><img src="unitpics/CORMLS.png" /> </a>
 </td><td>
+[[cormls]]
+</td><td>
+Naval Engineer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armtship"><img src="unitpics/ARMTSHIP.png" /> </a>
+<a href="armtship"><img src="unitpics/ARMTSHIP.png" /> </a>
 </td><td>
+[[armtship]]
+</td><td>
+Armored Transport
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfort"><img src="unitpics/ARMFORT.png" /> </a>
+<a href="armfort"><img src="unitpics/ARMFORT.png" /> </a>
 </td><td>
+[[armfort]]
+</td><td>
+Perimeter Defense
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsnap"><img src="unitpics/CORSNAP.png" /> </a>
+<a href="corsnap"><img src="unitpics/CORSNAP.png" /> </a>
 </td><td>
+[[corsnap]]
+</td><td>
+Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armgen"><img src="unitpics/ARMGEN.png" /> </a>
+<a href="armgen"><img src="unitpics/ARMGEN.png" /> </a>
 </td><td>
+[[armgen]]
+</td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armgeo"><img src="unitpics/ARMGEO.png" /> </a>
+<a href="armgeo"><img src="unitpics/ARMGEO.png" /> </a>
 </td><td>
+[[armgeo]]
+</td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsnipe"><img src="unitpics/ARMSNIPE.png" /> </a>
+<a href="armsnipe"><img src="unitpics/ARMSNIPE.png" /> </a>
 </td><td>
+[[armsnipe]]
+</td><td>
+Sniper Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsilo"><img src="unitpics/CORSILO.png" /> </a>
+<a href="corsilo"><img src="unitpics/CORSILO.png" /> </a>
 </td><td>
+[[corsilo]]
+</td><td>
+Nuclear ICBM Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armjag"><img src="unitpics/armjag.png" /> </a>
+<a href="armjag"><img src="unitpics/armjag.png" /> </a>
 </td><td>
+[[armjag]]
+</td><td>
+All-Terrain Bantha Brother's
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cormatch]]
 </td><td>
+Flamethrower Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corroy"><img src="unitpics/CORROY.png" /> </a>
+<a href="corroy"><img src="unitpics/CORROY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armvader"><img src="unitpics/ARMVADER.png" /> </a>
+[[corroy]]
 </td><td>
+Destroyer
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armanni"><img src="unitpics/ARMANNI.png" /> </a>
+<a href="armvader"><img src="unitpics/ARMVADER.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormist"><img src="unitpics/CORMIST.png" /> </a>
+[[armvader]]
 </td><td>
+Crawling Bomb
 </td>
 </tr>
 <tr>
 <td>
+<a href="armanni"><img src="unitpics/ARMANNI.png" /> </a>
+</td><td>
+[[armanni]]
+</td><td>
+Tachyon Accelerator
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormist"><img src="unitpics/CORMIST.png" /> </a>
+</td><td>
+[[cormist]]
+</td><td>
+Missile Truck
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armmas]]
 </td><td>
+Deep Core Metal Extractor, Amphibious
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmav"><img src="unitpics/ARMMAV.png" /> </a>
+<a href="armmav"><img src="unitpics/ARMMAV.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgarp"><img src="unitpics/CORGARP.png" /> </a>
+[[armmav]]
 </td><td>
+Skirmish Kbot (Combat Auto-Repair)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armtide"><img src="unitpics/ARMTIDE.png" /> </a>
+<a href="corgarp"><img src="unitpics/CORGARP.png" /> </a>
 </td><td>
+[[corgarp]]
+</td><td>
+Light Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
+<a href="armtide"><img src="unitpics/ARMTIDE.png" /> </a>
+</td><td>
+[[armtide]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armmech]]
 </td><td>
+Heavy Assault Mech
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcs"><img src="unitpics/ARMCS.png" /> </a>
+<a href="armcs"><img src="unitpics/ARMCS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armmart"><img src="unitpics/ARMMART.png" /> </a>
+[[armcs]]
 </td><td>
+Tech Level 1
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corgripn"><img src="unitpics/CORGRIPN.png" /> </a>
+<a href="armmart"><img src="unitpics/ARMMART.png" /> </a>
 </td><td>
+[[armmart]]
+</td><td>
+Mobile Artillery
 </td>
 </tr>
 <tr>
 <td>
+<a href="corgripn"><img src="unitpics/CORGRIPN.png" /> </a>
+</td><td>
+[[corgripn]]
+</td><td>
+EMP Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[coresy]]
 </td><td>
+Produces T3 Ships, water depth 89 or more required
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corlevlr1"><img src="unitpics/CORLEVLR1.png" /> </a>
+<a href="corlevlr1"><img src="unitpics/CORLEVLR1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfmine3"><img src="unitpics/ARMFMINE3.png" /> </a>
+[[corlevlr1]]
 </td><td>
+Riot Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coracsub"><img src="unitpics/CORACSUB.png" /> </a>
+<a href="armfmine3"><img src="unitpics/ARMFMINE3.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corak1"><img src="unitpics/CORAK1.png" /> </a>
+[[armfmine3]]
 </td><td>
+Heavy Mine - Naval Series
 </td>
 </tr>
 <tr>
 <td>
+<a href="coracsub"><img src="unitpics/CORACSUB.png" /> </a>
+</td><td>
+[[coracsub]]
+</td><td>
+Tech Level 2
+</td>
+</tr>
+<tr>
+<td>
+<a href="corak1"><img src="unitpics/CORAK1.png" /> </a>
+</td><td>
+[[corak1]]
+</td><td>
+Infantry Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[uppercut]]
 </td><td>
+Tactical Nuclear Submarine
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmark"><img src="unitpics/armmark.png" /> </a>
+<a href="armmark"><img src="unitpics/armmark.png" /> </a>
 </td><td>
+[[armmark]]
+</td><td>
+Radar Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cormena]]
 </td><td>
+All-Terrain Long Range Plasma Cannon Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllamphibot]]
 </td><td>
+Amphibious Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[coradon]]
 </td><td>
+Very Heavy Battle Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coruwms"><img src="unitpics/CORUWMS.png" /> </a>
+<a href="coruwms"><img src="unitpics/CORUWMS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/tllweb"><img src="unitpics/tllweb.png" /> </a>
+[[coruwms]]
 </td><td>
+Increases Metal Storage (3000)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cordrag"><img src="unitpics/CORDRAG.png" /> </a>
+<a href="tllweb"><img src="unitpics/tllweb.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/arm_wind_generator"><img src="unitpics/arm_wind_generator.png" /> </a>
+[[tllweb]]
 </td><td>
+High-Voltage Lightning Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corcrus"><img src="unitpics/CORCRUS.png" /> </a>
+<a href="cordrag"><img src="unitpics/CORDRAG.png" /> </a>
 </td><td>
+[[cordrag]]
+</td><td>
+Perimeter Defense
 </td>
 </tr>
 <tr>
 <td>
+<a href="arm_wind_generator"><img src="unitpics/arm_wind_generator.png" /> </a>
+</td><td>
+[[arm_wind_generator]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+<a href="corcrus"><img src="unitpics/CORCRUS.png" /> </a>
+</td><td>
+[[corcrus]]
+</td><td>
+Cruiser
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllevp]]
 </td><td>
+Expermental Vechile Plant
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cbrutus]]
 </td><td>
+Rocket Battle Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[ametalmakerlvl2]]
 </td><td>
+Converts upto 16000 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[ametalmakerlvl1]]
 </td><td>
+Converts upto 200 Energy to Metal
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armveil"><img src="unitpics/ARMVEIL.png" /> </a>
+<a href="armveil"><img src="unitpics/ARMVEIL.png" /> </a>
 </td><td>
+[[armveil]]
+</td><td>
+Long-Range Jamming Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[concealer]]
 </td><td>
+Radar-Jamming Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armdark]]
 </td><td>
+Rocket Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corvp"><img src="unitpics/CORVP.png" /> </a>
+<a href="corvp"><img src="unitpics/CORVP.png" /> </a>
 </td><td>
+[[corvp]]
+</td><td>
+Produces T1 Vehicles
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllaspns]]
 </td><td>
+Automatically Repairs Aircraft - Naval Series
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armasy"><img src="unitpics/ARMASY.png" /> </a>
+<a href="armasy"><img src="unitpics/ARMASY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armjam"><img src="unitpics/armjam.png" /> </a>
+[[armasy]]
 </td><td>
+Produces T2 Ships
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armawin"><img src="unitpics/armawin.png" /> </a>
+<a href="armjam"><img src="unitpics/armjam.png" /> </a>
 </td><td>
+[[armjam]]
+</td><td>
+Radar Jammer Vehicle
 </td>
 </tr>
 <tr>
 <td>
+<a href="armawin"><img src="unitpics/armawin.png" /> </a>
+</td><td>
+[[armawin]]
+</td><td>
+Produces Energy
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tawf116]]
 </td><td>
+Extended Armour Assault Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/tawf114"><img src="unitpics/TAWF114.png" /> </a>
+<a href="tawf114"><img src="unitpics/TAWF114.png" /> </a>
 </td><td>
+[[tawf114]]
+</td><td>
+Heavy Missile Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllsniper]]
 </td><td>
+Sniper Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmstor"><img src="unitpics/ARMMSTOR.png" /> </a>
+<a href="armmstor"><img src="unitpics/ARMMSTOR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/coruwmex"><img src="unitpics/CORUWMEX.png" /> </a>
+[[armmstor]]
 </td><td>
+Increases Metal Storage (3000)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cordl"><img src="unitpics/CORDL.png" /> </a>
+<a href="coruwmex"><img src="unitpics/CORUWMEX.png" /> </a>
 </td><td>
+[[coruwmex]]
+</td><td>
+Extracts Metal
 </td>
 </tr>
 <tr>
 <td>
+<a href="cordl"><img src="unitpics/CORDL.png" /> </a>
+</td><td>
+[[cordl]]
+</td><td>
+Depthcharge Launcher
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllflak]]
 </td><td>
+Anti-Air Flak Gun
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllab]]
 </td><td>
+Produces Kbots
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armlab"><img src="unitpics/ARMLAB.png" /> </a>
+<a href="armlab"><img src="unitpics/ARMLAB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corah"><img src="unitpics/CORAH.png" /> </a>
+[[armlab]]
 </td><td>
+Produces T1 Kbots
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armvp"><img src="unitpics/ARMVP.png" /> </a>
+<a href="corah"><img src="unitpics/CORAH.png" /> </a>
 </td><td>
+[[corah]]
+</td><td>
+Anti-Air Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+<a href="armvp"><img src="unitpics/ARMVP.png" /> </a>
+</td><td>
+[[armvp]]
+</td><td>
+Produces T1 Vehicles
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllgrim]]
 </td><td>
+Anti T3/T4 Sniper Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllshark]]
 </td><td>
+Kamikaze Sub
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corap"><img src="unitpics/CORAP.png" /> </a>
+<a href="corap"><img src="unitpics/CORAP.png" /> </a>
 </td><td>
+[[corap]]
+</td><td>
+Produces T1 Aircraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllfirestarter]]
 </td><td>
+Amphibious Anti-Air Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/nsaclash"><img src="unitpics/NSACLASH.png" /> </a>
+<a href="nsaclash"><img src="unitpics/NSACLASH.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armuwfus1"><img src="unitpics/ARMUWFUS.png" /> </a>
+[[nsaclash]]
 </td><td>
+Assault Hovertank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/screamer"><img src="unitpics/SCREAMER.png" /> </a>
+<a href="armuwfus1"><img src="unitpics/ARMUWFUS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armalab"><img src="unitpics/ARMALAB.png" /> </a>
+[[armuwfus1]]
 </td><td>
+Produces Highly Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmh"><img src="unitpics/ARMMH.png" /> </a>
+<a href="screamer"><img src="unitpics/SCREAMER.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cortship"><img src="unitpics/CORTSHIP.png" /> </a>
+[[screamer]]
 </td><td>
+Long-Range Missile Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armdrag"><img src="unitpics/ARMDRAG.png" /> </a>
+<a href="armalab"><img src="unitpics/ARMALAB.png" /> </a>
 </td><td>
+[[armalab]]
+</td><td>
+Produces T2 Kbots
 </td>
 </tr>
 <tr>
 <td>
+<a href="armmh"><img src="unitpics/ARMMH.png" /> </a>
+</td><td>
+[[armmh]]
+</td><td>
+Hovercraft Rocket Launcher
+</td>
+</tr>
+<tr>
+<td>
+<a href="cortship"><img src="unitpics/CORTSHIP.png" /> </a>
+</td><td>
+[[cortship]]
+</td><td>
+Armored Transport
+</td>
+</tr>
+<tr>
+<td>
+<a href="armdrag"><img src="unitpics/ARMDRAG.png" /> </a>
+</td><td>
+[[armdrag]]
+</td><td>
+Perimeter Defense
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corpyrox]]
 </td><td>
+Assault Captain
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coruwadvms"><img src="unitpics/CORUWADVMS.png" /> </a>
+<a href="coruwadvms"><img src="unitpics/CORUWADVMS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormuskrat"><img src="unitpics/CORMUSKRAT.png" /> </a>
+[[coruwadvms]]
 </td><td>
+Increases Metal Storage (10000)
 </td>
 </tr>
 <tr>
 <td>
+<a href="cormuskrat"><img src="unitpics/CORMUSKRAT.png" /> </a>
+</td><td>
+[[cormuskrat]]
+</td><td>
+Amphibious Construction Vehicle
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllviking]]
 </td><td>
+Battleship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[champ]]
 </td><td>
+Very Heavy Gauss Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armuwlightfus"><img src="unitpics/ARMUWLIGHTFUS.png" /> </a>
+<a href="armuwlightfus"><img src="unitpics/ARMUWLIGHTFUS.png" /> </a>
 </td><td>
+[[armuwlightfus]]
+</td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cormachn]]
 </td><td>
+Assault All-Terrain alien vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armllt"><img src="unitpics/ARMLLT.png" /> </a>
+<a href="armllt"><img src="unitpics/ARMLLT.png" /> </a>
 </td><td>
+[[armllt]]
+</td><td>
+Light Laser Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhmt]]
 </td><td>
+Long-Range Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armtrmph]]
 </td><td>
+Super Battleship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllconvincer]]
 </td><td>
+Mobile Rocket Launcher
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/core_wind_generator"><img src="unitpics/core_wind_generator.png" /> </a>
+<a href="core_wind_generator"><img src="unitpics/core_wind_generator.png" /> </a>
 </td><td>
+[[core_wind_generator]]
+</td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllemp]]
 </td><td>
+Long range EMP Launcher
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllbind]]
 </td><td>
+Heavy Laser Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsbomb"><img src="unitpics/corsbomb.png" /> </a>
+<a href="corsbomb"><img src="unitpics/corsbomb.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armamb"><img src="unitpics/ARMAMB.png" /> </a>
+[[corsbomb]]
 </td><td>
+Invisible Heavy Bomber
 </td>
 </tr>
 <tr>
 <td>
+<a href="armamb"><img src="unitpics/ARMAMB.png" /> </a>
+</td><td>
+[[armamb]]
+</td><td>
+Cloakable Heavy Plasma Cannon
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corprot]]
 </td><td>
+Heavy Sniper Support Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[afusionplant]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[aahpns]]
 </td><td>
+Builds T2 Hovercrafts
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armamd"><img src="unitpics/ARMAMD.png" /> </a>
+<a href="armamd"><img src="unitpics/ARMAMD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcybr"><img src="unitpics/ARMCYBR.png" /> </a>
+[[armamd]]
 </td><td>
+Anti-Nuke System
 </td>
 </tr>
 <tr>
 <td>
+<a href="armcybr"><img src="unitpics/ARMCYBR.png" /> </a>
+</td><td>
+[[armcybr]]
+</td><td>
+Atomic Bomber
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tlltorpp]]
 </td><td>
+Torpedo Bomber
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armuwfus"><img src="unitpics/ARMUWFUS.png" /> </a>
+<a href="armuwfus"><img src="unitpics/ARMUWFUS.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corflak"><img src="unitpics/CORFLAK.png" /> </a>
+[[armuwfus]]
 </td><td>
+Produces Energy / Storage
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/marauder"><img src="unitpics/MARAUDER.png" /> </a>
+<a href="corflak"><img src="unitpics/CORFLAK.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armacv"><img src="unitpics/ARMACV.png" /> </a>
+[[corflak]]
 </td><td>
+Anti-Air Flak Gun
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coramph"><img src="unitpics/CORAMPH.png" /> </a>
+<a href="marauder"><img src="unitpics/MARAUDER.png" /> </a>
 </td><td>
+[[marauder]]
+</td><td>
+Amphibious Assault Mech
 </td>
 </tr>
 <tr>
 <td>
+<a href="armacv"><img src="unitpics/ARMACV.png" /> </a>
+</td><td>
+[[armacv]]
+</td><td>
+Tech Level 3
+</td>
+</tr>
+<tr>
+<td>
+<a href="coramph"><img src="unitpics/CORAMPH.png" /> </a>
+</td><td>
+[[coramph]]
+</td><td>
+Amphibious Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armpraet]]
 </td><td>
+Experimental Shielded Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armmarv"><img src="unitpics/armmarv.png" /> </a>
+<a href="armmarv"><img src="unitpics/armmarv.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsy"><img src="unitpics/CORSY.png" /> </a>
+[[armmarv]]
 </td><td>
+Advanced T1  Amphibious Construction Vehicle
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armseap"><img src="unitpics/ARMSEAP.png" /> </a>
+<a href="corsy"><img src="unitpics/CORSY.png" /> </a>
 </td><td>
+[[corsy]]
+</td><td>
+Produces T1 Ships
 </td>
 </tr>
 <tr>
 <td>
+<a href="armseap"><img src="unitpics/ARMSEAP.png" /> </a>
+</td><td>
+[[armseap]]
+</td><td>
+Torpedo Seaplane
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armjade]]
 </td><td>
+Laser Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsolar"><img src="unitpics/ARMSOLAR.png" /> </a>
+<a href="armsolar"><img src="unitpics/ARMSOLAR.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corparrow"><img src="unitpics/CORPARROW.png" /> </a>
+[[armsolar]]
 </td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armcom6"><img src="unitpics/ARMCOM.png" /> </a>
+<a href="corparrow"><img src="unitpics/CORPARROW.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armdl"><img src="unitpics/ARMDL.png" /> </a>
+[[corparrow]]
 </td><td>
+Very Heavy Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsh"><img src="unitpics/CORSH.png" /> </a>
+<a href="armcom6"><img src="unitpics/ARMCOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormabm1"><img src="unitpics/CORMABM.png" /> </a>
+[[armcom6]]
 </td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/gorg"><img src="unitpics/GORG.png" /> </a>
+<a href="armdl"><img src="unitpics/ARMDL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corsd"><img src="unitpics/CORSD.png" /> </a>
+[[armdl]]
 </td><td>
+Depthcharge Launcher
 </td>
 </tr>
 <tr>
 <td>
+<a href="corsh"><img src="unitpics/CORSH.png" /> </a>
+</td><td>
+[[corsh]]
+</td><td>
+Fast Attack Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+<a href="cormabm1"><img src="unitpics/CORMABM.png" /> </a>
+</td><td>
+[[cormabm1]]
+</td><td>
+Mobile Fast Anti-missile Defense
+</td>
+</tr>
+<tr>
+<td>
+<a href="gorg"><img src="unitpics/GORG.png" /> </a>
+</td><td>
+[[gorg]]
+</td><td>
+(barely) Mobile Heavy Turret
+</td>
+</tr>
+<tr>
+<td>
+<a href="corsd"><img src="unitpics/CORSD.png" /> </a>
+</td><td>
+[[corsd]]
+</td><td>
+Intrusion Countermeasure System
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsonar]]
 </td><td>
+Locates Water Units
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armzeus"><img src="unitpics/ARMZEUS.png" /> </a>
+<a href="armzeus"><img src="unitpics/ARMZEUS.png" /> </a>
 </td><td>
+[[armzeus]]
+</td><td>
+Assault Kbot
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[acovertopscentre]]
 </td><td>
+Builds T4 Con
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllcop1]]
 </td><td>
+Fast Gunship
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllmt]]
 </td><td>
+Light Anti-Air Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsb"><img src="unitpics/CORSB.png" /> </a>
+<a href="corsb"><img src="unitpics/CORSB.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armlightfus"><img src="unitpics/armlightfus.png" /> </a>
+[[corsb]]
 </td><td>
+Seaplane Bomber
 </td>
 </tr>
 <tr>
 <td>
+<a href="armlightfus"><img src="unitpics/armlightfus.png" /> </a>
+</td><td>
+[[armlightfus]]
+</td><td>
+Produces Energy / Storage
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[rockblack]]
 </td><td>
+Crusade Missile Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corgant"><img src="unitpics/CORGANT.png" /> </a>
+<a href="corgant"><img src="unitpics/CORGANT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armjanus1"><img src="unitpics/ARMJANUS1.png" /> </a>
+[[corgant]]
 </td><td>
+Produces Heavy T3 Units
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armanni1"><img src="unitpics/ARMANNI.png" /> </a>
+<a href="armjanus1"><img src="unitpics/ARMJANUS1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corllt"><img src="unitpics/CORLLT.png" /> </a>
+[[armjanus1]]
 </td><td>
+Twin Heavy Rocket Launcher (Boost)
 </td>
 </tr>
 <tr>
 <td>
+<a href="armanni1"><img src="unitpics/ARMANNI.png" /> </a>
+</td><td>
+[[armanni1]]
+</td><td>
+Super Tachyon Accelerator
+</td>
+</tr>
+<tr>
+<td>
+<a href="corllt"><img src="unitpics/CORLLT.png" /> </a>
+</td><td>
+[[corllt]]
+</td><td>
+Light Laser Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[airwolf3g]]
 </td><td>
+Super Fighter
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[smasher]]
 </td><td>
+Helicopter Resistant Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corseap"><img src="unitpics/CORSEAP.png" /> </a>
+<a href="corseap"><img src="unitpics/CORSEAP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armcir"><img src="unitpics/ARMCIR.png" /> </a>
+[[corseap]]
 </td><td>
+Torpedo Seaplane
 </td>
 </tr>
 <tr>
 <td>
+<a href="armcir"><img src="unitpics/ARMCIR.png" /> </a>
+</td><td>
+[[armcir]]
+</td><td>
+Bomb-Resistant Medium-Range Missile Battery
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllloki]]
 </td><td>
+Mobile Artillery
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armhys"><img src="unitpics/ARMHYS.png" /> </a>
+<a href="armhys"><img src="unitpics/ARMHYS.png" /> </a>
 </td><td>
+[[armhys]]
+</td><td>
+Very Heavy Anti-Air Flak Gun
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[cadvmsto]]
 </td><td>
+Increase Metal Storage (100000)
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armshock1"><img src="unitpics/ARMSHOCK.png" /> </a>
+<a href="armshock1"><img src="unitpics/ARMSHOCK.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corgol"><img src="unitpics/CORGOL.png" /> </a>
+[[armshock1]]
 </td><td>
+Heavy Plasma Cannon
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/coruwadves"><img src="unitpics/CORUWADVES.png" /> </a>
+<a href="corgol"><img src="unitpics/CORGOL.png" /> </a>
 </td><td>
+[[corgol]]
+</td><td>
+Very Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+<a href="coruwadves"><img src="unitpics/CORUWADVES.png" /> </a>
+</td><td>
+[[coruwadves]]
+</td><td>
+Increases Energy Storage (64000)
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllcopter]]
 </td><td>
+Heavy Gunship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corwin"><img src="unitpics/CORWIN.png" /> </a>
+<a href="corwin"><img src="unitpics/CORWIN.png" /> </a>
 </td><td>
+[[corwin]]
+</td><td>
+Produces Energy
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllap]]
 </td><td>
+Produces Aircraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armciph]]
 </td><td>
+Heavy Resistant Skirmish Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[watcher]]
 </td><td>
+Batlefield Radar and Sonar Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhoplit]]
 </td><td>
+Anti-Air Rocket Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/cormart"><img src="unitpics/CORMART.png" /> </a>
+<a href="cormart"><img src="unitpics/CORMART.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corason"><img src="unitpics/CORASON.png" /> </a>
+[[cormart]]
 </td><td>
+Mobile Artillery
 </td>
 </tr>
 <tr>
 <td>
+<a href="corason"><img src="unitpics/CORASON.png" /> </a>
+</td><td>
+[[corason]]
+</td><td>
+Extended Sonar
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cshipyardlvl4]]
 </td><td>
+Builds AeroShips
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/tllnanotc"><img src="unitpics/CORNANOTC.png" /> </a>
+<a href="tllnanotc"><img src="unitpics/CORNANOTC.png" /> </a>
 </td><td>
+[[tllnanotc]]
+</td><td>
+Repairs and builds in large radius
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armhls]]
 </td><td>
+Antiswarm Hover Cruiser
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armhlt"><img src="unitpics/ARMHLT.png" /> </a>
+<a href="armhlt"><img src="unitpics/ARMHLT.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corvalk"><img src="unitpics/CORVALK.png" /> </a>
+[[armhlt]]
 </td><td>
+Heavy Laser Tower
 </td>
 </tr>
 <tr>
 <td>
+<a href="corvalk"><img src="unitpics/CORVALK.png" /> </a>
+</td><td>
+[[corvalk]]
+</td><td>
+Air Transport
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllprivate]]
 </td><td>
+Infantry Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfrad"><img src="unitpics/CORFRAD.png" /> </a>
+<a href="corfrad"><img src="unitpics/CORFRAD.png" /> </a>
 </td><td>
+[[corfrad]]
+</td><td>
+Early Warning System
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllhp]]
 </td><td>
+Builds Hovercraft
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armblab]]
 </td><td>
+Produces All-Terrain Kbots
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armavp"><img src="unitpics/ARMAVP.png" /> </a>
+<a href="armavp"><img src="unitpics/ARMAVP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfav"><img src="unitpics/CORFAV.png" /> </a>
+[[armavp]]
 </td><td>
+Produces T2 Vehicles
 </td>
 </tr>
 <tr>
 <td>
+<a href="corfav"><img src="unitpics/CORFAV.png" /> </a>
+</td><td>
+[[corfav]]
+</td><td>
+Light Scout Vehicle
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corasship]]
 </td><td>
+Antiswarm Hover Cruiser
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrock1"><img src="unitpics/ARMROCK1.png" /> </a>
+<a href="armrock1"><img src="unitpics/ARMROCK1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armfido"><img src="unitpics/ARMFIDO.png" /> </a>
+[[armrock1]]
 </td><td>
+Rocket Kbot
 </td>
 </tr>
 <tr>
 <td>
+<a href="armfido"><img src="unitpics/ARMFIDO.png" /> </a>
+</td><td>
+[[armfido]]
+</td><td>
+Mortar/Skirmish Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[tllsubpen]]
 </td><td>
+Produces Subs
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armshltx1"><img src="unitpics/ARMSHLTX.png" /> </a>
+<a href="armshltx1"><img src="unitpics/ARMSHLTX.png" /> </a>
 </td><td>
+[[armshltx1]]
+</td><td>
+Produces T4 Units
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[armantar]]
 </td><td>
+Heavy Assault Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrecl"><img src="unitpics/ARMRECL.png" /> </a>
+<a href="armrecl"><img src="unitpics/ARMRECL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corfmd"><img src="unitpics/CORFMD.png" /> </a>
+[[armrecl]]
 </td><td>
+Ressurection Sub
 </td>
 </tr>
 <tr>
 <td>
+<a href="corfmd"><img src="unitpics/CORFMD.png" /> </a>
+</td><td>
+[[corfmd]]
+</td><td>
+Anti-Nuke System
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corpre]]
 </td><td>
+Very Heavy Anti-Air Flak Gun
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/arm_immolator"><img src="unitpics/core_immolator.png" /> </a>
+<a href="arm_immolator"><img src="unitpics/core_immolator.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsy"><img src="unitpics/ARMSY.png" /> </a>
+[[arm_immolator]]
 </td><td>
+Plasma Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corsilo1"><img src="unitpics/CORSILO.png" /> </a>
+<a href="armsy"><img src="unitpics/ARMSY.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armst"><img src="unitpics/ARMST.png" /> </a>
+[[armsy]]
 </td><td>
+Produces T1 Ships
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armraz"><img src="unitpics/ARMRAZ.png" /> </a>
+<a href="corsilo1"><img src="unitpics/CORSILO.png" /> </a>
 </td><td>
+[[corsilo1]]
+</td><td>
+Advanced Nuclear ICBM Launcher
 </td>
 </tr>
 <tr>
 <td>
+<a href="armst"><img src="unitpics/ARMST.png" /> </a>
+</td><td>
+[[armst]]
+</td><td>
+Stealth Tank
+</td>
+</tr>
+<tr>
+<td>
+<a href="armraz"><img src="unitpics/ARMRAZ.png" /> </a>
+</td><td>
+[[armraz]]
+</td><td>
+Battle Mech
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armmlrs]]
 </td><td>
+Multi Launch Rocket System
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tlllft]]
 </td><td>
+Light Flame Tower
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsl"><img src="unitpics/ARMSL.png" /> </a>
+<a href="armsl"><img src="unitpics/ARMSL.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/cormaw"><img src="unitpics/CORMAW.png" /> </a>
+[[armsl]]
 </td><td>
+Assault Transport
 </td>
 </tr>
 <tr>
 <td>
+<a href="cormaw"><img src="unitpics/CORMAW.png" /> </a>
+</td><td>
+[[cormaw]]
+</td><td>
+Pop-Up Flamethrower Turret
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[ahermes]]
 </td><td>
+Anti-Air Misile tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corrad1"><img src="unitpics/CORRAD.png" /> </a>
+<a href="corrad1"><img src="unitpics/CORRAD.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsh"><img src="unitpics/ARMSH.png" /> </a>
+[[corrad1]]
 </td><td>
+Medium Warning System
 </td>
 </tr>
 <tr>
 <td>
+<a href="armsh"><img src="unitpics/ARMSH.png" /> </a>
+</td><td>
+[[armsh]]
+</td><td>
+Fast Attack Hovercraft
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[corhelo]]
 </td><td>
+Scout helicopter
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corfhp"><img src="unitpics/CORFHP.png" /> </a>
+<a href="corfhp"><img src="unitpics/CORFHP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corcom"><img src="unitpics/CORCOM.png" /> </a>
+[[corfhp]]
 </td><td>
+Builds Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armsd"><img src="unitpics/ARMSD.png" /> </a>
+<a href="corcom"><img src="unitpics/CORCOM.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armsb"><img src="unitpics/ARMSB.png" /> </a>
+[[corcom]]
 </td><td>
+Commander
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrock"><img src="unitpics/ARMROCK.png" /> </a>
+<a href="armsd"><img src="unitpics/ARMSD.png" /> </a>
 </td><td>
+[[armsd]]
+</td><td>
+Intrusion Countermeasure System
 </td>
 </tr>
 <tr>
 <td>
+<a href="armsb"><img src="unitpics/ARMSB.png" /> </a>
+</td><td>
+[[armsb]]
+</td><td>
+Seaplane Bomber
+</td>
+</tr>
+<tr>
+<td>
+<a href="armrock"><img src="unitpics/ARMROCK.png" /> </a>
+</td><td>
+[[armrock]]
+</td><td>
+Rocket Kbot
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[cahpns]]
 </td><td>
+Builds T2 Hovercraft - Naval Series
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armfhp"><img src="unitpics/ARMFHP.png" /> </a>
+<a href="armfhp"><img src="unitpics/ARMFHP.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/armflash1"><img src="unitpics/ARMFLASH1.png" /> </a>
+[[armfhp]]
 </td><td>
+Builds Hovercraft
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armrad"><img src="unitpics/ARMRAD.png" /> </a>
+<a href="armflash1"><img src="unitpics/ARMFLASH1.png" /> </a>
 </td><td>
-</td>
-</tr>
-<tr>
-<td>
-<a href="units/corhlt"><img src="unitpics/CORHLT.png" /> </a>
+[[armflash1]]
 </td><td>
+Very Fast Assault Tank
 </td>
 </tr>
 <tr>
 <td>
+<a href="armrad"><img src="unitpics/ARMRAD.png" /> </a>
+</td><td>
+[[armrad]]
+</td><td>
+Early Warning System
+</td>
+</tr>
+<tr>
+<td>
+<a href="corhlt"><img src="unitpics/CORHLT.png" /> </a>
+</td><td>
+[[corhlt]]
+</td><td>
+Heavy Laser Tower
+</td>
+</tr>
+<tr>
+<td>
+</td><td>
 [[armflspd]]
 </td><td>
+All-Terrain Anti-Air Flak Kbot
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armpincer"><img src="unitpics/ARMPINCER.png" /> </a>
+<a href="armpincer"><img src="unitpics/ARMPINCER.png" /> </a>
 </td><td>
+[[armpincer]]
+</td><td>
+Light Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
+</td><td>
 [[tllrsplane]]
 </td><td>
+Radar/Sonar Stealth Plane
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corseal"><img src="unitpics/CORSEAL.png" /> </a>
+<a href="corseal"><img src="unitpics/CORSEAL.png" /> </a>
 </td><td>
+[[corseal]]
+</td><td>
+Medium Amphibious Tank
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corflshd"><img src="unitpics/corflosh.png" /> </a>
+<a href="corflshd"><img src="unitpics/corflosh.png" /> </a>
 </td><td>
+[[corflshd]]
+</td><td>
+Floating Plasma Deflector
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corkarg"><img src="unitpics/CORKARG.png" /> </a>
+<a href="corkarg"><img src="unitpics/CORKARG.png" /> </a>
 </td><td>
+[[corkarg]]
+</td><td>
+All-Terrain Assault Mech
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corbats"><img src="unitpics/CORBATS.png" /> </a>
+<a href="corbats"><img src="unitpics/CORBATS.png" /> </a>
 </td><td>
+[[corbats]]
+</td><td>
+Battleship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/armbats"><img src="unitpics/ARMBATS.png" /> </a>
+<a href="armbats"><img src="unitpics/ARMBATS.png" /> </a>
 </td><td>
+[[armbats]]
+</td><td>
+Battleship
 </td>
 </tr>
 <tr>
 <td>
-<a href="units/corape"><img src="unitpics/CORAPE.png" /> </a>
+<a href="corape"><img src="unitpics/CORAPE.png" /> </a>
 </td><td>
+[[corape]]
+</td><td>
+Gunship
 </td>
 </tr>
 </table>
