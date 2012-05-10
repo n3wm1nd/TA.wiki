@@ -19,6 +19,7 @@ Produces T1 Aircraft
 </tr>
 <tr>
 <td>
+<a href="tllcsa"><img src="unitpics/tllcsa.png" /> </a>
 </td><td>
 [[tllcsa]]
 </td><td>
@@ -45,6 +46,7 @@ Combat Engineer
 </tr>
 <tr>
 <td>
+<a href="tllorc"><img src="unitpics/tllorc.png" /> </a>
 </td><td>
 [[tllorc]]
 </td><td>
@@ -116,6 +118,7 @@ Converts upto 64 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="tllplasma"><img src="unitpics/tllplasma.png" /> </a>
 </td><td>
 [[tllplasma]]
 </td><td>
@@ -133,6 +136,7 @@ Pop-Up Missile Battery
 </tr>
 <tr>
 <td>
+<a href="cahp"><img src="unitpics/cahp.png" /> </a>
 </td><td>
 [[cahp]]
 </td><td>
@@ -150,6 +154,7 @@ Safe Geothermal Powerplant
 </tr>
 <tr>
 <td>
+<a href="tllsy"><img src="unitpics/tllsy.png" /> </a>
 </td><td>
 [[tllsy]]
 </td><td>
@@ -167,6 +172,7 @@ Produces T1 Kbots
 </tr>
 <tr>
 <td>
+<a href="cach"><img src="unitpics/cach.png" /> </a>
 </td><td>
 [[cach]]
 </td><td>
@@ -202,6 +208,7 @@ Energy Weapon
 </tr>
 <tr>
 <td>
+<a href="tllgeo"><img src="unitpics/tllgeo.png" /> </a>
 </td><td>
 [[tllgeo]]
 </td><td>
@@ -219,6 +226,7 @@ T3 Anti-Nuke System
 </tr>
 <tr>
 <td>
+<a href="speeder"><img src="unitpics/speeder.png" /> </a>
 </td><td>
 [[speeder]]
 </td><td>
@@ -254,6 +262,7 @@ Light Scout Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllwmconv"><img src="unitpics/tllwmconv.png" /> </a>
 </td><td>
 [[tllwmconv]]
 </td><td>
@@ -271,6 +280,7 @@ Radar Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllsquid"><img src="unitpics/tllsquid.png" /> </a>
 </td><td>
 [[tllsquid]]
 </td><td>
@@ -315,6 +325,7 @@ Medium-Fire Long-Range Plasma Cannon
 </tr>
 <tr>
 <td>
+<a href="corevp"><img src="unitpics/corevp.png" /> </a>
 </td><td>
 [[corevp]]
 </td><td>
@@ -323,6 +334,7 @@ Produces T3 Vehicles
 </tr>
 <tr>
 <td>
+<a href="tllrlrpc"><img src="unitpics/tllrlrpc.png" /> </a>
 </td><td>
 [[tllrlrpc]]
 </td><td>
@@ -331,6 +343,7 @@ Rapid-Fire Long Range Laser Cannon
 </tr>
 <tr>
 <td>
+<a href="nsacbehe"><img src="unitpics/nsacbehe.png" /> </a>
 </td><td>
 [[nsacbehe]]
 </td><td>
@@ -348,6 +361,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="tllnssam"><img src="unitpics/tllnssam.png" /> </a>
 </td><td>
 [[tllnssam]]
 </td><td>
@@ -365,6 +379,7 @@ Repairs and builds in large radius
 </tr>
 <tr>
 <td>
+<a href="tllviolator"><img src="unitpics/tllviolator.png" /> </a>
 </td><td>
 [[tllviolator]]
 </td><td>
@@ -373,6 +388,7 @@ Destroyer
 </tr>
 <tr>
 <td>
+<a href="corehpad"><img src="unitpics/corehpad.png" /> </a>
 </td><td>
 [[corehpad]]
 </td><td>
@@ -390,6 +406,7 @@ Repairs and builds in large radius
 </tr>
 <tr>
 <td>
+<a href="tlllrpt"><img src="unitpics/tlllrpt.png" /> </a>
 </td><td>
 [[tlllrpt]]
 </td><td>
@@ -416,6 +433,7 @@ Submarine Killer
 </tr>
 <tr>
 <td>
+<a href="tllarad"><img src="unitpics/tllarad.png" /> </a>
 </td><td>
 [[tllarad]]
 </td><td>
@@ -424,6 +442,7 @@ Long Range Radar Tower
 </tr>
 <tr>
 <td>
+<a href="armtick"><img src="unitpics/armtick.png" /> </a>
 </td><td>
 [[armtick]]
 </td><td>
@@ -441,6 +460,7 @@ Small Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="tllradar"><img src="unitpics/tllradar.png" /> </a>
 </td><td>
 [[tllradar]]
 </td><td>
@@ -485,6 +505,7 @@ Transport Hovercraft
 </tr>
 <tr>
 <td>
+<a href="tllsting"><img src="unitpics/tllsting.png" /> </a>
 </td><td>
 [[tllsting]]
 </td><td>
@@ -502,6 +523,7 @@ Submarine
 </tr>
 <tr>
 <td>
+<a href="coredauber"><img src="unitpics/coredauber.png" /> </a>
 </td><td>
 [[coredauber]]
 </td><td>
@@ -528,6 +550,7 @@ Increases Energy Storage (16000)
 </tr>
 <tr>
 <td>
+<a href="armtabi"><img src="unitpics/armtabi.png" /> </a>
 </td><td>
 [[armtabi]]
 </td><td>
@@ -536,6 +559,7 @@ Total Annihilation TSAR bomber (ARMS)
 </tr>
 <tr>
 <td>
+<a href="armtys"><img src="unitpics/armtys.png" /> </a>
 </td><td>
 [[armtys]]
 </td><td>
@@ -553,6 +577,7 @@ Very Heavy Laser Tower
 </tr>
 <tr>
 <td>
+<a href="tllhtml"><img src="unitpics/tllhtml.png" /> </a>
 </td><td>
 [[tllhtml]]
 </td><td>
@@ -588,6 +613,7 @@ Heavy Rocket Kbot
 </tr>
 <tr>
 <td>
+<a href="tllhltns"><img src="unitpics/tllhltns.png" /> </a>
 </td><td>
 [[tllhltns]]
 </td><td>
@@ -596,6 +622,7 @@ Heavy Laser Tower - Naval Series
 </tr>
 <tr>
 <td>
+<a href="tllchover"><img src="unitpics/tllchover.png" /> </a>
 </td><td>
 [[tllchover]]
 </td><td>
@@ -613,6 +640,7 @@ Anti-Air Flak Gun
 </tr>
 <tr>
 <td>
+<a href="tankanotor"><img src="unitpics/tankanotor.png" /> </a>
 </td><td>
 [[tankanotor]]
 </td><td>
@@ -630,6 +658,7 @@ Heavy Assault Tank
 </tr>
 <tr>
 <td>
+<a href="tllgladius"><img src="unitpics/tllgladius.png" /> </a>
 </td><td>
 [[tllgladius]]
 </td><td>
@@ -647,6 +676,7 @@ Amphibious Construction Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllcoyote"><img src="unitpics/tllcoyote.png" /> </a>
 </td><td>
 [[tllcoyote]]
 </td><td>
@@ -709,6 +739,7 @@ Tech Level 2
 </tr>
 <tr>
 <td>
+<a href="tllvp"><img src="unitpics/tllvp.png" /> </a>
 </td><td>
 [[tllvp]]
 </td><td>
@@ -717,6 +748,7 @@ Produces T1 Vehicles
 </tr>
 <tr>
 <td>
+<a href="tllsealock"><img src="unitpics/tllsealock.png" /> </a>
 </td><td>
 [[tllsealock]]
 </td><td>
@@ -725,6 +757,7 @@ Floating Gate With Medium Defenses
 </tr>
 <tr>
 <td>
+<a href="armlaspd"><img src="unitpics/armlaspd.png" /> </a>
 </td><td>
 [[armlaspd]]
 </td><td>
@@ -733,6 +766,7 @@ All-terrain Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="corbt"><img src="unitpics/corbt.png" /> </a>
 </td><td>
 [[corbt]]
 </td><td>
@@ -741,6 +775,7 @@ Heavy Weapons Platform
 </tr>
 <tr>
 <td>
+<a href="ananotower"><img src="unitpics/ananotower.png" /> </a>
 </td><td>
 [[ananotower]]
 </td><td>
@@ -749,6 +784,7 @@ Hardened Nanotower
 </tr>
 <tr>
 <td>
+<a href="armmlspd"><img src="unitpics/armmlspd.png" /> </a>
 </td><td>
 [[armmlspd]]
 </td><td>
@@ -766,6 +802,7 @@ Aircraft Carrier with Anti-Nuke
 </tr>
 <tr>
 <td>
+<a href="tllhplasma"><img src="unitpics/tllhplasma.png" /> </a>
 </td><td>
 [[tllhplasma]]
 </td><td>
@@ -810,6 +847,7 @@ Light Mine
 </tr>
 <tr>
 <td>
+<a href="tllauwmex"><img src="unitpics/tllauwmex.png" /> </a>
 </td><td>
 [[tllauwmex]]
 </td><td>
@@ -836,6 +874,7 @@ EMP Mine
 </tr>
 <tr>
 <td>
+<a href="corflu"><img src="unitpics/corflu.png" /> </a>
 </td><td>
 [[corflu]]
 </td><td>
@@ -898,6 +937,7 @@ Advanced Gunship [Anti T3/T4
 </tr>
 <tr>
 <td>
+<a href="apache"><img src="unitpics/apache.png" /> </a>
 </td><td>
 [[apache]]
 </td><td>
@@ -906,6 +946,7 @@ Helicopter Resistant Gunship
 </tr>
 <tr>
 <td>
+<a href="tllhoverrocket"><img src="unitpics/tllhoverrocket.png" /> </a>
 </td><td>
 [[tllhoverrocket]]
 </td><td>
@@ -932,6 +973,7 @@ Produces T3 Aircraft
 </tr>
 <tr>
 <td>
+<a href="tllweb"><img src="unitpics/tllweb.png" /> </a>
 </td><td>
 [[tllweb]]
 </td><td>
@@ -949,6 +991,7 @@ Radar Jammer Ship
 </tr>
 <tr>
 <td>
+<a href="anvil"><img src="unitpics/anvil.png" /> </a>
 </td><td>
 [[anvil]]
 </td><td>
@@ -966,6 +1009,7 @@ Boosted Light Laser Tower
 </tr>
 <tr>
 <td>
+<a href="tllrobber"><img src="unitpics/tllrobber.png" /> </a>
 </td><td>
 [[tllrobber]]
 </td><td>
@@ -983,6 +1027,7 @@ Unlock's Advanced Units
 </tr>
 <tr>
 <td>
+<a href="tllthumper"><img src="unitpics/tllthumper.png" /> </a>
 </td><td>
 [[tllthumper]]
 </td><td>
@@ -991,6 +1036,7 @@ Very Heavy Assault Tank
 </tr>
 <tr>
 <td>
+<a href="armesy"><img src="unitpics/armesy.png" /> </a>
 </td><td>
 [[armesy]]
 </td><td>
@@ -1044,6 +1090,7 @@ Heavy Carpet Bomber
 </tr>
 <tr>
 <td>
+<a href="cbuilderlvl1"><img src="unitpics/cbuilderlvl1.png" /> </a>
 </td><td>
 [[cbuilderlvl1]]
 </td><td>
@@ -1061,6 +1108,7 @@ Perimeter Camera
 </tr>
 <tr>
 <td>
+<a href="tllwhale"><img src="unitpics/tllwhale.png" /> </a>
 </td><td>
 [[tllwhale]]
 </td><td>
@@ -1087,6 +1135,7 @@ Mobile LRPC
 </tr>
 <tr>
 <td>
+<a href="tlljam"><img src="unitpics/tlljam.png" /> </a>
 </td><td>
 [[tlljam]]
 </td><td>
@@ -1113,6 +1162,7 @@ Light Tank
 </tr>
 <tr>
 <td>
+<a href="tllasonar"><img src="unitpics/tllasonar.png" /> </a>
 </td><td>
 [[tllasonar]]
 </td><td>
@@ -1121,6 +1171,7 @@ Locates Water Units
 </tr>
 <tr>
 <td>
+<a href="tllhovergauss"><img src="unitpics/tllhovergauss.png" /> </a>
 </td><td>
 [[tllhovergauss]]
 </td><td>
@@ -1156,6 +1207,7 @@ Stealthy Minelayer/Minesweeper
 </tr>
 <tr>
 <td>
+<a href="tllalab"><img src="unitpics/tllalab.png" /> </a>
 </td><td>
 [[tllalab]]
 </td><td>
@@ -1218,6 +1270,7 @@ Increases Energy Storage (18000)
 </tr>
 <tr>
 <td>
+<a href="corhcar"><img src="unitpics/corhcar.png" /> </a>
 </td><td>
 [[corhcar]]
 </td><td>
@@ -1235,6 +1288,7 @@ Cruise Missile Ship
 </tr>
 <tr>
 <td>
+<a href="tllroaster"><img src="unitpics/tllroaster.png" /> </a>
 </td><td>
 [[tllroaster]]
 </td><td>
@@ -1279,6 +1333,7 @@ Produces T2 Aircraft
 </tr>
 <tr>
 <td>
+<a href="tlluwestorage"><img src="unitpics/tlluwestorage.png" /> </a>
 </td><td>
 [[tlluwestorage]]
 </td><td>
@@ -1305,6 +1360,7 @@ Fast Assist Engineer
 </tr>
 <tr>
 <td>
+<a href="armmedt"><img src="unitpics/armmedt.png" /> </a>
 </td><td>
 [[armmedt]]
 </td><td>
@@ -1331,6 +1387,7 @@ Assault Mech
 </tr>
 <tr>
 <td>
+<a href="tllmixer"><img src="unitpics/tllmixer.png" /> </a>
 </td><td>
 [[tllmixer]]
 </td><td>
@@ -1339,6 +1396,7 @@ Radar Jammer Ship
 </tr>
 <tr>
 <td>
+<a href="tllmm"><img src="unitpics/tllmm.png" /> </a>
 </td><td>
 [[tllmm]]
 </td><td>
@@ -1365,6 +1423,7 @@ Converts upto 800 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="armcav"><img src="unitpics/armcav.png" /> </a>
 </td><td>
 [[armcav]]
 </td><td>
@@ -1400,6 +1459,7 @@ Rapid-fire Light Laser Tower
 </tr>
 <tr>
 <td>
+<a href="nebraska"><img src="unitpics/nebraska.png" /> </a>
 </td><td>
 [[nebraska]]
 </td><td>
@@ -1408,6 +1468,7 @@ Anti Experimental Cannon
 </tr>
 <tr>
 <td>
+<a href="tllsonpl"><img src="unitpics/tllsonpl.png" /> </a>
 </td><td>
 [[tllsonpl]]
 </td><td>
@@ -1416,6 +1477,7 @@ Sonar Aircraft
 </tr>
 <tr>
 <td>
+<a href="r75-v"><img src="unitpics/r75-v.png" /> </a>
 </td><td>
 [[r75-v]]
 </td><td>
@@ -1433,6 +1495,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="corcrab"><img src="unitpics/corcrab.png" /> </a>
 </td><td>
 [[corcrab]]
 </td><td>
@@ -1441,6 +1504,7 @@ All-Terrain Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tllpulaser"><img src="unitpics/tllpulaser.png" /> </a>
 </td><td>
 [[tllpulaser]]
 </td><td>
@@ -1458,6 +1522,7 @@ Advanced Crawling Bomb
 </tr>
 <tr>
 <td>
+<a href="akmech"><img src="unitpics/akmech.png" /> </a>
 </td><td>
 [[akmech]]
 </td><td>
@@ -1484,6 +1549,7 @@ Scout Boat/Light Anti-Air Ship
 </tr>
 <tr>
 <td>
+<a href="macross"><img src="unitpics/macross.png" /> </a>
 </td><td>
 [[macross]]
 </td><td>
@@ -1492,6 +1558,7 @@ Krogoth Class All-Terrain Kbot
 </tr>
 <tr>
 <td>
+<a href="tlldtns"><img src="unitpics/tlldtns.png" /> </a>
 </td><td>
 [[tlldtns]]
 </td><td>
@@ -1599,6 +1666,7 @@ Long Range Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="tllequalizer"><img src="unitpics/tllequalizer.png" /> </a>
 </td><td>
 [[tllequalizer]]
 </td><td>
@@ -1634,6 +1702,7 @@ Medium Warning System
 </tr>
 <tr>
 <td>
+<a href="armdragf"><img src="unitpics/armdragf.png" /> </a>
 </td><td>
 [[armdragf]]
 </td><td>
@@ -1642,6 +1711,7 @@ Medium Amphibious Air Transport
 </tr>
 <tr>
 <td>
+<a href="aahp"><img src="unitpics/aahp.png" /> </a>
 </td><td>
 [[aahp]]
 </td><td>
@@ -1659,6 +1729,7 @@ Anti Radar/Jammer/Minefield Weapon
 </tr>
 <tr>
 <td>
+<a href="nsacskv"><img src="unitpics/nsacskv.png" /> </a>
 </td><td>
 [[nsacskv]]
 </td><td>
@@ -1667,6 +1738,7 @@ Skirmish Tank
 </tr>
 <tr>
 <td>
+<a href="tlllongshot"><img src="unitpics/tlllongshot.png" /> </a>
 </td><td>
 [[tlllongshot]]
 </td><td>
@@ -1675,6 +1747,7 @@ Medium Artillary Assault Tank
 </tr>
 <tr>
 <td>
+<a href="tllacs"><img src="unitpics/tllacs.png" /> </a>
 </td><td>
 [[tllacs]]
 </td><td>
@@ -1683,6 +1756,7 @@ Tech Level 2
 </tr>
 <tr>
 <td>
+<a href="tllsolarns"><img src="unitpics/tllsolarns.png" /> </a>
 </td><td>
 [[tllsolarns]]
 </td><td>
@@ -1700,6 +1774,7 @@ Hovercraft Rocket Launcher
 </tr>
 <tr>
 <td>
+<a href="armlashover"><img src="unitpics/armlashover.png" /> </a>
 </td><td>
 [[armlashover]]
 </td><td>
@@ -1708,6 +1783,7 @@ Lightning Hovercraft
 </tr>
 <tr>
 <td>
+<a href="tlluwfusion"><img src="unitpics/tlluwfusion.png" /> </a>
 </td><td>
 [[tlluwfusion]]
 </td><td>
@@ -1725,6 +1801,7 @@ Increases Energy Storage (15000)
 </tr>
 <tr>
 <td>
+<a href="corjeag"><img src="unitpics/corjeag.png" /> </a>
 </td><td>
 [[corjeag]]
 </td><td>
@@ -1733,6 +1810,7 @@ Anti-Air Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllasp"><img src="unitpics/tllasp.png" /> </a>
 </td><td>
 [[tllasp]]
 </td><td>
@@ -1750,6 +1828,7 @@ Tactical Mobile Nuclear Tank
 </tr>
 <tr>
 <td>
+<a href="tllhtcb"><img src="unitpics/tllhtcb.png" /> </a>
 </td><td>
 [[tllhtcb]]
 </td><td>
@@ -1758,6 +1837,7 @@ Tech Level 3
 </tr>
 <tr>
 <td>
+<a href="armcbomb"><img src="unitpics/armcbomb.png" /> </a>
 </td><td>
 [[armcbomb]]
 </td><td>
@@ -1766,6 +1846,7 @@ Fast Bomber
 </tr>
 <tr>
 <td>
+<a href="cslicer"><img src="unitpics/cslicer.png" /> </a>
 </td><td>
 [[cslicer]]
 </td><td>
@@ -1783,6 +1864,7 @@ Medium Assault Tank
 </tr>
 <tr>
 <td>
+<a href="tllasy"><img src="unitpics/tllasy.png" /> </a>
 </td><td>
 [[tllasy]]
 </td><td>
@@ -1791,6 +1873,7 @@ Produces T2 Ships
 </tr>
 <tr>
 <td>
+<a href="ashipyardlvl3"><img src="unitpics/ashipyardlvl3.png" /> </a>
 </td><td>
 [[ashipyardlvl3]]
 </td><td>
@@ -1853,6 +1936,7 @@ Floating Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="tllasship"><img src="unitpics/tllasship.png" /> </a>
 </td><td>
 [[tllasship]]
 </td><td>
@@ -1870,6 +1954,7 @@ Converts upto 1024 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="taipan"><img src="unitpics/taipan.png" /> </a>
 </td><td>
 [[taipan]]
 </td><td>
@@ -1878,6 +1963,7 @@ Cloakable Assault KBot
 </tr>
 <tr>
 <td>
+<a href="armiguana"><img src="unitpics/armiguana.png" /> </a>
 </td><td>
 [[armiguana]]
 </td><td>
@@ -1904,6 +1990,7 @@ All-Terrain Kbot Biomechanics
 </tr>
 <tr>
 <td>
+<a href="tllcrawlb"><img src="unitpics/tllcrawlb.png" /> </a>
 </td><td>
 [[tllcrawlb]]
 </td><td>
@@ -1912,6 +1999,7 @@ Heavy Crawling Bomb
 </tr>
 <tr>
 <td>
+<a href="tlltide"><img src="unitpics/tlltide.png" /> </a>
 </td><td>
 [[tlltide]]
 </td><td>
@@ -1920,6 +2008,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="tllbug"><img src="unitpics/tllbug.png" /> </a>
 </td><td>
 [[tllbug]]
 </td><td>
@@ -1928,6 +2017,7 @@ Fast Scout Kbot
 </tr>
 <tr>
 <td>
+<a href="tlllbt"><img src="unitpics/tlllbt.png" /> </a>
 </td><td>
 [[tlllbt]]
 </td><td>
@@ -1936,6 +2026,7 @@ Plasma Tower
 </tr>
 <tr>
 <td>
+<a href="nsaatorph"><img src="unitpics/nsaatorph.png" /> </a>
 </td><td>
 [[nsaatorph]]
 </td><td>
@@ -1953,6 +2044,7 @@ Hovertank
 </tr>
 <tr>
 <td>
+<a href="tllacid"><img src="unitpics/tllacid.png" /> </a>
 </td><td>
 [[tllacid]]
 </td><td>
@@ -1988,6 +2080,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="troman"><img src="unitpics/troman.png" /> </a>
 </td><td>
 [[troman]]
 </td><td>
@@ -2014,6 +2107,7 @@ Medium Infantry Kbot
 </tr>
 <tr>
 <td>
+<a href="armhplasma"><img src="unitpics/armhplasma.png" /> </a>
 </td><td>
 [[armhplasma]]
 </td><td>
@@ -2022,6 +2116,7 @@ Hover Plasma Tank
 </tr>
 <tr>
 <td>
+<a href="cdevastator"><img src="unitpics/cdevastator.png" /> </a>
 </td><td>
 [[cdevastator]]
 </td><td>
@@ -2030,6 +2125,7 @@ Hero (Core)
 </tr>
 <tr>
 <td>
+<a href="tllaap"><img src="unitpics/tllaap.png" /> </a>
 </td><td>
 [[tllaap]]
 </td><td>
@@ -2047,6 +2143,7 @@ Mobile LRPC
 </tr>
 <tr>
 <td>
+<a href="tllaca"><img src="unitpics/tllaca.png" /> </a>
 </td><td>
 [[tllaca]]
 </td><td>
@@ -2064,6 +2161,7 @@ Radar-Invisible Spy Kbot
 </tr>
 <tr>
 <td>
+<a href="tllaak"><img src="unitpics/tllaak.png" /> </a>
 </td><td>
 [[tllaak]]
 </td><td>
@@ -2081,6 +2179,7 @@ Combat Engineer
 </tr>
 <tr>
 <td>
+<a href="tllemstor"><img src="unitpics/tllemstor.png" /> </a>
 </td><td>
 [[tllemstor]]
 </td><td>
@@ -2089,6 +2188,7 @@ Increases Energy & Metal Storage [250000/50000
 </tr>
 <tr>
 <td>
+<a href="tllhtcp"><img src="unitpics/tllhtcp.png" /> </a>
 </td><td>
 [[tllhtcp]]
 </td><td>
@@ -2142,6 +2242,7 @@ Heavy Mine
 </tr>
 <tr>
 <td>
+<a href="dao"><img src="unitpics/dao.png" /> </a>
 </td><td>
 [[dao]]
 </td><td>
@@ -2168,6 +2269,7 @@ Singularity Bomb
 </tr>
 <tr>
 <td>
+<a href="tllsolar"><img src="unitpics/tllsolar.png" /> </a>
 </td><td>
 [[tllsolar]]
 </td><td>
@@ -2185,6 +2287,7 @@ Prototype Super-Heavy Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tllburner"><img src="unitpics/tllburner.png" /> </a>
 </td><td>
 [[tllburner]]
 </td><td>
@@ -2202,6 +2305,7 @@ Infantry Kbot
 </tr>
 <tr>
 <td>
+<a href="coremech"><img src="unitpics/coremech.png" /> </a>
 </td><td>
 [[coremech]]
 </td><td>
@@ -2210,6 +2314,7 @@ Hunter Mech
 </tr>
 <tr>
 <td>
+<a href="corupmex"><img src="unitpics/corupmex.png" /> </a>
 </td><td>
 [[corupmex]]
 </td><td>
@@ -2236,6 +2341,7 @@ Experimental Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tllariman"><img src="unitpics/tllariman.png" /> </a>
 </td><td>
 [[tllariman]]
 </td><td>
@@ -2352,6 +2458,7 @@ Commander
 </tr>
 <tr>
 <td>
+<a href="armpod"><img src="unitpics/armpod.png" /> </a>
 </td><td>
 [[armpod]]
 </td><td>
@@ -2423,6 +2530,7 @@ Air Transport
 </tr>
 <tr>
 <td>
+<a href="armah256"><img src="unitpics/armah256.png" /> </a>
 </td><td>
 [[armah256]]
 </td><td>
@@ -2440,6 +2548,7 @@ Ressurection Sub
 </tr>
 <tr>
 <td>
+<a href="cormas"><img src="unitpics/cormas.png" /> </a>
 </td><td>
 [[cormas]]
 </td><td>
@@ -2475,6 +2584,7 @@ Scout Plane
 </tr>
 <tr>
 <td>
+<a href="tllavp"><img src="unitpics/tllavp.png" /> </a>
 </td><td>
 [[tllavp]]
 </td><td>
@@ -2555,6 +2665,7 @@ Converts upto 1000 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="corboucher"><img src="unitpics/corboucher.png" /> </a>
 </td><td>
 [[corboucher]]
 </td><td>
@@ -2572,6 +2683,7 @@ Converts upto 200 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="tllobserver"><img src="unitpics/tllobserver.png" /> </a>
 </td><td>
 [[tllobserver]]
 </td><td>
@@ -2580,6 +2692,7 @@ Mobile Radar Kbot
 </tr>
 <tr>
 <td>
+<a href="cbuilderlvl2"><img src="unitpics/cbuilderlvl2.png" /> </a>
 </td><td>
 [[cbuilderlvl2]]
 </td><td>
@@ -2606,6 +2719,7 @@ Geothermal Long Range Plasma Battery
 </tr>
 <tr>
 <td>
+<a href="tllpbot"><img src="unitpics/tllpbot.png" /> </a>
 </td><td>
 [[tllpbot]]
 </td><td>
@@ -2614,6 +2728,7 @@ Rapid Plasma Kbot
 </tr>
 <tr>
 <td>
+<a href="armmcv"><img src="unitpics/armmcv.png" /> </a>
 </td><td>
 [[armmcv]]
 </td><td>
@@ -2649,6 +2764,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="cormddm"><img src="unitpics/cormddm.png" /> </a>
 </td><td>
 [[cormddm]]
 </td><td>
@@ -2684,6 +2800,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="tllobliterator"><img src="unitpics/tllobliterator.png" /> </a>
 </td><td>
 [[tllobliterator]]
 </td><td>
@@ -2692,6 +2809,7 @@ Energy weapon
 </tr>
 <tr>
 <td>
+<a href="tlllasbot"><img src="unitpics/tlllasbot.png" /> </a>
 </td><td>
 [[tlllasbot]]
 </td><td>
@@ -2700,6 +2818,7 @@ Laser Raider Kbot
 </tr>
 <tr>
 <td>
+<a href="tllannouncer"><img src="unitpics/tllannouncer.png" /> </a>
 </td><td>
 [[tllannouncer]]
 </td><td>
@@ -2717,6 +2836,7 @@ Combat Engineer
 </tr>
 <tr>
 <td>
+<a href="chopper"><img src="unitpics/chopper.png" /> </a>
 </td><td>
 [[chopper]]
 </td><td>
@@ -2806,6 +2926,7 @@ Amphibious Anti-Air Kbot
 </tr>
 <tr>
 <td>
+<a href="cnanotower"><img src="unitpics/cnanotower.png" /> </a>
 </td><td>
 [[cnanotower]]
 </td><td>
@@ -2814,6 +2935,7 @@ Hardened Nanotower
 </tr>
 <tr>
 <td>
+<a href="tlluwjam"><img src="unitpics/tlluwjam.png" /> </a>
 </td><td>
 [[tlluwjam]]
 </td><td>
@@ -2822,6 +2944,7 @@ Sonar Jammer
 </tr>
 <tr>
 <td>
+<a href="armbull2"><img src="unitpics/armbull2.png" /> </a>
 </td><td>
 [[armbull2]]
 </td><td>
@@ -2839,6 +2962,7 @@ Master Assault Tank
 </tr>
 <tr>
 <td>
+<a href="ccovertopscentre"><img src="unitpics/ccovertopscentre.png" /> </a>
 </td><td>
 [[ccovertopscentre]]
 </td><td>
@@ -2883,6 +3007,7 @@ High Strength Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="armpaspd"><img src="unitpics/armpaspd.png" /> </a>
 </td><td>
 [[armpaspd]]
 </td><td>
@@ -2891,6 +3016,7 @@ Paralysis Sniper
 </tr>
 <tr>
 <td>
+<a href="tllacsub"><img src="unitpics/tllacsub.png" /> </a>
 </td><td>
 [[tllacsub]]
 </td><td>
@@ -2899,6 +3025,7 @@ Build Underwater Structures
 </tr>
 <tr>
 <td>
+<a href="corfrog"><img src="unitpics/corfrog.png" /> </a>
 </td><td>
 [[corfrog]]
 </td><td>
@@ -2925,6 +3052,7 @@ Overcharged Metal Extractor, Amphibious
 </tr>
 <tr>
 <td>
+<a href="vaporiser"><img src="unitpics/vaporiser.png" /> </a>
 </td><td>
 [[vaporiser]]
 </td><td>
@@ -2942,6 +3070,7 @@ Flagship
 </tr>
 <tr>
 <td>
+<a href="tlltorpcop"><img src="unitpics/tlltorpcop.png" /> </a>
 </td><td>
 [[tlltorpcop]]
 </td><td>
@@ -2995,6 +3124,7 @@ Torpedo Launcher
 </tr>
 <tr>
 <td>
+<a href="tllmegacoldfus"><img src="unitpics/tllmegacoldfus.png" /> </a>
 </td><td>
 [[tllmegacoldfus]]
 </td><td>
@@ -3012,6 +3142,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="tlladvsolar"><img src="unitpics/tlladvsolar.png" /> </a>
 </td><td>
 [[tlladvsolar]]
 </td><td>
@@ -3056,6 +3187,7 @@ Very Heavy Demolition Mech
 </tr>
 <tr>
 <td>
+<a href="tllhpns"><img src="unitpics/tllhpns.png" /> </a>
 </td><td>
 [[tllhpns]]
 </td><td>
@@ -3073,6 +3205,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="cortyrnt"><img src="unitpics/cortyrnt.png" /> </a>
 </td><td>
 [[cortyrnt]]
 </td><td>
@@ -3108,6 +3241,7 @@ Destroyer
 </tr>
 <tr>
 <td>
+<a href="shrike"><img src="unitpics/shrike.png" /> </a>
 </td><td>
 [[shrike]]
 </td><td>
@@ -3134,6 +3268,7 @@ Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="tllammaker"><img src="unitpics/tllammaker.png" /> </a>
 </td><td>
 [[tllammaker]]
 </td><td>
@@ -3160,6 +3295,7 @@ Advanced Radar/Sonar Plane
 </tr>
 <tr>
 <td>
+<a href="armcd"><img src="unitpics/armcd.png" /> </a>
 </td><td>
 [[armcd]]
 </td><td>
@@ -3186,6 +3322,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="tlltarg"><img src="unitpics/tlltarg.png" /> </a>
 </td><td>
 [[tlltarg]]
 </td><td>
@@ -3203,6 +3340,7 @@ Beam Laser Turret
 </tr>
 <tr>
 <td>
+<a href="armevp"><img src="unitpics/armevp.png" /> </a>
 </td><td>
 [[armevp]]
 </td><td>
@@ -3220,6 +3358,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="tlltower"><img src="unitpics/tlltower.png" /> </a>
 </td><td>
 [[tlltower]]
 </td><td>
@@ -3237,6 +3376,7 @@ Battle Submarine
 </tr>
 <tr>
 <td>
+<a href="tlluwmstorage"><img src="unitpics/tlluwmstorage.png" /> </a>
 </td><td>
 [[tlluwmstorage]]
 </td><td>
@@ -3245,6 +3385,7 @@ Increases Metal Storage (4100)
 </tr>
 <tr>
 <td>
+<a href="armcp"><img src="unitpics/armcp.png" /> </a>
 </td><td>
 [[armcp]]
 </td><td>
@@ -3262,6 +3403,7 @@ Corvette
 </tr>
 <tr>
 <td>
+<a href="armvisit"><img src="unitpics/armvisit.png" /> </a>
 </td><td>
 [[armvisit]]
 </td><td>
@@ -3306,6 +3448,7 @@ Heavy Amphibious Tank
 </tr>
 <tr>
 <td>
+<a href="tllobscurer"><img src="unitpics/tllobscurer.png" /> </a>
 </td><td>
 [[tllobscurer]]
 </td><td>
@@ -3314,6 +3457,7 @@ Mobile Radar Jammer
 </tr>
 <tr>
 <td>
+<a href="tllmex"><img src="unitpics/tllmex.png" /> </a>
 </td><td>
 [[tllmex]]
 </td><td>
@@ -3376,6 +3520,7 @@ Light Paralyzer Drone
 </tr>
 <tr>
 <td>
+<a href="armgor"><img src="unitpics/armgor.png" /> </a>
 </td><td>
 [[armgor]]
 </td><td>
@@ -3393,6 +3538,7 @@ Anti-Swarm Double LLT
 </tr>
 <tr>
 <td>
+<a href="tllstuner"><img src="unitpics/tllstuner.png" /> </a>
 </td><td>
 [[tllstuner]]
 </td><td>
@@ -3428,6 +3574,7 @@ Stealthy Scout Kbot
 </tr>
 <tr>
 <td>
+<a href="cordem"><img src="unitpics/cordem.png" /> </a>
 </td><td>
 [[cordem]]
 </td><td>
@@ -3463,6 +3610,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="armrottweiler"><img src="unitpics/armrottweiler.png" /> </a>
 </td><td>
 [[armrottweiler]]
 </td><td>
@@ -3489,6 +3637,7 @@ Plasma Tower
 </tr>
 <tr>
 <td>
+<a href="tllambassador"><img src="unitpics/tllambassador.png" /> </a>
 </td><td>
 [[tllambassador]]
 </td><td>
@@ -3497,6 +3646,7 @@ Armored Transport Ship
 </tr>
 <tr>
 <td>
+<a href="tlladt"><img src="unitpics/tlladt.png" /> </a>
 </td><td>
 [[tlladt]]
 </td><td>
@@ -3550,6 +3700,7 @@ Light Gunship
 </tr>
 <tr>
 <td>
+<a href="tllplat"><img src="unitpics/tllplat.png" /> </a>
 </td><td>
 [[tllplat]]
 </td><td>
@@ -3585,6 +3736,7 @@ Floating Heavy Laser Tower
 </tr>
 <tr>
 <td>
+<a href="cmortor"><img src="unitpics/cmortor.png" /> </a>
 </td><td>
 [[cmortor]]
 </td><td>
@@ -3602,6 +3754,7 @@ Fast Assault Tank
 </tr>
 <tr>
 <td>
+<a href="cbuilderlvl3"><img src="unitpics/cbuilderlvl3.png" /> </a>
 </td><td>
 [[cbuilderlvl3]]
 </td><td>
@@ -3628,6 +3781,7 @@ Flagship
 </tr>
 <tr>
 <td>
+<a href="corerex"><img src="unitpics/corerex.png" /> </a>
 </td><td>
 [[corerex]]
 </td><td>
@@ -3636,6 +3790,7 @@ All-Terrain Assault Tank
 </tr>
 <tr>
 <td>
+<a href="tllmstor"><img src="unitpics/tllmstor.png" /> </a>
 </td><td>
 [[tllmstor]]
 </td><td>
@@ -3653,6 +3808,7 @@ Anti-Air Flak Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllwindtrap"><img src="unitpics/tllwindtrap.png" /> </a>
 </td><td>
 [[tllwindtrap]]
 </td><td>
@@ -3697,6 +3853,7 @@ Produces Advanced Ships
 </tr>
 <tr>
 <td>
+<a href="armpers"><img src="unitpics/armpers.png" /> </a>
 </td><td>
 [[armpers]]
 </td><td>
@@ -3714,6 +3871,7 @@ Corvette
 </tr>
 <tr>
 <td>
+<a href="tllhrk"><img src="unitpics/tllhrk.png" /> </a>
 </td><td>
 [[tllhrk]]
 </td><td>
@@ -3740,6 +3898,7 @@ Heavy Long Range Plasma Cannon
 </tr>
 <tr>
 <td>
+<a href="tllcs"><img src="unitpics/tllcs.png" /> </a>
 </td><td>
 [[tllcs]]
 </td><td>
@@ -3775,6 +3934,7 @@ Unlocks Advanced Units
 </tr>
 <tr>
 <td>
+<a href="tllgiant"><img src="unitpics/tllgiant.png" /> </a>
 </td><td>
 [[tllgiant]]
 </td><td>
@@ -3783,6 +3943,7 @@ Aircraft Carrier with Anti-Nuke
 </tr>
 <tr>
 <td>
+<a href="tllmono"><img src="unitpics/tllmono.png" /> </a>
 </td><td>
 [[tllmono]]
 </td><td>
@@ -3800,6 +3961,7 @@ Missile Truck
 </tr>
 <tr>
 <td>
+<a href="armrech21"><img src="unitpics/armrech21.png" /> </a>
 </td><td>
 [[armrech21]]
 </td><td>
@@ -3808,6 +3970,7 @@ Unlocks Advanced Units
 </tr>
 <tr>
 <td>
+<a href="tllhoverlight"><img src="unitpics/tllhoverlight.png" /> </a>
 </td><td>
 [[tllhoverlight]]
 </td><td>
@@ -3816,6 +3979,7 @@ Scout Hovercraft
 </tr>
 <tr>
 <td>
+<a href="abroadside"><img src="unitpics/abroadside.png" /> </a>
 </td><td>
 [[abroadside]]
 </td><td>
@@ -3824,6 +3988,7 @@ Hero (Arm)
 </tr>
 <tr>
 <td>
+<a href="tllarchnano"><img src="unitpics/tllarchnano.png" /> </a>
 </td><td>
 [[tllarchnano]]
 </td><td>
@@ -3832,6 +3997,7 @@ Ampibious Repair Kbot
 </tr>
 <tr>
 <td>
+<a href="armsonic"><img src="unitpics/armsonic.png" /> </a>
 </td><td>
 [[armsonic]]
 </td><td>
@@ -3840,6 +4006,7 @@ Sonic Riot Tank
 </tr>
 <tr>
 <td>
+<a href="tllblind"><img src="unitpics/tllblind.png" /> </a>
 </td><td>
 [[tllblind]]
 </td><td>
@@ -3857,6 +4024,7 @@ Amphibious Anti-air Kbot
 </tr>
 <tr>
 <td>
+<a href="tllvisitor"><img src="unitpics/tllvisitor.png" /> </a>
 </td><td>
 [[tllvisitor]]
 </td><td>
@@ -3883,6 +4051,7 @@ Produces T2 Aircraft
 </tr>
 <tr>
 <td>
+<a href="armaaspd"><img src="unitpics/armaaspd.png" /> </a>
 </td><td>
 [[armaaspd]]
 </td><td>
@@ -3900,6 +4069,7 @@ Heavy Artillery Mech
 </tr>
 <tr>
 <td>
+<a href="arm_furie"><img src="unitpics/arm_furie.png" /> </a>
 </td><td>
 [[arm_furie]]
 </td><td>
@@ -3917,6 +4087,7 @@ Armored Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="ferret"><img src="unitpics/ferret.png" /> </a>
 </td><td>
 [[ferret]]
 </td><td>
@@ -3925,6 +4096,7 @@ Land Atack  Helicopter
 </tr>
 <tr>
 <td>
+<a href="armamspd"><img src="unitpics/armamspd.png" /> </a>
 </td><td>
 [[armamspd]]
 </td><td>
@@ -3933,6 +4105,7 @@ All-Terrain Battle Amphibious Kbot
 </tr>
 <tr>
 <td>
+<a href="tllbats2"><img src="unitpics/tllbats2.png" /> </a>
 </td><td>
 [[tllbats2]]
 </td><td>
@@ -3941,6 +4114,7 @@ Laser Battleship
 </tr>
 <tr>
 <td>
+<a href="tllhovermissile"><img src="unitpics/tllhovermissile.png" /> </a>
 </td><td>
 [[tllhovermissile]]
 </td><td>
@@ -3949,6 +4123,7 @@ Anti-Air Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armeman"><img src="unitpics/armeman.png" /> </a>
 </td><td>
 [[armeman]]
 </td><td>
@@ -3957,6 +4132,7 @@ Support Tank
 </tr>
 <tr>
 <td>
+<a href="armhcar"><img src="unitpics/armhcar.png" /> </a>
 </td><td>
 [[armhcar]]
 </td><td>
@@ -3974,6 +4150,7 @@ Advanced Amphibious Anti-Air Kbot
 </tr>
 <tr>
 <td>
+<a href="tllcsub"><img src="unitpics/tllcsub.png" /> </a>
 </td><td>
 [[tllcsub]]
 </td><td>
@@ -3991,6 +4168,7 @@ Builds Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armjugg"><img src="unitpics/armjugg.png" /> </a>
 </td><td>
 [[armjugg]]
 </td><td>
@@ -3999,6 +4177,7 @@ Experimental Kbot
 </tr>
 <tr>
 <td>
+<a href="armtem"><img src="unitpics/armtem.png" /> </a>
 </td><td>
 [[armtem]]
 </td><td>
@@ -4007,6 +4186,7 @@ Heavy Battle Hovertank
 </tr>
 <tr>
 <td>
+<a href="tllfireraiser"><img src="unitpics/tllfireraiser.png" /> </a>
 </td><td>
 [[tllfireraiser]]
 </td><td>
@@ -4033,6 +4213,7 @@ Long Range EMP Paralizer
 </tr>
 <tr>
 <td>
+<a href="corhover3g"><img src="unitpics/corhover3g.png" /> </a>
 </td><td>
 [[corhover3g]]
 </td><td>
@@ -4041,6 +4222,7 @@ Heavy Laser Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armsh175"><img src="unitpics/armsh175.png" /> </a>
 </td><td>
 [[armsh175]]
 </td><td>
@@ -4058,6 +4240,7 @@ Mobile Anti-missile Defense
 </tr>
 <tr>
 <td>
+<a href="armhh"><img src="unitpics/armhh.png" /> </a>
 </td><td>
 [[armhh]]
 </td><td>
@@ -4066,6 +4249,7 @@ Heavy Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="hyperion"><img src="unitpics/hyperion.png" /> </a>
 </td><td>
 [[hyperion]]
 </td><td>
@@ -4164,6 +4348,7 @@ Heavy Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tlldcsta"><img src="unitpics/tlldcsta.png" /> </a>
 </td><td>
 [[tlldcsta]]
 </td><td>
@@ -4181,6 +4366,7 @@ Singularity Bomb
 </tr>
 <tr>
 <td>
+<a href="armcspid"><img src="unitpics/armcspid.png" /> </a>
 </td><td>
 [[armcspid]]
 </td><td>
@@ -4189,6 +4375,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="tllprob"><img src="unitpics/tllprob.png" /> </a>
 </td><td>
 [[tllprob]]
 </td><td>
@@ -4197,6 +4384,7 @@ Air Scout
 </tr>
 <tr>
 <td>
+<a href="gladiator"><img src="unitpics/gladiator.png" /> </a>
 </td><td>
 [[gladiator]]
 </td><td>
@@ -4223,6 +4411,7 @@ Rapid-Fire Long-Range Plasma Cannon
 </tr>
 <tr>
 <td>
+<a href="tllestor"><img src="unitpics/tllestor.png" /> </a>
 </td><td>
 [[tllestor]]
 </td><td>
@@ -4231,6 +4420,7 @@ Increases Energy Storage (20000)
 </tr>
 <tr>
 <td>
+<a href="tllamex"><img src="unitpics/tllamex.png" /> </a>
 </td><td>
 [[tllamex]]
 </td><td>
@@ -4239,6 +4429,7 @@ Advanced Metal Extractor/ Storage
 </tr>
 <tr>
 <td>
+<a href="tllbomber"><img src="unitpics/tllbomber.png" /> </a>
 </td><td>
 [[tllbomber]]
 </td><td>
@@ -4256,6 +4447,7 @@ Amphibious Siege Mech
 </tr>
 <tr>
 <td>
+<a href="tllares"><img src="unitpics/tllares.png" /> </a>
 </td><td>
 [[tllares]]
 </td><td>
@@ -4264,6 +4456,7 @@ Fast Assault Tank
 </tr>
 <tr>
 <td>
+<a href="tllfight"><img src="unitpics/tllfight.png" /> </a>
 </td><td>
 [[tllfight]]
 </td><td>
@@ -4272,6 +4465,7 @@ Fighter
 </tr>
 <tr>
 <td>
+<a href="armorca"><img src="unitpics/armorca.png" /> </a>
 </td><td>
 [[armorca]]
 </td><td>
@@ -4298,6 +4492,7 @@ Converts upto 1536 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="armtigre2"><img src="unitpics/armtigre2.png" /> </a>
 </td><td>
 [[armtigre2]]
 </td><td>
@@ -4315,6 +4510,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="tlldt"><img src="unitpics/tlldt.png" /> </a>
 </td><td>
 [[tlldt]]
 </td><td>
@@ -4332,6 +4528,7 @@ Short-Range Jamming Device
 </tr>
 <tr>
 <td>
+<a href="armfor"><img src="unitpics/armfor.png" /> </a>
 </td><td>
 [[armfor]]
 </td><td>
@@ -4358,6 +4555,7 @@ Repairs and builds in large radius
 </tr>
 <tr>
 <td>
+<a href="tlltorp"><img src="unitpics/tlltorp.png" /> </a>
 </td><td>
 [[tlltorp]]
 </td><td>
@@ -4375,6 +4573,7 @@ Combat Engineer
 </tr>
 <tr>
 <td>
+<a href="tllconfuser"><img src="unitpics/tllconfuser.png" /> </a>
 </td><td>
 [[tllconfuser]]
 </td><td>
@@ -4392,6 +4591,7 @@ Tech Level 2
 </tr>
 <tr>
 <td>
+<a href="crnns"><img src="unitpics/crnns.png" /> </a>
 </td><td>
 [[crnns]]
 </td><td>
@@ -4436,6 +4636,7 @@ Cruiser
 </tr>
 <tr>
 <td>
+<a href="tlldb"><img src="unitpics/tlldb.png" /> </a>
 </td><td>
 [[tlldb]]
 </td><td>
@@ -4462,6 +4663,7 @@ Very Heavily Armored Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tllantinuke"><img src="unitpics/tllantinuke.png" /> </a>
 </td><td>
 [[tllantinuke]]
 </td><td>
@@ -4479,6 +4681,7 @@ Tech Level 3
 </tr>
 <tr>
 <td>
+<a href="tllartybot"><img src="unitpics/tllartybot.png" /> </a>
 </td><td>
 [[tllartybot]]
 </td><td>
@@ -4487,6 +4690,7 @@ Heavy Gauss Kbot
 </tr>
 <tr>
 <td>
+<a href="tllriot"><img src="unitpics/tllriot.png" /> </a>
 </td><td>
 [[tllriot]]
 </td><td>
@@ -4495,6 +4699,7 @@ Medium Riot Tank
 </tr>
 <tr>
 <td>
+<a href="tllck"><img src="unitpics/tllck.png" /> </a>
 </td><td>
 [[tllck]]
 </td><td>
@@ -4503,6 +4708,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="devastator"><img src="unitpics/devastator.png" /> </a>
 </td><td>
 [[devastator]]
 </td><td>
@@ -4511,6 +4717,7 @@ Mobile Tachyon Hovercraft
 </tr>
 <tr>
 <td>
+<a href="tllatorp"><img src="unitpics/tllatorp.png" /> </a>
 </td><td>
 [[tllatorp]]
 </td><td>
@@ -4546,6 +4753,7 @@ Aircraft Carrier with Anti-Nuke
 </tr>
 <tr>
 <td>
+<a href="tllcv"><img src="unitpics/tllcv.png" /> </a>
 </td><td>
 [[tllcv]]
 </td><td>
@@ -4554,6 +4762,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="spiderlab"><img src="unitpics/spiderlab.png" /> </a>
 </td><td>
 [[spiderlab]]
 </td><td>
@@ -4580,6 +4789,7 @@ Hazardous Energy Source
 </tr>
 <tr>
 <td>
+<a href="cormonsta"><img src="unitpics/cormonsta.png" /> </a>
 </td><td>
 [[cormonsta]]
 </td><td>
@@ -4588,6 +4798,7 @@ Defiler Assault
 </tr>
 <tr>
 <td>
+<a href="tllmedfusion"><img src="unitpics/tllmedfusion.png" /> </a>
 </td><td>
 [[tllmedfusion]]
 </td><td>
@@ -4605,6 +4816,7 @@ Control station for the orbital Ion Cannon - 200,000 E / Shot
 </tr>
 <tr>
 <td>
+<a href="aach"><img src="unitpics/aach.png" /> </a>
 </td><td>
 [[aach]]
 </td><td>
@@ -4613,6 +4825,7 @@ Tech Level 2
 </tr>
 <tr>
 <td>
+<a href="armkrmi"><img src="unitpics/armkrmi.png" /> </a>
 </td><td>
 [[armkrmi]]
 </td><td>
@@ -4621,6 +4834,7 @@ Fast Assault Experimental Kbot
 </tr>
 <tr>
 <td>
+<a href="tllgate"><img src="unitpics/tllgate.png" /> </a>
 </td><td>
 [[tllgate]]
 </td><td>
@@ -4629,6 +4843,7 @@ Plasma Deflector
 </tr>
 <tr>
 <td>
+<a href="armmagneto"><img src="unitpics/armmagneto.png" /> </a>
 </td><td>
 [[armmagneto]]
 </td><td>
@@ -4637,6 +4852,7 @@ FerroMagnet Paralyzer
 </tr>
 <tr>
 <td>
+<a href="armarty"><img src="unitpics/armarty.png" /> </a>
 </td><td>
 [[armarty]]
 </td><td>
@@ -4717,6 +4933,7 @@ Radar Jammer Kbot
 </tr>
 <tr>
 <td>
+<a href="tllabomber"><img src="unitpics/tllabomber.png" /> </a>
 </td><td>
 [[tllabomber]]
 </td><td>
@@ -4752,6 +4969,7 @@ Hazardous Energy Source
 </tr>
 <tr>
 <td>
+<a href="tllcoldfus"><img src="unitpics/tllcoldfus.png" /> </a>
 </td><td>
 [[tllcoldfus]]
 </td><td>
@@ -4760,6 +4978,7 @@ Produces Metal and Energy/ Storage
 </tr>
 <tr>
 <td>
+<a href="tlltraq"><img src="unitpics/tlltraq.png" /> </a>
 </td><td>
 [[tlltraq]]
 </td><td>
@@ -4768,6 +4987,7 @@ Inflitration Kbot
 </tr>
 <tr>
 <td>
+<a href="aspdbunk"><img src="unitpics/aspdbunk.png" /> </a>
 </td><td>
 [[aspdbunk]]
 </td><td>
@@ -4794,6 +5014,7 @@ Very Heavy Bomber
 </tr>
 <tr>
 <td>
+<a href="tllca"><img src="unitpics/tllca.png" /> </a>
 </td><td>
 [[tllca]]
 </td><td>
@@ -4802,6 +5023,7 @@ Tech Level 1
 </tr>
 <tr>
 <td>
+<a href="cortotal"><img src="unitpics/cortotal.png" /> </a>
 </td><td>
 [[cortotal]]
 </td><td>
@@ -4810,6 +5032,7 @@ Salvo Fire Artillery
 </tr>
 <tr>
 <td>
+<a href="tlltelsatnk"><img src="unitpics/tlltelsatnk.png" /> </a>
 </td><td>
 [[tlltelsatnk]]
 </td><td>
@@ -4845,6 +5068,7 @@ Transport Hovercraft
 </tr>
 <tr>
 <td>
+<a href="tllhlt"><img src="unitpics/tllhlt.png" /> </a>
 </td><td>
 [[tllhlt]]
 </td><td>
@@ -4871,6 +5095,7 @@ Increases Metal Storage (3000)
 </tr>
 <tr>
 <td>
+<a href="corfalc"><img src="unitpics/corfalc.png" /> </a>
 </td><td>
 [[corfalc]]
 </td><td>
@@ -4879,6 +5104,7 @@ Medium Amphibious Air Transport
 </tr>
 <tr>
 <td>
+<a href="armscpion"><img src="unitpics/armscpion.png" /> </a>
 </td><td>
 [[armscpion]]
 </td><td>
@@ -4887,6 +5113,7 @@ Very Heavy Stealth Amphibious Tank
 </tr>
 <tr>
 <td>
+<a href="tllmanta"><img src="unitpics/tllmanta.png" /> </a>
 </td><td>
 [[tllmanta]]
 </td><td>
@@ -4895,6 +5122,7 @@ Submarine Killer
 </tr>
 <tr>
 <td>
+<a href="cfusionplant"><img src="unitpics/cfusionplant.png" /> </a>
 </td><td>
 [[cfusionplant]]
 </td><td>
@@ -4930,6 +5158,7 @@ Commander
 </tr>
 <tr>
 <td>
+<a href="tlldemon"><img src="unitpics/tlldemon.png" /> </a>
 </td><td>
 [[tlldemon]]
 </td><td>
@@ -4947,6 +5176,7 @@ Commander
 </tr>
 <tr>
 <td>
+<a href="tlldivine"><img src="unitpics/tlldivine.png" /> </a>
 </td><td>
 [[tlldivine]]
 </td><td>
@@ -4955,6 +5185,7 @@ Mobile Radar
 </tr>
 <tr>
 <td>
+<a href="corfsilo"><img src="unitpics/corfsilo.png" /> </a>
 </td><td>
 [[corfsilo]]
 </td><td>
@@ -4963,6 +5194,7 @@ Ultimate Nuclear Missile Launcher
 </tr>
 <tr>
 <td>
+<a href="tllseaf"><img src="unitpics/tllseaf.png" /> </a>
 </td><td>
 [[tllseaf]]
 </td><td>
@@ -4971,6 +5203,7 @@ Seaplane Fighter
 </tr>
 <tr>
 <td>
+<a href="tllturtle"><img src="unitpics/tllturtle.png" /> </a>
 </td><td>
 [[tllturtle]]
 </td><td>
@@ -4979,6 +5212,7 @@ Mobile Anti-Missile Defense
 </tr>
 <tr>
 <td>
+<a href="tllseab"><img src="unitpics/tllseab.png" /> </a>
 </td><td>
 [[tllseab]]
 </td><td>
@@ -5005,6 +5239,7 @@ Enhanced Radar Targeting, more facilities enhance accuracy
 </tr>
 <tr>
 <td>
+<a href="tllshoretorp"><img src="unitpics/tllshoretorp.png" /> </a>
 </td><td>
 [[tllshoretorp]]
 </td><td>
@@ -5040,6 +5275,7 @@ Extracts Metal
 </tr>
 <tr>
 <td>
+<a href="aexxec"><img src="unitpics/aexxec.png" /> </a>
 </td><td>
 [[aexxec]]
 </td><td>
@@ -5048,6 +5284,7 @@ Heavy Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="cmetalmakerlvl1"><img src="unitpics/cmetalmakerlvl1.png" /> </a>
 </td><td>
 [[cmetalmakerlvl1]]
 </td><td>
@@ -5065,6 +5302,7 @@ Very Heavy Laser Tower
 </tr>
 <tr>
 <td>
+<a href="tlllmtns"><img src="unitpics/tlllmtns.png" /> </a>
 </td><td>
 [[tlllmtns]]
 </td><td>
@@ -5091,6 +5329,7 @@ Repairs and builds on big radius
 </tr>
 <tr>
 <td>
+<a href="armscar"><img src="unitpics/armscar.png" /> </a>
 </td><td>
 [[armscar]]
 </td><td>
@@ -5117,6 +5356,7 @@ Advanced Nuclear ICBM Launcher
 </tr>
 <tr>
 <td>
+<a href="cordrag1"><img src="unitpics/cordrag1.png" /> </a>
 </td><td>
 [[cordrag1]]
 </td><td>
@@ -5125,6 +5365,7 @@ The Sky Krogoth
 </tr>
 <tr>
 <td>
+<a href="armjaspd"><img src="unitpics/armjaspd.png" /> </a>
 </td><td>
 [[armjaspd]]
 </td><td>
@@ -5169,6 +5410,7 @@ Cloakable Jammer Tower
 </tr>
 <tr>
 <td>
+<a href="tllpuncher"><img src="unitpics/tllpuncher.png" /> </a>
 </td><td>
 [[tllpuncher]]
 </td><td>
@@ -5177,6 +5419,7 @@ Mobile Flak Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllacv"><img src="unitpics/tllacv.png" /> </a>
 </td><td>
 [[tllacv]]
 </td><td>
@@ -5185,6 +5428,7 @@ Tech Level 2
 </tr>
 <tr>
 <td>
+<a href="tllotter"><img src="unitpics/tllotter.png" /> </a>
 </td><td>
 [[tllotter]]
 </td><td>
@@ -5202,6 +5446,7 @@ Fast Assist Engineer
 </tr>
 <tr>
 <td>
+<a href="tllboat2"><img src="unitpics/tllboat2.png" /> </a>
 </td><td>
 [[tllboat2]]
 </td><td>
@@ -5255,6 +5500,7 @@ Heavily Armored Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="tllsalamander"><img src="unitpics/tllsalamander.png" /> </a>
 </td><td>
 [[tllsalamander]]
 </td><td>
@@ -5272,6 +5518,7 @@ Unlock's Advanced Units
 </tr>
 <tr>
 <td>
+<a href="tlladvfight"><img src="unitpics/tlladvfight.png" /> </a>
 </td><td>
 [[tlladvfight]]
 </td><td>
@@ -5280,6 +5527,7 @@ Stealth Fighter
 </tr>
 <tr>
 <td>
+<a href="tllack"><img src="unitpics/tllack.png" /> </a>
 </td><td>
 [[tllack]]
 </td><td>
@@ -5315,6 +5563,7 @@ Medium Mine
 </tr>
 <tr>
 <td>
+<a href="amortor"><img src="unitpics/amortor.png" /> </a>
 </td><td>
 [[amortor]]
 </td><td>
@@ -5341,6 +5590,7 @@ Light Artillery Vehicle
 </tr>
 <tr>
 <td>
+<a href="tawf010"><img src="unitpics/tawf010.png" /> </a>
 </td><td>
 [[tawf010]]
 </td><td>
@@ -5367,6 +5617,7 @@ Commander
 </tr>
 <tr>
 <td>
+<a href="tawf014"><img src="unitpics/tawf014.png" /> </a>
 </td><td>
 [[tawf014]]
 </td><td>
@@ -5420,6 +5671,7 @@ Missile Truck
 </tr>
 <tr>
 <td>
+<a href="tllsilo"><img src="unitpics/tllsilo.png" /> </a>
 </td><td>
 [[tllsilo]]
 </td><td>
@@ -5446,6 +5698,7 @@ Torpedo Bomber
 </tr>
 <tr>
 <td>
+<a href="blotter"><img src="unitpics/blotter.png" /> </a>
 </td><td>
 [[blotter]]
 </td><td>
@@ -5454,6 +5707,7 @@ Radar-Jamming Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armrezspd"><img src="unitpics/armrezspd.png" /> </a>
 </td><td>
 [[armrezspd]]
 </td><td>
@@ -5489,6 +5743,7 @@ Radar/Sonar Plane
 </tr>
 <tr>
 <td>
+<a href="tllplunger"><img src="unitpics/tllplunger.png" /> </a>
 </td><td>
 [[tllplunger]]
 </td><td>
@@ -5497,6 +5752,7 @@ Submarine
 </tr>
 <tr>
 <td>
+<a href="nsacanglr"><img src="unitpics/nsacanglr.png" /> </a>
 </td><td>
 [[nsacanglr]]
 </td><td>
@@ -5505,6 +5761,7 @@ Anti-Submarine HoverCraft
 </tr>
 <tr>
 <td>
+<a href="tllrichter"><img src="unitpics/tllrichter.png" /> </a>
 </td><td>
 [[tllrichter]]
 </td><td>
@@ -5513,6 +5770,7 @@ Seismic System
 </tr>
 <tr>
 <td>
+<a href="tllsam"><img src="unitpics/tllsam.png" /> </a>
 </td><td>
 [[tllsam]]
 </td><td>
@@ -5539,6 +5797,7 @@ Increases Metal Storage (3000)
 </tr>
 <tr>
 <td>
+<a href="armhdpw"><img src="unitpics/armhdpw.png" /> </a>
 </td><td>
 [[armhdpw]]
 </td><td>
@@ -5574,6 +5833,7 @@ T3 Rapid-Fire Long-Range Plasma Cannon
 </tr>
 <tr>
 <td>
+<a href="tllmohogeo"><img src="unitpics/tllmohogeo.png" /> </a>
 </td><td>
 [[tllmohogeo]]
 </td><td>
@@ -5591,6 +5851,7 @@ Radar Kbot
 </tr>
 <tr>
 <td>
+<a href="tlluwmex"><img src="unitpics/tlluwmex.png" /> </a>
 </td><td>
 [[tlluwmex]]
 </td><td>
@@ -5608,6 +5869,7 @@ Radar/Sonar Plane
 </tr>
 <tr>
 <td>
+<a href="abuilderlvl1"><img src="unitpics/abuilderlvl1.png" /> </a>
 </td><td>
 [[abuilderlvl1]]
 </td><td>
@@ -5616,6 +5878,7 @@ Combat Engineer
 </tr>
 <tr>
 <td>
+<a href="abuilderlvl2"><img src="unitpics/abuilderlvl2.png" /> </a>
 </td><td>
 [[abuilderlvl2]]
 </td><td>
@@ -5624,6 +5887,7 @@ Makes Advanced T1 Economy
 </tr>
 <tr>
 <td>
+<a href="abuilderlvl3"><img src="unitpics/abuilderlvl3.png" /> </a>
 </td><td>
 [[abuilderlvl3]]
 </td><td>
@@ -5632,6 +5896,7 @@ Cruiser
 </tr>
 <tr>
 <td>
+<a href="tllatidal"><img src="unitpics/tllatidal.png" /> </a>
 </td><td>
 [[tllatidal]]
 </td><td>
@@ -5667,6 +5932,7 @@ Very Heavy Battle Mech
 </tr>
 <tr>
 <td>
+<a href="tllsham"><img src="unitpics/tllsham.png" /> </a>
 </td><td>
 [[tllsham]]
 </td><td>
@@ -5693,6 +5959,7 @@ Cyclone Precise Bomber
 </tr>
 <tr>
 <td>
+<a href="armsiege"><img src="unitpics/armsiege.png" /> </a>
 </td><td>
 [[armsiege]]
 </td><td>
@@ -5710,6 +5977,7 @@ Anti-Air Flak Gun - Naval Series
 </tr>
 <tr>
 <td>
+<a href="armfsilo"><img src="unitpics/armfsilo.png" /> </a>
 </td><td>
 [[armfsilo]]
 </td><td>
@@ -5718,6 +5986,7 @@ Ultimate Nuclear Missile Launcher
 </tr>
 <tr>
 <td>
+<a href="armblz"><img src="unitpics/armblz.png" /> </a>
 </td><td>
 [[armblz]]
 </td><td>
@@ -5744,6 +6013,7 @@ Repairs and builds in large radius
 </tr>
 <tr>
 <td>
+<a href="armbc"><img src="unitpics/armbc.png" /> </a>
 </td><td>
 [[armbc]]
 </td><td>
@@ -5761,6 +6031,7 @@ Rocket Artillery Kbot
 </tr>
 <tr>
 <td>
+<a href="tlltplane"><img src="unitpics/tlltplane.png" /> </a>
 </td><td>
 [[tlltplane]]
 </td><td>
@@ -5787,6 +6058,7 @@ Flying Fortress
 </tr>
 <tr>
 <td>
+<a href="corgfbt"><img src="unitpics/corgfbt.png" /> </a>
 </td><td>
 [[corgfbt]]
 </td><td>
@@ -5795,6 +6067,7 @@ Magnesium FireBall Tank (anti spam)
 </tr>
 <tr>
 <td>
+<a href="cmetalmakerlvl2"><img src="unitpics/cmetalmakerlvl2.png" /> </a>
 </td><td>
 [[cmetalmakerlvl2]]
 </td><td>
@@ -5830,6 +6103,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="tllvaliant"><img src="unitpics/tllvaliant.png" /> </a>
 </td><td>
 [[tllvaliant]]
 </td><td>
@@ -5927,6 +6201,7 @@ All-Terrain Bantha Brother's
 </tr>
 <tr>
 <td>
+<a href="cormatch"><img src="unitpics/cormatch.png" /> </a>
 </td><td>
 [[cormatch]]
 </td><td>
@@ -5971,6 +6246,7 @@ Missile Truck
 </tr>
 <tr>
 <td>
+<a href="armmas"><img src="unitpics/armmas.png" /> </a>
 </td><td>
 [[armmas]]
 </td><td>
@@ -6006,6 +6282,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="armmech"><img src="unitpics/armmech.png" /> </a>
 </td><td>
 [[armmech]]
 </td><td>
@@ -6041,6 +6318,7 @@ EMP Bomber
 </tr>
 <tr>
 <td>
+<a href="coresy"><img src="unitpics/coresy.png" /> </a>
 </td><td>
 [[coresy]]
 </td><td>
@@ -6085,6 +6363,7 @@ Infantry Kbot
 </tr>
 <tr>
 <td>
+<a href="uppercut"><img src="unitpics/uppercut.png" /> </a>
 </td><td>
 [[uppercut]]
 </td><td>
@@ -6102,6 +6381,7 @@ Radar Kbot
 </tr>
 <tr>
 <td>
+<a href="cormena"><img src="unitpics/cormena.png" /> </a>
 </td><td>
 [[cormena]]
 </td><td>
@@ -6110,6 +6390,7 @@ All-Terrain Long Range Plasma Cannon Kbot
 </tr>
 <tr>
 <td>
+<a href="tllamphibot"><img src="unitpics/tllamphibot.png" /> </a>
 </td><td>
 [[tllamphibot]]
 </td><td>
@@ -6118,6 +6399,7 @@ Amphibious Kbot
 </tr>
 <tr>
 <td>
+<a href="coradon"><img src="unitpics/coradon.png" /> </a>
 </td><td>
 [[coradon]]
 </td><td>
@@ -6171,6 +6453,7 @@ Cruiser
 </tr>
 <tr>
 <td>
+<a href="tllevp"><img src="unitpics/tllevp.png" /> </a>
 </td><td>
 [[tllevp]]
 </td><td>
@@ -6179,6 +6462,7 @@ Expermental Vechile Plant
 </tr>
 <tr>
 <td>
+<a href="cbrutus"><img src="unitpics/cbrutus.png" /> </a>
 </td><td>
 [[cbrutus]]
 </td><td>
@@ -6187,6 +6471,7 @@ Rocket Battle Tank
 </tr>
 <tr>
 <td>
+<a href="ametalmakerlvl2"><img src="unitpics/ametalmakerlvl2.png" /> </a>
 </td><td>
 [[ametalmakerlvl2]]
 </td><td>
@@ -6195,6 +6480,7 @@ Converts upto 16000 Energy to Metal
 </tr>
 <tr>
 <td>
+<a href="ametalmakerlvl1"><img src="unitpics/ametalmakerlvl1.png" /> </a>
 </td><td>
 [[ametalmakerlvl1]]
 </td><td>
@@ -6212,6 +6498,7 @@ Long-Range Jamming Tower
 </tr>
 <tr>
 <td>
+<a href="concealer"><img src="unitpics/concealer.png" /> </a>
 </td><td>
 [[concealer]]
 </td><td>
@@ -6220,6 +6507,7 @@ Radar-Jamming Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armdark"><img src="unitpics/armdark.png" /> </a>
 </td><td>
 [[armdark]]
 </td><td>
@@ -6237,6 +6525,7 @@ Produces T1 Vehicles
 </tr>
 <tr>
 <td>
+<a href="tllaspns"><img src="unitpics/tllaspns.png" /> </a>
 </td><td>
 [[tllaspns]]
 </td><td>
@@ -6272,6 +6561,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="tawf116"><img src="unitpics/tawf116.png" /> </a>
 </td><td>
 [[tawf116]]
 </td><td>
@@ -6289,6 +6579,7 @@ Heavy Missile Tank
 </tr>
 <tr>
 <td>
+<a href="tllsniper"><img src="unitpics/tllsniper.png" /> </a>
 </td><td>
 [[tllsniper]]
 </td><td>
@@ -6324,6 +6615,7 @@ Depthcharge Launcher
 </tr>
 <tr>
 <td>
+<a href="tllflak"><img src="unitpics/tllflak.png" /> </a>
 </td><td>
 [[tllflak]]
 </td><td>
@@ -6332,6 +6624,7 @@ Anti-Air Flak Gun
 </tr>
 <tr>
 <td>
+<a href="tlllab"><img src="unitpics/tlllab.png" /> </a>
 </td><td>
 [[tlllab]]
 </td><td>
@@ -6367,6 +6660,7 @@ Produces T1 Vehicles
 </tr>
 <tr>
 <td>
+<a href="tllgrim"><img src="unitpics/tllgrim.png" /> </a>
 </td><td>
 [[tllgrim]]
 </td><td>
@@ -6375,6 +6669,7 @@ Anti T3/T4 Sniper Kbot
 </tr>
 <tr>
 <td>
+<a href="tllshark"><img src="unitpics/tllshark.png" /> </a>
 </td><td>
 [[tllshark]]
 </td><td>
@@ -6392,6 +6687,7 @@ Produces T1 Aircraft
 </tr>
 <tr>
 <td>
+<a href="tllfirestarter"><img src="unitpics/tllfirestarter.png" /> </a>
 </td><td>
 [[tllfirestarter]]
 </td><td>
@@ -6463,6 +6759,7 @@ Perimeter Defense
 </tr>
 <tr>
 <td>
+<a href="corpyrox"><img src="unitpics/corpyrox.png" /> </a>
 </td><td>
 [[corpyrox]]
 </td><td>
@@ -6489,6 +6786,7 @@ Amphibious Construction Vehicle
 </tr>
 <tr>
 <td>
+<a href="tllviking"><img src="unitpics/tllviking.png" /> </a>
 </td><td>
 [[tllviking]]
 </td><td>
@@ -6497,6 +6795,7 @@ Battleship
 </tr>
 <tr>
 <td>
+<a href="champ"><img src="unitpics/champ.png" /> </a>
 </td><td>
 [[champ]]
 </td><td>
@@ -6514,6 +6813,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="cormachn"><img src="unitpics/cormachn.png" /> </a>
 </td><td>
 [[cormachn]]
 </td><td>
@@ -6531,6 +6831,7 @@ Light Laser Tower
 </tr>
 <tr>
 <td>
+<a href="tllhmt"><img src="unitpics/tllhmt.png" /> </a>
 </td><td>
 [[tllhmt]]
 </td><td>
@@ -6539,6 +6840,7 @@ Long-Range Anti-Air Tower
 </tr>
 <tr>
 <td>
+<a href="armtrmph"><img src="unitpics/armtrmph.png" /> </a>
 </td><td>
 [[armtrmph]]
 </td><td>
@@ -6547,6 +6849,7 @@ Super Battleship
 </tr>
 <tr>
 <td>
+<a href="tllconvincer"><img src="unitpics/tllconvincer.png" /> </a>
 </td><td>
 [[tllconvincer]]
 </td><td>
@@ -6564,6 +6867,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="tllemp"><img src="unitpics/tllemp.png" /> </a>
 </td><td>
 [[tllemp]]
 </td><td>
@@ -6572,6 +6876,7 @@ Long range EMP Launcher
 </tr>
 <tr>
 <td>
+<a href="tllbind"><img src="unitpics/tllbind.png" /> </a>
 </td><td>
 [[tllbind]]
 </td><td>
@@ -6598,6 +6903,7 @@ Cloakable Heavy Plasma Cannon
 </tr>
 <tr>
 <td>
+<a href="corprot"><img src="unitpics/corprot.png" /> </a>
 </td><td>
 [[corprot]]
 </td><td>
@@ -6606,6 +6912,7 @@ Heavy Sniper Support Kbot
 </tr>
 <tr>
 <td>
+<a href="afusionplant"><img src="unitpics/afusionplant.png" /> </a>
 </td><td>
 [[afusionplant]]
 </td><td>
@@ -6614,6 +6921,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="aahpns"><img src="unitpics/aahpns.png" /> </a>
 </td><td>
 [[aahpns]]
 </td><td>
@@ -6640,6 +6948,7 @@ Atomic Bomber
 </tr>
 <tr>
 <td>
+<a href="tlltorpp"><img src="unitpics/tlltorpp.png" /> </a>
 </td><td>
 [[tlltorpp]]
 </td><td>
@@ -6693,6 +7002,7 @@ Amphibious Kbot
 </tr>
 <tr>
 <td>
+<a href="armpraet"><img src="unitpics/armpraet.png" /> </a>
 </td><td>
 [[armpraet]]
 </td><td>
@@ -6728,6 +7038,7 @@ Torpedo Seaplane
 </tr>
 <tr>
 <td>
+<a href="armjade"><img src="unitpics/armjade.png" /> </a>
 </td><td>
 [[armjade]]
 </td><td>
@@ -6808,6 +7119,7 @@ Intrusion Countermeasure System
 </tr>
 <tr>
 <td>
+<a href="tllsonar"><img src="unitpics/tllsonar.png" /> </a>
 </td><td>
 [[tllsonar]]
 </td><td>
@@ -6825,6 +7137,7 @@ Assault Kbot
 </tr>
 <tr>
 <td>
+<a href="acovertopscentre"><img src="unitpics/acovertopscentre.png" /> </a>
 </td><td>
 [[acovertopscentre]]
 </td><td>
@@ -6833,6 +7146,7 @@ Builds T4 Con
 </tr>
 <tr>
 <td>
+<a href="tllcop1"><img src="unitpics/tllcop1.png" /> </a>
 </td><td>
 [[tllcop1]]
 </td><td>
@@ -6841,6 +7155,7 @@ Fast Gunship
 </tr>
 <tr>
 <td>
+<a href="tlllmt"><img src="unitpics/tlllmt.png" /> </a>
 </td><td>
 [[tlllmt]]
 </td><td>
@@ -6867,6 +7182,7 @@ Produces Energy / Storage
 </tr>
 <tr>
 <td>
+<a href="rockblack"><img src="unitpics/rockblack.png" /> </a>
 </td><td>
 [[rockblack]]
 </td><td>
@@ -6911,6 +7227,7 @@ Light Laser Tower
 </tr>
 <tr>
 <td>
+<a href="airwolf3g"><img src="unitpics/airwolf3g.png" /> </a>
 </td><td>
 [[airwolf3g]]
 </td><td>
@@ -6919,6 +7236,7 @@ Super Fighter
 </tr>
 <tr>
 <td>
+<a href="smasher"><img src="unitpics/smasher.png" /> </a>
 </td><td>
 [[smasher]]
 </td><td>
@@ -6945,6 +7263,7 @@ Bomb-Resistant Medium-Range Missile Battery
 </tr>
 <tr>
 <td>
+<a href="tllloki"><img src="unitpics/tllloki.png" /> </a>
 </td><td>
 [[tllloki]]
 </td><td>
@@ -6962,6 +7281,7 @@ Very Heavy Anti-Air Flak Gun
 </tr>
 <tr>
 <td>
+<a href="cadvmsto"><img src="unitpics/cadvmsto.png" /> </a>
 </td><td>
 [[cadvmsto]]
 </td><td>
@@ -6997,6 +7317,7 @@ Increases Energy Storage (64000)
 </tr>
 <tr>
 <td>
+<a href="tllcopter"><img src="unitpics/tllcopter.png" /> </a>
 </td><td>
 [[tllcopter]]
 </td><td>
@@ -7014,6 +7335,7 @@ Produces Energy
 </tr>
 <tr>
 <td>
+<a href="tllap"><img src="unitpics/tllap.png" /> </a>
 </td><td>
 [[tllap]]
 </td><td>
@@ -7022,6 +7344,7 @@ Produces Aircraft
 </tr>
 <tr>
 <td>
+<a href="armciph"><img src="unitpics/armciph.png" /> </a>
 </td><td>
 [[armciph]]
 </td><td>
@@ -7030,6 +7353,7 @@ Heavy Resistant Skirmish Tank
 </tr>
 <tr>
 <td>
+<a href="watcher"><img src="unitpics/watcher.png" /> </a>
 </td><td>
 [[watcher]]
 </td><td>
@@ -7038,6 +7362,7 @@ Batlefield Radar and Sonar Hovercraft
 </tr>
 <tr>
 <td>
+<a href="tllhoplit"><img src="unitpics/tllhoplit.png" /> </a>
 </td><td>
 [[tllhoplit]]
 </td><td>
@@ -7064,6 +7389,7 @@ Extended Sonar
 </tr>
 <tr>
 <td>
+<a href="cshipyardlvl4"><img src="unitpics/cshipyardlvl4.png" /> </a>
 </td><td>
 [[cshipyardlvl4]]
 </td><td>
@@ -7081,6 +7407,7 @@ Repairs and builds in large radius
 </tr>
 <tr>
 <td>
+<a href="armhls"><img src="unitpics/armhls.png" /> </a>
 </td><td>
 [[armhls]]
 </td><td>
@@ -7107,6 +7434,7 @@ Air Transport
 </tr>
 <tr>
 <td>
+<a href="tllprivate"><img src="unitpics/tllprivate.png" /> </a>
 </td><td>
 [[tllprivate]]
 </td><td>
@@ -7124,6 +7452,7 @@ Early Warning System
 </tr>
 <tr>
 <td>
+<a href="tllhp"><img src="unitpics/tllhp.png" /> </a>
 </td><td>
 [[tllhp]]
 </td><td>
@@ -7132,6 +7461,7 @@ Builds Hovercraft
 </tr>
 <tr>
 <td>
+<a href="armblab"><img src="unitpics/armblab.png" /> </a>
 </td><td>
 [[armblab]]
 </td><td>
@@ -7158,6 +7488,7 @@ Light Scout Vehicle
 </tr>
 <tr>
 <td>
+<a href="corasship"><img src="unitpics/corasship.png" /> </a>
 </td><td>
 [[corasship]]
 </td><td>
@@ -7184,6 +7515,7 @@ Mortar/Skirmish Kbot
 </tr>
 <tr>
 <td>
+<a href="tllsubpen"><img src="unitpics/tllsubpen.png" /> </a>
 </td><td>
 [[tllsubpen]]
 </td><td>
@@ -7201,6 +7533,7 @@ Produces T4 Units
 </tr>
 <tr>
 <td>
+<a href="armantar"><img src="unitpics/armantar.png" /> </a>
 </td><td>
 [[armantar]]
 </td><td>
@@ -7227,6 +7560,7 @@ Anti-Nuke System
 </tr>
 <tr>
 <td>
+<a href="corpre"><img src="unitpics/corpre.png" /> </a>
 </td><td>
 [[corpre]]
 </td><td>
@@ -7280,6 +7614,7 @@ Battle Mech
 </tr>
 <tr>
 <td>
+<a href="armmlrs"><img src="unitpics/armmlrs.png" /> </a>
 </td><td>
 [[armmlrs]]
 </td><td>
@@ -7288,6 +7623,7 @@ Multi Launch Rocket System
 </tr>
 <tr>
 <td>
+<a href="tlllft"><img src="unitpics/tlllft.png" /> </a>
 </td><td>
 [[tlllft]]
 </td><td>
@@ -7314,6 +7650,7 @@ Pop-Up Flamethrower Turret
 </tr>
 <tr>
 <td>
+<a href="ahermes"><img src="unitpics/ahermes.png" /> </a>
 </td><td>
 [[ahermes]]
 </td><td>
@@ -7340,6 +7677,7 @@ Fast Attack Hovercraft
 </tr>
 <tr>
 <td>
+<a href="corhelo"><img src="unitpics/corhelo.png" /> </a>
 </td><td>
 [[corhelo]]
 </td><td>
@@ -7393,6 +7731,7 @@ Rocket Kbot
 </tr>
 <tr>
 <td>
+<a href="cahpns"><img src="unitpics/cahpns.png" /> </a>
 </td><td>
 [[cahpns]]
 </td><td>
@@ -7437,6 +7776,7 @@ Heavy Laser Tower
 </tr>
 <tr>
 <td>
+<a href="armflspd"><img src="unitpics/armflspd.png" /> </a>
 </td><td>
 [[armflspd]]
 </td><td>
@@ -7454,6 +7794,7 @@ Light Amphibious Tank
 </tr>
 <tr>
 <td>
+<a href="tllrsplane"><img src="unitpics/tllrsplane.png" /> </a>
 </td><td>
 [[tllrsplane]]
 </td><td>
