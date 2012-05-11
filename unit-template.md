@@ -19,7 +19,7 @@
 <tr>
 <td>weapontype</td><td>300</td>
 <td>range</td><td>300</td>
-<td>dps/td><td>300</td>
+<td>dps</td><td>300</td>
 </tr>
 
 </table>
