@@ -17,7 +17,7 @@
 <tr> <th colspan="2"> $weapon.name </th></tr>
 
 <tr>
-<td>weapontype</td><td>300</td>
+<td>weapontype</td><td>lasercannon300</td>
 <td>range</td><td>300</td>
 <td>dps</td><td>300</td>
 </tr>
