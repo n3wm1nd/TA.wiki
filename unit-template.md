@@ -1,10 +1,12 @@
 ##  $unit.unitname
 
 <table>
-<tr> <th colspan="2">  general </th></tr>
+<tr> <th colspan="2">  General </th></tr>
 
 <tr>
 <td>metalcost</td><td>1000</td>
+<td>energycost</td><td>1000</td>
+<td>buildtime</td><td>1500</td>
 </tr>
 
 <tr> <th colspan="2">  misc </th></tr>
