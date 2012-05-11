@@ -19,3 +19,6 @@
 </tr>
 
 </table>
+
+### morphs into:
+<a href="armcom1"><img src="unitpics/armcom.png"/></a> [[armcom1]]
