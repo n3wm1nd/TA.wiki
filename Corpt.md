@@ -1,0 +1,179 @@
+Searcher [corpt]
+=============
+
+<a href="corpt"><img src="unitpics/CORPT.png" /> </a>
+
+<table>
+<tr> <th colspan="2">  General </th></tr>
+
+<tr>
+  <td>buildcostmetal</td><td>95</td>
+</tr>
+<tr>
+  <td>buildcostenergy</td><td>917</td>
+</tr>
+<tr>
+  <td>buildtime</td><td>1877</td>
+</tr>
+<tr>
+  <td>name</td><td>Searcher</td>
+</tr>
+<tr>
+  <td>maxdamage</td><td>228</td>
+</tr>
+
+<tr> <th colspan="2">  Movement </th></tr>
+<tr>
+  <td>acceleration</td><td>0.096</td>
+</tr>
+  
+<tr>
+  <td>maxvelocity</td><td>5.06</td>
+</tr>
+
+<tr> <th colspan="2">  misc </th></tr>
+<tr>
+  <td>bmcode</td><td>1</td>
+</tr>
+<tr>
+  <td>brakerate</td><td>0.025</td>
+</tr>
+<tr>
+  <td>builder</td><td>False</td>
+</tr>
+<tr>
+  <td>buildpic</td><td>CORPT.png</td>
+</tr>
+<tr>
+  <td>canattack</td><td>True</td>
+</tr>
+<tr>
+  <td>canguard</td><td>True</td>
+</tr>
+<tr>
+  <td>canmove</td><td>True</td>
+</tr>
+<tr>
+  <td>canpatrol</td><td>True</td>
+</tr>
+<tr>
+  <td>canstop</td><td>1</td>
+</tr>
+<tr>
+  <td>category</td><td>ALL MOBILE NOTDEFENSE NOTHOVERNOTVTOL NOTSUB NOTVTOL SMALL WEAPON</td>
+</tr>
+<tr>
+  <td>corpse</td><td>DEAD</td>
+</tr>
+<tr>
+  <td>defaultmissiontype</td><td>Standby</td>
+</tr>
+<tr>
+  <td>description</td><td>Scout Boat/Light Anti-Air</td>
+</tr>
+<tr>
+  <td>energymake</td><td>0.23</td>
+</tr>
+<tr>
+  <td>energystorage</td><td>0</td>
+</tr>
+<tr>
+  <td>energyuse</td><td>0.23</td>
+</tr>
+<tr>
+  <td>explodeas</td><td>SMALL_UNITEX</td>
+</tr>
+<tr>
+  <td>featuredefs</td><td><Lua table at 0x40bfe298></td>
+</tr>
+<tr>
+  <td>firestandorders</td><td>1</td>
+</tr>
+<tr>
+  <td>floater</td><td>True</td>
+</tr>
+<tr>
+  <td>footprintx</td><td>4</td>
+</tr>
+<tr>
+  <td>footprintz</td><td>4</td>
+</tr>
+<tr>
+  <td>icontype</td><td>sea</td>
+</tr>
+<tr>
+  <td>idleautoheal</td><td>5</td>
+</tr>
+<tr>
+  <td>idletime</td><td>1800</td>
+</tr>
+<tr>
+  <td>maneuverleashlength</td><td>1280</td>
+</tr>
+<tr>
+  <td>metalstorage</td><td>0</td>
+</tr>
+<tr>
+  <td>minwaterdepth</td><td>6</td>
+</tr>
+<tr>
+  <td>mobilestandorders</td><td>1</td>
+</tr>
+<tr>
+  <td>movementclass</td><td>BOAT4</td>
+</tr>
+<tr>
+  <td>noautofire</td><td>False</td>
+</tr>
+<tr>
+  <td>nochasecategory</td><td>VTOL</td>
+</tr>
+<tr>
+  <td>objectname</td><td>CORPT</td>
+</tr>
+<tr>
+  <td>seismicsignature</td><td>0</td>
+</tr>
+<tr>
+  <td>selfdestructas</td><td>SMALL_UNIT</td>
+</tr>
+<tr>
+  <td>side</td><td>CORE</td>
+</tr>
+<tr>
+  <td>sightdistance</td><td>585</td>
+</tr>
+<tr>
+  <td>smoothanim</td><td>True</td>
+</tr>
+<tr>
+  <td>sounds</td><td><Lua table at 0x40bfef78></td>
+</tr>
+<tr>
+  <td>standingfireorder</td><td>2</td>
+</tr>
+<tr>
+  <td>standingmoveorder</td><td>1</td>
+</tr>
+<tr>
+  <td>steeringmode</td><td>1</td>
+</tr>
+<tr>
+  <td>turnrate</td><td>622</td>
+</tr>
+<tr>
+  <td>unitname</td><td>corpt</td>
+</tr>
+<tr>
+  <td>waterline</td><td>1</td>
+</tr>
+<tr>
+  <td>weapondefs</td><td><Lua table at 0x40bfe5b0></td>
+</tr>
+<tr>
+  <td>weapons</td><td><Lua table at 0x40bfee58></td>
+</tr>
+<tr>
+  <td>workertime</td><td>0</td>
+</tr>
+</table>
