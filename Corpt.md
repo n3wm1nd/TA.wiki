@@ -1,7 +1,5 @@
-Searcher [corpt]
-=============
-
 <a href="corpt"><img src="unitpics/CORPT.png" /> </a>
+Searcher [corpt]
 
 <table>
 <tr> <th colspan="2">  General </th></tr>
@@ -84,7 +82,7 @@ Searcher [corpt]
   <td>explodeas</td><td>SMALL_UNITEX</td>
 </tr>
 <tr>
-  <td>featuredefs</td><td><Lua table at 0x40bfe298></td>
+  <td>featuredefs</td><td><Lua table at 0x406c56a8></td>
 </tr>
 <tr>
   <td>firestandorders</td><td>1</td>
@@ -147,7 +145,7 @@ Searcher [corpt]
   <td>smoothanim</td><td>True</td>
 </tr>
 <tr>
-  <td>sounds</td><td><Lua table at 0x40bfef78></td>
+  <td>sounds</td><td><Lua table at 0x406c6388></td>
 </tr>
 <tr>
   <td>standingfireorder</td><td>2</td>
@@ -168,10 +166,10 @@ Searcher [corpt]
   <td>waterline</td><td>1</td>
 </tr>
 <tr>
-  <td>weapondefs</td><td><Lua table at 0x40bfe5b0></td>
+  <td>weapondefs</td><td><Lua table at 0x406c59c0></td>
 </tr>
 <tr>
-  <td>weapons</td><td><Lua table at 0x40bfee58></td>
+  <td>weapons</td><td><Lua table at 0x406c6268></td>
 </tr>
 <tr>
   <td>workertime</td><td>0</td>
