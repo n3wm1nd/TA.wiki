@@ -7,6 +7,7 @@
 <td>metalcost</td><td>1000</td>
 <td>energycost</td><td>1000</td>
 <td>buildtime</td><td>1500</td>
+<td>mass</td><td>1500</td>
 </tr>
 
 <tr> <th colspan="2">  misc </th></tr>
