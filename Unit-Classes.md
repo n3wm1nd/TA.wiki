@@ -1,9 +1,17 @@
 ## Armor Class
+### Raider class
+- `armflash1, armfast, armflea, armflea1, armsh, corak, corak1, corgator1, corpyro, corsh, cordem, tllares, tllburner, tllhoverlight, tlllasbot, tllbug, tllprivate, tllgladius, tlllft, armflash, armfav, armpw, armpw1, corfav, corgator, corpyrox, tllotter`
+
+**Attack**
+- Damage vs Raider Resistant class `-50%`
+
+***
+
 ### Raider Resistant class
 - `tllthumper, corsumo, corgol, armfboy, cormexp, corgfbt, aexxec, gladiator, armwar, corexp, corlevlr, tllriot`
 
 **Defense**
-- Damage from Raiders `-50%`
+- Damage from Raider class `-50%`
 
 ***
 
