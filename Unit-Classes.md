@@ -4,6 +4,7 @@
 
 ### Sniper Resistant class
 - `tllbind, armzeus, armzeus1, corcan`
+
 **Defense**
 -- Damage by Snipers `-66%`
 
