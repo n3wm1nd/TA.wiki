@@ -7,6 +7,10 @@
 
 ### Air Fighters class
 - `airwolf3g, armfig, armhawk, armsfig, corsfig, corvamp, corveng, shrike, tlladvfight, tllfight, tllseaf`
+Special damage
+- Damage vs Bomber class +100%
+- Damage vs Air Fighter class -33%
+- Minimal damage vs non-air
 
 ### Bombers class
 - `armblz, corfiend, armcybr, armlance, armpnix, armsb, armthund, armcyclone, corgripn, corhurc, corsb, corshad, cortitan, tllabomber, tllbomber, tlltorpp, coreclipse, tllseab, corseap, armseap, corsbomb, armorion`
