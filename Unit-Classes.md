@@ -1,0 +1,25 @@
+## Armor Class
+### Raider Resistant class
+- `tllthumper, corsumo, corgol, armfboy, cormexp, corgfbt, aexxec, gladiator, armwar, corexp, corlevlr, tllriot`
+
+### Sniper Resistant class
+- `tllbind, armzeus, armzeus1, corcan`
+
+### Air Fighters class
+- `airwolf3g, armfig, armhawk, armsfig, corsfig, corvamp, corveng, shrike, tlladvfight, tllfight, tllseaf`
+
+### Bombers class
+- `armblz, corfiend, armcybr, armlance, armpnix, armsb, armthund, armcyclone, corgripn, corhurc, corsb, corshad, cortitan, tllabomber, tllbomber, tlltorpp, coreclipse, tllseab, corseap, armseap, corsbomb, armorion`
+
+### Flak Resistant class
+- `apache, armah256, blade, chopper, smasher, tllcopter`
+
+### Bomb Resistant class
+- `armcir, corerad, mercury, screamer, tllhmt`
+
+### Land Experimental class
+- `tlltelsatnk, tlldemon, tllacid, tlllongshot, helepolis, hyperion, heavyimpact, tllhtcb, tllhtml, tllblind, tllgrim, tllmlrpc, clb, armtigre2, armmcv, rockblack, corbt, cormachn, avtr, armsiege, nsaagriz, armmlrs, champ, armantar, corerex, armorco, arm_furie, armbanth, armjag, armjugg, armraz, marauder, armshock, armcrabe, armpod, corkrog, armgor, gorg, macross, cordem, corkarg, shiva, armraven, corjurgen, troman, corhowie, corkrog1, corkarg1, corgala, armbanth1, armraz1, armraptor, cdevastator, abroadside, tllvaliant, armpraet`
+
+### Naval Experimental class
+- `armtrmph,  armhcar,  aseadragon,  uppercut,  armbc,  cortyrnt,  corhcar,  corblackhy` 
+ 
