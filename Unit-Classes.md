@@ -15,6 +15,15 @@
 
 ***
 
+###  Flamethrower class
+- `corpyro, tllburner, tlllft, cormaw, cormatch`
+
+**Attack**
+- Damage vs Flamethrower class `-66%`
+
+**Defense**
+- Damage from Flamethrower class `-66%`
+
 ### Air Fighters class
 - `airwolf3g, armfig, armhawk, armsfig, corsfig, corvamp, corveng, shrike, tlladvfight, tllfight, tllseaf`
 
