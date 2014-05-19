@@ -1,12 +1,9 @@
 #OPS Center T4
 #####Also Known As: ccovertopscentre
+Description :Produces T4 Con
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ccovertopscentre.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |76000|10500000|240000|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|

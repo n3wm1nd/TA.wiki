@@ -1,12 +1,9 @@
 #Leveler
 #####Also Known As: corlevlr
+Description :Riot Tank
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlevlr.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |258|2387|3009|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.03|1.08|42.7|366.2|

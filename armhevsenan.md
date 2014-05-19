@@ -1,12 +1,9 @@
 #Floating Nano Turret
 #####Also Known As: armhevsenan
+Description :Repairs and builds on big radius
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhevsenan.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |299|6578|11242|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|4.5|0|1|

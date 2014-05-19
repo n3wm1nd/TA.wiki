@@ -1,12 +1,9 @@
 #Prototype Gantry
 #####Also Known As: corgant1
+Description :Produces T4 Units
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |84000|580000|342000|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

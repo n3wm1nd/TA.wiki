@@ -1,12 +1,9 @@
 #Ditawn
 #####Also Known As: abuilderlvl2
+Description :Makes Advanced T1 Economy
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |668|3619|3992.6474609375|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.00|0.01|251.|380.3|

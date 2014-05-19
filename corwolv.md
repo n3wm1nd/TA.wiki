@@ -1,12 +1,9 @@
 #Wolverine
 #####Also Known As: corwolv
+Description :Light Mobile Artillery
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corwolv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |159|2219|3254|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.01|0.02|56.0|466|

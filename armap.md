@@ -1,12 +1,9 @@
 #Aircraft Plant
 #####Also Known As: armap
+Description :Produces T1 Aircraft
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
 | :--------- | :---------- | :-------- |
 |850|1370|7240|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
