@@ -1,6 +1,7 @@
 #Command Center
 #####Also Known As: tllion
 Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

@@ -1,6 +1,7 @@
 #Core Juno
 #####Also Known As: cjuno
 Description :Anti Minefield Weapon
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cjuno.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

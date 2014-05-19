@@ -1,6 +1,7 @@
 #Solar Collector
 #####Also Known As: armsolar
 Description :Produces Energy
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

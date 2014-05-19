@@ -1,6 +1,7 @@
 #Fast Scarab
 #####Also Known As: armscab1
 Description :Mobile Fast Anti-Missile Defense
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

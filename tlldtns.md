@@ -1,6 +1,7 @@
 #Shark's Teeth
 #####Also Known As: tlldtns
 Description :Shark's Teeth
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldtns.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

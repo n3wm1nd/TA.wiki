@@ -7,7 +7,3 @@ Description :Batlefield Radar and Sonar Hovercraft
 | :--------- | :---------- | :-------- |
 |90|629|6443|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.05|0.23|78|240|

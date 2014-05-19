@@ -1,6 +1,7 @@
 #Totalitarian
 #####Also Known As: cortotal
 Description :Salvo Fire Artillery
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

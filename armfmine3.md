@@ -1,6 +1,7 @@
 #Mega NS
 #####Also Known As: armfmine3
 Description :Heavy Mine - Naval Series
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmine3.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |

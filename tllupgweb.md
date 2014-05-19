@@ -1,6 +1,7 @@
 #Charged Tesla
 #####Also Known As: tllupgweb
 Description :High-Voltage Lightning Tower
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime |
