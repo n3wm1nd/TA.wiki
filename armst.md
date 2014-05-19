@@ -20,6 +20,6 @@ Description :Stealth Tank
 ### Weapons
  
 ####Weapon Name : Gauss
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|220|4|4|350|87.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|220|4|4|1|350|87.5|

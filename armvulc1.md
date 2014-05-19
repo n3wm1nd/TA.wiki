@@ -16,6 +16,6 @@ Description :T3 Rapid-Fire Long-Range Plasma Cannon
 ### Weapons
  
 ####Weapon Name : RapidfireLRPC
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|9800|112|0.5|6100|12200|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|9800|112|0.5|1|6100|12200|

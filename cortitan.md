@@ -20,6 +20,6 @@ Description :Torpedo Bomber
 ### Weapons
  
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|8|8|1500|187.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|8|8|1|1500|187.5|

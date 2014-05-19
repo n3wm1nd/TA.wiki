@@ -20,12 +20,12 @@ Description :All-Terrain - Multipurpose Assault Kbot
 ### Weapons
  
 ####Weapon Name : High Energy Laser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|550|8|3.29|600|182.3708190918|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|550|8|3.29|1|600|182.3708190918|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|450|48|5|1500|300|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|450|48|5|1|1500|300|

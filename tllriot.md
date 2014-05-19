@@ -20,6 +20,6 @@ Description :Medium Riot Tank
 ### Weapons
  
 ####Weapon Name : Riot Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|340|92.5|1.79|80|44.692737579346|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|340|92.5|1.79|1|80|44.692737579346|

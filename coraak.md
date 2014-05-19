@@ -20,60 +20,60 @@ Description :Heavy Amphibious Anti-Air Kbot
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|24|0.5|5|10|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|24|0.5|1|5|10|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|770|12|1.89|5|2.6455025672913|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|770|12|1.89|1|5|2.6455025672913|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|790|12|1.29|5|3.875969171524|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|790|12|1.29|1|5|3.875969171524|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|780|12|1.60|5|3.125|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|780|12|1.60|1|5|3.125|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|790|12|1.29|5|3.875969171524|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|790|12|1.29|1|5|3.875969171524|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|780|12|1.60|5|3.125|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|780|12|1.60|1|5|3.125|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|770|12|1.89|5|2.6455025672913|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|770|12|1.89|1|5|2.6455025672913|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|850|32|3.25|5|1.5384615659714|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|850|32|3.25|1|5|1.5384615659714|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|850|32|3.25|5|1.5384615659714|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|850|32|3.25|1|5|1.5384615659714|
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|680|64|2.5|5|2|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|680|64|2.5|1|5|2|

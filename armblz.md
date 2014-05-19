@@ -19,7 +19,7 @@ Description :Napalm Bomber
 |0.06|0.03|345|420|
 ### Weapons
  
-####Weapon Name : Napalm Bombs x7
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|125|5.5|168|30.545454025269|
+####Weapon Name : Napalm Bombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|125|5.5|7|168|213.81817626953|

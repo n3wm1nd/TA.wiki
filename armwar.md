@@ -20,6 +20,6 @@ Description :Medium Infantry Kbot
 ### Weapons
  
 ####Weapon Name : MediumLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|330|4|0.30|55|183.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|330|4|0.30|1|55|183.33332824707|

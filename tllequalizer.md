@@ -20,24 +20,24 @@ Description :Cruiser
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|785|4|0.73|185|253.42465209961|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|785|4|0.73|1|185|253.42465209961|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|785|4|0.73|185|253.42465209961|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|785|4|0.73|1|185|253.42465209961|
 ### Weapons
  
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|16|2.5|280|112|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|16|2.5|1|280|112|
 ### Weapons
  
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|16|2.5|280|112|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|16|2.5|1|280|112|

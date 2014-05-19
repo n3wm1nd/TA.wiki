@@ -19,7 +19,7 @@ Description :EMP Bomber
 |0.06|0.02|362.|396|
 ### Weapons
  
-####Weapon Name : EMPbomb x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|120|7|4000|571.42858886719|
+####Weapon Name : EMPbomb
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|120|7|5|4000|2857.1428222656|

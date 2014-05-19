@@ -20,18 +20,18 @@ Description :Cruiser
 ### Weapons
  
 ####Weapon Name : CruiserCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|740|8|1.20|220|183.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|740|8|1.20|1|220|183.33332824707|
 ### Weapons
  
 ####Weapon Name : L2DeckLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|450|4|0.40|60|150|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|450|4|0.40|1|60|150|
 ### Weapons
  
 ####Weapon Name : DepthCharge
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|16|2.5|220|88|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|16|2.5|1|220|88|

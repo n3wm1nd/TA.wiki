@@ -19,7 +19,7 @@ Description :Experimental Flame Kbot
 |0.10|0.45|51|590|
 ### Weapons
  
-####Weapon Name : FlameThrower x22
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|24|1.10|30|27.27272605896|
+####Weapon Name : FlameThrower
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|24|1.10|22|30|600|

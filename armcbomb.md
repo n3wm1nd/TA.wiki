@@ -19,7 +19,7 @@ Description :Fast Bomber
 |0.06|0.00|384|390|
 ### Weapons
  
-####Weapon Name : Advanced Bombs x6
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|95|5.5|260|47.272727966309|
+####Weapon Name : Advanced Bombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|95|5.5|6|260|283.63635253906|

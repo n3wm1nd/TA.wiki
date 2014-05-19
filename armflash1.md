@@ -19,7 +19,7 @@ Description :Very Fast Assault Tank
 |0.15|0.30|129|720|
 ### Weapons
  
-####Weapon Name : flash x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|180|4|0.31|12|38.709678649902|
+####Weapon Name : flash
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|180|4|0.31|5|12|193.54838562012|

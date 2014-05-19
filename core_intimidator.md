@@ -16,6 +16,6 @@ Description :Long Range EMP Paralizer
 ### Weapons
  
 ####Weapon Name : Bertha Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|6750|425|15.6|1600|102.56410217285|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|6750|425|15.6|1|1600|102.56410217285|

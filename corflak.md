@@ -16,6 +16,6 @@ Description :Anti-Air Flak Gun
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|975|96|0.30|5|16.666666030884|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|975|96|0.30|1|5|16.666666030884|

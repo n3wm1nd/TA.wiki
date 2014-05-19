@@ -20,18 +20,18 @@ Description :Heavy Assault Mech
 ### Weapons
  
 ####Weapon Name : mECh-High Energy Tesla Coil
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|2.5|3|800|266.66665649414|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|2.5|3|1|800|266.66665649414|
 ### Weapons
  
 ####Weapon Name : MechPlasmaCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|6|0.60|250|416.66665649414|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|6|0.60|1|250|416.66665649414|
 ### Weapons
  
 ####Weapon Name : Mech-Guided Rocket Launcher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|724|60|1.39|500|359.71221923828|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|724|60|1.39|1|500|359.71221923828|

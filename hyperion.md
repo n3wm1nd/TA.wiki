@@ -20,6 +20,6 @@ Description :Gigantic Siege Kbot
 ### Weapons
  
 ####Weapon Name : Karganeth Siege Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|750|175|0.54|4500|8333.3330078125|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|750|175|0.54|1|4500|8333.3330078125|

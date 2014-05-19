@@ -20,12 +20,12 @@ Description :Destroyer
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|820|16|1.39|190|136.69064331055|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|820|16|1.39|1|190|136.69064331055|
 ### Weapons
  
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|16|2.5|140|56|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|16|2.5|1|140|56|

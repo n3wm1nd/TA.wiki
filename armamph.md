@@ -20,18 +20,18 @@ Description :Amphibious Kbot
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|275|4|0.75|70|93.333335876465|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|275|4|0.75|1|70|93.333335876465|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|0|4|1|1|1|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|600|24|2|85|42.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|600|24|2|1|85|42.5|

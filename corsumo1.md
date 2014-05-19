@@ -20,6 +20,6 @@ Description :Very Heavily Armored Assault Kbot
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|850|6|0.44|245|556.81817626953|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|850|6|0.44|1|245|556.81817626953|

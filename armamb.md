@@ -16,12 +16,12 @@ Description :Cloakable Heavy Plasma Cannon
 ### Weapons
  
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|76|1.79|345|192.73742675781|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|76|1.79|1|345|192.73742675781|
 ### Weapons
  
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|112|7|865|123.5714263916|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|112|7|1|865|123.5714263916|

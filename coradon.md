@@ -20,18 +20,18 @@ Description :Very Heavy Battle Hovertank
 ### Weapons
  
 ####Weapon Name : Disruptor Phaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|750|10|9|650|72.222221374512|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|750|10|9|1|650|72.222221374512|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|0|4|1|1|1|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|
 ### Weapons
  
-####Weapon Name : Burst Missiles x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|750|55|4.80|850|177.08332824707|
+####Weapon Name : Burst Missiles
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|750|55|4.80|2|850|354.16665649414|

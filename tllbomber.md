@@ -19,7 +19,7 @@ Description :Bomber
 |0.06|0.00|189|356|
 ### Weapons
  
-####Weapon Name : Bombs x6
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|75|4|165|41.25|
+####Weapon Name : Bombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|75|4|6|165|247.5|

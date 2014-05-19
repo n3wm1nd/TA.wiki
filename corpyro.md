@@ -19,7 +19,7 @@ Description :Fast Assault Kbot
 |0.44|1.94|81|1145|
 ### Weapons
  
-####Weapon Name : FlameThrower x22
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|230|24|1.10|12|10.909090995789|
+####Weapon Name : FlameThrower
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|230|24|1.10|22|12|240|

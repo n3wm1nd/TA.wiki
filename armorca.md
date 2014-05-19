@@ -20,6 +20,6 @@ Description :Amphibious Siege Tank
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|600|16|1.39|160|115.10791778564|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|600|16|1.39|1|160|115.10791778564|

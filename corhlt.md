@@ -16,6 +16,6 @@ Description :Heavy Laser Tower
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|620|7|1.20|350|291.66665649414|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|620|7|1.20|1|350|291.66665649414|

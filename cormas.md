@@ -16,6 +16,6 @@ Description :Planet Crust Deep Penetration Mine, Amphibious
 ### Weapons
  
 ####Weapon Name : ExtractorShield
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|10|4|1|100|100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|10|4|1|1|100|100|

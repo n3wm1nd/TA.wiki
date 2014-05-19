@@ -16,6 +16,6 @@ Description :Anti-Air Flak Gun - Naval Series
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|985|96|0.22|5|22.727272033691|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|985|96|0.22|1|5|22.727272033691|

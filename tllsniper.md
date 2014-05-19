@@ -20,6 +20,6 @@ Description :Sniper Kbot
 ### Weapons
  
 ####Weapon Name : Ball
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1100|8|10|3000|300|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1100|8|10|1|3000|300|

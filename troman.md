@@ -20,12 +20,12 @@ Description :Experimental Sniper Gaus Kbot
 ### Weapons
  
 ####Weapon Name : SniperWeapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1050|8|10|2500|250|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1050|8|10|1|2500|250|
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|365|4|0.94|280|297.8723449707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|365|4|0.94|1|280|297.8723449707|

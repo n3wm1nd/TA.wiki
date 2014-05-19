@@ -16,6 +16,6 @@ Description :Long range EMP Launcher
 ### Weapons
  
 ####Weapon Name : EMPMissile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|4450|100|2|200000|100000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|4450|100|2|1|200000|100000|

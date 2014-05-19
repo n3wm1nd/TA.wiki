@@ -19,7 +19,7 @@ Description :Fast Raider Kbot
 |0.36|1.12|108.|1430|
 ### Weapons
  
-####Weapon Name : EMGBurst x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|220|8|0.5|12|24|
+####Weapon Name : EMGBurst
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|220|8|0.5|5|12|120|

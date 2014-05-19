@@ -20,24 +20,24 @@ Description :Super Battleship
 ### Weapons
  
 ####Weapon Name : Heavy Plasma Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|4080|64|0.60|750|1250|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|4080|64|0.60|1|750|1250|
 ### Weapons
  
 ####Weapon Name : Heavy Rockets
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1100|40|1.25|393|314.39999389648|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1100|40|1.25|1|393|314.39999389648|
 ### Weapons
  
 ####Weapon Name : Doomsday Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|16|2.5|1500|600|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|16|2.5|1|1500|600|
 ### Weapons
  
 ####Weapon Name : Doomsday Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|16|2.5|1500|600|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|16|2.5|1|1500|600|

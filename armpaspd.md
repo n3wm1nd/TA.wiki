@@ -20,6 +20,6 @@ Description :Paralysis Sniper
 ### Weapons
  
 ####Weapon Name : Sub-Zero Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|16|10|2400|240|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|16|10|1|2400|240|

@@ -16,6 +16,6 @@ Description :Nuclear ICBM Launcher
 ### Weapons
  
 ####Weapon Name : NuclearMissile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|72000|640|2|9500|4750|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|72000|640|2|1|9500|4750|

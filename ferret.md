@@ -20,6 +20,6 @@ Description :Land Atack  Helicopter
 ### Weapons
  
 ####Weapon Name : Medium Machine Gun
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|300|2.5|0.34|35|102.94117736816|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|300|2.5|0.34|1|35|102.94117736816|

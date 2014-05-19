@@ -16,12 +16,12 @@ Description :Heavy Plasma Cannon
 ### Weapons
  
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|82|2.09|346|165.55024719238|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|82|2.09|1|346|165.55024719238|
 ### Weapons
  
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|120|7|807|115.2857131958|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|120|7|1|807|115.2857131958|

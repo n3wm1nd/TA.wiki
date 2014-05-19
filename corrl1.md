@@ -15,7 +15,7 @@ Description :Boosted Anti-Air Tower
  
 ### Weapons
  
-####Weapon Name : Missiles x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|965|24|2.29|5|2.1834061145782|
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|965|24|2.29|2|5|4.3668122291565|

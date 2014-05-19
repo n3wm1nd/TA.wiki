@@ -20,18 +20,18 @@ Description :Torpedo Seaplane
 ### Weapons
  
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|8|8|960|120|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|8|8|1|960|120|
 ### Weapons
  
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|8|8|960|120|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|8|8|1|960|120|
 ### Weapons
  
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|530|24|1|5|5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|530|24|1|1|5|5|

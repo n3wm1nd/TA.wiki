@@ -20,12 +20,12 @@ Description :Fighter
 ### Weapons
  
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|530|17.5|1|5|5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|530|17.5|1|1|5|5|
 ### Weapons
  
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|530|17.5|1|5|5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|530|17.5|1|1|5|5|

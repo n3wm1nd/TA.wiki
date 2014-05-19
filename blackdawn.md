@@ -20,6 +20,6 @@ Description :Advanced Gunship [Anti T3/T4
 ### Weapons
  
 ####Weapon Name : Sabot rocket
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|570|8|1|300|300|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|570|8|1|1|300|300|

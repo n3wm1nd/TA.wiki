@@ -19,7 +19,7 @@ Description :Armored Mobile Blaster
 |0.04|0.28|27|600|
 ### Weapons
  
-####Weapon Name : Heavy Blaster Doomer's creation x20
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1400|8|0|1260|+inf|
+####Weapon Name : Heavy Blaster Doomer's creation
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1400|8|0|20|1260|+inf|

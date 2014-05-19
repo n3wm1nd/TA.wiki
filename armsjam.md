@@ -20,6 +20,6 @@ Description :Radar Jammer Ship
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|24|0.5|1|2|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|24|0.5|1|1|2|

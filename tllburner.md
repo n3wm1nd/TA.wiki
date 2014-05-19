@@ -19,7 +19,7 @@ Description :Assault Kbot
 |0.34|0.54|55.5|1150|
 ### Weapons
  
-####Weapon Name : FlameThroDwer x22
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|255|24|0.89|30|33.707866668701|
+####Weapon Name : FlameThroDwer
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|255|24|0.89|22|30|741.57305908203|

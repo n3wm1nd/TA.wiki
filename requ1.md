@@ -20,6 +20,6 @@ Description :Tactical Mobile Nuclear Tank
 ### Weapons
  
 ####Weapon Name : TacticalNuke
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|3000|240|2|5000|2500|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|3000|240|2|1|5000|2500|

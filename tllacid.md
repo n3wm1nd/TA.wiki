@@ -20,6 +20,6 @@ Description :Long Range Vertical Missile Vehicle
 ### Weapons
  
 ####Weapon Name : Chemical Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|3000|240|2|2000|1000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|3000|240|2|1|2000|1000|

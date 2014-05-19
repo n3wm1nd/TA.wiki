@@ -20,6 +20,6 @@ Description :Missile Sub
 ### Weapons
  
 ####Weapon Name : Vpulse2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1300|63|12|550|45.833332061768|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1300|63|12|1|550|45.833332061768|

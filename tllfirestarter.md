@@ -20,6 +20,6 @@ Description :Amphibious Anti-Air Kbot
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|760|24|1.79|5|2.7932960987091|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|760|24|1.79|1|5|2.7932960987091|

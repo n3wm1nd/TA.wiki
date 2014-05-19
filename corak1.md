@@ -20,6 +20,6 @@ Description :Infantry Kbot
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|240|4|0.5|37|74|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|240|4|0.5|1|37|74|

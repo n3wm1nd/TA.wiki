@@ -20,6 +20,6 @@ Description :Very Heavy Gauss Tank
 ### Weapons
  
 ####Weapon Name : Heavy-Gauss
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|750|17.5|1|430|430|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|750|17.5|1|1|430|430|

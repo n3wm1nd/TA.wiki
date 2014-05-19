@@ -20,6 +20,6 @@ Description :Seaplane Gunship
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|420|4|1.04|90|86.538467407227|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|420|4|1.04|1|90|86.538467407227|

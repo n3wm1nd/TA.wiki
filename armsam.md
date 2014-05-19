@@ -19,7 +19,7 @@ Description :Missile Truck
 |0.03|0.04|51.1|497|
 ### Weapons
  
-####Weapon Name : Missiles x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|570|12|3.5|25|7.1428570747375|
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|570|12|3.5|2|25|14.285714149475|

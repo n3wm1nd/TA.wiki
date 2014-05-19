@@ -15,7 +15,7 @@ Description :Pop-Up Missile Battery
  
 ### Weapons
  
-####Weapon Name : AA2Missile x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|8|1.70|5|2.9411764144897|
+####Weapon Name : AA2Missile
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|8|1.70|2|5|5.8823528289795|

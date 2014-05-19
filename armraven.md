@@ -19,7 +19,7 @@ Description :Heavy Rocket Kbot
 |0.10|0.56|48|979|
 ### Weapons
  
-####Weapon Name : RavenCatapultRockets x32
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1350|110|15|450|30|
+####Weapon Name : RavenCatapultRockets
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1350|110|15|32|450|960|

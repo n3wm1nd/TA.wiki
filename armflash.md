@@ -19,7 +19,7 @@ Description :Fast Assault Tank
 |0.05|0.19|108|592|
 ### Weapons
  
-####Weapon Name : flash x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|180|4|0.31|11|35.483871459961|
+####Weapon Name : flash
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|180|4|0.31|3|11|106.45161437988|

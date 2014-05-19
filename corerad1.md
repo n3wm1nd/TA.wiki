@@ -15,7 +15,7 @@ Description :Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
  
 ### Weapons
  
-####Weapon Name : ExplosiveRockets x4
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1700|42|0.20|5|25|
+####Weapon Name : ExplosiveRockets
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1700|42|0.20|4|5|100|

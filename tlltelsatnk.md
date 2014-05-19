@@ -20,6 +20,6 @@ Description :Telsa Assault Tank
 ### Weapons
  
 ####Weapon Name : Telsa Energy Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|825|15|2.5|1600|640|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|825|15|2.5|1|1600|640|

@@ -16,6 +16,6 @@ Description :Geothermal Long Range Plasma Battery
 ### Weapons
  
 ####Weapon Name : PlasmaBattery
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|2580|96|0.75|1100|1466.6666259766|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|2580|96|0.75|1|1100|1466.6666259766|

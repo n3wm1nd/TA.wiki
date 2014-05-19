@@ -19,7 +19,7 @@ Description :Infantry Kbot
 |0.36|0.60|78|1056|
 ### Weapons
  
-####Weapon Name : peewee x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|180|4|0.31|12|38.709678649902|
+####Weapon Name : peewee
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|180|4|0.31|3|12|116.12902832031|

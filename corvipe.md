@@ -16,6 +16,6 @@ Description :Pop-Up Sabot Battery
 ### Weapons
  
 ####Weapon Name : Sabot
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|730|15|1.5|900|600|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|730|15|1.5|1|900|600|

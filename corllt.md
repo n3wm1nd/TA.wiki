@@ -16,6 +16,6 @@ Description :Light Laser Tower
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|435|6|0.47|75|159.57446289062|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|435|6|0.47|1|75|159.57446289062|

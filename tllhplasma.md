@@ -20,6 +20,6 @@ Description :Hover Plasma Tank
 ### Weapons
  
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|460|70|1.12|240|214.2857208252|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|460|70|1.12|1|240|214.2857208252|

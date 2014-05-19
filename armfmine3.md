@@ -16,12 +16,12 @@ Description :Heavy Mine - Naval Series
 ### Weapons
  
 ####Weapon Name : Crawlingbomb Dummy Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|64|0|0.10|1|10|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|64|0|0.10|1|1|10|
 ### Weapons
  
 ####Weapon Name : Mine Detonator
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1|2.5|0.10|1|10|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1|2.5|0.10|1|1|10|

@@ -16,6 +16,6 @@ Description :Tactical Nuke Launcher
 ### Weapons
  
 ####Weapon Name : TacticalNuke
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|3000|256|2|2500|1250|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|3000|256|2|1|2500|1250|

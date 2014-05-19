@@ -20,6 +20,6 @@ Description :Gunship
 ### Weapons
  
 ####Weapon Name : RiotRocket
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|410|64|1.10|122|110.90908813477|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|410|64|1.10|1|122|110.90908813477|

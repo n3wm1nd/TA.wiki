@@ -20,6 +20,6 @@ Description :Heavy Laser Kbot
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|605|6|0.66|350|530.30303955078|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|605|6|0.66|1|350|530.30303955078|

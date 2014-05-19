@@ -20,6 +20,6 @@ Description :Antiswarm Hover Cruiser
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|580|7|1.10|112|101.81817626953|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|580|7|1.10|1|112|101.81817626953|

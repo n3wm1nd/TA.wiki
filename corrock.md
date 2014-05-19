@@ -20,6 +20,6 @@ Description :Rocket Artillery Kbot
 ### Weapons
  
 ####Weapon Name : Lightartmiss
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|700|44|5.5|300|54.545455932617|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|700|44|5.5|1|300|54.545455932617|

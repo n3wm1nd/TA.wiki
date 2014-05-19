@@ -20,6 +20,6 @@ Description :Heavy Prototype Anti-Kbot Assault Tank
 ### Weapons
  
 ####Weapon Name : Anti-Dreadnaught Heavy Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1200|250|8|5000|625|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1200|250|8|1|5000|625|

@@ -20,6 +20,6 @@ Description :All-Terrain Assault Vehicle
 ### Weapons
  
 ####Weapon Name : HeatRay
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|340|21|1.64|532|324.39025878906|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|340|21|1.64|1|532|324.39025878906|

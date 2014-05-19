@@ -20,12 +20,12 @@ Description :Destroyer
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|600|16|1.39|160|115.10791778564|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|600|16|1.39|1|160|115.10791778564|
 ### Weapons
  
 ####Weapon Name : DepthCharge
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|16|2.5|140|56|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|16|2.5|1|140|56|

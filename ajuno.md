@@ -16,6 +16,6 @@ Description :Anti Minefield Weapon
 ### Weapons
  
 ####Weapon Name : AntiSignal
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|32000|700|2|1|0.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|32000|700|2|1|1|0.5|

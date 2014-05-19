@@ -20,6 +20,6 @@ Description :Light Tank
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|270|4|0.62|82|132.25805664062|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|270|4|0.62|1|82|132.25805664062|

@@ -20,18 +20,18 @@ Description :The Legendary Kbot
 ### Weapons
  
 ####Weapon Name : MINI ATAD
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|4|9|5000|555.55554199219|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|4|9|1|5000|555.55554199219|
 ### Weapons
  
 ####Weapon Name : Gauss Cannon2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|4|0.10|150|1500|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|4|0.10|1|150|1500|
 ### Weapons
  
 ####Weapon Name : Heavy Rockets2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1100|40|1.10|700|636.36364746094|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1100|40|1.10|1|700|636.36364746094|

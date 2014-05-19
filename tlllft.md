@@ -15,7 +15,7 @@ Description :Blazing Flame Tower
  
 ### Weapons
  
-####Weapon Name : FlameThrower x20
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|520|48|1|12|12|
+####Weapon Name : FlameThrower
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|520|48|1|20|12|240|

@@ -20,6 +20,6 @@ Description :Heavy Sniper Support Kbot
 ### Weapons
  
 ####Weapon Name : Ball
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1200|8|10.6|4995|471.22640991211|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1200|8|10.6|1|4995|471.22640991211|

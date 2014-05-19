@@ -20,6 +20,6 @@ Description :Heavy Laser Escort
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|430|12|1|600|600|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|430|12|1|1|600|600|

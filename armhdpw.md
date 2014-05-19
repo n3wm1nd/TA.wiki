@@ -19,7 +19,7 @@ Description :The Hunter Hell
 |0.11|0.56|52.5|1050|
 ### Weapons
  
-####Weapon Name : Electro-Magnetic Compression Cannon x4
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|715|4|0.15|23|153.33332824707|
+####Weapon Name : Electro-Magnetic Compression Cannon
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|715|4|0.15|4|23|613.33331298828|

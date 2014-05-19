@@ -19,13 +19,13 @@ Description :Heavy Gunship
 |0.15|0.40|210|720|
 ### Weapons
  
-####Weapon Name : E.M.G. x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|380|4|0.80|25|31.25|
+####Weapon Name : E.M.G.
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|380|4|0.80|3|25|93.75|
 ### Weapons
  
-####Weapon Name : E.M.G. x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|380|4|0.80|25|31.25|
+####Weapon Name : E.M.G.
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|380|4|0.80|3|25|93.75|

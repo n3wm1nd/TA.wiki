@@ -20,6 +20,6 @@ Description :All-Terrain EMP Bot
 ### Weapons
  
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|220|4|1.75|1750|1000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|220|4|1.75|1|1750|1000|

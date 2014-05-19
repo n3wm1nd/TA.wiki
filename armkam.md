@@ -19,7 +19,7 @@ Description :Light Gunship
 |0.15|0.37|184.|693|
 ### Weapons
  
-####Weapon Name : E.M.G. x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|350|4|0.69|9|13.043478012085|
+####Weapon Name : E.M.G.
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|350|4|0.69|3|9|39.130435943604|

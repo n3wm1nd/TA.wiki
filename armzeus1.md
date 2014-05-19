@@ -20,6 +20,6 @@ Description :Heavy Assault Kbot
 ### Weapons
  
 ####Weapon Name : LightningGun
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|4|1.39|320|230.21583557129|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|4|1.39|1|320|230.21583557129|

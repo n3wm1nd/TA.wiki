@@ -20,12 +20,12 @@ Description :Defiler Assault
 ### Weapons
  
 ####Weapon Name : Tanker Canon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|480|37.5|0.37|105|283.78378295898|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|480|37.5|0.37|1|105|283.78378295898|
 ### Weapons
  
-####Weapon Name : AA2Missile x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|8|2.54|5|1.9685039520264|
+####Weapon Name : AA2Missile
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|8|2.54|2|5|3.9370079040527|

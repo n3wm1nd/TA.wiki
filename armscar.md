@@ -20,6 +20,6 @@ Description :Fusilage Combat Tank
 ### Weapons
  
 ####Weapon Name : Long Range Tank Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|700|45|12|1480|123.33333587646|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|700|45|12|1|1480|123.33333587646|

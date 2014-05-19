@@ -20,6 +20,6 @@ Description :Laser Raider Kbot
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|280|6|0.44|80|181.81817626953|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|280|6|0.44|1|80|181.81817626953|

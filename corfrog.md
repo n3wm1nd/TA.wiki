@@ -20,6 +20,6 @@ Description :Heavy Flak Hovercraft
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|975|96|0.40|5|12.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|975|96|0.40|1|5|12.5|

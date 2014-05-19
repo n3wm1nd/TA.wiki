@@ -19,19 +19,19 @@ Description :Assault Captain
 |0.10|0.54|54|950|
 ### Weapons
  
-####Weapon Name : FlameThrower x22
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|395|24|1.10|18|16.363636016846|
+####Weapon Name : FlameThrower
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|395|24|1.10|22|18|360|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|0|4|1|1|1|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|
 ### Weapons
  
-####Weapon Name : RavenCatapultRockets x10
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1050|48|15|450|30|
+####Weapon Name : RavenCatapultRockets
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1050|48|15|10|450|300|

@@ -20,18 +20,18 @@ Description :Super Fighter
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|550|17.5|0.5|5|10|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|550|17.5|0.5|1|5|10|
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|550|17.5|0.5|5|10|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|550|17.5|0.5|1|5|10|
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|550|4|0.30|5|16.666666030884|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|550|4|0.30|1|5|16.666666030884|

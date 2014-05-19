@@ -16,6 +16,6 @@ Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
 ### Weapons
  
 ####Weapon Name : Ion Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|32000|150|36|2100|58.333332061768|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|32000|150|36|1|2100|58.333332061768|

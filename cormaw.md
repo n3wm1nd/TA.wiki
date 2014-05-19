@@ -15,7 +15,7 @@ Description :Pop-Up Flamethrower Turret
  
 ### Weapons
  
-####Weapon Name : FlameThrower x12
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|410|32|0.69|25|36.231884002686|
+####Weapon Name : FlameThrower
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|410|32|0.69|12|25|434.78262329102|

@@ -20,6 +20,6 @@ Description :Mobile Command Vehicle
 ### Weapons
  
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1600|48|0.89|950|1067.4157714844|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1600|48|0.89|1|950|1067.4157714844|

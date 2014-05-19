@@ -16,6 +16,6 @@ Description :Range Mortar Cannon
 ### Weapons
  
 ####Weapon Name : Mortar Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|25|2.5|300|120|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|25|2.5|1|300|120|

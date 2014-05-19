@@ -20,6 +20,6 @@ Description :Heavy Missile Tank
 ### Weapons
  
 ####Weapon Name : Banisher Thermite Rocket
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|64|7.5|1000|133.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|64|7.5|1|1000|133.33332824707|

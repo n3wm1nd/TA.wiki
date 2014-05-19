@@ -20,6 +20,6 @@ Description :Light Plasma Kbot
 ### Weapons
  
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|380|18|1.75|104|59.428569793701|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|380|18|1.75|1|104|59.428569793701|

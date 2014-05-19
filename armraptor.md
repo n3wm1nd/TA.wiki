@@ -20,18 +20,18 @@ Description :All-Terrain Siege Assault Kbot
 ### Weapons
  
 ####Weapon Name : MechRapidLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|775|12|0.07|210|3000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|775|12|0.07|1|210|3000|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|0|4|1|1|1|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|
 ### Weapons
  
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|100|6|4000|666.66668701172|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|100|6|1|4000|666.66668701172|

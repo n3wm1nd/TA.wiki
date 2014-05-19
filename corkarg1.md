@@ -20,18 +20,18 @@ Description :All-Terrain Very Heavy Assault Mech
 ### Weapons
  
 ####Weapon Name : KarganethMissiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|32|0.15|140|933.33331298828|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|32|0.15|1|140|933.33331298828|
 ### Weapons
  
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|100|6|4000|666.66668701172|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|100|6|1|4000|666.66668701172|
 ### Weapons
  
-####Weapon Name : ExplosiveRockets x8
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1700|42|0.20|5|25|
+####Weapon Name : ExplosiveRockets
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1700|42|0.20|8|5|200|

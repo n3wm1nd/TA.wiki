@@ -19,13 +19,13 @@ Description :Heavy Rocket Tank
 |0.01|0.02|39|450|
 ### Weapons
  
-####Weapon Name : Heavy Rocket x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1230|160|7|1150|164.2857208252|
+####Weapon Name : Heavy Rocket
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1230|160|7|2|1150|328.57144165039|
 ### Weapons
  
-####Weapon Name : Heavy Rocket x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1230|160|7|1150|164.2857208252|
+####Weapon Name : Heavy Rocket
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1230|160|7|2|1150|328.57144165039|

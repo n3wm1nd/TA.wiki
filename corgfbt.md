@@ -20,6 +20,6 @@ Description :Magnesium FireBall Tank (anti spam)
 ### Weapons
  
 ####Weapon Name : Grimani's Magnesium Fireball
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|300|84|2.09|600|287.08135986328|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|300|84|2.09|1|600|287.08135986328|

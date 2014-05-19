@@ -20,6 +20,6 @@ Description :Anti-Submarine HoverCraft
 ### Weapons
  
 ####Weapon Name : Depth Charge
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|210|8|1|70|70|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|210|8|1|1|70|70|

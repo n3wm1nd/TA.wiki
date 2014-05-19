@@ -20,6 +20,6 @@ Description :Skirmish Kbot (Combat Auto-Repair)
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|365|4|0.94|280|297.8723449707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|365|4|0.94|1|280|297.8723449707|

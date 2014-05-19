@@ -20,6 +20,6 @@ Description :Mobile Rocket Launcher
 ### Weapons
  
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1365|45|16|1200|75|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1365|45|16|1|1200|75|

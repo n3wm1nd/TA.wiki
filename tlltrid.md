@@ -16,6 +16,6 @@ Description :Floating Plasma Battery
 ### Weapons
  
 ####Weapon Name : MINI ATAD
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1100|6|2|1500|750|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1100|6|2|1|1500|750|

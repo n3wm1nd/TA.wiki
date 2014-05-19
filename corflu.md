@@ -16,6 +16,6 @@ Description :Total Annihilation TSAR Bomber (CORE)
 ### Weapons
  
 ####Weapon Name : Influence Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|9000|2315|2|820800|410400|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|9000|2315|2|1|820800|410400|

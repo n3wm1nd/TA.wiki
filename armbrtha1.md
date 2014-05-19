@@ -16,6 +16,6 @@ Description :Heavy Long Range Plasma Cannon
 ### Weapons
  
 ####Weapon Name : BerthaCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|8500|146|6|5225|870.83331298828|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|8500|146|6|1|5225|870.83331298828|

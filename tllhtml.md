@@ -20,12 +20,12 @@ Description :Heavy Combat Mechbot
 ### Weapons
  
 ####Weapon Name : Heavy Gauss Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|700|62.5|0.60|600|999.99993896484|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|700|62.5|0.60|1|600|999.99993896484|
 ### Weapons
  
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|580|72.5|1.5|345|230|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|580|72.5|1.5|1|345|230|

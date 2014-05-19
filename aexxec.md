@@ -20,6 +20,6 @@ Description :Heavy Assault Kbot
 ### Weapons
  
 ####Weapon Name : Annihilator Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|255|4|0.33|150|454.54544067383|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|255|4|0.33|1|150|454.54544067383|

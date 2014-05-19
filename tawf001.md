@@ -16,6 +16,6 @@ Description :Beam Laser Turret
 ### Weapons
  
 ####Weapon Name : BeamLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|535|4|0.10|50|500|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|535|4|0.10|1|50|500|

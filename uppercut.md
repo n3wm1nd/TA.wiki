@@ -20,18 +20,18 @@ Description :Tactical Nuclear Submarine
 ### Weapons
  
 ####Weapon Name : UW_Nuke
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|5120|384|2|6000|3000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|5120|384|2|1|6000|3000|
 ### Weapons
  
 ####Weapon Name : AdvTorpedo
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|690|8|1.5|500|333.33334350586|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|690|8|1.5|1|500|333.33334350586|
 ### Weapons
  
 ####Weapon Name : AdvancedTorpedo
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|600|8|2|250|125|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|600|8|2|1|250|125|

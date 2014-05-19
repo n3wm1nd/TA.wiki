@@ -20,24 +20,24 @@ Description :Commander
 ### Weapons
  
 ####Weapon Name : Commander Lightning Beam
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|435|6|0.69|300|434.78262329102|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|435|6|0.69|1|300|434.78262329102|
 ### Weapons
  
 ####Weapon Name : PersonalShield
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|10|4|1|100|100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|10|4|1|1|100|100|
 ### Weapons
  
 ####Weapon Name : Disintegrator
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|310|18|0.40|999999|2499997.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|310|18|0.40|1|999999|2499997.5|
 ### Weapons
  
 ####Weapon Name : J7NSLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|300|6|0.89|225|252.80899047852|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|300|6|0.89|1|225|252.80899047852|

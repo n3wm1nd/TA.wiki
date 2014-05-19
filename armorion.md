@@ -19,7 +19,7 @@ Description :Heavy Carpet Bomber
 |0.06|0.00|357|100|
 ### Weapons
  
-####Weapon Name : Heavy Bombs x22
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|75|20|600|30|
+####Weapon Name : Heavy Bombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|75|20|22|600|660|

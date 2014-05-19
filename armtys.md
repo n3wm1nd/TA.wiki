@@ -20,6 +20,6 @@ Description :Land Attack Helicopter
 ### Weapons
  
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|310|24|1|120|120|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|310|24|1|1|120|120|

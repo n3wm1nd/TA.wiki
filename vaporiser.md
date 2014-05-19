@@ -20,12 +20,12 @@ Description :High Energy Laser Tank
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|30|4|1800|450|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|30|4|1|1800|450|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|30|4|1800|450|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|30|4|1|1800|450|

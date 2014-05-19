@@ -20,18 +20,18 @@ Description :All-Terrain Bantha Brother's
 ### Weapons
  
 ####Weapon Name : Advanced Krogoth Plasma Shot
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|910|50|0.80|490|612.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|910|50|0.80|1|490|612.5|
 ### Weapons
  
 ####Weapon Name : Hyper Beam Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|972|7.5|2.5|2643|1057.1999511719|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|972|7.5|2.5|1|2643|1057.1999511719|
 ### Weapons
  
 ####Weapon Name : Advanced Krogoth Heavy Rockets
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1127|40|3|240|80|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1127|40|3|1|240|80|

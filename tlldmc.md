@@ -16,6 +16,6 @@ Description :Dark Matter Cannon
 ### Weapons
  
 ####Weapon Name : Dark Matter Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1620|195|16|12500|781.25|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1620|195|16|1|12500|781.25|

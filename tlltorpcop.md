@@ -19,7 +19,7 @@ Description :Anti Sub Copter
 |0.07|0.10|270|885|
 ### Weapons
  
-####Weapon Name : Torpedo Launcher x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|450|12|10|250|25|
+####Weapon Name : Torpedo Launcher
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|450|12|10|3|250|75|

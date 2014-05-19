@@ -19,7 +19,7 @@ Description :Fast Assault Tank
 |0.5|0.56|75|220|
 ### Weapons
  
-####Weapon Name : E.M.G. x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|180|4|0.40|18|45|
+####Weapon Name : E.M.G.
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|180|4|0.40|3|18|135|

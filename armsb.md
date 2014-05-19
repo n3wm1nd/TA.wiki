@@ -19,7 +19,7 @@ Description :Seaplane Bomber
 |0.06|0.00|267.|392|
 ### Weapons
  
-####Weapon Name : SeaAdvancedBombs x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|50|0.14|210|1500|
+####Weapon Name : SeaAdvancedBombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|50|0.14|5|210|7500|

@@ -20,12 +20,12 @@ Description :Anti T3/T4 Sniper Kbot
 ### Weapons
  
 ####Weapon Name : Grim Canon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1350|37.5|8|7500|937.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1350|37.5|8|1|7500|937.5|
 ### Weapons
  
 ####Weapon Name : Wolf Missile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|50|3.09|350|113.26860809326|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|50|3.09|1|350|113.26860809326|

@@ -20,6 +20,6 @@ Description :Heavy Artillery Mech
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1450|128|7|3600|514.28570556641|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1450|128|7|1|3600|514.28570556641|

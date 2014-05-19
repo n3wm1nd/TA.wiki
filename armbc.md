@@ -20,18 +20,18 @@ Description :Heavy Artillery Batleship
 ### Weapons
  
 ####Weapon Name : Bertha Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|2500|75|0.69|490|710.14495849609|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|2500|75|0.69|1|490|710.14495849609|
 ### Weapons
  
 ####Weapon Name : CruiserCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|740|8|1.20|220|183.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|740|8|1.20|1|220|183.33332824707|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|24|0.18|130|722.22216796875|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|24|0.18|1|130|722.22216796875|

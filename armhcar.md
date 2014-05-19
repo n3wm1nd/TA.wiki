@@ -20,18 +20,18 @@ Description :Command Carrier
 ### Weapons
  
 ####Weapon Name : Heavy Guided Rockets
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1500|32|0.85|300|352.94116210938|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1500|32|0.85|1|300|352.94116210938|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|0|4|1|1|1|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|
 ### Weapons
  
 ####Weapon Name : Operational Nuclear Missile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|5120|384|2|4800|2400|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|5120|384|2|1|4800|2400|

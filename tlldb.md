@@ -16,18 +16,18 @@ Description :Very Heavy Anti-Air Hybrid Gun
 ### Weapons
  
 ####Weapon Name : Dragon Breath Flak Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1150|96|0.40|5|12.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1150|96|0.40|1|5|12.5|
 ### Weapons
  
 ####Weapon Name : Dragons Breath Missile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1800|70|1.70|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1800|70|1.70|1|5|2.9411764144897|
 ### Weapons
  
 ####Weapon Name : Dragons Breath Missile
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1800|70|1.70|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1800|70|1.70|1|5|2.9411764144897|

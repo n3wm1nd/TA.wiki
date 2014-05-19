@@ -20,18 +20,18 @@ Description :Assault Mech
 ### Weapons
  
 ####Weapon Name : ImpulsionBlaster
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|465|32|0.69|336|486.95651245117|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|465|32|0.69|1|336|486.95651245117|
 ### Weapons
  
 ####Weapon Name : DEEEEEEEEEEEEEWWWWWMMMM
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|7|5|2500|500|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|7|5|1|2500|500|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|48|2.75|360|130.90908813477|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|48|2.75|1|360|130.90908813477|

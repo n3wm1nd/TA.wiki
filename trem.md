@@ -20,6 +20,6 @@ Description :Heavy Artillery Vehicle
 ### Weapons
  
 ####Weapon Name : RapidArtillery
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1300|80|0.40|295|737.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1300|80|0.40|1|295|737.5|

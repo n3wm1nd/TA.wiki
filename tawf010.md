@@ -16,18 +16,18 @@ Description :Heavy Rocket Defense Weapon
 ### Weapons
  
 ####Weapon Name : Tachyon Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1200|24|2|330|165|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1200|24|2|1|330|165|
 ### Weapons
  
 ####Weapon Name : Mammoth Rocket Pack
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1050|50.5|9|2100|233.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1050|50.5|9|1|2100|233.33332824707|
 ### Weapons
  
 ####Weapon Name : Mammoth Rocket Pack
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1050|50.5|9|2100|233.33332824707|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1050|50.5|9|1|2100|233.33332824707|

@@ -19,7 +19,7 @@ Description :Strategic Bomber
 |0.06|0.04|281.|402|
 ### Weapons
  
-####Weapon Name : AdvancedBombs x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1280|97|0.14|230|1642.8571777344|
+####Weapon Name : AdvancedBombs
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1280|97|0.14|5|230|8214.2861328125|

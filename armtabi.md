@@ -16,6 +16,6 @@ Description :Total Annihilation TSAR bomber (ARMS)
 ### Weapons
  
 ####Weapon Name : Tabitha Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|8550|2180|2|700200|350100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|8550|2180|2|1|700200|350100|

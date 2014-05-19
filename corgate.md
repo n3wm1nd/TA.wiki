@@ -16,6 +16,6 @@ Description :Plasma Deflector
 ### Weapons
  
 ####Weapon Name : PlasmaRepulsor
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|4|1|100|100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|4|1|1|100|100|

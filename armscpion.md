@@ -20,18 +20,18 @@ Description :Very Heavy Stealth Amphibious Tank
 ### Weapons
  
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|620|24|2.09|200|95.693786621094|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|620|24|2.09|1|200|95.693786621094|
 ### Weapons
  
 ####Weapon Name : Lightning Gun
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|320|4|2|200|100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|320|4|2|1|200|100|
 ### Weapons
  
 ####Weapon Name : Guided Torpedo
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|400|8|3|300|100|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|400|8|3|1|300|100|

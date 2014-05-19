@@ -20,6 +20,6 @@ Description :Stealthy Armed Transport
 ### Weapons
  
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|520|16|10|6400|640|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|520|16|10|1|6400|640|

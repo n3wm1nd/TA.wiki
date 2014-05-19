@@ -20,6 +20,6 @@ Description :Very Heavy Missile Tank
 ### Weapons
  
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|840|48.5|7.5|1250|166.66667175293|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|840|48.5|7.5|1|1250|166.66667175293|

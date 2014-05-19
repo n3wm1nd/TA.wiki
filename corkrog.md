@@ -19,31 +19,31 @@ Description :Experimental Assault Kbot
 |0.10|0.71|33.5|380|
 ### Weapons
  
-####Weapon Name : GaussCannon x5
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|590|56|1|525|525|
+####Weapon Name : GaussCannon
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|590|56|1|5|525|2625|
 ### Weapons
  
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|6|4|5000|1250|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|6|4|1|5000|1250|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|800|48|2|560|280|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|800|48|2|1|560|280|
 ### Weapons
  
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|125|62.5|0.10|500|5000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|125|62.5|0.10|1|500|5000|
 ### Weapons
  
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|125|62.5|0.10|500|5000|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|125|62.5|0.10|1|500|5000|

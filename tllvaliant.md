@@ -19,25 +19,25 @@ Description :tllvaliant
 |0.01|0.37|40.2|100|
 ### Weapons
  
-####Weapon Name : Capital Ship Minigun x2
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|900|40|0.5|32|64|
+####Weapon Name : Capital Ship Minigun
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|900|40|0.5|2|32|128|
 ### Weapons
  
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1600|130|0.80|5000|6250|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1600|130|0.80|1|5000|6250|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|525|4|1.79|700|391.06146240234|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|525|4|1.79|1|700|391.06146240234|
 ### Weapons
  
 ####Weapon Name : Mini Ion Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|150|36|10000|277.77777099609|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|150|36|1|10000|277.77777099609|

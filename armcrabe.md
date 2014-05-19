@@ -20,12 +20,12 @@ Description :All-Terrain Kbot Biomechanics
 ### Weapons
  
 ####Weapon Name : Crabe Cannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1200|165|3.20|1450|453.125|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1200|165|3.20|1|1450|453.125|
 ### Weapons
  
-####Weapon Name : Heavy Rocket x3
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1000|60|12|1650|137.5|
+####Weapon Name : Heavy Rocket
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1000|60|12|3|1650|412.5|

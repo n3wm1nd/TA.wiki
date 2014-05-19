@@ -20,6 +20,6 @@ Description :Torpedo Seaplane
 ### Weapons
  
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|500|8|8|960|120|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|500|8|8|1|960|120|

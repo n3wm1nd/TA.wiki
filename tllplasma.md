@@ -16,6 +16,6 @@ Description :Pop-Up Heavy Cannon
 ### Weapons
  
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1520|76|1.79|345|192.73742675781|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1520|76|1.79|1|345|192.73742675781|

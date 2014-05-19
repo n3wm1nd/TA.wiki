@@ -20,6 +20,6 @@ Description :Rocket Tank
 ### Weapons
  
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|750|24|6|315|52.5|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|750|24|6|1|315|52.5|

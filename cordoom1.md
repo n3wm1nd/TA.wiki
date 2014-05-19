@@ -16,18 +16,18 @@ Description :Hight Energy Weapon
 ### Weapons
  
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|1450|26|5|16000|3200|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|1450|26|5|1|16000|3200|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|950|6|0.44|575|1306.8182373047|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|950|6|0.44|1|575|1306.8182373047|
 ### Weapons
  
 ####Weapon Name : L2DeckLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|650|4|0.30|150|499.99996948242|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|650|4|0.30|1|150|499.99996948242|

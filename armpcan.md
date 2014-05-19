@@ -15,7 +15,7 @@ Description :Long Range Plasma Cannon
  
 ### Weapons
  
-####Weapon Name : Singularity Bomb Cannon x20
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|6800|96|7|1|0.14285714924335|
+####Weapon Name : Singularity Bomb Cannon
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|6800|96|7|20|1|2.8571429252625|

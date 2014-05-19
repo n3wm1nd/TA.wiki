@@ -20,6 +20,6 @@ Description :Heavy Plasma Kbot
 ### Weapons
  
 ####Weapon Name : HeavyPlasma
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|700|120|6.75|800|118.51851654053|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|700|120|6.75|1|800|118.51851654053|

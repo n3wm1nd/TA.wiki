@@ -20,6 +20,6 @@ Description :Rapid Assault Flak-Resistant Gunship
 ### Weapons
  
 ####Weapon Name : Sabotrocket
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|420|16|1.10|400|363.63635253906|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|420|16|1.10|1|400|363.63635253906|

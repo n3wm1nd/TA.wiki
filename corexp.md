@@ -16,6 +16,6 @@ Description :Armed Metal Extractor
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :------- | :------- |
-|460|6|0.37|75|202.70269775391|
+| Range | Aoe | Reload | Burst | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
+|460|6|0.37|1|75|202.70269775391|
