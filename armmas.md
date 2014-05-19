@@ -8,6 +8,11 @@ Description :Deep Core Metal Extractor, Amphibious
 | :--------- | :---------- | :-------- | :-------- |
 |5430|69600|85800|3146|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|250|0|0|2500|0|
+ 
 ### Weapons
  
 ####Weapon Name : ExtractorShield

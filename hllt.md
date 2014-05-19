@@ -8,6 +8,11 @@ Description :Anti-Swarm Double LLT
 | :--------- | :---------- | :-------- | :-------- |
 |275|4332|6448|1500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|100|
+ 
 ### Weapons
  
 ####Weapon Name : LightLaser

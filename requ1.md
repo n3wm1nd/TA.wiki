@@ -8,6 +8,11 @@ Description :Tactical Mobile Nuclear Tank
 | :--------- | :---------- | :-------- | :-------- |
 |3901|43467|98945|2500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.80000001192093|0|0|2|10|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

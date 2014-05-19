@@ -8,6 +8,11 @@ Description :Hero (Core)
 | :--------- | :---------- | :-------- | :-------- |
 |284500|1670000|2600000|1250000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|1000|3000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

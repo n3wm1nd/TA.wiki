@@ -8,6 +8,11 @@ Description :Depthcharge Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |270|2358|4180|1015|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0.10000000149012|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : DepthCharge

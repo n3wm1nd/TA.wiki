@@ -8,6 +8,11 @@ Description :Very Heavy Assault Hovercraft
 | :--------- | :---------- | :-------- | :-------- |
 |1691|15360|20531|6516|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.5999999046326|0|2.5999999046326|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

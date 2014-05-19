@@ -8,6 +8,11 @@ Description :Heavy Combat Mechbot
 | :--------- | :---------- | :-------- | :-------- |
 |15950|27446|91545|68560|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.5|0|0.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

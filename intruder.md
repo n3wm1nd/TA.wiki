@@ -8,6 +8,11 @@ Description :Amphibious Heavy Assault Transport
 | :--------- | :---------- | :-------- | :-------- |
 |1264|15010|14177|12500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.9000000953674|0|2.5999999046326|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

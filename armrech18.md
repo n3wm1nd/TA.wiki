@@ -8,3 +8,8 @@ Description :Unlocks Advanced Units
 | :--------- | :---------- | :-------- | :-------- |
 |5600|45000|50000|6000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 

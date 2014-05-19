@@ -8,6 +8,11 @@ Description :Mobile Radar
 | :--------- | :---------- | :-------- | :-------- |
 |292|355|3853|835|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|70|0|0|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

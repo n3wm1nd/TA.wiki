@@ -8,6 +8,11 @@ Description :Pop-Up Heavy Laser
 | :--------- | :---------- | :-------- | :-------- |
 |661|1875|12381|1588|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

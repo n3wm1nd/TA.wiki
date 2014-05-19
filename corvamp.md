@@ -8,6 +8,11 @@ Description :Stealth Fighter
 | :--------- | :---------- | :-------- | :-------- |
 |120|15000|9055|600|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|15|0|15|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

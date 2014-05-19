@@ -8,6 +8,11 @@ Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
 | :--------- | :---------- | :-------- | :-------- |
 |274840|1178502|999999|3920|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Ion Cannon

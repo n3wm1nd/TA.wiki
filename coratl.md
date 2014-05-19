@@ -8,6 +8,11 @@ Description :Advanced Torpedo Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |1079|8638|10875|1562|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0.10000000149012|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : LongRangeTorpedo

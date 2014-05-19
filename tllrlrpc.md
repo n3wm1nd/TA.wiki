@@ -8,6 +8,11 @@ Description :Rapid-Fire Long Range Laser Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |43584|233949|615189|41980|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|200|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Ultra lightning Weapon2

@@ -8,6 +8,11 @@ Description :Advanced T1  Amphibious Construction Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |1535|25400|8150|1895|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|15|0.15000000596046|15|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

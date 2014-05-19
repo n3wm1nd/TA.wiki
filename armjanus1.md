@@ -8,6 +8,11 @@ Description :Twin Heavy Rocket Launcher (Boost)
 | :--------- | :---------- | :-------- | :-------- |
 |466|3261|3545|1100|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.5|0|0.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

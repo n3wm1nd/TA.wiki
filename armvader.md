@@ -8,6 +8,11 @@ Description :Crawling Bomb
 | :--------- | :---------- | :-------- | :-------- |
 |61|5473|7901|400|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0.10000000149012|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

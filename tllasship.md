@@ -8,6 +8,11 @@ Description :Sub Exterminator
 | :--------- | :---------- | :-------- | :-------- |
 |1126|15112|23300|1899|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2|0|10|1|50|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

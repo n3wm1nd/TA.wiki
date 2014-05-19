@@ -8,3 +8,8 @@ Description :Converts upto 3072 Energy to Metal
 | :--------- | :---------- | :-------- | :-------- |
 |5280|161660|95000|6900|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 

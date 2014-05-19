@@ -8,6 +8,11 @@ Description :Anti Experimental Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |18789|199413|254864|65000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Annihilator Weapon Nebraska

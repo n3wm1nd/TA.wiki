@@ -8,6 +8,11 @@ Description :Super Tachyon Accelerator
 | :--------- | :---------- | :-------- | :-------- |
 |16000|162563|252071|35000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|2000|
+ 
 ### Weapons
  
 ####Weapon Name : ATA

@@ -8,6 +8,11 @@ Description :T3 Rapid-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |273094|1803644|2772961|104440|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : RapidfireLRPC

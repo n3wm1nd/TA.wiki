@@ -8,6 +8,11 @@ Description :Anti-Air Misile tank
 | :--------- | :---------- | :-------- | :-------- |
 |122|1710|5141|1310|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.5|0|0.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

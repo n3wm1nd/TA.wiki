@@ -8,6 +8,11 @@ Description :Heavy Flak Hovercraft
 | :--------- | :---------- | :-------- | :-------- |
 |1600|16447|30005|3600|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.80000001192093|0|0.30000001192093|0|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

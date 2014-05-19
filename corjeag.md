@@ -8,6 +8,11 @@ Description :Anti-Air Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |122|2150|5145|1412|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.60000002384186|0|0.60000002384186|5|10|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

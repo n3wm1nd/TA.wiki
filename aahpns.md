@@ -8,6 +8,11 @@ Description :Builds T2 Hovercrafts
 | :--------- | :---------- | :-------- | :-------- |
 |4520|35422|16220|5005|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|50|0|0|300|300|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Light Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- |
 |87|264|1646|456|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|50|
+ 
 ### Weapons
  
 ####Weapon Name : Missiles

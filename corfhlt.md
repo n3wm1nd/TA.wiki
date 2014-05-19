@@ -8,6 +8,11 @@ Description :Floating Heavy Laser Tower
 | :--------- | :---------- | :-------- | :-------- |
 |558|5812|12651|3927|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0|0|200|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

@@ -8,6 +8,11 @@ Description :Expermental Vechile Plant
 | :--------- | :---------- | :-------- | :-------- |
 |14600|47000|62000|10500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0.5|100|250|2500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

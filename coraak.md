@@ -8,6 +8,11 @@ Description :Heavy Amphibious Anti-Air Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |608|5814|7581|1280|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Mobile Energy Weapon
 | :--------- | :---------- | :-------- | :-------- |
 |1155|8797|31208|2685|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|7|0|0|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

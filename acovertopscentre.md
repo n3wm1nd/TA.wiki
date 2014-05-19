@@ -8,6 +8,11 @@ Description :Builds T4 Con
 | :--------- | :---------- | :-------- | :-------- |
 |75000|10000000|250000|36000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|180|0|0|250|250|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

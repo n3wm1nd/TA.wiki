@@ -8,6 +8,11 @@ Description :Tactical Nuke Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |754|13067|58927|3200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : TacticalNuke

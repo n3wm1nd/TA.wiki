@@ -8,6 +8,11 @@ Description :Flagship
 | :--------- | :---------- | :-------- | :-------- |
 |32122|238406|299523|71250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|150|0|150|100|1000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

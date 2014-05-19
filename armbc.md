@@ -8,6 +8,11 @@ Description :Heavy Artillery Batleship
 | :--------- | :---------- | :-------- | :-------- |
 |7604|69731|89730|21420|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|48|0|50|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

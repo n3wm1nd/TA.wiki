@@ -8,6 +8,11 @@ Description :Very Heavy Missile Tank
 | :--------- | :---------- | :-------- | :-------- |
 |1167|24945|25956|3050|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1|0|1|3|20|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

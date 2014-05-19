@@ -8,6 +8,11 @@ Description :Laser Hovertank
 | :--------- | :---------- | :-------- | :-------- |
 |215|2793|5223|875|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.5999999046326|0|2.7000000476837|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Destroyer
 | :--------- | :---------- | :-------- | :-------- |
 |1021|5756|13368|2800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.8999999761581|0|1.8999999761581|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

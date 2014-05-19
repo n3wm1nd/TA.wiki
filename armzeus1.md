@@ -8,6 +8,11 @@ Description :Heavy Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |429|5668|7252|4975|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.1000000238419|0|1.1000000238419|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

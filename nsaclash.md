@@ -8,6 +8,11 @@ Description :Assault Hovertank
 | :--------- | :---------- | :-------- | :-------- |
 |600|12211|12907|3465|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|3.5|0|3.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

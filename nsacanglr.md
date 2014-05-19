@@ -8,6 +8,11 @@ Description :Anti-Submarine HoverCraft
 | :--------- | :---------- | :-------- | :-------- |
 |354|3103|7016|733|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.6000000238419|0|1.6000000238419|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

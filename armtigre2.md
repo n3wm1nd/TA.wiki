@@ -8,6 +8,11 @@ Description :All-Terrain Assault evo Tank
 | :--------- | :---------- | :-------- | :-------- |
 |4260|92567|76193|16850|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.1000000238419|0|0.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

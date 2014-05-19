@@ -8,6 +8,11 @@ Description :Heavy Armored Air Transport
 | :--------- | :---------- | :-------- | :-------- |
 |650|8067|17143|2775|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|21|0|3|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

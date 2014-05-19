@@ -8,6 +8,11 @@ Description :Mortar/Skirmish Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |253|5849|7693|1150|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.80000001192093|0|0.80000001192093|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :All-Terrain Siege Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |13450|364500|356483|84000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|7.5|0|7.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

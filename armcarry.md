@@ -8,6 +8,11 @@ Description :Aircraft Carrier with Anti-Nuke
 | :--------- | :---------- | :-------- | :-------- |
 |1572|71257|85394|7640|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|25|0|250|1500|1500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

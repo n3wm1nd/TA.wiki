@@ -8,6 +8,11 @@ Description :Produces All-Terrain Kbots
 | :--------- | :---------- | :-------- | :-------- |
 |2300|9707|14004|2234|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|80|80|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

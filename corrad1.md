@@ -8,3 +8,8 @@ Description :Medium Warning System
 | :--------- | :---------- | :-------- | :-------- |
 |94|600|1137|121|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|4|0|4|0|0|
+ 

@@ -8,6 +8,11 @@ Description :Combat Engineer
 | :--------- | :---------- | :-------- | :-------- |
 |201|2793|4302|640|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|12|0.11999999731779|12|25|25|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

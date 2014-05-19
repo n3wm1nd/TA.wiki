@@ -8,6 +8,11 @@ Description :Heavy Crawling Bomb
 | :--------- | :---------- | :-------- | :-------- |
 |372|1741|14993|655|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0.10000000149012|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

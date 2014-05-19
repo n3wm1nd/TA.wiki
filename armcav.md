@@ -8,6 +8,11 @@ Description :All-Terrain - Multipurpose Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |2177|14328|16520|6175|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|20|0|30|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

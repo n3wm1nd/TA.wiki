@@ -8,6 +8,11 @@ Description :Long Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |4184|60680|85185|4200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : BerthaCannon

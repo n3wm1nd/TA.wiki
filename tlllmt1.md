@@ -8,6 +8,11 @@ Description :Boosted Light Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- |
 |174|343|1646|798|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|50|
+ 
 ### Weapons
  
 ####Weapon Name : Missiles x2

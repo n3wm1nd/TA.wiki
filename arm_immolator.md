@@ -8,6 +8,11 @@ Description :Plasma Tower
 | :--------- | :---------- | :-------- | :-------- |
 |2152|115165|43900|2800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|1200|
+ 
 ### Weapons
  
 ####Weapon Name : IntimidatorCannon

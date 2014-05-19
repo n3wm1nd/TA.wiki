@@ -8,6 +8,11 @@ Description :Heavy Laser Tower
 | :--------- | :---------- | :-------- | :-------- |
 |414|4398|9575|2325|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|200|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

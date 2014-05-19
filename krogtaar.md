@@ -8,6 +8,11 @@ Description :Heavy Weapons Mech
 | :--------- | :---------- | :-------- | :-------- |
 |6784|50499|101125|40000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|3|0|3|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

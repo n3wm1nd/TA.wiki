@@ -8,3 +8,8 @@ Description :Long-Range Radar
 | :--------- | :---------- | :-------- | :-------- |
 |522|17920|11960|330|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|17|0|17|0|0|
+ 

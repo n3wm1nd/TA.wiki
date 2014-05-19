@@ -8,6 +8,11 @@ Description :Mini Mobile Fortress
 | :--------- | :---------- | :-------- | :-------- |
 |12000|100000|68000|50000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.7999999523163|0|2.7999999523163|0|500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

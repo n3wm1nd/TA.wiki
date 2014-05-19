@@ -8,6 +8,11 @@ Description :Advanced Crawling Bomb
 | :--------- | :---------- | :-------- | :-------- |
 |506|24723|16975|320|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.20000000298023|0|0.20000000298023|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

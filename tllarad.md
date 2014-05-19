@@ -8,3 +8,8 @@ Description :Long Range Radar Tower
 | :--------- | :---------- | :-------- | :-------- |
 |431|1950|5050|432|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|60|0|0|0|0|
+ 

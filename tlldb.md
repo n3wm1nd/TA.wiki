@@ -8,6 +8,11 @@ Description :Very Heavy Anti-Air Hybrid Gun
 | :--------- | :---------- | :-------- | :-------- |
 |10800|54000|262240|9500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Dragon Breath Flak Cannon

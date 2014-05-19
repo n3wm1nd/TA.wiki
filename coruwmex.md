@@ -8,3 +8,8 @@ Description :Extracts Metal
 | :--------- | :---------- | :-------- | :-------- |
 |56|519|1887|185|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2|0|0|50|0|
+ 

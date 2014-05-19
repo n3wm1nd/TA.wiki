@@ -8,6 +8,11 @@ Description :Magnesium FireBall Tank (anti spam)
 | :--------- | :---------- | :-------- | :-------- |
 |651|9982|9523|4528|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.80000001192093|0|0.69999998807907|0|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

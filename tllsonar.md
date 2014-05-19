@@ -8,3 +8,8 @@ Description :Locates Water Units
 | :--------- | :---------- | :-------- | :-------- |
 |22|423|931|54|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|9|0|8|0|0|
+ 

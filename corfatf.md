@@ -8,3 +8,8 @@ Description :Enhanced Radar Targeting
 | :--------- | :---------- | :-------- | :-------- |
 |749|7080|10302|1375|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|150|0|0|0|0|
+ 

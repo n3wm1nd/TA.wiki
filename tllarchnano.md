@@ -8,6 +8,11 @@ Description :Ampibious Repair Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |357|2636|13917|1705|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|3|0.30000001192093|5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

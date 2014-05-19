@@ -8,6 +8,11 @@ Description :Multiple Energy Defense
 | :--------- | :---------- | :-------- | :-------- |
 |717|8764|13004|2552|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|160|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

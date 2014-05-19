@@ -8,6 +8,11 @@ Description :Fast Gunship
 | :--------- | :---------- | :-------- | :-------- |
 |213|2649|11657|380|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.80000001192093|0|0.75|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

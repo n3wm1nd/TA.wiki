@@ -8,6 +8,11 @@ Description :Very Heavy Anti-Air Flak Gun
 | :--------- | :---------- | :-------- | :-------- |
 |17760|1231120|220000|8500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : AdvancedFlakCannon

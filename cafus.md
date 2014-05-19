@@ -8,3 +8,8 @@ Description :Enhanced Energy Output / Storage
 | :--------- | :---------- | :-------- | :-------- |
 |10500|85000|260000|10000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|3200|0|51200|
+ 

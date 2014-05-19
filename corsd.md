@@ -8,3 +8,8 @@ Description :Intrusion Countermeasure System
 | :--------- | :---------- | :-------- | :-------- |
 |698|6363|11955|2500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|125|0|0|0|0|
+ 

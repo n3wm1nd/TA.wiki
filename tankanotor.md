@@ -8,6 +8,11 @@ Description :Heavy Rocket Tank
 | :--------- | :---------- | :-------- | :-------- |
 |3902|19602|26784|5800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|25|0|25|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

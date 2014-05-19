@@ -8,6 +8,11 @@ Description :Tech Level 1
 | :--------- | :---------- | :-------- | :-------- |
 |134|1979|4160|1290|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|10|0.10000000149012|10|50|50|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

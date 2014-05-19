@@ -8,6 +8,11 @@ Description :Light Laser Tower
 | :--------- | :---------- | :-------- | :-------- |
 |81|637|2662|560|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|100|
+ 
 ### Weapons
  
 ####Weapon Name : LightLaser

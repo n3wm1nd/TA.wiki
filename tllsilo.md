@@ -8,6 +8,11 @@ Description :Nuclear Missile Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |12500|45000|220000|4220|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : CoreNuclearMissile

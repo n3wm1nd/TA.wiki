@@ -8,6 +8,11 @@ Description :Armed Metal Extractor
 | :--------- | :---------- | :-------- | :-------- |
 |220|2264|4500|1300|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|5|0|0|75|0|
+ 
 ### Weapons
  
 ####Weapon Name : LightLaser

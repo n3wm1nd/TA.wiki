@@ -8,6 +8,11 @@ Description :Tactical Nuclear Submarine
 | :--------- | :---------- | :-------- | :-------- |
 |32404|165704|195000|2870|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.40000000596046|0|250|0|2500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

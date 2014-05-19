@@ -8,3 +8,8 @@ Description :Short-Range Jamming Device
 | :--------- | :---------- | :-------- | :-------- |
 |109|4791|4577|960|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|25|0|0|0|0|
+ 

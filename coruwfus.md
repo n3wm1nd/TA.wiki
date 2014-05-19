@@ -8,3 +8,8 @@ Description :Produces Energy / Storage
 | :--------- | :---------- | :-------- | :-------- |
 |4500|37000|115200|5350|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|1280|0|2560|
+ 

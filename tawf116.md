@@ -8,6 +8,11 @@ Description :Extended Armour Assault Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |947|4130|5700|2500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.2000000476837|0|1.2000000476837|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

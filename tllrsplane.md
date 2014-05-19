@@ -8,6 +8,11 @@ Description :Radar/Sonar Stealth Plane
 | :--------- | :---------- | :-------- | :-------- |
 |315|1822|15918|900|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|35|0|35|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :All-Terrain Bantha Brother's
 | :--------- | :---------- | :-------- | :-------- |
 |19412|236421|286143|66912|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|46|0|5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

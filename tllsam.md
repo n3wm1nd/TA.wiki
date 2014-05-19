@@ -8,6 +8,11 @@ Description :SAM Tower
 | :--------- | :---------- | :-------- | :-------- |
 |479|2843|8413|2295|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|12|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : AA2Missile x2

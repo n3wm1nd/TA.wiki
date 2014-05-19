@@ -8,6 +8,11 @@ Description :Floating Plasma Deflector
 | :--------- | :---------- | :-------- | :-------- |
 |8900|46000|78000|5600|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|2000|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaRepulsor

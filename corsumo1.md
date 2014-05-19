@@ -8,6 +8,11 @@ Description :Very Heavily Armored Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |2420|33562|50975|20000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.7999999523163|0|2.7999999523163|0|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

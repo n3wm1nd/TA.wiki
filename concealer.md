@@ -8,6 +8,11 @@ Description :Radar-Jamming Hovercraft
 | :--------- | :---------- | :-------- | :-------- |
 |190|1869|6156|600|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|100|0|25|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

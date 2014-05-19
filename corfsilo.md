@@ -8,6 +8,11 @@ Description :Ultimate Nuclear Missile Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |152460|989624|542439|15100|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Ultimate Nuclear Missile

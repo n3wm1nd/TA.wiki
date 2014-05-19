@@ -8,6 +8,11 @@ Description :Tachyon Accelerator
 | :--------- | :---------- | :-------- | :-------- |
 |3685|82563|52071|8950|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|2000|
+ 
 ### Weapons
  
 ####Weapon Name : ATA

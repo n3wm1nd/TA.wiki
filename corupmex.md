@@ -8,3 +8,8 @@ Description :Enables jumps on large radius
 | :--------- | :---------- | :-------- | :-------- |
 |1062|6033|96444|1344|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 

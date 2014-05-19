@@ -8,6 +8,11 @@ Description :Shield Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |2370|9300|77166|1555|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|15|0|0|0|1500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

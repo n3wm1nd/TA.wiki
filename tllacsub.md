@@ -8,6 +8,11 @@ Description :Build Underwater Structures
 | :--------- | :---------- | :-------- | :-------- |
 |1112|7986|17151|365|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.89999997615814|0.89999997615814|18|50|50|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

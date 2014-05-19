@@ -8,6 +8,11 @@ Description :Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |375|2400|6500|1250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.2000000476837|0|1.1000000238419|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

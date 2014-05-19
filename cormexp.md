@@ -8,6 +8,11 @@ Description :Convertible Metal Extractor
 | :--------- | :---------- | :-------- | :-------- |
 |2219|12121|32500|2000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|12|0|0|500|0|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

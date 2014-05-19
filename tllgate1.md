@@ -8,6 +8,11 @@ Description :High Strength Plasma Deflector
 | :--------- | :---------- | :-------- | :-------- |
 |18000|124382|253485|3800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|2000|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaRepulsor

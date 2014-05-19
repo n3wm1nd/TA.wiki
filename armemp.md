@@ -8,6 +8,11 @@ Description :EMP Missile Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |1501|27167|79247|3000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : EMPMissile

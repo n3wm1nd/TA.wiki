@@ -8,6 +8,11 @@ Description :tllvaliant
 | :--------- | :---------- | :-------- | :-------- |
 |175000|220000|1000000|450000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|2.5|50|10000|10000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

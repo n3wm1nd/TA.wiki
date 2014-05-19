@@ -8,6 +8,11 @@ Description :Beam Laser Turret
 | :--------- | :---------- | :-------- | :-------- |
 |240|3345|6024|1290|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|100|
+ 
 ### Weapons
  
 ####Weapon Name : BeamLaser

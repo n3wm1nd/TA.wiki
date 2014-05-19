@@ -8,6 +8,11 @@ Description :Multi Launch Rocket System
 | :--------- | :---------- | :-------- | :-------- |
 |6240|89460|53231|4512|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|4.5|0|5.5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Builds T2 Hovercraft - Naval Series
 | :--------- | :---------- | :-------- | :-------- |
 |4600|38135|17520|5205|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|50|0|0|300|300|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

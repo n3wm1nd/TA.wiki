@@ -8,6 +8,11 @@ Description :Experimental Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |11200|133200|183296|58639|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.2000000476837|0|1.2000000476837|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

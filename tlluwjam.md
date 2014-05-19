@@ -8,3 +8,8 @@ Description :Sonar Jammer
 | :--------- | :---------- | :-------- | :-------- |
 |121|803|4912|250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|15|0|0|0|0|
+ 

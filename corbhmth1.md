@@ -8,6 +8,11 @@ Description :Geothermal Long Range Plasma Battery
 | :--------- | :---------- | :-------- | :-------- |
 |9000|120000|140000|7500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|1024|0|2048|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaBattery

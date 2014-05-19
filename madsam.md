@@ -8,6 +8,11 @@ Description :Hardened Missile Battery
 | :--------- | :---------- | :-------- | :-------- |
 |295|5750|5237|2000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|5|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : AA2Missile x4

@@ -8,3 +8,8 @@ Description :Automatically Repairs Aircraft
 | :--------- | :---------- | :-------- | :-------- |
 |451|8953|24760|718|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|10|0|100|
+ 

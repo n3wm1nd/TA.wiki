@@ -8,6 +8,11 @@ Description :Makes Advanced T1 Economy
 | :--------- | :---------- | :-------- | :-------- |
 |654|3358|4241.25|231|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|12.10000038147|0.5|20|100|400|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

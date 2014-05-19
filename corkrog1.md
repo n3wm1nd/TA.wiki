@@ -8,6 +8,11 @@ Description :Prototype Super-Heavy Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |157182|1577039|1192145|750000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|3000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

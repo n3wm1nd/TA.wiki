@@ -8,6 +8,11 @@ Description :Combar Engineer
 | :--------- | :---------- | :-------- | :-------- |
 |946.17498779297|2660.8950195312|10207.125|705.59997558594|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.1000000238419|0.20000000298023|25|50|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

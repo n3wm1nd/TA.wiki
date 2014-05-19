@@ -8,3 +8,8 @@ Description :Repairs and builds in large radius
 | :--------- | :---------- | :-------- | :-------- |
 |680|20000|10000|700|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|50|0|0|0|0|
+ 

@@ -8,6 +8,11 @@ Description :Long-Range Missile Tower
 | :--------- | :---------- | :-------- | :-------- |
 |1762|57660|37543|4355|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : ADVSAM

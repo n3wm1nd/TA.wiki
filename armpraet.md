@@ -8,6 +8,11 @@ Description :Experimental Shielded Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |18600|320000|344678|108000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.1000000238419|0|1.1000000238419|0|10000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

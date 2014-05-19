@@ -8,6 +8,11 @@ Description :Armored Mobile Blaster
 | :--------- | :---------- | :-------- | :-------- |
 |25892|791817|789620|16785|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|15200|0|0.60000002384186|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

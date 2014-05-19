@@ -8,3 +8,8 @@ Description :Watch Tower
 | :--------- | :---------- | :-------- | :-------- |
 |41|950|5372|283|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|12|0|0|0|0|
+ 

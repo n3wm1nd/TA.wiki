@@ -8,6 +8,11 @@ Description :Produces Energy / Storage
 | :--------- | :---------- | :-------- | :-------- |
 |15500|142000|298000|10200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|4096|0|40960|
+ 
 ### Weapons
  
 ####Weapon Name : FusionShield

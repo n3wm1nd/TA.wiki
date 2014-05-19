@@ -8,6 +8,11 @@ Description :Small Plasma Deflector
 | :--------- | :---------- | :-------- | :-------- |
 |1800|8000|77166|1000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|1500|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaRepulsor

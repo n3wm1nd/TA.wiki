@@ -8,6 +8,11 @@ Description :Advanced Nuclear ICBM Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |13200|175000|181243|7250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : CoreNuclearMissile

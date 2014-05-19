@@ -8,6 +8,11 @@ Description :Tech Level 2
 | :--------- | :---------- | :-------- | :-------- |
 |122|5685|11075|175|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0.20000000298023|13|50|50|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Heavy Strategic Bomber
 | :--------- | :---------- | :-------- | :-------- |
 |313|14365|34461|1371|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.60000002384186|0|0.60000002384186|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

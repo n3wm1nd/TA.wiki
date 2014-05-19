@@ -8,6 +8,11 @@ Description :Heavy Laser Hovercraft
 | :--------- | :---------- | :-------- | :-------- |
 |1211|14162|40450|4950|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|13|0|95|2|15|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Cruiser
 | :--------- | :---------- | :-------- | :-------- |
 |24061.529296875|584031.1875|360000.40625|8000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|30|3.75|60|100|750|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

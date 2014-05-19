@@ -8,6 +8,11 @@ Description :AK X-1 General Heavy Assault Vengence
 | :--------- | :---------- | :-------- | :-------- |
 |8850|113247|54000|48779|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.7999999523163|0|1.7999999523163|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

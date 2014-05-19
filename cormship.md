@@ -8,6 +8,11 @@ Description :Cruise Missile Ship
 | :--------- | :---------- | :-------- | :-------- |
 |2583|9628|22126|2250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.89999997615814|0|0.89999997615814|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

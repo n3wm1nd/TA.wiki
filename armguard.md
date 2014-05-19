@@ -8,6 +8,11 @@ Description :Medium Range Plasma Battery
 | :--------- | :---------- | :-------- | :-------- |
 |1645|11687|21377|2760|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|200|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaCannon

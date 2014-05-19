@@ -8,6 +8,11 @@ Description :Cloakable Assault KBot
 | :--------- | :---------- | :-------- | :-------- |
 |464|20234|23659|1798|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|5|0|51|0|500|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

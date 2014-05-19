@@ -8,3 +8,8 @@ Description :Perimeter Defense
 | :--------- | :---------- | :-------- | :-------- |
 |10|150|255|100|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 

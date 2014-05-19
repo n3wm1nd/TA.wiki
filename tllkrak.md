@@ -8,6 +8,11 @@ Description :Floating Plasma Battery
 | :--------- | :---------- | :-------- | :-------- |
 |4800|25000|39000|8200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Mortar Cannon

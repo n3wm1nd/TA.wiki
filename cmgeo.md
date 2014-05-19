@@ -8,3 +8,8 @@ Description :Hazardous Energy Source
 | :--------- | :---------- | :-------- | :-------- |
 |4900|94000|132000|4980|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|3200|0|3200|
+ 

@@ -8,6 +8,11 @@ Description :Heavy Helicopter Gunship
 | :--------- | :---------- | :-------- | :-------- |
 |875|12165|19800|2380|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|7|0|8|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

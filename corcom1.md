@@ -8,6 +8,11 @@ Description :Commander
 | :--------- | :---------- | :-------- | :-------- |
 |3000|5000|100000|3000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|4.0999999046326|100|5000|5000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,3 +8,8 @@ Description :Cloakable Jammer Tower
 | :--------- | :---------- | :-------- | :-------- |
 |226|7945|9955|712|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|40|0|0|0|0|
+ 

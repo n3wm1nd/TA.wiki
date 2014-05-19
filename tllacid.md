@@ -8,6 +8,11 @@ Description :Long Range Vertical Missile Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |6000|40000|89500|850|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|20|0|1|0|50|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

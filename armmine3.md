@@ -8,6 +8,11 @@ Description :Heavy Mine
 | :--------- | :---------- | :-------- | :-------- |
 |20|1250|125|10|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Crawlingbomb Dummy Weapon

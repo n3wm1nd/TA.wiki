@@ -8,6 +8,11 @@ Description :Krogoth Class All-Terrain Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |15489|241568|102487|69950|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|10.75|0|22.5|0|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

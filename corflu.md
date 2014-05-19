@@ -8,6 +8,11 @@ Description :Total Annihilation TSAR Bomber (CORE)
 | :--------- | :---------- | :-------- | :-------- |
 |600000|5000000|10000000|16500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Influence Cannon

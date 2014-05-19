@@ -8,6 +8,11 @@ Description :Builds Seaplanes
 | :--------- | :---------- | :-------- | :-------- |
 |3650|17903|21483|2121|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|1|0|850|250|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

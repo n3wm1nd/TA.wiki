@@ -8,6 +8,11 @@ Description :Salvo Fire Artillery
 | :--------- | :---------- | :-------- | :-------- |
 |4820|64100|35202|2943|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|5|0|5|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

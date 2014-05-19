@@ -8,6 +8,11 @@ Description :Produces Subs
 | :--------- | :---------- | :-------- | :-------- |
 |2000|2500|6520|3510|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|1.2000000476837|0|150|150|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

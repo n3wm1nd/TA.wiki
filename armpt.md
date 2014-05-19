@@ -8,6 +8,11 @@ Description :Scout Boat/Light Anti-Air Ship
 | :--------- | :---------- | :-------- | :-------- |
 |100|985|2062|224|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.20000000298023|0|0.20000000298023|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

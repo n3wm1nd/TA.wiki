@@ -8,6 +8,11 @@ Description :All-Terrain Long Range Plasma Cannon Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |4328|50341|106237|1950|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|10|0|10|0|100|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

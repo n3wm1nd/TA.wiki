@@ -8,3 +8,8 @@ Description :Long-Range Jamming Tower
 | :--------- | :---------- | :-------- | :-------- |
 |124|18304|9392|800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|125|0|0|0|0|
+ 

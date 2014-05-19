@@ -8,6 +8,11 @@ Description :Camouflaged Nuke Warhead
 | :--------- | :---------- | :-------- | :-------- |
 |1000|8000|500|150|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Crawlingbomb Dummy Weapon

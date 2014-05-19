@@ -8,6 +8,11 @@ Description :Torpedo & Depth Charge Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |2190|6520|8580|808|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.20000000298023|0|0.20000000298023|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Torpedo Launcher x2

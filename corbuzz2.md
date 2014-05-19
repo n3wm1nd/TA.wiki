@@ -8,6 +8,11 @@ Description :Rapid-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |42460|541404|880630|29960|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : RapidfireLRPC

@@ -8,6 +8,11 @@ Description :Command Carrier
 | :--------- | :---------- | :-------- | :-------- |
 |21852|594934|349755|15280|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|100|0|1000|2000|3000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

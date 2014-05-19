@@ -8,6 +8,11 @@ Description :Heavy Artillery Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |1951|45350|31103|2045|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.0999999046326|0|2.0999999046326|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

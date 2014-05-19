@@ -8,6 +8,11 @@ Description :Armored Assault Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |522|8722|11734|4350|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|7.5|0|25|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

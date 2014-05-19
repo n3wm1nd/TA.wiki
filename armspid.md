@@ -8,6 +8,11 @@ Description :All-Terrain EMP Bot
 | :--------- | :---------- | :-------- | :-------- |
 |166|3170|5090|750|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.69999998807907|0|0.69999998807907|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

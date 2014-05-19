@@ -8,3 +8,8 @@ Description :Advanced Geothermical reactor
 | :--------- | :---------- | :-------- | :-------- |
 |4100|491000|250000|2500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|5000|0|5000|
+ 

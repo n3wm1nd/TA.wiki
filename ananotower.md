@@ -8,3 +8,8 @@ Description :Hardened Nanotower
 | :--------- | :---------- | :-------- | :-------- |
 |1800|45000|15000|2500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|100|0|0|0|0|
+ 

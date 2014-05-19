@@ -8,6 +8,11 @@ Description :Pro Football Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |3162|36114|31312|4594|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.40000000596046|0|1|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

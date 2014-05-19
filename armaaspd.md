@@ -8,6 +8,11 @@ Description :All-terrain Anti-Air Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |107|1189|2207|632|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.30000001192093|0|1.2999999523163|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

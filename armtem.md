@@ -8,6 +8,11 @@ Description :Heavy Battle Hovertank
 | :--------- | :---------- | :-------- | :-------- |
 |5425|27500|63500|15650|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.5999999046326|0|2.5999999046326|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

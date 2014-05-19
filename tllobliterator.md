@@ -8,6 +8,11 @@ Description :Energy weapon
 | :--------- | :---------- | :-------- | :-------- |
 |3456|18025|52513|16685|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|150|0|0|0|120|
+ 
 ### Weapons
  
 ####Weapon Name : ATAD

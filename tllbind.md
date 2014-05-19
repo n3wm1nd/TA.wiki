@@ -8,6 +8,11 @@ Description :Heavy Laser Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |2985|12400|47896|11115|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.2000000476837|0|1.1000000238419|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

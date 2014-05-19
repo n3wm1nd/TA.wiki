@@ -8,6 +8,11 @@ Description :Range Mortar Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |1987|31342|33833|3611|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|10|
+ 
 ### Weapons
  
 ####Weapon Name : Mortar Cannon

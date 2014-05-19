@@ -8,3 +8,8 @@ Description :Increases Energy Storage (21000)
 | :--------- | :---------- | :-------- | :-------- |
 |292|1050|6400|2710|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|21000|
+ 

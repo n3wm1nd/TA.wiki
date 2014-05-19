@@ -8,3 +8,8 @@ Description :Perimeter Camera
 | :--------- | :---------- | :-------- | :-------- |
 |30|800|1500|250|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|5|0|0|0|0|
+ 

@@ -8,3 +8,8 @@ Description :Overcharged Metal Extractor, Amphibious
 | :--------- | :---------- | :-------- | :-------- |
 |325|5521|6200|570|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|50|0|0|300|0|
+ 

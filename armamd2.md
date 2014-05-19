@@ -8,6 +8,11 @@ Description :T3  Anti-Nuke System
 | :--------- | :---------- | :-------- | :-------- |
 |21937|789439|495678|14800|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Rocket

@@ -8,6 +8,11 @@ Description :Produces Heavy T3 Units
 | :--------- | :---------- | :-------- | :-------- |
 |16800|198000|69000|14400|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|800|1400|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

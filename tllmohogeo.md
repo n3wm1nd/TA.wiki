@@ -8,3 +8,8 @@ Description :Hazardous Geothermal Foundry Produces Energy/Metal
 | :--------- | :---------- | :-------- | :-------- |
 |5950|12000|160000|5320|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2500|0|3000|600|3000|
+ 

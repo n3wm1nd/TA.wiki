@@ -8,6 +8,11 @@ Description :Boosted Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- |
 |165|843|1843|795|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Missiles x2

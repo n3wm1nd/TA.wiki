@@ -8,6 +8,11 @@ Description :Plasma Tower
 | :--------- | :---------- | :-------- | :-------- |
 |2179|3431|15843|3452|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : PlasmaCannon

@@ -8,6 +8,11 @@ Description :Heavy Laser Tower - Naval Series
 | :--------- | :---------- | :-------- | :-------- |
 |741|2957|9705|5210|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|200|
+ 
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser

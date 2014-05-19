@@ -8,6 +8,11 @@ Description :Amphibious Construction Vehicle
 | :--------- | :---------- | :-------- | :-------- |
 |161|3216|6864|995|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|8|0.079999998211861|8|50|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

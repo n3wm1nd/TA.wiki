@@ -8,6 +8,11 @@ Description :Floating Plasma Battery
 | :--------- | :---------- | :-------- | :-------- |
 |2600|20000|9705|4200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : MINI ATAD

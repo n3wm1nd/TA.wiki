@@ -8,6 +8,11 @@ Description :Anti Minefield Weapon
 | :--------- | :---------- | :-------- | :-------- |
 |597|16581|21833|2120|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : AntiSignal

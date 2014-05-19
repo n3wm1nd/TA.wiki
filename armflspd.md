@@ -8,6 +8,11 @@ Description :All-Terrain Anti-Air Flak Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |717|10895|20899|2385|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.69999998807907|0|0.69999998807907|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,6 +8,11 @@ Description :Pop-Up Sabot Battery
 | :--------- | :---------- | :-------- | :-------- |
 |980|19140|19035|3719|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Sabot

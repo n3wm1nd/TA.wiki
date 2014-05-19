@@ -8,3 +8,8 @@ Description :Safe Geothermal Powerplant
 | :--------- | :---------- | :-------- | :-------- |
 |4100|33000|63000|12500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|1800|0|3600|
+ 

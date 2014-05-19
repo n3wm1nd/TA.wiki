@@ -8,6 +8,11 @@ Description :Armored Transport
 | :--------- | :---------- | :-------- | :-------- |
 |887|4786|13663|11420|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.30000001192093|0|0.30000001192093|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

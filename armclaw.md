@@ -8,6 +8,11 @@ Description :Pop-Up Lightning Turret
 | :--------- | :---------- | :-------- | :-------- |
 |250|1546|4638|1200|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|15|
+ 
 ### Weapons
  
 ####Weapon Name : LightningGun

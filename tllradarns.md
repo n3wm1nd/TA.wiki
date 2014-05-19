@@ -8,3 +8,8 @@ Description :Early Warning System
 | :--------- | :---------- | :-------- | :-------- |
 |97|554|1500|103|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|4|0|4|0|0|
+ 

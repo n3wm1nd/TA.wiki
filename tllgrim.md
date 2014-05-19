@@ -8,6 +8,11 @@ Description :Anti T3/T4 Sniper Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |22000|200000|222193|11000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|1.1000000238419|0|0.40000000596046|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

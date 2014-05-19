@@ -8,6 +8,11 @@ Description :Riot Tank
 | :--------- | :---------- | :-------- | :-------- |
 |448|3187|3009|2005|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.30000001192093|0|0.30000001192093|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

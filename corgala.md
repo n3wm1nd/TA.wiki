@@ -8,6 +8,11 @@ Description :Very Heavy Demolition Mech
 | :--------- | :---------- | :-------- | :-------- |
 |40000|1000000|500000|163554|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|17|0|0.80000001192093|50|72|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

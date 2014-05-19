@@ -8,6 +8,11 @@ Description :Anti-Air Flak Gun
 | :--------- | :---------- | :-------- | :-------- |
 |969|37425|19005|5575|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : FlakCannon

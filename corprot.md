@@ -8,6 +8,11 @@ Description :Heavy Sniper Support Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |2334|16641|39523|1900|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0.40000000596046|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

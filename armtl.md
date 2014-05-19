@@ -8,6 +8,11 @@ Description :Torpedo Launcher
 | :--------- | :---------- | :-------- | :-------- |
 |302|2058|4120|1890|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.10000000149012|0|0.10000000149012|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Level1TorpedoLauncher

@@ -8,6 +8,11 @@ Description :Light Anti-Air Tower - Naval Series
 | :--------- | :---------- | :-------- | :-------- |
 |134|524|2146|785|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|50|
+ 
 ### Weapons
  
 ####Weapon Name : Missiles

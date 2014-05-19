@@ -8,6 +8,11 @@ Description :Hero (Arm)
 | :--------- | :---------- | :-------- | :-------- |
 |276600|1610000|2300000|1000000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|140|1000|3000|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

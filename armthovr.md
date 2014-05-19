@@ -8,6 +8,11 @@ Description :Transport Hovercraft
 | :--------- | :---------- | :-------- | :-------- |
 |665|7938|20341|5160|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.4000000953674|0|2.4000000953674|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

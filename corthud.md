@@ -8,6 +8,11 @@ Description :Light Plasma Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |132|1061|1971|900|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.60000002384186|0|0.60000002384186|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

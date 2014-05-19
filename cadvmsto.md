@@ -8,3 +8,8 @@ Description :Increase Metal Storage (100000)
 | :--------- | :---------- | :-------- | :-------- |
 |2195|41722|66125|66104|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|100000|0|
+ 

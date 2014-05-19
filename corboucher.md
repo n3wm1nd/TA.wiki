@@ -8,6 +8,11 @@ Description :Anti Experimental Cannon
 | :--------- | :---------- | :-------- | :-------- |
 |21746|120687|231000|80000|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : Cartouche Aluminium

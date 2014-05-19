@@ -8,3 +8,8 @@ Description :Extended Sonar
 | :--------- | :---------- | :-------- | :-------- |
 |163|2469|6152|2120|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|22|0|22|0|0|
+ 

@@ -8,6 +8,11 @@ Description :Long-Range Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- |
 |2157|16219|13341|4725|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
 ### Weapons
  
 ####Weapon Name : ADVSAM

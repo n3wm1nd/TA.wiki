@@ -8,6 +8,11 @@ Description :All-Terrain Battle Amphibious Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |353|2645|6711|1987|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.60000002384186|0|0.60000002384186|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -8,3 +8,8 @@ Description :Advanced Metal Extractor / Storage
 | :--------- | :---------- | :-------- | :-------- |
 |598|7677|14125|3500|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|25|0|0|1000|0|
+ 

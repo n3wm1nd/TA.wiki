@@ -8,6 +8,11 @@ Description :All-Terrain Resurrection Kbot
 | :--------- | :---------- | :-------- | :-------- |
 |102|1419|9254|472|
  
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.40000000596046|0|0|0|0|
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
