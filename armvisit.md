@@ -20,6 +20,6 @@ Description :Assault Hovercraft
 ### Weapons
  
 ####Weapon Name : flash
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|180|4|0.31|3|1|11|106.45161437988|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|180|4|0.31|3|1|11|11|106.45161437988|

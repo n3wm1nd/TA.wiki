@@ -20,6 +20,6 @@ Description :Inflitration Kbot
 ### Weapons
  
 ####Weapon Name : High Energy Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|380|6|0.80|1|330|412.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|380|6|0.80|1|1|330|330|412.5|

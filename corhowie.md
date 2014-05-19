@@ -20,6 +20,6 @@ Description :Heavy Rocket Kbot
 ### Weapons
  
 ####Weapon Name : Antiship missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|2090|212|27|1|1|7500|277.77777099609|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|2090|212|27|1|1|7500|7500|277.77777099609|

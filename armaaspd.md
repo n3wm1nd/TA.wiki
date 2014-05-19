@@ -20,6 +20,6 @@ Description :All-terrain Anti-Air Kbot
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|765|24|1.70|1|1|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|765|24|1.70|1|1|5|5|2.9411764144897|

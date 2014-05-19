@@ -20,18 +20,18 @@ Description :Battleship
 ### Weapons
  
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1090|48|0.40|1|300|750|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1090|48|0.40|1|1|300|300|750|
 ### Weapons
  
 ####Weapon Name : CruiserCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|740|8|1.20|1|220|183.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|740|8|1.20|1|1|220|220|183.33332824707|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|785|4|0.89|1|180|202.24719238281|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|785|4|0.89|1|1|180|180|202.24719238281|

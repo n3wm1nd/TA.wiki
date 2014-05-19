@@ -20,12 +20,12 @@ Description :Very Heavy Demolition Mech
 ### Weapons
  
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1000|100|1|1|1|2000|2000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1000|100|1|1|1|2000|2000|2000|
 ### Weapons
  
 ####Weapon Name : Ravager Beam
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1400|30|15|1|1|15000|1000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1400|30|15|1|1|15000|60000|1000|

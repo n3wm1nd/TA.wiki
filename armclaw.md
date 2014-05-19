@@ -16,6 +16,6 @@ Description :Pop-Up Lightning Turret
 ### Weapons
  
 ####Weapon Name : LightningGun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|440|4|1.14|1|1|210|184.2105255127|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|440|4|1.14|1|1|210|210|184.2105255127|

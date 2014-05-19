@@ -20,18 +20,18 @@ Description :Mini Mobile Fortress
 ### Weapons
  
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1050|24|3|1|1|575|191.66667175293|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1050|24|3|1|1|575|575|191.66667175293|
 ### Weapons
  
 ####Weapon Name : Commander - Laser Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|570|32|1|1|1|580|580|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|570|32|1|1|1|580|580|580|
 ### Weapons
  
 ####Weapon Name : Commander - Laser Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|570|32|1|1|1|580|580|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|570|32|1|1|1|580|580|580|

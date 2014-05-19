@@ -20,24 +20,24 @@ Description :Experimental Shielded Kbot
 ### Weapons
  
 ####Weapon Name : Plasma pulverizer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|500|5|1.20|22|1|80|1466.6666259766|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|500|5|1.20|22|1|80|80|1466.6666259766|
 ### Weapons
  
 ####Weapon Name : Annihilator Arms
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|800|49|3|1|1|2000|666.66668701172|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|800|49|3|1|1|2000|2000|666.66668701172|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1150|48|1.5|1|1|240|160|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1150|48|1.5|1|1|240|240|160|
 ### Weapons
  
 ####Weapon Name : Praetorian_Shield
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|360|4|1|1|1|100|100|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|360|4|1|1|1|100|100|100|

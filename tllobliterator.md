@@ -16,6 +16,6 @@ Description :Energy weapon
 ### Weapons
  
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1200|6|8.5|1|1|7600|894.11767578125|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1200|6|8.5|1|1|7600|7600|894.11767578125|

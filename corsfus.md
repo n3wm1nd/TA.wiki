@@ -16,6 +16,6 @@ Description :Produces Energy / Storage
 ### Weapons
  
 ####Weapon Name : FusionShield
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|10|4|1|1|1|100|100|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|10|4|1|1|1|100|100|100|

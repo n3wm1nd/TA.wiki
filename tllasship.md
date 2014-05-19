@@ -20,6 +20,6 @@ Description :Sub Exterminator
 ### Weapons
  
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|525|8|2.5|5|1|350|700|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|525|8|2.5|5|1|350|350|700|

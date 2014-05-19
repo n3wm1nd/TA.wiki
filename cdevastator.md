@@ -20,78 +20,78 @@ Description :Hero (Core)
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Mounted antimatter accelerator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|150|4|1|1|18000|4500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|150|4|1|1|18000|18000|4500|
 ### Weapons
  
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|900|40|0.30|2|1|32|213.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|900|40|0.30|2|1|32|32|213.33332824707|
 ### Weapons
  
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|900|40|0.30|2|1|32|213.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|900|40|0.30|2|1|32|32|213.33332824707|
 ### Weapons
  
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|900|40|0.30|2|1|32|213.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|900|40|0.30|2|1|32|32|213.33332824707|
 ### Weapons
  
 ####Weapon Name : DevastatorRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|91|1.33|1|1|2100|1578.947265625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|91|1.33|1|1|2100|2100|1578.947265625|
 ### Weapons
  
 ####Weapon Name : DevastatorRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|91|1.33|1|1|2100|1578.947265625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|91|1.33|1|1|2100|2100|1578.947265625|
 ### Weapons
  
 ####Weapon Name : DevastatorRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|91|1.33|1|1|2100|1578.947265625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|91|1.33|1|1|2100|2100|1578.947265625|
 ### Weapons
  
 ####Weapon Name : DevastatorRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1800|91|1.33|1|1|2100|1578.947265625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1800|91|1.33|1|1|2100|2100|1578.947265625|

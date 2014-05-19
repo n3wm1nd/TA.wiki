@@ -20,12 +20,12 @@ Description :Battleship
 ### Weapons
  
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1090|48|0.40|1|1|300|750|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1090|48|0.40|1|1|300|300|750|
 ### Weapons
  
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1090|48|0.40|1|1|300|750|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1090|48|0.40|1|1|300|300|750|

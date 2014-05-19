@@ -20,18 +20,18 @@ Description :Cloakable Assault KBot
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|210|4|0.80|1|1|135|168.75|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|210|4|0.80|1|1|135|135|168.75|
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|210|4|0.80|1|1|135|168.75|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|210|4|0.80|1|1|135|135|168.75|
 ### Weapons
  
 ####Weapon Name : Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|400|24|3.70|1|1|300|81.081077575684|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|400|24|3.70|1|1|300|300|81.081077575684|

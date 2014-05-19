@@ -20,6 +20,6 @@ Description :Bomber
 ### Weapons
  
 ####Weapon Name : Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1280|94|4|6|1|145|217.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1280|94|4|6|1|145|145|217.5|

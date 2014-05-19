@@ -20,12 +20,12 @@ Description :Missile Ship
 ### Weapons
  
 ####Weapon Name : Vpulse Rocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1300|63|5.5|1|700|127.27272796631|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1300|63|5.5|1|1|700|700|127.27272796631|
 ### Weapons
  
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|840|32|0.80|2|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|840|32|0.80|2|1|5|5|12.5|

@@ -16,6 +16,6 @@ Description :Medium-Fire Long-Range Plasma Cannon
 ### Weapons
  
 ####Weapon Name : RapidfireLRPC
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|7000|128|1|1|1|1500|1500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|7000|128|1|1|1|1500|1500|1500|

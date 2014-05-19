@@ -20,6 +20,6 @@ Description :Light Amphibious Tank
 ### Weapons
  
 ####Weapon Name : PincerCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|305|4|1.5|1|1|116|77.333335876465|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|305|4|1.5|1|1|116|116|77.333335876465|

@@ -20,6 +20,6 @@ Description :Fast Gunship
 ### Weapons
  
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|380|4|0.40|3|1|12|90|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|380|4|0.40|3|1|12|12|90|

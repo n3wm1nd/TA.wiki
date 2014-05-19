@@ -16,6 +16,6 @@ Description :Geothermal Plasma Battery
 ### Weapons
  
 ####Weapon Name : PlasmaBattery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1780|96|0.5|1|1|450|900|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1780|96|0.5|1|1|450|450|900|

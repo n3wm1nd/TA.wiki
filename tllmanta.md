@@ -20,6 +20,6 @@ Description :Submarine Killer
 ### Weapons
  
 ####Weapon Name : AdvancedTorpedo
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|600|8|2|1|1|800|400|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|600|8|2|1|1|800|800|400|

@@ -20,6 +20,6 @@ Description :Fighter
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|530|17.5|0.92|1|1|5|5.4347825050354|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|530|17.5|0.92|1|1|5|5|5.4347825050354|

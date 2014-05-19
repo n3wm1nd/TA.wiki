@@ -16,6 +16,6 @@ Description :Anti Experimental Cannon
 ### Weapons
  
 ####Weapon Name : Cartouche Aluminium
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|2000|15|5|1|1|7000|1400|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|2000|15|5|1|1|7000|28000|1400|

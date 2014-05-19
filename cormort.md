@@ -20,6 +20,6 @@ Description :Mobile Mortar Kbot
 ### Weapons
  
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|850|18|1.60|1|1|105|65.625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|850|18|1.60|1|1|105|105|65.625|

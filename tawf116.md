@@ -20,6 +20,6 @@ Description :Extended Armour Assault Vehicle
 ### Weapons
  
 ####Weapon Name : Disintegrator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|300|24|1.5|1|1|250|166.66667175293|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|300|24|1.5|1|1|250|250|166.66667175293|

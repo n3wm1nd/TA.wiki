@@ -20,6 +20,6 @@ Description :Hovercraft Rocket Launcher
 ### Weapons
  
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|700|40|9|1|1|550|61.111110687256|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|700|40|9|1|1|550|550|61.111110687256|

@@ -20,6 +20,6 @@ Description :Hovertank
 ### Weapons
  
 ####Weapon Name : MediumPlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|320|16|1.39|1|1|98|70.503601074219|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|320|16|1.39|1|1|98|98|70.503601074219|

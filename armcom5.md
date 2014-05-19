@@ -20,24 +20,24 @@ Description :Commander
 ### Weapons
  
 ####Weapon Name : J12Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|450|6|0.30|1|1|200|666.66662597656|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|450|6|0.30|1|1|200|200|666.66662597656|
 ### Weapons
  
 ####Weapon Name : PersonalShield
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|10|4|1|1|1|100|100|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|10|4|1|1|1|100|100|100|
 ### Weapons
  
 ####Weapon Name : Disintegrator
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|310|18|0.40|1|1|999999|2499997.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|310|18|0.40|1|1|999999|999999|2499997.5|
 ### Weapons
  
 ####Weapon Name : J7NSLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|300|6|0.89|1|1|225|252.80899047852|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|300|6|0.89|1|1|225|225|252.80899047852|

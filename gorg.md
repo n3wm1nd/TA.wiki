@@ -20,24 +20,24 @@ Description :(barely) Mobile Heavy Turret
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|590|24|1|1|1|300|300|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|590|24|1|1|1|300|300|300|
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|435|6|0.47|1|1|75|159.57446289062|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|435|6|0.47|1|1|75|75|159.57446289062|
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|435|6|0.47|1|1|75|159.57446289062|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|435|6|0.47|1|1|75|75|159.57446289062|
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|465|6|0.47|1|1|100|212.76596069336|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|465|6|0.47|1|1|100|100|212.76596069336|

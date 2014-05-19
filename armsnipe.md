@@ -20,6 +20,6 @@ Description :Sniper Kbot
 ### Weapons
  
 ####Weapon Name : SniperWeapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|900|8|10|1|1|2500|250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|900|8|10|1|1|2500|2500|250|

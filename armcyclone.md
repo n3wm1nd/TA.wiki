@@ -20,6 +20,6 @@ Description :Cyclone Precise Bomber
 ### Weapons
  
 ####Weapon Name : Mk-83
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|2100|50|21|1|1|18000|857.14288330078|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|2100|50|21|1|1|18000|18000|857.14288330078|

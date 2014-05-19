@@ -16,6 +16,6 @@ Description :Depth Charge Launcher
 ### Weapons
  
 ####Weapon Name : DepthCharge
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|580|4|1.79|1|1|200|111.73184967041|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|580|4|1.79|1|1|200|200|111.73184967041|

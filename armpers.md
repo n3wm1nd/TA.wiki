@@ -20,6 +20,6 @@ Description :Advanced Gunship [Anti T3/T4
 ### Weapons
  
 ####Weapon Name : Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|650|8|1.5|1|1|450|300|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|650|8|1.5|1|1|450|1200|300|

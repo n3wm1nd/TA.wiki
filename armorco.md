@@ -20,18 +20,18 @@ Description :Experimental Assault Kbot
 ### Weapons
  
 ####Weapon Name : Gauss Cannon2
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|590|24|0.89|1|1|250|280.89889526367|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|590|24|0.89|1|1|250|250|280.89889526367|
 ### Weapons
  
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|900|6|6|1|1|5000|833.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|900|6|6|1|1|5000|5000|833.33331298828|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|800|48|2.75|1|1|360|130.90908813477|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|800|48|2.75|1|1|360|360|130.90908813477|

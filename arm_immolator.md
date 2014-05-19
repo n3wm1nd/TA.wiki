@@ -16,6 +16,6 @@ Description :Plasma Tower
 ### Weapons
  
 ####Weapon Name : IntimidatorCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|5100|125|9|1|1|650|72.222221374512|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|5100|125|9|1|1|650|650|72.222221374512|

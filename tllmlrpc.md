@@ -20,6 +20,6 @@ Description :Mobile LRPC
 ### Weapons
  
 ####Weapon Name : BerthaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|5440|96|7|1|1|1384|197.7142791748|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|5440|96|7|1|1|1384|1384|197.7142791748|

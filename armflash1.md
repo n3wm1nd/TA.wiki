@@ -20,6 +20,6 @@ Description :Very Fast Assault Tank
 ### Weapons
  
 ####Weapon Name : flash
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|180|4|0.31|5|1|12|193.54838562012|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|180|4|0.31|5|1|12|12|193.54838562012|

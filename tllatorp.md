@@ -16,6 +16,6 @@ Description :Torpedo & Depth Charge Launcher
 ### Weapons
  
 ####Weapon Name : Torpedo Launcher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|601|16|2.59|2|1|285|220.07722473145|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|601|16|2.59|2|1|285|285|220.07722473145|

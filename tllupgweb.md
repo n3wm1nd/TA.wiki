@@ -16,6 +16,6 @@ Description :High-Voltage Lightning Tower
 ### Weapons
  
 ####Weapon Name : Spray Lightning
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|505|8.5|0.64|1|245|382.8125|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|505|8.5|0.64|1|1|245|245|382.8125|

@@ -20,6 +20,6 @@ Description :Riot Tank
 ### Weapons
  
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|375|90|2|1|1|345|172.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|375|90|2|1|1|345|345|172.5|

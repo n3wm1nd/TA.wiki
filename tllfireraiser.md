@@ -20,6 +20,6 @@ Description :Rocket Kbot
 ### Weapons
  
 ####Weapon Name : Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|485|24|3.79|1|1|144|37.994724273682|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|485|24|3.79|1|1|144|144|37.994724273682|

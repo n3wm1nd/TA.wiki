@@ -20,6 +20,6 @@ Description :Heavy Laser Tank
 ### Weapons
  
 ####Weapon Name : Heavy Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|450|19|0.75|1|1|2200|2933.3332519531|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|450|19|0.75|1|1|2200|2200|2933.3332519531|

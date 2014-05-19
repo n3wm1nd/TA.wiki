@@ -20,6 +20,6 @@ Description :Flamethrower Hovertank
 ### Weapons
  
 ####Weapon Name : FlameThrower
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|230|24|1.10|22|1|12|240|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|230|24|1.10|22|1|12|12|240|

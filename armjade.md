@@ -20,6 +20,6 @@ Description :Laser Gunship
 ### Weapons
  
 ####Weapon Name : JadeEagle-Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|360|7.5|1|1|1|140|140|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|360|7.5|1|1|1|140|140|140|

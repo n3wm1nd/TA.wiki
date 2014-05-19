@@ -20,6 +20,6 @@ Description :All-Terrain Rocket Spider
 ### Weapons
  
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|550|36|3|3|1|120|120|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|550|36|3|3|1|120|120|120|

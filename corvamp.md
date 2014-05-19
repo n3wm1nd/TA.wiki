@@ -20,12 +20,12 @@ Description :Stealth Fighter
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|550|17.5|0.5|1|1|5|10|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|550|17.5|0.5|1|1|5|5|10|
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|550|17.5|0.5|1|1|5|10|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|550|17.5|0.5|1|1|5|5|10|

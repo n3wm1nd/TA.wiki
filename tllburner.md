@@ -20,6 +20,6 @@ Description :Assault Kbot
 ### Weapons
  
 ####Weapon Name : FlameThroDwer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|255|24|0.89|22|1|30|741.57305908203|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|255|24|0.89|22|1|30|30|741.57305908203|

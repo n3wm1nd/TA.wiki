@@ -20,6 +20,6 @@ Description :Battle Sub
 ### Weapons
  
 ####Weapon Name : advTorpedo
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|690|8|1.5|1|1|1600|1066.6666259766|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|690|8|1.5|1|1|1600|1600|1066.6666259766|

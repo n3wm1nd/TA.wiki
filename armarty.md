@@ -20,6 +20,6 @@ Description :Level 1 Artillery
 ### Weapons
  
 ####Weapon Name : Light Artillery Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1090|36|3|1|1|112|37.333332061768|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1090|36|3|1|1|112|112|37.333332061768|

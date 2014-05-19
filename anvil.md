@@ -20,6 +20,6 @@ Description :Ultimate Unit Paralyser
 ### Weapons
  
 ####Weapon Name : Heavy Emp Beam
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1100|30|0.5|1|1|25000|50000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1100|30|0.5|1|1|25000|100000|50000|

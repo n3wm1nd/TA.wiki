@@ -20,6 +20,6 @@ Description :Anti-Air Vehicle
 ### Weapons
  
 ####Weapon Name : Jeager-Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|950|32|0.89|1|1|5|5.6179776191711|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|950|32|0.89|1|1|5|5|5.6179776191711|

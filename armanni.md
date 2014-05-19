@@ -16,6 +16,6 @@ Description :Tachyon Accelerator
 ### Weapons
  
 ####Weapon Name : ATA
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1450|8|10.8|1|1|9000|833.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1450|8|10.8|1|1|9000|9000|833.33331298828|

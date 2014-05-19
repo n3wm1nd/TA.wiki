@@ -20,6 +20,6 @@ Description :Heavy Rocket Kbot
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1350|30|7|1|1|750|107.1428604126|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1350|30|7|1|1|750|750|107.1428604126|

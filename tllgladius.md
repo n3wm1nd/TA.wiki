@@ -20,6 +20,6 @@ Description :Fast Scout Vehicle
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|180|4|0.89|1|1|320|359.55056762695|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|180|4|0.89|1|1|320|320|359.55056762695|

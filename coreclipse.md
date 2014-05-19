@@ -20,6 +20,6 @@ Description :Very Heavy Bomber
 ### Weapons
  
 ####Weapon Name : ClusterBombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|2100|100|21|8|1|2400|914.28570556641|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|2100|100|21|8|1|2400|2400|914.28570556641|

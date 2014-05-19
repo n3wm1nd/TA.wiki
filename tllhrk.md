@@ -20,6 +20,6 @@ Description :All-Terrain Heavy Rocket Kbot
 ### Weapons
  
 ####Weapon Name : Vpulse Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1420|30|7|1|1|900|128.5714263916|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1420|30|7|1|1|900|900|128.5714263916|

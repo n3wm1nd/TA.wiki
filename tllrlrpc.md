@@ -16,6 +16,6 @@ Description :Rapid-Fire Long Range Laser Cannon
 ### Weapons
  
 ####Weapon Name : Ultra lightning Weapon2
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|3700|90|0.60|1|1|1600|2666.6665039062|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|3700|90|0.60|1|1|1600|1600|2666.6665039062|

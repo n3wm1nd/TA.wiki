@@ -20,6 +20,6 @@ Description :Light Artillery Vehicle
 ### Weapons
  
 ####Weapon Name : LightArtillery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|710|40|3|1|1|130|43.333332061768|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|710|40|3|1|1|130|130|43.333332061768|

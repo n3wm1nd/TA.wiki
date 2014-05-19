@@ -16,6 +16,6 @@ Description :Pop-Up Flamethrower Turret
 ### Weapons
  
 ####Weapon Name : FlameThrower
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|410|32|0.69|12|1|25|434.78262329102|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|410|32|0.69|12|1|25|25|434.78262329102|

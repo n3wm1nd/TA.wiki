@@ -1,0 +1,19 @@
+#Watcher
+#####Also Known As: watcher
+Description :Batlefield Radar and Sonar Hovercraft
+ 
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/watcher.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|90|629|6443|510|
+ 
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|50|0|15|0|0|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.23|78|240|

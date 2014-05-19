@@ -16,6 +16,6 @@ Description :Bomb-Resistant Medium-Range Missile Battery
 ### Weapons
  
 ####Weapon Name : ExplosiveRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1250|72|4.22|10|1|5|11.848341941833|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1250|72|4.22|10|1|5|5|11.848341941833|

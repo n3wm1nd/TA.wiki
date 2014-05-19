@@ -16,6 +16,6 @@ Description :Lightning Tower
 ### Weapons
  
 ####Weapon Name : Spray Lightning
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|480|4|0.5|1|150|300|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|480|4|0.5|1|1|150|150|300|

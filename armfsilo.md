@@ -16,6 +16,6 @@ Description :Ultimate Nuclear Missile Launcher
 ### Weapons
  
 ####Weapon Name : Ultimate Nuclear Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|80000|1410|2|1|1|27000|13500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|80000|1410|2|1|1|27000|27000|13500|

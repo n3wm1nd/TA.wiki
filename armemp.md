@@ -16,6 +16,6 @@ Description :EMP Missile Launcher
 ### Weapons
  
 ####Weapon Name : EMPMissile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|4200|128|2|1|1|96000|48000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|4200|128|2|1|1|96000|96000|48000|

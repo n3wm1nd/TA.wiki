@@ -20,6 +20,6 @@ Description :Invisible Heavy Bomber
 ### Weapons
  
 ####Weapon Name : Very Heavy Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1280|150|10|3|1|3000|900|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1280|150|10|3|1|3000|3000|900|

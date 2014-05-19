@@ -20,6 +20,6 @@ Description :Salvo Fire Artillery
 ### Weapons
  
 ####Weapon Name : Totalitarian Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1850|90|0.80|1|1|172|215|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1850|90|0.80|1|1|172|172|215|

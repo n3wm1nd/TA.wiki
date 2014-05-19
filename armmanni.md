@@ -20,6 +20,6 @@ Description :Mobile Tachyon Weapon
 ### Weapons
  
 ####Weapon Name : ATAM
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|950|6|5.5|1|1|2500|454.54544067383|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|950|6|5.5|1|1|2500|2500|454.54544067383|

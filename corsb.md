@@ -20,6 +20,6 @@ Description :Seaplane Bomber
 ### Weapons
  
 ####Weapon Name : SeaAdvancedBombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
-|1280|50|0.14|5|1|210|7500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
+| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
+|1280|50|0.14|5|1|210|210|7500|
