@@ -20,6 +20,6 @@ Description :Atomic Bomber
 ### Weapons
  
 ####Weapon Name : PlasmaImplosionDumpRocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|500|128|8|1|7625|953.125|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|500|128|8|1|1|7625|953.125|

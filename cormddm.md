@@ -20,18 +20,18 @@ Description :Mobile Energy Weapon
 ### Weapons
  
 ####Weapon Name : SniperWeapon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|900|8|10|1|2500|250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|900|8|10|1|1|2500|250|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|620|7|1.20|1|261|217.49998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|620|7|1.20|1|1|261|217.49998474121|
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|620|7|1.20|1|261|217.49998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|620|7|1.20|1|1|261|217.49998474121|

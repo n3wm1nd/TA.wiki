@@ -20,6 +20,6 @@ Description :Light Mobile Artillery
 ### Weapons
  
 ####Weapon Name : LightArtillery
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|710|34|3.5|1|150|42.8571434021|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|710|34|3.5|1|1|150|42.8571434021|

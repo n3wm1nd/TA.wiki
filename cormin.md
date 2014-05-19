@@ -20,6 +20,6 @@ Description :Air Mine Layer
 ### Weapons
  
 ####Weapon Name : MineSweeper
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|300|256|2|1|1|0.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|300|256|2|1|1|1|0.5|

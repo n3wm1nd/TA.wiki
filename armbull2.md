@@ -20,12 +20,12 @@ Description :Very Heavy Assault Tank
 ### Weapons
  
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|480|49|0.69|1|325|471.01449584961|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|480|49|0.69|1|1|325|471.01449584961|
 ### Weapons
  
 ####Weapon Name : Rogue Gatling Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|350|4|0.15|3|12|239.99998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|350|4|0.15|3|1|12|239.99998474121|

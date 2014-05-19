@@ -20,6 +20,6 @@ Description :All-Terrain Heavy Plasma Cannon
 ### Weapons
  
 ####Weapon Name : ShockerHeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1350|96|4|1|1250|312.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1350|96|4|1|1|1250|312.5|

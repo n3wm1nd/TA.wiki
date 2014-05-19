@@ -20,6 +20,6 @@ Description :Submarine
 ### Weapons
  
 ####Weapon Name : Torpedo
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|500|8|2.79|1|255|91.397850036621|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|500|8|2.79|1|1|255|91.397850036621|

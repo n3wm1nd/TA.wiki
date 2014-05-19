@@ -20,6 +20,6 @@ Description :Medium Assault Tank
 ### Weapons
  
 ####Weapon Name : J7Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|300|6|0.5|1|75|150|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|300|6|0.5|1|1|75|150|

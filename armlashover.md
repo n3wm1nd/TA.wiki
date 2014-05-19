@@ -20,6 +20,6 @@ Description :Lightning Hovercraft
 ### Weapons
  
 ####Weapon Name : LightningGun
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|320|4|1.39|1|227|163.30935668945|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|320|4|1.39|1|1|227|163.30935668945|

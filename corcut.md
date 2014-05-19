@@ -20,6 +20,6 @@ Description :Seaplane Gunship
 ### Weapons
  
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|430|64|1.29|1|105|81.395347595215|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|430|64|1.29|1|1|105|81.395347595215|

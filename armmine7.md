@@ -16,12 +16,12 @@ Description :Singularity Bomb
 ### Weapons
  
 ####Weapon Name : Crawlingbomb Dummy Weapon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|64|0|0.10|1|1|10|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|64|0|0.10|1|1|1|10|
 ### Weapons
  
 ####Weapon Name : Mine Detonator
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1|2.5|0.10|1|1|10|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1|2.5|0.10|1|1|1|10|

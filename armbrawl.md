@@ -20,6 +20,6 @@ Description :Gunship
 ### Weapons
  
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|380|4|0.47|3|16|102.12766265869|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|380|4|0.47|3|1|16|102.12766265869|

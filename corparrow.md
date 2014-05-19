@@ -20,6 +20,6 @@ Description :Very Heavy Amphibious Tank
 ### Weapons
  
 ####Weapon Name : PoisonArrowCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|575|80|1.79|1|370|206.70391845703|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|575|80|1.79|1|1|370|206.70391845703|

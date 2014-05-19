@@ -20,6 +20,6 @@ Description :Anti-Air Hovercraft
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|700|24|2.20|3|5|6.81818151474|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|700|24|2.20|3|1|5|6.81818151474|

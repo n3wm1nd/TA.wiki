@@ -20,6 +20,6 @@ Description :Transport Hovercraft
 ### Weapons
  
 ####Weapon Name : L1DeckLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|400|4|0.80|1|60|75|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|400|4|0.80|1|1|60|75|

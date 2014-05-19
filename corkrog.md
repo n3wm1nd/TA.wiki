@@ -20,30 +20,30 @@ Description :Experimental Assault Kbot
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|590|56|1|5|525|2625|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|590|56|1|5|1|525|2625|
 ### Weapons
  
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|900|6|4|1|5000|1250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|900|6|4|1|1|5000|1250|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|48|2|1|560|280|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|48|2|1|1|560|280|
 ### Weapons
  
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|125|62.5|0.10|1|500|5000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|125|62.5|0.10|1|1|500|5000|
 ### Weapons
  
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|125|62.5|0.10|1|500|5000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|125|62.5|0.10|1|1|500|5000|

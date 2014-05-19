@@ -20,36 +20,36 @@ Description :Hero (Arm)
 ### Weapons
  
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1600|130|0.80|1|9000|11250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1600|130|0.80|1|1|9000|11250|
 ### Weapons
  
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1600|130|0.80|1|9000|11250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1600|130|0.80|1|1|9000|11250|
 ### Weapons
  
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1600|130|0.80|1|9000|11250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1600|130|0.80|1|1|9000|11250|
 ### Weapons
  
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|900|40|0.30|2|32|213.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|900|40|0.30|2|1|32|213.33332824707|
 ### Weapons
  
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|900|40|0.30|2|32|213.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|900|40|0.30|2|1|32|213.33332824707|
 ### Weapons
  
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1600|130|0.80|1|9000|11250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1600|130|0.80|1|1|9000|11250|

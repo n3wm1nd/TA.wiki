@@ -20,12 +20,12 @@ Description :Heavy Battle Hovertank
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|85|3.59|1|790|220.05570983887|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|85|3.59|1|1|790|220.05570983887|
 ### Weapons
  
 ####Weapon Name : Guided Rockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|65|4|1|950|237.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|65|4|1|1|950|237.5|

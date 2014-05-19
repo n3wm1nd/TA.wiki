@@ -20,6 +20,6 @@ Description :Fast Scout Kbot
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|150|4|0.69|1|300|434.78262329102|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|150|4|0.69|1|1|300|434.78262329102|

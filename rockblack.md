@@ -20,6 +20,6 @@ Description :Crusade Missile Tank
 ### Weapons
  
 ####Weapon Name : Antiship missile
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|2090|212|27|1|7500|277.77777099609|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|2090|212|27|1|1|7500|277.77777099609|

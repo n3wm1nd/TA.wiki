@@ -20,6 +20,6 @@ Description :Battle Submarine
 ### Weapons
  
 ####Weapon Name : advTorpedo
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|690|8|1.5|1|650|433.33334350586|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|690|8|1.5|1|1|650|433.33334350586|

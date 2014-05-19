@@ -20,12 +20,12 @@ Description :Fast Assault Experimental Kbot
 ### Weapons
  
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1000|48|16|1|2000|125|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1000|48|16|1|1|2000|125|
 ### Weapons
  
 ####Weapon Name : Lightning Gun
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|350|4|1.20|1|400|333.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|350|4|1.20|1|1|400|333.33331298828|

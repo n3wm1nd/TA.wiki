@@ -20,12 +20,12 @@ Description :Corvette
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|320|6|0.70|1|52|74.285713195801|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|320|6|0.70|1|1|52|74.285713195801|
 ### Weapons
  
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|320|6|0.70|1|52|74.285713195801|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|320|6|0.70|1|1|52|74.285713195801|

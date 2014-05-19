@@ -20,6 +20,6 @@ Description :Heavy Plasma Cannon
 ### Weapons
  
 ####Weapon Name : ShockerHeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|820|70|5.40|1|500|92.592590332031|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|820|70|5.40|1|1|500|92.592590332031|

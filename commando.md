@@ -20,6 +20,6 @@ Description :Stealthy Capture Kbot
 ### Weapons
  
 ####Weapon Name : EMPBlaster
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|425|96|5|1|5000|1000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|425|96|5|1|1|5000|1000|

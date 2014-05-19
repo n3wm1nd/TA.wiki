@@ -20,6 +20,6 @@ Description :Very Heavy Assault Hovercraft
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|146|3|1|840|280|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|146|3|1|1|840|280|

@@ -20,6 +20,6 @@ Description :Rapid Plasma Kbot
 ### Weapons
  
 ####Weapon Name : Light Gauss
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|365|24|0.60|1|45|75|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|365|24|0.60|1|1|45|75|

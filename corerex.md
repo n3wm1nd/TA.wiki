@@ -20,12 +20,12 @@ Description :All-Terrain Assault Tank
 ### Weapons
  
 ####Weapon Name : Plutonium Shell
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|780|52.5|1.10|1|990|900|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|780|52.5|1.10|1|1|990|900|
 ### Weapons
  
 ####Weapon Name : Spray Lightning
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|440|8.5|1|1|220|220|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|440|8.5|1|1|1|220|220|

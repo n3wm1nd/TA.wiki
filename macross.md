@@ -20,18 +20,18 @@ Description :Krogoth Class All-Terrain Kbot
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|590|24|1.39|1|140|100.71942901611|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|590|24|1.39|1|1|140|100.71942901611|
 ### Weapons
  
 ####Weapon Name : Macross Arm Canon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|37.5|1.14|1|1000|877.19299316406|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|37.5|1.14|1|1|1000|877.19299316406|
 ### Weapons
  
 ####Weapon Name : Macross Missiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|620|74|1.04|1|900|865.38464355469|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|620|74|1.04|1|1|900|865.38464355469|

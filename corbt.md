@@ -20,6 +20,6 @@ Description :Heavy Weapons Platform
 ### Weapons
  
 ####Weapon Name : Pepper spray
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1150|105|8|1|500|1875|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1150|105|8|1|30|500|1875|

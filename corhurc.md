@@ -20,6 +20,6 @@ Description :Heavy Strategic Bomber
 ### Weapons
  
 ####Weapon Name : AdvancedBombs
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1280|110|0.14|5|287|10250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1280|110|0.14|5|1|287|10250|

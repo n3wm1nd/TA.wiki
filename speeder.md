@@ -20,6 +20,6 @@ Description :Heavy Laser Hovertank
 ### Weapons
  
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|700|7|0.60|1|237|394.99996948242|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|700|7|0.60|1|1|237|394.99996948242|

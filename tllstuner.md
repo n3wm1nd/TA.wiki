@@ -16,6 +16,6 @@ Description :Stuner Cannon
 ### Weapons
  
 ####Weapon Name : Stuner Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|660|14|2|1|1800|900|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|660|14|2|1|1|1800|900|

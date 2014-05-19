@@ -20,12 +20,12 @@ Description :Advanced Amphibious Anti-Air Kbot
 ### Weapons
  
 ####Weapon Name : ExplosiveRockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1000|42|0.40|11|5|137.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1000|42|0.40|11|1|5|137.5|
 ### Weapons
  
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|875|32|2|1|5|2.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|875|32|2|1|1|5|2.5|

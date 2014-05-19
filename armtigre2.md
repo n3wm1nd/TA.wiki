@@ -20,18 +20,18 @@ Description :All-Terrain Assault evo Tank
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|186|2.5|1|2200|880|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|186|2.5|1|1|2200|880|
 ### Weapons
  
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|0|4|1|1|1|1|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|0|4|1|1|1|1|1|
 ### Weapons
  
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|48|2|1|560|280|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|48|2|1|1|560|280|

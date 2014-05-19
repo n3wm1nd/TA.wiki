@@ -20,24 +20,24 @@ Description :Commander
 ### Weapons
  
 ####Weapon Name : J12Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|450|6|0.25|1|250|1000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|450|6|0.25|1|1|250|1000|
 ### Weapons
  
 ####Weapon Name : PersonalShield
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|10|4|1|1|100|100|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|10|4|1|1|1|100|100|
 ### Weapons
  
 ####Weapon Name : Disintegrator
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|310|18|0.40|1|999999|2499997.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|310|18|0.40|1|1|999999|2499997.5|
 ### Weapons
  
 ####Weapon Name : J7NSLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|400|6|0.89|1|250|280.89889526367|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|400|6|0.89|1|1|250|280.89889526367|

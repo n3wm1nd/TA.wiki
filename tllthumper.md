@@ -20,6 +20,6 @@ Description :Very Heavy Assault Tank
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|730|155.5|3.40|1|1000|294.11764526367|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|730|155.5|3.40|1|1|1000|294.11764526367|

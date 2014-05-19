@@ -20,12 +20,12 @@ Description :Twin Medium Rocket Launcher
 ### Weapons
  
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|380|75|8.5|1|300|35.294116973877|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|380|75|8.5|1|1|300|35.294116973877|
 ### Weapons
  
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|380|75|8.5|1|300|35.294116973877|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|380|75|8.5|1|1|300|35.294116973877|

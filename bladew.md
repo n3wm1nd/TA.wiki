@@ -20,6 +20,6 @@ Description :Light Paralyzer Drone
 ### Weapons
  
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|410|7.5|1.20|1|400|333.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|410|7.5|1.20|1|1|400|333.33331298828|

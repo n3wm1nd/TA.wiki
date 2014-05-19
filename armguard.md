@@ -16,12 +16,12 @@ Description :Medium Range Plasma Battery
 ### Weapons
  
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1220|64|3.25|1|263|80.923080444336|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1220|64|3.25|1|1|263|80.923080444336|
 ### Weapons
  
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1220|96|7|1|461|65.857139587402|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1220|96|7|1|1|461|65.857139587402|

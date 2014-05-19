@@ -20,6 +20,6 @@ Description :Light Scout Vehicle
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|180|4|0.94|1|35|37.234043121338|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|180|4|0.94|1|1|35|37.234043121338|

@@ -20,6 +20,6 @@ Description :Mobile Siege Vehicle
 ### Weapons
  
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1120|119.5|4.25|1|2025|476.47058105469|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1120|119.5|4.25|1|1|2025|476.47058105469|

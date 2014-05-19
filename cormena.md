@@ -20,6 +20,6 @@ Description :All-Terrain Long Range Plasma Cannon Kbot
 ### Weapons
  
 ####Weapon Name : Menacer Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|2800|50|8|1|700|87.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|2800|50|8|1|1|700|87.5|

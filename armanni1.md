@@ -16,6 +16,6 @@ Description :Super Tachyon Accelerator
 ### Weapons
  
 ####Weapon Name : ATA
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1750|23|5.40|1|18000|3333.3332519531|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1750|23|5.40|1|1|18000|3333.3332519531|

@@ -16,6 +16,6 @@ Description :Pop-Up Gauss Cannon
 ### Weapons
  
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|730|12|1.25|1|700|560|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|730|12|1.25|1|1|700|560|

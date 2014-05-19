@@ -16,6 +16,6 @@ Description :Long-Range Missile Tower
 ### Weapons
  
 ####Weapon Name : ADVSAM
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|3000|400|10|1|5|0.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|3000|400|10|1|1|5|0.5|

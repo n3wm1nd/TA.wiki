@@ -20,18 +20,18 @@ Description :Heavy Helicopter Gunship
 ### Weapons
  
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|430|64|1.29|1|50|38.759689331055|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|430|64|1.29|1|1|50|38.759689331055|
 ### Weapons
  
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|430|64|1.29|1|50|38.759689331055|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|430|64|1.29|1|1|50|38.759689331055|
 ### Weapons
  
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|380|4|0.47|3|25|159.57446289062|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|380|4|0.47|3|1|25|159.57446289062|

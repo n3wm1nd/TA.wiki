@@ -20,6 +20,6 @@ Description :Mortar/Skirmish Kbot
 ### Weapons
  
 ####Weapon Name : BallisticCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|650|24|3.20|1|255|79.6875|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|650|24|3.20|1|1|255|79.6875|

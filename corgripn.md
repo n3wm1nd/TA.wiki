@@ -20,6 +20,6 @@ Description :EMP Bomber
 ### Weapons
  
 ####Weapon Name : EMPbomb
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1280|120|7|5|4000|2857.1428222656|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1280|120|7|5|1|4000|2857.1428222656|

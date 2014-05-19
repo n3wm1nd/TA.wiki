@@ -20,6 +20,6 @@ Description :Mobile Fast Anti-missile Defense
 ### Weapons
  
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|72000|200|2|1|15000|7500|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|72000|200|2|1|1|15000|7500|

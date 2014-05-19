@@ -20,12 +20,12 @@ Description :JetPack Kbot
 ### Weapons
  
 ####Weapon Name : Spray Lightning
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|275|4|1.89|1|220|116.40211486816|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|275|4|1.89|1|1|220|116.40211486816|
 ### Weapons
  
 ####Weapon Name : Stun Bomb
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|450|64|7|1|3200|457.1428527832|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|450|64|7|1|1|3200|457.1428527832|

@@ -20,12 +20,12 @@ Description :Pro Football Kbot
 ### Weapons
  
 ####Weapon Name : Roach kick
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1330|256|2|1|4500|2250|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1330|256|2|1|1|4500|2250|
 ### Weapons
  
 ####Weapon Name : J11Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|420|6|0.40|1|135|337.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|420|6|0.40|1|1|135|337.5|

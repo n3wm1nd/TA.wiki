@@ -20,18 +20,18 @@ Description :Heavy Armored Riot Kbot
 ### Weapons
  
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|146|1.70|1|825|485.29409790039|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|146|1.70|1|1|825|485.29409790039|
 ### Weapons
  
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|900|8|1.10|2|5|9.0909090042114|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|900|8|1.10|2|1|5|9.0909090042114|
 ### Weapons
  
 ####Weapon Name : High Energy Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|450|5|1.95|1|805|412.82049560547|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|450|5|1.95|1|1|805|412.82049560547|

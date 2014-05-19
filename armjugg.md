@@ -20,18 +20,18 @@ Description :Experimental Kbot
 ### Weapons
  
 ####Weapon Name : Gauss Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|700|75|1.60|1|780|487.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|700|75|1.60|1|1|780|487.5|
 ### Weapons
  
 ####Weapon Name : Juggernaught Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|4|3.09|1|2000|647.24920654297|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|4|3.09|1|1|2000|647.24920654297|
 ### Weapons
  
 ####Weapon Name : Heavy Rockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|40|3|1|1000|333.33334350586|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|40|3|1|1|1000|333.33334350586|

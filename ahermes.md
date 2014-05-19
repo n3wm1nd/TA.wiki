@@ -20,6 +20,6 @@ Description :Anti-Air Misile tank
 ### Weapons
  
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|840|32|0.80|2|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|840|32|0.80|2|1|5|12.5|

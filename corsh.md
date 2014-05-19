@@ -20,6 +20,6 @@ Description :Fast Attack Hovercraft
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|230|4|0.60|1|48|80|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|230|4|0.60|1|1|48|80|

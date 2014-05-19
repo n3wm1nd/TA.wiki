@@ -20,6 +20,6 @@ Description :Medium Battle Tank
 ### Weapons
  
 ####Weapon Name : LightCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|350|24|1.19|1|97|81.512603759766|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|350|24|1.19|1|1|97|81.512603759766|

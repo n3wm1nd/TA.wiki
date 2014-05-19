@@ -20,6 +20,6 @@ Description :Rocket Kbot
 ### Weapons
  
 ####Weapon Name : RavenCatapultRockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|920|48|20|16|160|128|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|920|48|20|16|1|160|128|

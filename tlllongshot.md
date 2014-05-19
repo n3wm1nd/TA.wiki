@@ -20,6 +20,6 @@ Description :Medium Artillary Assault Tank
 ### Weapons
  
 ####Weapon Name : Emp Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|6750|120|8|1|950|118.75|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|6750|120|8|1|1|950|118.75|

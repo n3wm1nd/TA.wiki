@@ -20,42 +20,42 @@ Description :Flagship
 ### Weapons
  
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|2450|32|0.52|1|250|480.7692565918|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|2450|32|0.52|1|1|250|480.7692565918|
 ### Weapons
  
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1300|48|1.20|1|300|249.99998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1300|48|1.20|1|1|300|249.99998474121|
 ### Weapons
  
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|2450|32|0.52|1|250|480.7692565918|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|2450|32|0.52|1|1|250|480.7692565918|
 ### Weapons
  
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1300|48|1.20|1|300|249.99998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1300|48|1.20|1|1|300|249.99998474121|
 ### Weapons
  
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1300|48|1.20|1|300|249.99998474121|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1300|48|1.20|1|1|300|249.99998474121|
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|775|64|0.55|1|5|9.0909090042114|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|775|64|0.55|1|1|5|9.0909090042114|
 ### Weapons
  
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|775|64|0.55|1|5|9.0909090042114|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|775|64|0.55|1|1|5|9.0909090042114|

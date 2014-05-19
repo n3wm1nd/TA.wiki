@@ -20,6 +20,6 @@ Description :Hovercraft Rocket Launcher
 ### Weapons
  
 ####Weapon Name : RocketArtillery
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|710|32|6|1|300|50|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|710|32|6|1|1|300|50|

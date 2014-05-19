@@ -20,6 +20,6 @@ Description :Battle Mech
 ### Weapons
  
 ####Weapon Name : MechRapidLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|475|16|0.15|1|100|666.66662597656|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|475|16|0.15|1|1|100|666.66662597656|

@@ -20,6 +20,6 @@ Description :Medium Laser Tank
 ### Weapons
  
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|290|4|0.67|1|95|141.79104614258|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|290|4|0.67|1|1|95|141.79104614258|

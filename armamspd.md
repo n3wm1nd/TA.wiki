@@ -20,6 +20,6 @@ Description :All-Terrain Battle Amphibious Kbot
 ### Weapons
  
 ####Weapon Name : PincerCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|305|4|1.5|1|116|77.333335876465|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|305|4|1.5|1|1|116|77.333335876465|

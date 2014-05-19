@@ -20,6 +20,6 @@ Description :Seaplane Swarmer
 ### Weapons
  
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|550|17.5|0.85|1|5|5.8823528289795|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|550|17.5|0.85|1|1|5|5.8823528289795|

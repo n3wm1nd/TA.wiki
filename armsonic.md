@@ -20,6 +20,6 @@ Description :Sonic Riot Tank
 ### Weapons
  
 ####Weapon Name : Sonic Wave Projector
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|480|117.5|1.89|1|20|10.582010269165|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|480|117.5|1.89|1|1|20|10.582010269165|

@@ -20,6 +20,6 @@ Description :Hovercraft Vpulse Launcher
 ### Weapons
  
 ####Weapon Name : Vpulse Rocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|800|63|10.5|1|400|38.095237731934|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|800|63|10.5|1|1|400|38.095237731934|

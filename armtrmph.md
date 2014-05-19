@@ -20,30 +20,30 @@ Description :Super Battleship
 ### Weapons
  
 ####Weapon Name : Heavy Plasma Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|4080|64|0.60|1|600|999.99993896484|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|4080|64|0.60|1|1|600|999.99993896484|
 ### Weapons
  
 ####Weapon Name : Heavy Plasma Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|4080|64|0.60|1|600|999.99993896484|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|4080|64|0.60|1|1|600|999.99993896484|
 ### Weapons
  
 ####Weapon Name : BattleShip Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1330|32|0.5|1|300|600|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1330|32|0.5|1|1|300|600|
 ### Weapons
  
 ####Weapon Name : BattleShip Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1330|32|0.5|1|300|600|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1330|32|0.5|1|1|300|600|
 ### Weapons
  
 ####Weapon Name : Heavy Guided Rockets
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1500|32|0.85|1|180|211.76469421387|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1500|32|0.85|1|1|180|211.76469421387|

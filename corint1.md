@@ -16,6 +16,6 @@ Description :Heavy Long Range Plasma Cannon
 ### Weapons
  
 ####Weapon Name : IntimidatorCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|8600|162|6.5|1|5400|830.76922607422|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|8600|162|6.5|1|1|5400|830.76922607422|

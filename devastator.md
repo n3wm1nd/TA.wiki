@@ -20,6 +20,6 @@ Description :Mobile Tachyon Hovercraft
 ### Weapons
  
 ####Weapon Name : ATAM
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|850|6|5.5|1|2500|454.54544067383|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|850|6|5.5|1|1|2500|454.54544067383|

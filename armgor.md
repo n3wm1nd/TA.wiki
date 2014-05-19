@@ -20,18 +20,18 @@ Description :Experimental Kbot
 ### Weapons
  
 ####Weapon Name : Gauss Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|750|75|0.80|1|300|375|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|750|75|0.80|1|1|300|375|
 ### Weapons
  
 ####Weapon Name : Annihilator Weapon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|650|5|3.09|1|2000|647.24920654297|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|650|5|3.09|1|1|2000|647.24920654297|
 ### Weapons
  
 ####Weapon Name : Heavy Rockets2
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1100|40|1.10|1|700|636.36364746094|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1100|40|1.10|1|1|700|636.36364746094|

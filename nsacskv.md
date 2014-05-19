@@ -20,6 +20,6 @@ Description :Skirmish Tank
 ### Weapons
  
 ####Weapon Name : Gauss Cannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|700|6|1|1|320|320|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|700|6|1|1|1|320|320|

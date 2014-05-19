@@ -20,18 +20,18 @@ Description :Anit-Air Gunship
 ### Weapons
  
 ####Weapon Name : Sonic
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|500|75|4|1|200|50|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|500|75|4|1|1|200|50|
 ### Weapons
  
 ####Weapon Name : Sonic
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|500|75|4|1|200|50|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|500|75|4|1|1|200|50|
 ### Weapons
  
 ####Weapon Name : 4 Missiles pack
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|550|8|0.75|1|5|6.6666665077209|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|550|8|0.75|1|1|5|6.6666665077209|

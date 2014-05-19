@@ -20,6 +20,6 @@ Description :Stealthy Minelayer/Minesweeper
 ### Weapons
  
 ####Weapon Name : MineSweep
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|200|256|3|1|1|0.33333334326744|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|200|256|3|1|1|1|0.33333334326744|

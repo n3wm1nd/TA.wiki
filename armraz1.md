@@ -20,6 +20,6 @@ Description :Very Heavy Battle Mech
 ### Weapons
  
 ####Weapon Name : MechRapidLaser
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|775|12|0.07|1|210|3000|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|775|12|0.07|1|1|210|3000|

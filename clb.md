@@ -20,6 +20,6 @@ Description :Mobile LRPC
 ### Weapons
  
 ####Weapon Name : IntimidatorCannon
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|6800|112|7.5|1|1200|160|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|6800|112|7.5|1|1|1200|160|

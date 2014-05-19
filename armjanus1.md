@@ -20,12 +20,12 @@ Description :Twin Heavy Rocket Launcher (Boost)
 ### Weapons
  
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|440|95|12|1|470|39.166667938232|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|440|95|12|1|1|470|39.166667938232|
 ### Weapons
  
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|440|95|12|1|470|39.166667938232|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|440|95|12|1|1|470|39.166667938232|

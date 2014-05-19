@@ -16,6 +16,6 @@ Description :Anti Experimental Cannon
 ### Weapons
  
 ####Weapon Name : Annihilator Weapon Nebraska
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|1850|15|5|1|8750|1750|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|1850|15|5|1|1|8750|1750|

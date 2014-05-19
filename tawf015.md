@@ -20,18 +20,18 @@ Description :Anti-Air/Universal Gunship
 ### Weapons
  
 ####Weapon Name : Advanced Guided Missiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|8|3|1|200|66.666664123535|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|8|3|1|1|200|66.666664123535|
 ### Weapons
  
 ####Weapon Name : 4 Missiles pack
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|550|8|0.89|1|5|5.6179776191711|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|550|8|0.89|1|1|5|5.6179776191711|
 ### Weapons
  
 ####Weapon Name : Advanced Guided Missiles
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|600|8|3|1|200|66.666664123535|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|600|8|3|1|1|200|66.666664123535|

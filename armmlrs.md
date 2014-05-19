@@ -20,6 +20,6 @@ Description :Multi Launch Rocket System
 ### Weapons
  
 ####Weapon Name : 227mm rockets3
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|2000|163|30|2|3000|200|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|2000|163|30|2|1|3000|200|

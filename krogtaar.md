@@ -20,6 +20,6 @@ Description :Heavy Weapons Mech
 ### Weapons
  
 ####Weapon Name : KrogTaarBlaster
-| Range | Aoe | Reload | Burst | Default Damage | Dps |
-| :----------- | :-------- | :---------- | :---------- | :------- | :------- |
-|465|32|0.40|1|344|860|
+| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :---------- | :---------- | :------- | :------- |
+|465|32|0.40|1|1|344|860|
