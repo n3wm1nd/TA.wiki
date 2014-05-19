@@ -8,3 +8,7 @@ Description :Deep Core Metal Extractor, Amphibious
 | :--------- | :---------- | :-------- |
 |5430|69600|85800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

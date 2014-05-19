@@ -8,3 +8,7 @@ Description :Super Tachyon Accelerator
 | :--------- | :---------- | :-------- |
 |16000|162563|252071|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

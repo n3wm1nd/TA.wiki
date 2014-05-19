@@ -8,3 +8,7 @@ Description :Assault Transport
 | :--------- | :---------- | :-------- |
 |344|6091|15289|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.04|210|380|

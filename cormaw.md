@@ -8,3 +8,7 @@ Description :Pop-Up Flamethrower Turret
 | :--------- | :---------- | :-------- |
 |273|1412|4419|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|9.99|9.99|0|9.999|

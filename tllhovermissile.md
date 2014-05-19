@@ -8,3 +8,7 @@ Description :Anti-Air Hovercraft
 | :--------- | :---------- | :-------- |
 |110|1677|2847|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.27|87|320|

@@ -8,3 +8,7 @@ Description :Heavy Assault Tank
 | :--------- | :---------- | :-------- |
 |589|11348|13530|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.19|68.2|434|

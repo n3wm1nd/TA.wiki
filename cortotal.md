@@ -8,3 +8,7 @@ Description :Salvo Fire Artillery
 | :--------- | :---------- | :-------- |
 |4820|64100|35202|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.05|33|400|

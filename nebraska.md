@@ -8,3 +8,7 @@ Description :Anti Experimental Cannon
 | :--------- | :---------- | :-------- |
 |18789|199413|254864|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

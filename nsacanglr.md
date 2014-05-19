@@ -8,3 +8,7 @@ Description :Anti-Submarine HoverCraft
 | :--------- | :---------- | :-------- |
 |354|3103|7016|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.68|48|169|

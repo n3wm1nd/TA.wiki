@@ -8,3 +8,7 @@ Description :Kamikaze Sub
 | :--------- | :---------- | :-------- |
 |90|5643|8455|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.30|115.|400|

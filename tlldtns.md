@@ -8,3 +8,7 @@ Description :Shark's Teeth
 | :--------- | :---------- | :-------- |
 |25|650|930|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

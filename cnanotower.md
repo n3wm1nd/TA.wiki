@@ -8,3 +8,7 @@ Description :Hardened Nanotower
 | :--------- | :---------- | :-------- |
 |1800|45000|15000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.23|2.39|0|1.330|

@@ -8,3 +8,7 @@ Description :All-Terrain Very Heavy Assault Mech
 | :--------- | :---------- | :-------- |
 |13560|334764|350609|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.71|54|528|

@@ -8,3 +8,7 @@ Description :Radar-Invisible Spy Kbot
 | :--------- | :---------- | :-------- |
 |128|8219|17631|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.23|0.60|65.4|1375|

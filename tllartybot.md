@@ -8,3 +8,7 @@ Description :Heavy Gauss Kbot
 | :--------- | :---------- | :-------- |
 |947|2161|10171|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.40|0.54|51|512|

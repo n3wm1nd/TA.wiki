@@ -8,3 +8,7 @@ Description :Assault Hovercraft
 | :--------- | :---------- | :-------- |
 |208|2828|7650|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.27|87|260|

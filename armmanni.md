@@ -8,3 +8,7 @@ Description :Mobile Tachyon Weapon
 | :--------- | :---------- | :-------- |
 |1129|12477|25706|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.41|45.5|151|

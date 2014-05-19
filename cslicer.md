@@ -8,3 +8,7 @@ Description :Fast Assault Tank
 | :--------- | :---------- | :-------- |
 |190|2567|2017|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.56|75|220|

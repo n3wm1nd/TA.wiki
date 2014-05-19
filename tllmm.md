@@ -8,3 +8,7 @@ Description :Converts upto 100 Energy into Metal
 | :--------- | :---------- | :-------- |
 |16|160|2000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

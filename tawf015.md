@@ -8,3 +8,7 @@ Description :Anti-Air/Universal Gunship
 | :--------- | :---------- | :-------- |
 |1050|35500|22000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.5|150|720|

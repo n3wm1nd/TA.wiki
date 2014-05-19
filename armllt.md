@@ -8,3 +8,7 @@ Description :Light Laser Tower
 | :--------- | :---------- | :-------- |
 |81|637|2662|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

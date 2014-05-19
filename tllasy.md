@@ -8,3 +8,7 @@ Description :Produces T2 Ships
 | :--------- | :---------- | :-------- |
 |4200|11240|13590|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

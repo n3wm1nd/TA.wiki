@@ -8,3 +8,7 @@ Description :Produces High Tech Units
 | :--------- | :---------- | :-------- |
 |15400|61000|92000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

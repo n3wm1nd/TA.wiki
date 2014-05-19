@@ -8,3 +8,7 @@ Description :Fighter
 | :--------- | :---------- | :-------- |
 |150|500|9585|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.03|276|750|

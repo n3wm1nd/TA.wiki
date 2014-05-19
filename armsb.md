@@ -8,3 +8,7 @@ Description :Seaplane Bomber
 | :--------- | :---------- | :-------- |
 |169|7544|9684|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.00|267.|392|

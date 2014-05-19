@@ -8,3 +8,7 @@ Description :Heavy Plasma Kbot
 | :--------- | :---------- | :-------- |
 |1418|11193|22397|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.37|30|320|

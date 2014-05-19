@@ -8,3 +8,7 @@ Description :Produces Energy / Storage
 | :--------- | :---------- | :-------- |
 |1700|10000|22000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

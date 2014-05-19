@@ -8,3 +8,7 @@ Description :Enhanced Radar Targeting
 | :--------- | :---------- | :-------- |
 |749|7080|10302|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

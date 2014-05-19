@@ -8,3 +8,7 @@ Description :Twin Heavy Rocket Launcher (Boost)
 | :--------- | :---------- | :-------- |
 |466|3261|3545|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.16|57|338.7|

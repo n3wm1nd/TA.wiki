@@ -8,3 +8,7 @@ Description :Combar Engineer
 | :--------- | :---------- | :-------- |
 |946.17498779297|2660.8950195312|10207.125|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.01|323.|353.7|

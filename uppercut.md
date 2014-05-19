@@ -8,3 +8,7 @@ Description :Tactical Nuclear Submarine
 | :--------- | :---------- | :-------- |
 |32404|165704|195000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.54|54|200|

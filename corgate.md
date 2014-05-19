@@ -8,3 +8,7 @@ Description :Plasma Deflector
 | :--------- | :---------- | :-------- |
 |3736|63833|57166|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

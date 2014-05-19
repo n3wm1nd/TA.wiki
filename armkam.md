@@ -8,3 +8,7 @@ Description :Light Gunship
 | :--------- | :---------- | :-------- |
 |125|2226|5046|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.37|184.|693|

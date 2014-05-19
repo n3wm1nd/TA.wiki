@@ -8,3 +8,7 @@ Description :Invisible Heavy Bomber
 | :--------- | :---------- | :-------- |
 |2900|95000|45000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.00|195|140|

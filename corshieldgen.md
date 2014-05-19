@@ -8,3 +8,7 @@ Description :Shield Kbot
 | :--------- | :---------- | :-------- |
 |2370|9300|77166|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.45|24|500|

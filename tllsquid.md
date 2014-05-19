@@ -8,3 +8,7 @@ Description :Sonar Jamming Sub
 | :--------- | :---------- | :-------- |
 |323|3175|13408|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.18|0.99|73.5|580|

@@ -8,3 +8,7 @@ Description :Produces Helicopters
 | :--------- | :---------- | :-------- |
 |2980|21962|21981|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

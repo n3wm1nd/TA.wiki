@@ -8,3 +8,7 @@ Description :Heavy Laser Tower
 | :--------- | :---------- | :-------- |
 |414|4398|9575|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

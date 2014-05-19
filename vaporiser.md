@@ -8,3 +8,7 @@ Description :High Energy Laser Tank
 | :--------- | :---------- | :-------- |
 |850|8435|24999|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.04|90|399|

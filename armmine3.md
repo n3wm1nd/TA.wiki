@@ -8,3 +8,7 @@ Description :Heavy Mine
 | :--------- | :---------- | :-------- |
 |20|1250|125|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

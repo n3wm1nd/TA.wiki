@@ -8,3 +8,7 @@ Description :Produces All-Terrain Kbots
 | :--------- | :---------- | :-------- |
 |2300|9707|14004|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

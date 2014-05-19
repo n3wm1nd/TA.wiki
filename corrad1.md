@@ -8,3 +8,7 @@ Description :Medium Warning System
 | :--------- | :---------- | :-------- |
 |94|600|1137|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

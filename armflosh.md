@@ -8,3 +8,7 @@ Description :Floating Plasma Deflector
 | :--------- | :---------- | :-------- |
 |3645.5|29167|61719|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

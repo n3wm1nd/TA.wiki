@@ -8,3 +8,7 @@ Description :Produces Energy
 | :--------- | :---------- | :-------- |
 |395|1600|8850|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

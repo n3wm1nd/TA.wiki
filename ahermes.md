@@ -8,3 +8,7 @@ Description :Anti-Air Misile tank
 | :--------- | :---------- | :-------- |
 |122|1710|5141|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.03|72|525|

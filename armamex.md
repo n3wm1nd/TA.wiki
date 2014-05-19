@@ -8,3 +8,7 @@ Description :Stealthy Cloakable Metal Extractor
 | :--------- | :---------- | :-------- |
 |190|2081|1800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Armored Transport
 | :--------- | :---------- | :-------- |
 |919|4639|14538|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.27|100.|361|

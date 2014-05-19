@@ -8,3 +8,7 @@ Description :Rocket Artillery Kbot
 | :--------- | :---------- | :-------- |
 |220|2500|2500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.56|49.5|1103|

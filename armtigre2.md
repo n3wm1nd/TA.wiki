@@ -8,3 +8,7 @@ Description :All-Terrain Assault evo Tank
 | :--------- | :---------- | :-------- |
 |4260|92567|76193|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.02|33|180|

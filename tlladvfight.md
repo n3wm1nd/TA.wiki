@@ -8,3 +8,7 @@ Description :Stealth Fighter
 | :--------- | :---------- | :-------- |
 |380|2500|8854|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.08|414|1400|

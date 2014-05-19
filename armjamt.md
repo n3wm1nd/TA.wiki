@@ -8,3 +8,7 @@ Description :Cloakable Jammer Tower
 | :--------- | :---------- | :-------- |
 |226|7945|9955|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

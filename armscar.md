@@ -8,3 +8,7 @@ Description :Fusilage Combat Tank
 | :--------- | :---------- | :-------- |
 |490|3500|11840|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.02|40.5|340|

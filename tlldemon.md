@@ -8,3 +8,7 @@ Description :Heavy Prototype Anti-Kbot Assault Tank
 | :--------- | :---------- | :-------- |
 |6000|70000|33000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.60|1.80|30|400|

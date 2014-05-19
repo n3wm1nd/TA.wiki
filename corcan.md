@@ -8,3 +8,7 @@ Description :Armored Assault Kbot
 | :--------- | :---------- | :-------- |
 |522|8722|11734|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.56|40.5|970|

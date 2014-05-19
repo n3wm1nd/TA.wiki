@@ -8,3 +8,7 @@ Description :All-Terrain Battle Amphibious Kbot
 | :--------- | :---------- | :-------- |
 |353|2645|6711|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.16|0.49|45|1015|

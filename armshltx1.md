@@ -8,3 +8,7 @@ Description :Produces T4 Units
 | :--------- | :---------- | :-------- |
 |85000|560000|340000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

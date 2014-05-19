@@ -8,3 +8,7 @@ Description :Enables jumps on large radius
 | :--------- | :---------- | :-------- |
 |1062|6033|96444|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

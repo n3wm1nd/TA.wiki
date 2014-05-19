@@ -8,3 +8,7 @@ Description :Unlock's Advanced Units
 | :--------- | :---------- | :-------- |
 |600|6400|5000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

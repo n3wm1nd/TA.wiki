@@ -8,3 +8,7 @@ Description :Rapid Plasma Kbot
 | :--------- | :---------- | :-------- |
 |270|975|3877|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.68|48|1020|

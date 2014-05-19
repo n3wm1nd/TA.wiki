@@ -8,3 +8,7 @@ Description :Perimeter Defense
 | :--------- | :---------- | :-------- |
 |27|675|965|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

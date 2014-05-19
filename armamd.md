@@ -8,3 +8,7 @@ Description :Anti-Nuke System
 | :--------- | :---------- | :-------- |
 |1937|89439|125678|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

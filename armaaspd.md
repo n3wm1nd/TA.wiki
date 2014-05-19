@@ -8,3 +8,7 @@ Description :All-terrain Anti-Air Kbot
 | :--------- | :---------- | :-------- |
 |107|1189|2207|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.16|0.49|44.0|1020|

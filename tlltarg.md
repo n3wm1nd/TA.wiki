@@ -8,3 +8,7 @@ Description :Automatic Targeting, Very Long Range Radar/Sonar
 | :--------- | :---------- | :-------- |
 |7305|58851|78250|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

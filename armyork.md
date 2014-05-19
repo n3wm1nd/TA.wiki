@@ -8,3 +8,7 @@ Description :Anti-Air Flak Vehicle
 | :--------- | :---------- | :-------- |
 |425|8510|13285|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.37|62.0|618.2|

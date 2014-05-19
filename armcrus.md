@@ -8,3 +8,7 @@ Description :Cruiser
 | :--------- | :---------- | :-------- |
 |1719|13608|19789|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.18|86.4|454|

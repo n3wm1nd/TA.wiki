@@ -8,3 +8,7 @@ Description :All-Terrain Jammer Kbot
 | :--------- | :---------- | :-------- |
 |64|1547|5423|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.45|34.5|950|

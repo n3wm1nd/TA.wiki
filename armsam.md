@@ -8,3 +8,7 @@ Description :Missile Truck
 | :--------- | :---------- | :-------- |
 |140|2027|2945|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.04|51.1|497|

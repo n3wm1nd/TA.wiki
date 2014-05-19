@@ -8,3 +8,7 @@ Description :Boosted Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |155|805|1749|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

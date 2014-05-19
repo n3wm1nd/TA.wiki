@@ -8,3 +8,7 @@ Description :Tactical Nuke Launcher
 | :--------- | :---------- | :-------- |
 |754|13067|58927|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

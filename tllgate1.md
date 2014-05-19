@@ -8,3 +8,7 @@ Description :High Strength Plasma Deflector
 | :--------- | :---------- | :-------- |
 |18000|124382|253485|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

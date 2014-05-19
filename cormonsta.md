@@ -8,3 +8,7 @@ Description :Defiler Assault
 | :--------- | :---------- | :-------- |
 |2574|27415|80561|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.65|1.05|25.5|340|

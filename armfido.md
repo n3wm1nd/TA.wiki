@@ -8,3 +8,7 @@ Description :Mortar/Skirmish Kbot
 | :--------- | :---------- | :-------- |
 |253|5849|7693|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|1.12|69|990|

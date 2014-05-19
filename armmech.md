@@ -8,3 +8,7 @@ Description :Heavy Assault Mech
 | :--------- | :---------- | :-------- |
 |1462|28793|29127|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.54|34.5|444|

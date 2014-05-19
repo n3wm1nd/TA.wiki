@@ -8,3 +8,7 @@ Description :Advanced Gunship [Anti T3/T4
 | :--------- | :---------- | :-------- |
 |3925|12523|29826|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.23|0.20|234|500|

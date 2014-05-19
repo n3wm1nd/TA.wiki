@@ -8,3 +8,7 @@ Description :Heavy Long Range Plasma Cannon
 | :--------- | :---------- | :-------- |
 |18184|150680|185185|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

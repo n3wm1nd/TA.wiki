@@ -8,3 +8,7 @@ Description :Advanced Geothermical reactor
 | :--------- | :---------- | :-------- |
 |4100|491000|250000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

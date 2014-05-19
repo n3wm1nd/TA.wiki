@@ -8,3 +8,7 @@ Description :Radar Jammer Ship
 | :--------- | :---------- | :-------- |
 |131|1928|6708|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.05|93|540|

@@ -8,3 +8,7 @@ Description :Rocket Kbot
 | :--------- | :---------- | :-------- |
 |81|853|1722|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.56|49.5|1103|

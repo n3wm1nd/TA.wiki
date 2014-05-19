@@ -8,3 +8,7 @@ Description :Rapid Assault Flak-Resistant Gunship
 | :--------- | :---------- | :-------- |
 |1192|20315|30964|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.60|0.34|240|720|

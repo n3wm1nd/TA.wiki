@@ -8,3 +8,7 @@ Description :Fast Scout Vehicle
 | :--------- | :---------- | :-------- |
 |41|168|1181|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.80|0.68|147|1050|

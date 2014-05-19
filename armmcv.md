@@ -8,3 +8,7 @@ Description :Mobile Command Vehicle
 | :--------- | :---------- | :-------- |
 |7851|184765|172624|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.23|51|128|

@@ -8,3 +8,7 @@ Description :tllvaliant
 | :--------- | :---------- | :-------- |
 |175000|220000|1000000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.37|40.2|100|

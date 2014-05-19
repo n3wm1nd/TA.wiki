@@ -8,3 +8,7 @@ Description :All-Terrain Rocket Spider
 | :--------- | :---------- | :-------- |
 |375|4200|8775|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.18|0.56|51.6|1122|

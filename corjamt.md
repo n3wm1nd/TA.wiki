@@ -8,3 +8,7 @@ Description :Short-Range Jamming Device
 | :--------- | :---------- | :-------- |
 |109|4791|4577|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

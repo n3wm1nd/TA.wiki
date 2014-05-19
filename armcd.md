@@ -8,3 +8,7 @@ Description :Heavy Laser Tank
 | :--------- | :---------- | :-------- |
 |1992|8928|9102|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.75|22.5|409|

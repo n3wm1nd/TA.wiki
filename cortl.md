@@ -8,3 +8,7 @@ Description :Torpedo Launcher
 | :--------- | :---------- | :-------- |
 |316|2058|4233|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

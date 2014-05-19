@@ -8,3 +8,7 @@ Description :All-Terrain Assault Vehicle
 | :--------- | :---------- | :-------- |
 |805|12605|18834|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.17|0.52|48.2|1056|

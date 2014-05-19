@@ -8,3 +8,7 @@ Description :Fast Attack Hovercraft
 | :--------- | :---------- | :-------- |
 |87|1344|3896|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.13|0.33|134.|640|

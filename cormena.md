@@ -8,3 +8,7 @@ Description :All-Terrain Long Range Plasma Cannon Kbot
 | :--------- | :---------- | :-------- |
 |4328|50341|106237|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.22|22.8|510|

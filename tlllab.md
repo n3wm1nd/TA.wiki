@@ -8,3 +8,7 @@ Description :Produces Kbots
 | :--------- | :---------- | :-------- |
 |680|850|5160|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Very Heavy Stealth Amphibious Tank
 | :--------- | :---------- | :-------- |
 |1500|9994|26675|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.02|32.7|350|

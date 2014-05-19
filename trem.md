@@ -8,3 +8,7 @@ Description :Heavy Artillery Vehicle
 | :--------- | :---------- | :-------- |
 |1951|45350|31103|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.32|43.5|169.3|

@@ -8,3 +8,7 @@ Description :Mobile Fast Anti-missile Defense
 | :--------- | :---------- | :-------- |
 |2508|162321|96450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.11|53.1|520.2|

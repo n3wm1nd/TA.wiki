@@ -8,3 +8,7 @@ Description :Produces T2 Aircraft
 | :--------- | :---------- | :-------- |
 |4070|19400|30000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

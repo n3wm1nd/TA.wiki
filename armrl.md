@@ -8,3 +8,7 @@ Description :Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |79|843|1843|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

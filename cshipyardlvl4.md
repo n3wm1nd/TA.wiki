@@ -8,3 +8,7 @@ Description :Builds AeroShips
 | :--------- | :---------- | :-------- |
 |20000|94000|500000.5|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

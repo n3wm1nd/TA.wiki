@@ -8,3 +8,7 @@ Description :Amphibious Kbot
 | :--------- | :---------- | :-------- |
 |680|1680|5982|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.45|45|400|

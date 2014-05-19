@@ -8,3 +8,7 @@ Description :Missile Ship
 | :--------- | :---------- | :-------- |
 |2485|8054|22754|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.35|28.5|292|

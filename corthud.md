@@ -8,3 +8,7 @@ Description :Light Plasma Kbot
 | :--------- | :---------- | :-------- |
 |132|1061|1971|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.67|45|1099|

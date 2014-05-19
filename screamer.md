@@ -8,3 +8,7 @@ Description :Long-Range Missile Tower
 | :--------- | :---------- | :-------- |
 |1762|57660|37543|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

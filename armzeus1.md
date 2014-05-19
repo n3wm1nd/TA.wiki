@@ -8,3 +8,7 @@ Description :Heavy Assault Kbot
 | :--------- | :---------- | :-------- |
 |429|5668|7252|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.75|59.4|1056|

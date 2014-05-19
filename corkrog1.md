@@ -8,3 +8,7 @@ Description :Prototype Super-Heavy Assault Kbot
 | :--------- | :---------- | :-------- |
 |157182|1577039|1192145|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.71|60|340|

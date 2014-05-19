@@ -8,3 +8,7 @@ Description :Produces T1 Aircraft
 | :--------- | :---------- | :-------- |
 |830|1340|7180|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

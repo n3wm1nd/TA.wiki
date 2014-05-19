@@ -8,3 +8,7 @@ Description :Laser Hovertank
 | :--------- | :---------- | :-------- |
 |215|2793|5223|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.30|75|280|

@@ -8,3 +8,7 @@ Description :Seaplane Swarmer
 | :--------- | :---------- | :-------- |
 |150|6000|7279|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.09|315|1625|

@@ -8,3 +8,7 @@ Description :Medium Amphibious Tank
 | :--------- | :---------- | :-------- |
 |450|12013|8762|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.06|69|487|

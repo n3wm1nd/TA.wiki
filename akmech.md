@@ -8,3 +8,7 @@ Description :AK X-1 General Heavy Assault Vengence
 | :--------- | :---------- | :-------- |
 |8850|113247|54000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.54|30|444|

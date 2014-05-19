@@ -8,3 +8,7 @@ Description :Very Heavy Battle Hovertank
 | :--------- | :---------- | :-------- |
 |6100|32000|74001|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.13|42|290|

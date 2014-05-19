@@ -8,3 +8,7 @@ Description :Torpedo & Depth Charge Launcher
 | :--------- | :---------- | :-------- |
 |2190|6520|8580|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Sonic Riot Tank
 | :--------- | :---------- | :-------- |
 |420|9500|8129|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.81|0.56|49.2|220|

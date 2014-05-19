@@ -8,3 +8,7 @@ Description :Fast Bomber
 | :--------- | :---------- | :-------- |
 |291|6537|17814|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.00|384|390|

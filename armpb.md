@@ -8,3 +8,7 @@ Description :Pop-Up Gauss Cannon
 | :--------- | :---------- | :-------- |
 |870|17896|18961|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

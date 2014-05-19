@@ -8,3 +8,7 @@ Description :Submarine Killer
 | :--------- | :---------- | :-------- |
 |956|9245|15529|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.75|91.1|289|

@@ -8,3 +8,7 @@ Description :Very Heavy Plasma Kbot (heavy boost)
 | :--------- | :---------- | :-------- |
 |1576|11193|22397|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.37|39|320|

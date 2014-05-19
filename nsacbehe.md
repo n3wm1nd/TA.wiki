@@ -8,3 +8,7 @@ Description :Very Heavy Assault Hovercraft
 | :--------- | :---------- | :-------- |
 |1691|15360|20531|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.68|49.5|169|

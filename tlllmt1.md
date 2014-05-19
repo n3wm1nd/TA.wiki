@@ -8,3 +8,7 @@ Description :Boosted Light Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |174|343|1646|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

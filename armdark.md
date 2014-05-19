@@ -8,3 +8,7 @@ Description :Rocket Tank
 | :--------- | :---------- | :-------- |
 |267|4994|14223|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.02|33|300|

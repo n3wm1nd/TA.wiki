@@ -8,3 +8,7 @@ Description :Riot Tank
 | :--------- | :---------- | :-------- |
 |448|3187|3009|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|1.08|42.7|366.2|

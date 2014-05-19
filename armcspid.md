@@ -8,3 +8,7 @@ Description :Tech Level 1
 | :--------- | :---------- | :-------- |
 |117|2865|1896|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.45|43.5|1020|

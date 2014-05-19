@@ -8,3 +8,7 @@ Description :Paralysis Sniper
 | :--------- | :---------- | :-------- |
 |796|7075|10378|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.14|0.45|45|1011|

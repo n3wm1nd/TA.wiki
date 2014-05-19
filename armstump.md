@@ -8,3 +8,7 @@ Description :Medium Assault Tank
 | :--------- | :---------- | :-------- |
 |201|1746|2904|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.08|87|484|

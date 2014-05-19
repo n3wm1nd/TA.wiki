@@ -8,3 +8,7 @@ Description :Mobile Radar Kbot
 | :--------- | :---------- | :-------- |
 |190|1009|3655|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.05|34.5|750|

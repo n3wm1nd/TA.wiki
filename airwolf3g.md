@@ -8,3 +8,7 @@ Description :Super Fighter
 | :--------- | :---------- | :-------- |
 |580|55000|18942|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.07|450|1220|

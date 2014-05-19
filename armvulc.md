@@ -8,3 +8,7 @@ Description :Medium-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- |
 |26890|203644|505961|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

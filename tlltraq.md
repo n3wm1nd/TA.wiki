@@ -8,3 +8,7 @@ Description :Inflitration Kbot
 | :--------- | :---------- | :-------- |
 |764|11234|23659|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.62|45|1005|

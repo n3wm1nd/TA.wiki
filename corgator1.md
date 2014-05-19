@@ -8,3 +8,7 @@ Description :Light Tank
 | :--------- | :---------- | :-------- |
 |218|1442|1761|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.08|0.28|105|640|

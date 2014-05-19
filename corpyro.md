@@ -8,3 +8,7 @@ Description :Fast Assault Kbot
 | :--------- | :---------- | :-------- |
 |189|2783|5027|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.44|1.94|81|1145|

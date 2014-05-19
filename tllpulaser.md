@@ -8,3 +8,7 @@ Description :Pop-Up Heavy Laser
 | :--------- | :---------- | :-------- |
 |661|1875|12381|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

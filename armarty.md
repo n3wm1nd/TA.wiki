@@ -8,3 +8,7 @@ Description :Level 1 Artillery
 | :--------- | :---------- | :-------- |
 |395|2546|5104|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.02|42|450|

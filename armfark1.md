@@ -8,3 +8,7 @@ Description :Fast Assist Engineer
 | :--------- | :---------- | :-------- |
 |401|2793|4302|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.21|2.25|79.2|1100|

@@ -8,3 +8,7 @@ Description :Radar Jammer Vehicle
 | :--------- | :---------- | :-------- |
 |100|1757|6404|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.05|43.5|619.2|

@@ -8,3 +8,7 @@ Description :Amphibious Construction Vehicle
 | :--------- | :---------- | :-------- |
 |161|3216|6864|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.69|43.2|300|

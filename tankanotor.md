@@ -8,3 +8,7 @@ Description :Heavy Rocket Tank
 | :--------- | :---------- | :-------- |
 |3902|19602|26784|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.02|39|450|

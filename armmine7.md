@@ -8,3 +8,7 @@ Description :Singularity Bomb
 | :--------- | :---------- | :-------- |
 |900|20000|650|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

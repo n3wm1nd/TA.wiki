@@ -8,3 +8,7 @@ Description :Pop-Up Lightning Turret
 | :--------- | :---------- | :-------- |
 |250|1546|4638|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|9.99|9.99|0|9.999|

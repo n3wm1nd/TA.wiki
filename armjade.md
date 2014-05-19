@@ -8,3 +8,7 @@ Description :Laser Gunship
 | :--------- | :---------- | :-------- |
 |321|8450|9200|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.14|0.38|192|400|

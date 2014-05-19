@@ -8,3 +8,7 @@ Description :Stealthy Armed Transport
 | :--------- | :---------- | :-------- |
 |298|6250|16022|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.62|241.|420|

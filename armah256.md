@@ -8,3 +8,7 @@ Description :Heavy Helicopter Gunship
 | :--------- | :---------- | :-------- |
 |875|12165|19800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.20|135|1024|

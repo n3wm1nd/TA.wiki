@@ -8,3 +8,7 @@ Description :Light Paralyzer Drone
 | :--------- | :---------- | :-------- |
 |54|1200|2073|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.26|0.55|310.|1144|

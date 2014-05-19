@@ -8,3 +8,7 @@ Description :Produces T3 Vehicles
 | :--------- | :---------- | :-------- |
 |15300|310000|69990|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

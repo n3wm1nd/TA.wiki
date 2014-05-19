@@ -8,3 +8,7 @@ Description :All-Terrain Assault Tank
 | :--------- | :---------- | :-------- |
 |6596|95156|64500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.08|29.3|256|

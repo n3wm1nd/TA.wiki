@@ -8,3 +8,7 @@ Description :Produces AeroShips
 | :--------- | :---------- | :-------- |
 |21200|99000|500000.5|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

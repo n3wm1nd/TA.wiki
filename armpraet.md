@@ -8,3 +8,7 @@ Description :Experimental Shielded Kbot
 | :--------- | :---------- | :-------- |
 |18600|320000|344678|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|2.97|29.7|225|

@@ -8,3 +8,7 @@ Description :JetPack Kbot
 | :--------- | :---------- | :-------- |
 |650|5500|10000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.60|48|816|

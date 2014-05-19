@@ -8,3 +8,7 @@ Description :Convertible Metal Extractor
 | :--------- | :---------- | :-------- |
 |2219|12121|32500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

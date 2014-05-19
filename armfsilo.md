@@ -8,3 +8,7 @@ Description :Ultimate Nuclear Missile Launcher
 | :--------- | :---------- | :-------- |
 |153890|989475|539899|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

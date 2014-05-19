@@ -8,3 +8,7 @@ Description :Amphibious Anti-Air Kbot
 | :--------- | :---------- | :-------- |
 |112|759|2793|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.75|57|1016|

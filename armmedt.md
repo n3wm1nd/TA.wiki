@@ -8,3 +8,7 @@ Description :Medium Battle Tank
 | :--------- | :---------- | :-------- |
 |416|3120|8540|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.08|87|375|

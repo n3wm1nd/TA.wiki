@@ -8,3 +8,7 @@ Description :Pop-Up Sabot Battery
 | :--------- | :---------- | :-------- |
 |980|19140|19035|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

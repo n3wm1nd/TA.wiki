@@ -8,3 +8,7 @@ Description :Laser Destroyer
 | :--------- | :---------- | :-------- |
 |552|4607|16022|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.32|91.5|345|

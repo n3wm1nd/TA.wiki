@@ -8,3 +8,7 @@ Description :Light Artillery Vehicle
 | :--------- | :---------- | :-------- |
 |142|2016|2998|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.04|58.7|393.7|

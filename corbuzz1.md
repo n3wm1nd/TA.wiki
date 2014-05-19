@@ -8,3 +8,7 @@ Description :T3 Rapid-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- |
 |273412|1881404|2780630|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

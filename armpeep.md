@@ -8,3 +8,7 @@ Description :Scout Plane
 | :--------- | :---------- | :-------- |
 |30|1475|2585|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.19|0.11|414|880|

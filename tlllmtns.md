@@ -8,3 +8,7 @@ Description :Light Anti-Air Tower - Naval Series
 | :--------- | :---------- | :-------- |
 |134|524|2146|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

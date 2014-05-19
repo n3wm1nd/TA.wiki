@@ -8,3 +8,7 @@ Description :Heavy Laser Hovertank
 | :--------- | :---------- | :-------- |
 |1168|19864|28896|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.27|78|350|

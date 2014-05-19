@@ -8,3 +8,7 @@ Description :Tech Level 2
 | :--------- | :---------- | :-------- |
 |122|5685|11075|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.01|192|125|

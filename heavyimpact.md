@@ -8,3 +8,7 @@ Description :Heavy Artillery Mech
 | :--------- | :---------- | :-------- |
 |7000|72090|14600|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.30|33|400|

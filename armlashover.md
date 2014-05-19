@@ -8,3 +8,7 @@ Description :Lightning Hovercraft
 | :--------- | :---------- | :-------- |
 |330|3550|7250|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.23|96|520|

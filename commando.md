@@ -8,3 +8,7 @@ Description :Stealthy Capture Kbot
 | :--------- | :---------- | :-------- |
 |618|11040|13178|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.45|45|1016|

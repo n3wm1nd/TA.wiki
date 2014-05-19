@@ -8,3 +8,7 @@ Description :Long-Range Radar
 | :--------- | :---------- | :-------- |
 |522|17920|11960|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

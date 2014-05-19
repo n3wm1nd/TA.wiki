@@ -8,3 +8,7 @@ Description :Very Heavy Missile Tank
 | :--------- | :---------- | :-------- |
 |1167|24945|25956|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.04|48|450|

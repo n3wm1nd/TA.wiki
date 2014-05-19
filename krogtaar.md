@@ -8,3 +8,7 @@ Description :Heavy Weapons Mech
 | :--------- | :---------- | :-------- |
 |6784|50499|101125|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.14|0.71|39.9|1058|

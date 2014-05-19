@@ -8,3 +8,7 @@ Description :Air Transport
 | :--------- | :---------- | :-------- |
 |67|1292|5700|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.00|315|356|

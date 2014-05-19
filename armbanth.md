@@ -8,3 +8,7 @@ Description :Assault Mech
 | :--------- | :---------- | :-------- |
 |9691|167949|232584|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.65|54|1056|

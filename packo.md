@@ -8,3 +8,7 @@ Description :Pop-Up Missile Battery
 | :--------- | :---------- | :-------- |
 |338|5357|5810|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

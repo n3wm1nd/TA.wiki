@@ -8,3 +8,7 @@ Description :Heavy Laser Tower - Naval Series
 | :--------- | :---------- | :-------- |
 |741|2957|9705|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

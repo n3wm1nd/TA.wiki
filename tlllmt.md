@@ -8,3 +8,7 @@ Description :Light Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |87|264|1646|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

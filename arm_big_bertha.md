@@ -8,3 +8,7 @@ Description :Long Range EMP Paralizer
 | :--------- | :---------- | :-------- |
 |4076|45530|67926|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

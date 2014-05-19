@@ -8,3 +8,7 @@ Description :Seaplane Fighter
 | :--------- | :---------- | :-------- |
 |275|2000|14731|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.04|345|512|

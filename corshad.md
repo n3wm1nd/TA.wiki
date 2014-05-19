@@ -8,3 +8,7 @@ Description :Bomber
 | :--------- | :---------- | :-------- |
 |146|5595|5054|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.01|241.|807|

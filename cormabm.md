@@ -8,3 +8,7 @@ Description :Mobile Anti-missile Defense
 | :--------- | :---------- | :-------- |
 |1508|92321|96450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.11|53.1|520.2|

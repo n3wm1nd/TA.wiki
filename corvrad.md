@@ -8,3 +8,7 @@ Description :Radar Vehicle
 | :--------- | :---------- | :-------- |
 |86|1209|4223|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.03|37.5|210|

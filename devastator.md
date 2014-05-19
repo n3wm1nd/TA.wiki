@@ -8,3 +8,7 @@ Description :Mobile Tachyon Hovercraft
 | :--------- | :---------- | :-------- |
 |1218|11596|27000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.21|44.1|250|

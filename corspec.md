@@ -8,3 +8,7 @@ Description :Radar Jammer Kbot
 | :--------- | :---------- | :-------- |
 |70|1453|5439|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.35|39|945|

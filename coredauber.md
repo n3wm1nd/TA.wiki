@@ -8,3 +8,7 @@ Description :Heavy Laser Escort
 | :--------- | :---------- | :-------- |
 |485|4265|8427|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.54|32.2|999|

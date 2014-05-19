@@ -8,3 +8,7 @@ Description :Command Carrier
 | :--------- | :---------- | :-------- |
 |21704|603595|354322|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.05|52.5|64|

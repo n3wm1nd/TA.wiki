@@ -8,3 +8,7 @@ Description :Heavy Flak Hovercraft
 | :--------- | :---------- | :-------- |
 |1500|14007|25575|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.30|48.2|489|

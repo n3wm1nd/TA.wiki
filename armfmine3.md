@@ -8,3 +8,7 @@ Description :Heavy Mine - Naval Series
 | :--------- | :---------- | :-------- |
 |25|1500|150|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

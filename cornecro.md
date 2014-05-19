@@ -8,3 +8,7 @@ Description :Stealthy Rez Kbot
 | :--------- | :---------- | :-------- |
 |102|1400|2400|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.75|78|1118|

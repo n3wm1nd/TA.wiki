@@ -8,3 +8,7 @@ Description :Light Amphibious Tank
 | :--------- | :---------- | :-------- |
 |187|1921|2613|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.03|67.5|398|

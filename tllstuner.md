@@ -8,3 +8,7 @@ Description :Stuner Cannon
 | :--------- | :---------- | :-------- |
 |662|3872|11528|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

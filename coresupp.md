@@ -8,3 +8,7 @@ Description :Corvette
 | :--------- | :---------- | :-------- |
 |367|1912|6660|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.05|96|528|

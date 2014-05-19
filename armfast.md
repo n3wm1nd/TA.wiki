@@ -8,3 +8,7 @@ Description :Fast Raider Kbot
 | :--------- | :---------- | :-------- |
 |177|4382|3168|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.36|1.12|108.|1430|

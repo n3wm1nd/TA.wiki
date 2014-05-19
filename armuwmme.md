@@ -8,3 +8,7 @@ Description :Advanced Metal Extractor / Storage
 | :--------- | :---------- | :-------- |
 |601|9164|35370|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

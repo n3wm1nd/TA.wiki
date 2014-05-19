@@ -8,3 +8,7 @@ Description :Hardened Missile Battery
 | :--------- | :---------- | :-------- |
 |295|5750|5237|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Early Warning System
 | :--------- | :---------- | :-------- |
 |54|600|1137|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

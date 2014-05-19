@@ -8,3 +8,7 @@ Description :Sub Exterminator
 | :--------- | :---------- | :-------- |
 |1126|15112|23300|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.38|62.9|385|

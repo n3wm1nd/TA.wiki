@@ -8,3 +8,7 @@ Description :Hovertank
 | :--------- | :---------- | :-------- |
 |296|3106|3791|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.30|69|500|

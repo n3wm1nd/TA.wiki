@@ -8,3 +8,7 @@ Description :Increases Energy & Metal Storage [250000/50000
 | :--------- | :---------- | :-------- |
 |7560|21230|57710|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

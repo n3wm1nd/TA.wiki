@@ -8,3 +8,7 @@ Description :Mobile Radar Jammer
 | :--------- | :---------- | :-------- |
 |112|972|6622|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.07|51|512|

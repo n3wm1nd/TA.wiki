@@ -8,3 +8,7 @@ Description :Beam Laser Turret
 | :--------- | :---------- | :-------- |
 |240|3345|6024|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

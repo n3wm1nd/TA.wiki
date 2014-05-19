@@ -8,3 +8,7 @@ Description :Mobile Radar
 | :--------- | :---------- | :-------- |
 |292|355|3853|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.03|46.5|380|

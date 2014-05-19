@@ -8,3 +8,7 @@ Description :Fast Gunship
 | :--------- | :---------- | :-------- |
 |213|2649|11657|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.60|0.40|189|372|

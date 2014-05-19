@@ -8,3 +8,7 @@ Description :Produces T1 Kbots
 | :--------- | :---------- | :-------- |
 |580|1250|5500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

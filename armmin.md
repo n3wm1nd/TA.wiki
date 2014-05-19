@@ -8,3 +8,7 @@ Description :Air Mine Layer
 | :--------- | :---------- | :-------- |
 |40|1500|1600|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.01|129|248|

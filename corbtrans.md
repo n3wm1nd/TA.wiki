@@ -8,3 +8,7 @@ Description :Very Heavy Air Transport, Min load 2000 - Max Load 14000
 | :--------- | :---------- | :-------- |
 |2550|38500|24000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.06|75|420|

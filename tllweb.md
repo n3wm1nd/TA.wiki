@@ -8,3 +8,7 @@ Description :Lightning Tower
 | :--------- | :---------- | :-------- |
 |292|3233|5912|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

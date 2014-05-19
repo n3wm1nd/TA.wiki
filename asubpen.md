@@ -8,3 +8,7 @@ Description :Produces Amphibious/Underwater Units
 | :--------- | :---------- | :-------- |
 |860|5144|11112|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

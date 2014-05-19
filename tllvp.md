@@ -8,3 +8,7 @@ Description :Produces T1 Vehicles
 | :--------- | :---------- | :-------- |
 |820|1150|5850|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

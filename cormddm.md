@@ -8,3 +8,7 @@ Description :Mobile Energy Weapon
 | :--------- | :---------- | :-------- |
 |2250|16000|37500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.11|39|130|

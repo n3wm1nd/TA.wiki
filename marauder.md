@@ -8,3 +8,7 @@ Description :Amphibious Assault Mech
 | :--------- | :---------- | :-------- |
 |910|19534|28957|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.21|0.71|90|1056|

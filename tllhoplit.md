@@ -8,3 +8,7 @@ Description :Anti-Air Rocket Tank
 | :--------- | :---------- | :-------- |
 |155|2010|6059|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.35|72|795|

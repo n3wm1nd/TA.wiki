@@ -8,3 +8,7 @@ Description :Experimental Flame Kbot
 | :--------- | :---------- | :-------- |
 |10489|156664|112143|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.45|51|590|

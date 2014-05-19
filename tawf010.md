@@ -8,3 +8,7 @@ Description :Heavy Rocket Defense Weapon
 | :--------- | :---------- | :-------- |
 |2122|42468|45675|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

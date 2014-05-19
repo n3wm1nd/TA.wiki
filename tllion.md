@@ -8,3 +8,7 @@ Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
 | :--------- | :---------- | :-------- |
 |274840|1178502|999999|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

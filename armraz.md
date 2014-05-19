@@ -8,3 +8,7 @@ Description :Battle Mech
 | :--------- | :---------- | :-------- |
 |3577|112344|58566|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.78|78|668|

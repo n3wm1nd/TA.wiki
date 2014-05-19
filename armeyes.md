@@ -8,3 +8,7 @@ Description :Perimeter Camera
 | :--------- | :---------- | :-------- |
 |30|800|1500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

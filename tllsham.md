@@ -8,3 +8,7 @@ Description :Resurrection Kbot
 | :--------- | :---------- | :-------- |
 |120|1500|2416|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|1.5|66|1000|

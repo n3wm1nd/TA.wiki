@@ -8,3 +8,7 @@ Description :Builds T2 Hovercrafts
 | :--------- | :---------- | :-------- |
 |4520|35422|16220|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

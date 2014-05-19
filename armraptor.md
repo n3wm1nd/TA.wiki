@@ -8,3 +8,7 @@ Description :All-Terrain Siege Assault Kbot
 | :--------- | :---------- | :-------- |
 |13450|364500|356483|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.62|51|1080|

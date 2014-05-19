@@ -8,3 +8,7 @@ Description :Heavy Laser Hovercraft
 | :--------- | :---------- | :-------- |
 |1211|14162|40450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.32|66|250|

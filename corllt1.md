@@ -8,3 +8,7 @@ Description :Rapid-fire Light Laser Tower
 | :--------- | :---------- | :-------- |
 |190|1300|5400|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

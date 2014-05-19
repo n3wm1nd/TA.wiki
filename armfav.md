@@ -8,3 +8,7 @@ Description :Light Scout Vehicle
 | :--------- | :---------- | :-------- |
 |29|342|912|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.49|192|1144|

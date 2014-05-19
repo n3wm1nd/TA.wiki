@@ -8,3 +8,7 @@ Description :Combat Engineer
 | :--------- | :---------- | :-------- |
 |216|5028|6193|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.16|0.82|83.4|635|

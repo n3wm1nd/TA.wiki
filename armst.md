@@ -8,3 +8,7 @@ Description :Stealth Tank
 | :--------- | :---------- | :-------- |
 |212|3480|6704|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.16|74.9|701.7|

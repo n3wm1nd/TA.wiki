@@ -8,3 +8,7 @@ Description :Builds T4 Con
 | :--------- | :---------- | :-------- |
 |75000|10000000|250000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

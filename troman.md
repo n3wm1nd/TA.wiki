@@ -8,3 +8,7 @@ Description :Experimental Sniper Gaus Kbot
 | :--------- | :---------- | :-------- |
 |3000|32987|34228|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.17|1.5|30|777|

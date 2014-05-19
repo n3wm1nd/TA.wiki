@@ -8,3 +8,7 @@ Description :Hovercraft Rocket Launcher
 | :--------- | :---------- | :-------- |
 |163|2822|3298|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.33|72.6|470|

@@ -8,3 +8,7 @@ Description :Depthcharge Launcher
 | :--------- | :---------- | :-------- |
 |280|2340|4280|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

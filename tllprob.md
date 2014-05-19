@@ -8,3 +8,7 @@ Description :Air Scout
 | :--------- | :---------- | :-------- |
 |36|821|2302|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.16|0.09|360|800|

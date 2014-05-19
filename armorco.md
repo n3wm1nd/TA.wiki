@@ -8,3 +8,7 @@ Description :Experimental Assault Kbot
 | :--------- | :---------- | :-------- |
 |24467|341957|319801|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.71|37.2|396|

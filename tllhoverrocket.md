@@ -8,3 +8,7 @@ Description :Hovercraft Vpulse Launcher
 | :--------- | :---------- | :-------- |
 |305|3412|12521|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.27|64.5|360|

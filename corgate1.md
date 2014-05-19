@@ -8,3 +8,7 @@ Description :Long Range Plasma Deflector
 | :--------- | :---------- | :-------- |
 |12736|127666|377166|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Mini Mobile Fortress
 | :--------- | :---------- | :-------- |
 |12000|100000|68000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|1.20|3|22.5|600|

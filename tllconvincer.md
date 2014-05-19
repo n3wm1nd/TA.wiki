@@ -8,3 +8,7 @@ Description :Mobile Rocket Launcher
 | :--------- | :---------- | :-------- |
 |950|1887|9201|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.08|31.4|400|

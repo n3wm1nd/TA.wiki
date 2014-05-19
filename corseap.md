@@ -8,3 +8,7 @@ Description :Torpedo Seaplane
 | :--------- | :---------- | :-------- |
 |234|6785|13698|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.04|266.|575|

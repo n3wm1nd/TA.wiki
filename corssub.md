@@ -8,3 +8,7 @@ Description :Battle Submarine
 | :--------- | :---------- | :-------- |
 |1757|11940|23007|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.56|77.6|395|

@@ -8,3 +8,7 @@ Description :Master Assault Tank
 | :--------- | :---------- | :-------- |
 |2367|22892|36125|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.14|43.5|220|

@@ -8,3 +8,7 @@ Description :Dark Matter Cannon
 | :--------- | :---------- | :-------- |
 |55000|150000|150000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

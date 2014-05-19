@@ -8,3 +8,7 @@ Description :Automatically Repairs Aircraft
 | :--------- | :---------- | :-------- |
 |621|4642|18315|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

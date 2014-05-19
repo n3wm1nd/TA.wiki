@@ -8,3 +8,7 @@ Description :Hazardous Geothermal Foundry Produces Energy/Metal
 | :--------- | :---------- | :-------- |
 |5950|12000|160000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

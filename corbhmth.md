@@ -8,3 +8,7 @@ Description :Geothermal Plasma Battery
 | :--------- | :---------- | :-------- |
 |5000|50000|90000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

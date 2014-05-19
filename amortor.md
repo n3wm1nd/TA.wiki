@@ -8,3 +8,7 @@ Description :Range Mortar Cannon
 | :--------- | :---------- | :-------- |
 |2010|29342|33833|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

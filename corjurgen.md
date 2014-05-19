@@ -8,3 +8,7 @@ Description :Pro Football Kbot
 | :--------- | :---------- | :-------- |
 |3162|36114|31312|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.40|0.45|84|900|

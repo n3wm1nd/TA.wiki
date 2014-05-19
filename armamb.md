@@ -8,3 +8,7 @@ Description :Cloakable Heavy Plasma Cannon
 | :--------- | :---------- | :-------- |
 |2342|16821|27072|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

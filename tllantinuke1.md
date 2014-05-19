@@ -8,3 +8,7 @@ Description :Fast Anti-Nuke System
 | :--------- | :---------- | :-------- |
 |3285|174500|148025|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

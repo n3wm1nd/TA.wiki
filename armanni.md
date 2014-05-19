@@ -8,3 +8,7 @@ Description :Tachyon Accelerator
 | :--------- | :---------- | :-------- |
 |3685|82563|52071|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

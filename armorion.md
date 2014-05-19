@@ -8,3 +8,7 @@ Description :Heavy Carpet Bomber
 | :--------- | :---------- | :-------- |
 |2500|45000|35000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.00|357|100|

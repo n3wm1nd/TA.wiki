@@ -8,3 +8,7 @@ Description :Expermental Vechile Plant
 | :--------- | :---------- | :-------- |
 |14600|47000|62000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

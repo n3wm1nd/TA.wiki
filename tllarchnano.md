@@ -8,3 +8,7 @@ Description :Ampibious Repair Kbot
 | :--------- | :---------- | :-------- |
 |357|2636|13917|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.36|0.21|90|1020|

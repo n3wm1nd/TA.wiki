@@ -8,3 +8,7 @@ Description :Laser Raider Kbot
 | :--------- | :---------- | :-------- |
 |255|1251|3500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.54|66|816|

@@ -8,3 +8,7 @@ Description :Plasma Tower
 | :--------- | :---------- | :-------- |
 |2152|115165|43900|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

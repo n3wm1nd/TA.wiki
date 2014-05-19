@@ -8,3 +8,7 @@ Description :Commander
 | :--------- | :---------- | :-------- |
 |3300|8500|300000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|1.15|45|1248|

@@ -8,3 +8,7 @@ Description :Land Atack  Helicopter
 | :--------- | :---------- | :-------- |
 |215|8543|9800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.5|150|1600|

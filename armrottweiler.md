@@ -8,3 +8,7 @@ Description :Medium Combat Riot Tank
 | :--------- | :---------- | :-------- |
 |650|5220|8540|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.04|69|375|

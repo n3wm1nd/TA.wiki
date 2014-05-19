@@ -8,3 +8,7 @@ Description :Rapid-Fire Long Range Laser Cannon
 | :--------- | :---------- | :-------- |
 |43584|233949|615189|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

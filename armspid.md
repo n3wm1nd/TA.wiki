@@ -8,3 +8,7 @@ Description :All-Terrain EMP Bot
 | :--------- | :---------- | :-------- |
 |166|3170|5090|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.18|0.56|79.5|1122|

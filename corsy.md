@@ -8,3 +8,7 @@ Description :Produces T1 Ships
 | :--------- | :---------- | :-------- |
 |600|750|6000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

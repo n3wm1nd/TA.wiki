@@ -8,3 +8,7 @@ Description :Anit-Air Gunship
 | :--------- | :---------- | :-------- |
 |1050|35500|22000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.23|0.44|150|720|

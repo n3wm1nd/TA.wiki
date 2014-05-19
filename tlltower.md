@@ -8,3 +8,7 @@ Description :Watch Tower
 | :--------- | :---------- | :-------- |
 |41|950|5372|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

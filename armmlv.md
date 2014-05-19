@@ -8,3 +8,7 @@ Description :Stealthy Minelayer/Minesweeper
 | :--------- | :---------- | :-------- |
 |53|1031|3519|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|1.65|75.7|629|

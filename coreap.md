@@ -8,3 +8,7 @@ Description :Produces T3 Aircraft
 | :--------- | :---------- | :-------- |
 |18700|150000|96525|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

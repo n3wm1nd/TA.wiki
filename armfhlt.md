@@ -8,3 +8,7 @@ Description :Floating Heavy Laser Tower
 | :--------- | :---------- | :-------- |
 |524|5796|10178|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

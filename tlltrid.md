@@ -8,3 +8,7 @@ Description :Floating Plasma Battery
 | :--------- | :---------- | :-------- |
 |2600|20000|9705|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

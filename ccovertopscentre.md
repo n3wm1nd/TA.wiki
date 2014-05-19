@@ -8,3 +8,7 @@ Description :Produces T4 Con
 | :--------- | :---------- | :-------- |
 |76000|10500000|240000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Flying Fortress
 | :--------- | :---------- | :-------- |
 |6000|68088|144229|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.37|114.|297|

@@ -8,3 +8,7 @@ Description :Builds T2 Hovercraft - Naval Series
 | :--------- | :---------- | :-------- |
 |4600|38135|17520|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

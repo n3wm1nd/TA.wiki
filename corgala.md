@@ -8,3 +8,7 @@ Description :Very Heavy Demolition Mech
 | :--------- | :---------- | :-------- |
 |40000|1000000|500000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.62|56.4|320|

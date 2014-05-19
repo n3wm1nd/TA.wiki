@@ -8,3 +8,7 @@ Description :Builds Hovercraft
 | :--------- | :---------- | :-------- |
 |1155|1531|14105|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

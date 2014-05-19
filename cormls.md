@@ -8,3 +8,7 @@ Description :Naval Engineer
 | :--------- | :---------- | :-------- |
 |289|3902|5352|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.17|62.9|377|

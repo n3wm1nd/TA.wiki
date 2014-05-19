@@ -8,3 +8,7 @@ Description :T3 Anti-Nuke System
 | :--------- | :---------- | :-------- |
 |22108|714321|496450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

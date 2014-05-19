@@ -8,3 +8,7 @@ Description :Produces T2 Kbots
 | :--------- | :---------- | :-------- |
 |3860|67355|45519|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

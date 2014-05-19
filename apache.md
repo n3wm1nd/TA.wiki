@@ -8,3 +8,7 @@ Description :Helicopter Resistant Gunship
 | :--------- | :---------- | :-------- |
 |1975|12165|39500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.20|120|1024|

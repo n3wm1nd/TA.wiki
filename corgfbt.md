@@ -8,3 +8,7 @@ Description :Magnesium FireBall Tank (anti spam)
 | :--------- | :---------- | :-------- |
 |651|9982|9523|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.05|36.6|400|

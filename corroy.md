@@ -8,3 +8,7 @@ Description :Destroyer
 | :--------- | :---------- | :-------- |
 |1021|5756|13368|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.30|96.5|193|

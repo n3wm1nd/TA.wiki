@@ -8,3 +8,7 @@ Description :Light Lightning Tower
 | :--------- | :---------- | :-------- |
 |90|250|2900|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

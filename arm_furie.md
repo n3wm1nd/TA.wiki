@@ -8,3 +8,7 @@ Description :The Legendary Kbot
 | :--------- | :---------- | :-------- |
 |35089|486664|502193|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.60|33|560|

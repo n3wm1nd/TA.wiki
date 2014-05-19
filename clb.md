@@ -8,3 +8,7 @@ Description :Mobile LRPC
 | :--------- | :---------- | :-------- |
 |5060|92460|75049|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.15|39|132|

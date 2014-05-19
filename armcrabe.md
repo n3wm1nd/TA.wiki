@@ -8,3 +8,7 @@ Description :All-Terrain Kbot Biomechanics
 | :--------- | :---------- | :-------- |
 |9000|98432|198800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.55|0.75|27|100|

@@ -8,3 +8,7 @@ Description :Long-Range Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |2157|16219|13341|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

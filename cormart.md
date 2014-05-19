@@ -8,3 +8,7 @@ Description :Mobile Artillery
 | :--------- | :---------- | :-------- |
 |263|5505|4270|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.36|58.5|445|

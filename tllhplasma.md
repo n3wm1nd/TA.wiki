@@ -8,3 +8,7 @@ Description :Hover Plasma Tank
 | :--------- | :---------- | :-------- |
 |535|5150|10987|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.30|69|280|

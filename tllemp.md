@@ -8,3 +8,7 @@ Description :Long range EMP Launcher
 | :--------- | :---------- | :-------- |
 |1120|13341|59531|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

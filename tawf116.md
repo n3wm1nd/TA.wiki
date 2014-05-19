@@ -8,3 +8,7 @@ Description :Extended Armour Assault Vehicle
 | :--------- | :---------- | :-------- |
 |947|4130|5700|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|1.75|43.3|330|

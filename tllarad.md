@@ -8,3 +8,7 @@ Description :Long Range Radar Tower
 | :--------- | :---------- | :-------- |
 |431|1950|5050|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

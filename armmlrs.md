@@ -8,3 +8,7 @@ Description :Multi Launch Rocket System
 | :--------- | :---------- | :-------- |
 |6240|89460|53231|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.34|0.02|31.7|250|

@@ -8,3 +8,7 @@ Description :Hazardous Energy Source
 | :--------- | :---------- | :-------- |
 |5200|66000|150000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

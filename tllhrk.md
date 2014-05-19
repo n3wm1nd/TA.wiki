@@ -8,3 +8,7 @@ Description :All-Terrain Heavy Rocket Kbot
 | :--------- | :---------- | :-------- |
 |642|1370|5519|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.45|57|658|

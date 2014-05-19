@@ -8,3 +8,7 @@ Description :Increases Energy Storage (18000)
 | :--------- | :---------- | :-------- |
 |284|2445|7085|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

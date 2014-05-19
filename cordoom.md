@@ -8,3 +8,7 @@ Description :Energy Weapon
 | :--------- | :---------- | :-------- |
 |2978|42599|55276|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

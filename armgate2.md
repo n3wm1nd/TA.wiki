@@ -8,3 +8,7 @@ Description :Small Plasma Deflector
 | :--------- | :---------- | :-------- |
 |1400|8000|54139|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Radar Kbot
 | :--------- | :---------- | :-------- |
 |93|1283|3945|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.04|45|583|

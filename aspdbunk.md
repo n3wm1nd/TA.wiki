@@ -8,3 +8,7 @@ Description :Multiple Energy Defense
 | :--------- | :---------- | :-------- |
 |717|8764|13004|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

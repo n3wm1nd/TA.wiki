@@ -8,3 +8,7 @@ Description :Advanced Torpedo Launcher
 | :--------- | :---------- | :-------- |
 |981|8594|9262|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

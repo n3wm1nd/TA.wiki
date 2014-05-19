@@ -8,3 +8,7 @@ Description :Advanced Nuclear ICBM Launcher
 | :--------- | :---------- | :-------- |
 |12500|195000|178453|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

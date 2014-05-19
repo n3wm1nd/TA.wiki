@@ -8,3 +8,7 @@ Description :Heavy Plasma Cannon
 | :--------- | :---------- | :-------- |
 |2318|16115|25717|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

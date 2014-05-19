@@ -8,3 +8,7 @@ Description :Sniper Kbot
 | :--------- | :---------- | :-------- |
 |535|14727|19137|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.56|37.7|1338|

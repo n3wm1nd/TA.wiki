@@ -8,3 +8,7 @@ Description :Anti-Air Flak Gun
 | :--------- | :---------- | :-------- |
 |969|37425|19005|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

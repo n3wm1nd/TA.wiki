@@ -8,3 +8,7 @@ Description :Medium Infantry Kbot
 | :--------- | :---------- | :-------- |
 |480|7232|6574|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.56|37.5|700|

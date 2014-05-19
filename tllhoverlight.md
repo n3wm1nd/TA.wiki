@@ -8,3 +8,7 @@ Description :Scout Hovercraft
 | :--------- | :---------- | :-------- |
 |70|1099|2401|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.15|114|425|

@@ -8,3 +8,7 @@ Description :Produces T3 Ships, water depth 89 or more required
 | :--------- | :---------- | :-------- |
 |22500|80000|64000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Heavy Armored Air Transport
 | :--------- | :---------- | :-------- |
 |650|8067|17143|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.02|285|90|

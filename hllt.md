@@ -8,3 +8,7 @@ Description :Anti-Swarm Double LLT
 | :--------- | :---------- | :-------- |
 |275|4332|6448|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Long Range Vertical Missile Vehicle
 | :--------- | :---------- | :-------- |
 |6000|40000|89500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|1.20|24|380|

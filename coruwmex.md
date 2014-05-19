@@ -8,3 +8,7 @@ Description :Extracts Metal
 | :--------- | :---------- | :-------- |
 |56|519|1887|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Extended Sonar
 | :--------- | :---------- | :-------- |
 |163|2469|6152|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

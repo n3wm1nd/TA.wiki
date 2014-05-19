@@ -8,3 +8,7 @@ Description :Assault Kbot
 | :--------- | :---------- | :-------- |
 |375|2400|6500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.34|0.54|55.5|1150|

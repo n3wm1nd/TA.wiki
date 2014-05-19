@@ -8,3 +8,7 @@ Description :Anti-Air Flak Gun - Naval Series
 | :--------- | :---------- | :-------- |
 |807|21781|21855|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

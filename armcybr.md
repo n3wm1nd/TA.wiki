@@ -8,3 +8,7 @@ Description :Atomic Bomber
 | :--------- | :---------- | :-------- |
 |2103|40371|76203|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.04|310.|535|

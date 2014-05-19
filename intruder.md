@@ -8,3 +8,7 @@ Description :Amphibious Heavy Assault Transport
 | :--------- | :---------- | :-------- |
 |1264|15010|14177|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.33|0.49|56.7|215.6|

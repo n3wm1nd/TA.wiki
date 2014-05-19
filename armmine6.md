@@ -8,3 +8,7 @@ Description :Camouflaged Nuke Warhead
 | :--------- | :---------- | :-------- |
 |1000|8000|500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

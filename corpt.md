@@ -8,3 +8,7 @@ Description :Scout Boat/Light Anti-Air
 | :--------- | :---------- | :-------- |
 |95|917|1877|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.07|151.|622|

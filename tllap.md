@@ -8,3 +8,7 @@ Description :Produces Aircraft
 | :--------- | :---------- | :-------- |
 |880|1450|7450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

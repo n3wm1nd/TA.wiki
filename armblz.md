@@ -8,3 +8,7 @@ Description :Napalm Bomber
 | :--------- | :---------- | :-------- |
 |298|7245|17064|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.03|345|420|

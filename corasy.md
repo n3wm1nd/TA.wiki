@@ -8,3 +8,7 @@ Description :Produces Advanced Ships
 | :--------- | :---------- | :-------- |
 |4560|34939|35696|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

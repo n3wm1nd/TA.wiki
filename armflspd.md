@@ -8,3 +8,7 @@ Description :All-Terrain Anti-Air Flak Kbot
 | :--------- | :---------- | :-------- |
 |717|10895|20899|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.45|49.2|1020|

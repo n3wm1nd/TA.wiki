@@ -8,3 +8,7 @@ Description :Seaplane Gunship
 | :--------- | :---------- | :-------- |
 |192|5984|11016|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.28|0.46|156.|931|

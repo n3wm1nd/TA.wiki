@@ -8,3 +8,7 @@ Description :Cruise Missile Ship
 | :--------- | :---------- | :-------- |
 |2583|9628|22126|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.06|79.2|341|

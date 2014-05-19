@@ -8,3 +8,7 @@ Description :Amphibious Siege Tank
 | :--------- | :---------- | :-------- |
 |567|4130|10112|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.02|39|350|

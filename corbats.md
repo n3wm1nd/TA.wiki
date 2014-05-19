@@ -8,3 +8,7 @@ Description :Battleship
 | :--------- | :---------- | :-------- |
 |5404|21941|60640|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.07|79.2|306|

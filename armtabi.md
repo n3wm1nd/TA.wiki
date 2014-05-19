@@ -8,3 +8,7 @@ Description :Total Annihilation TSAR bomber (ARMS)
 | :--------- | :---------- | :-------- |
 |600000|5000000|10000000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

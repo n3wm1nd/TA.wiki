@@ -8,3 +8,7 @@ Description :Very Heavy Bomber
 | :--------- | :---------- | :-------- |
 |6810|80342|105337|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.02|255|215|

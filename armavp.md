@@ -8,3 +8,7 @@ Description :Produces T2 Vehicles
 | :--------- | :---------- | :-------- |
 |3670|78584|36440|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Builds Seaplanes
 | :--------- | :---------- | :-------- |
 |3650|17903|21483|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

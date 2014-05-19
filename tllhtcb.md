@@ -8,3 +8,7 @@ Description :Tech Level 3
 | :--------- | :---------- | :-------- |
 |5436|29448|67242|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|2.16|49.5|550|

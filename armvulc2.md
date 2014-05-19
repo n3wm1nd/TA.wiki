@@ -8,3 +8,7 @@ Description :Rapid-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- |
 |42890|563644|972961|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

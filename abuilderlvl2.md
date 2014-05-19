@@ -8,3 +8,7 @@ Description :Makes Advanced T1 Economy
 | :--------- | :---------- | :-------- |
 |668|3619|3992.6474609375|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.01|251.|380.3|

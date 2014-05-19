@@ -8,3 +8,7 @@ Description :EMP Missile Launcher
 | :--------- | :---------- | :-------- |
 |1501|27167|79247|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

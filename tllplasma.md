@@ -8,3 +8,7 @@ Description :Pop-Up Heavy Cannon
 | :--------- | :---------- | :-------- |
 |2102|4671|18245|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

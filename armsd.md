@@ -8,3 +8,7 @@ Description :Intrusion Countermeasure System
 | :--------- | :---------- | :-------- |
 |661|6739|11877|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Very Heavy Amphibious Tank
 | :--------- | :---------- | :-------- |
 |988|26854|22181|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.21|58.5|400|

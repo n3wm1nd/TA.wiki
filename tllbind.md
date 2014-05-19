@@ -8,3 +8,7 @@ Description :Heavy Laser Kbot
 | :--------- | :---------- | :-------- |
 |2985|12400|47896|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.39|24.6|250|

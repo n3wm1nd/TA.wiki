@@ -8,3 +8,7 @@ Description :Locates Water Units
 | :--------- | :---------- | :-------- |
 |181|2750|6812|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

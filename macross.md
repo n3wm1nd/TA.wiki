@@ -8,3 +8,7 @@ Description :Krogoth Class All-Terrain Kbot
 | :--------- | :---------- | :-------- |
 |15489|241568|102487|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.30|0.95|31.4|205|

@@ -8,3 +8,7 @@ Description :Nuclear ICBM Launcher
 | :--------- | :---------- | :-------- |
 |8210|79200|181243|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

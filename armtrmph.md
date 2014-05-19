@@ -8,3 +8,7 @@ Description :Super Battleship
 | :--------- | :---------- | :-------- |
 |41333|820948|387775|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.07|54|96|

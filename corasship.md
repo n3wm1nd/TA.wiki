@@ -8,3 +8,7 @@ Description :Antiswarm Hover Cruiser
 | :--------- | :---------- | :-------- |
 |1726|9112|23300|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.12|0.08|72|244|

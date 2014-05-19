@@ -8,3 +8,7 @@ Description :Scout Helicopter
 | :--------- | :---------- | :-------- |
 |42|4567|2183|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.40|0.30|270|1200|

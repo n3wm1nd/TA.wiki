@@ -8,3 +8,7 @@ Description :Advanced Radar/Sonar Plane
 | :--------- | :---------- | :-------- |
 |119|6624|9064|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.04|338.|402|

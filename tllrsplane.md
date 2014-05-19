@@ -8,3 +8,7 @@ Description :Radar/Sonar Stealth Plane
 | :--------- | :---------- | :-------- |
 |315|1822|15918|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.04|336|340|

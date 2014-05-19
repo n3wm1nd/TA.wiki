@@ -8,3 +8,7 @@ Description :Overcharged Metal Extractor, Amphibious
 | :--------- | :---------- | :-------- |
 |325|5521|6200|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :All-Terrain Heavy Plasma Cannon
 | :--------- | :---------- | :-------- |
 |3120|54739|61218|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.30|33|231|

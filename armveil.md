@@ -8,3 +8,7 @@ Description :Long-Range Jamming Tower
 | :--------- | :---------- | :-------- |
 |119|17501|9080|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

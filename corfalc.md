@@ -8,3 +8,7 @@ Description :Medium Amphibious Air Transport
 | :--------- | :---------- | :-------- |
 |92|1970|9450|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.00|336|109|

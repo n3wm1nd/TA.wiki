@@ -8,3 +8,7 @@ Description :Bomb-Resistant Medium-Range Missile Battery
 | :--------- | :---------- | :-------- |
 |748|8723|19958|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

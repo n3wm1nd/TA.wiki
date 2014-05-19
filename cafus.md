@@ -8,3 +8,7 @@ Description :Enhanced Energy Output / Storage
 | :--------- | :---------- | :-------- |
 |10500|85000|260000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

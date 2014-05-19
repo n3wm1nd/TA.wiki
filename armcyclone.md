@@ -8,3 +8,7 @@ Description :Cyclone Precise Bomber
 | :--------- | :---------- | :-------- |
 |7350|85342|77364|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.01|225|185|

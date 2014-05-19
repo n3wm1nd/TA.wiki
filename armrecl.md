@@ -8,3 +8,7 @@ Description :Ressurection Sub
 | :--------- | :---------- | :-------- |
 |413|6911|9259|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.75|70.7|282|

@@ -8,3 +8,7 @@ Description :Armed Metal Extractor
 | :--------- | :---------- | :-------- |
 |220|2264|4500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

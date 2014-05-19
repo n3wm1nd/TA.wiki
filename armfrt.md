@@ -8,3 +8,7 @@ Description :Floating Anti-Air Tower
 | :--------- | :---------- | :-------- |
 |71|987|2163|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

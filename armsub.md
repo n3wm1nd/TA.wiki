@@ -8,3 +8,7 @@ Description :Submarine
 | :--------- | :---------- | :-------- |
 |651|3724|9894|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.67|83.0|255|

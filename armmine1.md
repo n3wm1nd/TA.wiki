@@ -8,3 +8,7 @@ Description :Light Mine
 | :--------- | :---------- | :-------- |
 |5|250|50|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

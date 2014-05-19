@@ -8,3 +8,7 @@ Description :Mobile Mortar Kbot
 | :--------- | :---------- | :-------- |
 |382|2065|5139|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.13|0.67|64.5|1099|

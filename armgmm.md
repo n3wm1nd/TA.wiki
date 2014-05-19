@@ -8,3 +8,7 @@ Description :Safe Geothermal Powerplant
 | :--------- | :---------- | :-------- |
 |4100|33000|63000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

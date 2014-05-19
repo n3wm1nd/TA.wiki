@@ -8,3 +8,7 @@ Description :Light Mobile Artillery
 | :--------- | :---------- | :-------- |
 |159|2219|3254|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.02|56.0|466|

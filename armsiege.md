@@ -8,3 +8,7 @@ Description :Mobile Siege Vehicle
 | :--------- | :---------- | :-------- |
 |6465|125898|40788|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.02|51|192|

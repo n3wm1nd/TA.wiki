@@ -8,3 +8,7 @@ Description :Planet Crust Deep Penetration Mine, Amphibious
 | :--------- | :---------- | :-------- |
 |5220|72968|78000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -8,3 +8,7 @@ Description :Anti Sub Copter
 | :--------- | :---------- | :-------- |
 |395|6850|14850|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.10|270|885|

@@ -8,3 +8,7 @@ Description :Transport Hovercraft
 | :--------- | :---------- | :-------- |
 |650|7541|19587|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.18|65.4|370|

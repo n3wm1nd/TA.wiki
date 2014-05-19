@@ -8,3 +8,7 @@ Description :Heavy Armored Riot Kbot
 | :--------- | :---------- | :-------- |
 |6540|45875|243145|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.05|0.45|29.7|950|

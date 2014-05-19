@@ -8,3 +8,7 @@ Description :Crawling Bomb
 | :--------- | :---------- | :-------- |
 |61|5473|7901|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.13|0.48|69.2|1540|

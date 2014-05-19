@@ -8,3 +8,7 @@ Description :Radar/Sonar Plane
 | :--------- | :---------- | :-------- |
 |165|8062|12819|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.04|317.|392|

@@ -8,3 +8,7 @@ Description :Heavy Amphibious Anti-Air Kbot
 | :--------- | :---------- | :-------- |
 |608|5814|7581|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.56|34.5|912|

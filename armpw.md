@@ -8,3 +8,7 @@ Description :Infantry Kbot
 | :--------- | :---------- | :-------- |
 |45|897|1420|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.36|0.60|84|1056|

@@ -8,3 +8,7 @@ Description :All-Terrain Bantha Brother's
 | :--------- | :---------- | :-------- |
 |19412|236421|286143|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.40|0.65|39|450|

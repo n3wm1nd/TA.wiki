@@ -8,3 +8,7 @@ Description :Heavy Weapons Platform
 | :--------- | :---------- | :-------- |
 |14950|201900|155530|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.09|36|80|

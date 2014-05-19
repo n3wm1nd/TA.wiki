@@ -8,3 +8,7 @@ Description :Advanced T1 Amphibious Construction Vehicle
 | :--------- | :---------- | :-------- |
 |1520|26000|8200|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.82|57|635|

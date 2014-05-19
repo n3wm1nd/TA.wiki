@@ -8,3 +8,7 @@ Description :Sonar Aircraft
 | :--------- | :---------- | :-------- |
 |151|7941|11646|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.04|289.|455|

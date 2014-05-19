@@ -8,3 +8,7 @@ Description :Strategic Bomber
 | :--------- | :---------- | :-------- |
 |229|10624|31064|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.04|281.|402|

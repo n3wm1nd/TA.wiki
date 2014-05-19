@@ -8,3 +8,7 @@ Description :Geothermal Long Range Plasma Battery
 | :--------- | :---------- | :-------- |
 |9000|120000|140000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

@@ -8,3 +8,7 @@ Description :Medium Range Plasma Battery
 | :--------- | :---------- | :-------- |
 |1727|12585|19268|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

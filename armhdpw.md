@@ -8,3 +8,7 @@ Description :The Hunter Hell
 | :--------- | :---------- | :-------- |
 |1920|20446|14800|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.56|52.5|1050|

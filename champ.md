@@ -8,3 +8,7 @@ Description :Very Heavy Gauss Tank
 | :--------- | :---------- | :-------- |
 |2126|22955|26678|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.07|30|244|

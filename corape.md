@@ -8,3 +8,7 @@ Description :Gunship
 | :--------- | :---------- | :-------- |
 |345|7186|23111|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.35|155.|594|

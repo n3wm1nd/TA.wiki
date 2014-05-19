@@ -8,3 +8,7 @@ Description :Blazing Flame Tower
 | :--------- | :---------- | :-------- |
 |252|3146|5846|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

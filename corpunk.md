@@ -8,3 +8,7 @@ Description :Stealthy Scout Kbot
 | :--------- | :---------- | :-------- |
 |16|350|880|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|1.5|132|1672|

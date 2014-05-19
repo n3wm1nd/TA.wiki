@@ -8,3 +8,7 @@ Description :Torpedo Bomber
 | :--------- | :---------- | :-------- |
 |306|6598|15096|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.07|327.|462|

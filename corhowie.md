@@ -8,3 +8,7 @@ Description :Heavy Rocket Kbot
 | :--------- | :---------- | :-------- |
 |7070|72750|21380|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.56|48|979|

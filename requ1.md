@@ -8,3 +8,7 @@ Description :Tactical Mobile Nuclear Tank
 | :--------- | :---------- | :-------- |
 |3901|43467|98945|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.02|24.8|165|

@@ -8,3 +8,7 @@ Description :Anti Minefield Weapon
 | :--------- | :---------- | :-------- |
 |597|16581|21833|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

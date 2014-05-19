@@ -8,3 +8,7 @@ Description :Aircraft Carrier with Anti-Nuke
 | :--------- | :---------- | :-------- |
 |1395|12507|25941|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.24|70.5|72|

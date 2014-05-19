@@ -8,3 +8,7 @@ Description :Hero (Core)
 | :--------- | :---------- | :-------- |
 |284500|1670000|2600000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.00|0.03|29.8|66.5|

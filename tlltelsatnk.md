@@ -8,3 +8,7 @@ Description :Telsa Assault Tank
 | :--------- | :---------- | :-------- |
 |3400|9000|25000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.60|1.5|40.7|475|

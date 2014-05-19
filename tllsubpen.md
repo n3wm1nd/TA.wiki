@@ -8,3 +8,7 @@ Description :Produces Subs
 | :--------- | :---------- | :-------- |
 |2000|2500|6520|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

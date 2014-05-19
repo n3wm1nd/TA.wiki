@@ -8,3 +8,7 @@ Description :Repairs and builds in large radius
 | :--------- | :---------- | :-------- |
 |680|20000|10000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|4.5|0|1|

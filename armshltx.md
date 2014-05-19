@@ -8,3 +8,7 @@ Description :Produces Heavy T3 Units
 | :--------- | :---------- | :-------- |
 |16800|198000|69000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

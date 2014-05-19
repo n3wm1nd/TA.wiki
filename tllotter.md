@@ -8,3 +8,7 @@ Description :Scout Ship
 | :--------- | :---------- | :-------- |
 |135|1024|2214|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.60|125.|602|

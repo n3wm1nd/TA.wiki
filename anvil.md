@@ -8,3 +8,7 @@ Description :Ultimate Unit Paralyser
 | :--------- | :---------- | :-------- |
 |15640|64000|803500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.40|1.20|24|300|

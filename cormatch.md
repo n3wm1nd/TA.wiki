@@ -8,3 +8,7 @@ Description :Flamethrower Hovertank
 | :--------- | :---------- | :-------- |
 |348|3665|9500|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.31|84|230|

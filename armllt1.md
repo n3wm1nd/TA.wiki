@@ -8,3 +8,7 @@ Description :Boosted Light Laser Tower
 | :--------- | :---------- | :-------- |
 |170|1300|5300|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

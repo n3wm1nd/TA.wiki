@@ -8,3 +8,7 @@ Description :Very Heavy Anti-Air Flak Gun
 | :--------- | :---------- | :-------- |
 |17760|1231120|220000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

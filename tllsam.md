@@ -8,3 +8,7 @@ Description :SAM Tower
 | :--------- | :---------- | :-------- |
 |479|2843|8413|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

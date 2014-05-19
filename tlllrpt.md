@@ -8,3 +8,7 @@ Description :Long Range Plasma Canon
 | :--------- | :---------- | :-------- |
 |5142|18951|91851|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

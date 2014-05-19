@@ -8,3 +8,7 @@ Description :Lightning Tank
 | :--------- | :---------- | :-------- |
 |307|7000|7534|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.12|0.37|99.7|550|

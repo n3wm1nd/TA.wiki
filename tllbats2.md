@@ -8,3 +8,7 @@ Description :Laser Battleship
 | :--------- | :---------- | :-------- |
 |5181|27540|49640|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.35|61.5|362|

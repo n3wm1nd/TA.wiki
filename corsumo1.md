@@ -8,3 +8,7 @@ Description :Very Heavily Armored Assault Kbot
 | :--------- | :---------- | :-------- |
 |2420|33562|50975|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.37|28.5|320|

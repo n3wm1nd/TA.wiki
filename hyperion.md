@@ -8,3 +8,7 @@ Description :Gigantic Siege Kbot
 | :--------- | :---------- | :-------- |
 |66400|110000|1212470|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.07|0.07|57|480|

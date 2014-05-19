@@ -8,3 +8,7 @@ Description :Advanced Bomber
 | :--------- | :---------- | :-------- |
 |280|4455|34898|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.06|0.00|306|245|

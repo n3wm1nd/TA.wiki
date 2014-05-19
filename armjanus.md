@@ -8,3 +8,7 @@ Description :Twin Medium Rocket Launcher
 | :--------- | :---------- | :-------- |
 |271|2361|3545|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.01|0.16|58.7|338.7|

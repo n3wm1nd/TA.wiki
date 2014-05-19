@@ -8,3 +8,7 @@ Description :Very Heavy Laser Tower
 | :--------- | :---------- | :-------- |
 |810|8000|17000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

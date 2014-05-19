@@ -8,3 +8,7 @@ Description :Assault Captain
 | :--------- | :---------- | :-------- |
 |3000|20000|45000|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.10|0.54|54|950|

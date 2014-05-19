@@ -8,3 +8,7 @@ Description :Very Heavy Battle Mech
 | :--------- | :---------- | :-------- |
 |11577|333286|388566|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.78|72|534|

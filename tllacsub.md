@@ -8,3 +8,7 @@ Description :Build Underwater Structures
 | :--------- | :---------- | :-------- |
 |1112|7986|17151|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.09|0.35|60|340|

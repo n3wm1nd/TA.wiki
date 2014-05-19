@@ -8,3 +8,7 @@ Description :All-terrain Assault Kbot
 | :--------- | :---------- | :-------- |
 |872|7568|16309|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.11|0.45|38.6|1020|

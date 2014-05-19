@@ -8,3 +8,7 @@ Description :All-Terrain Resurrection Kbot
 | :--------- | :---------- | :-------- |
 |108|1410|8580|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.15|0.45|44.7|1020|

@@ -8,3 +8,7 @@ Description :Heavy Crawling Bomb
 | :--------- | :---------- | :-------- |
 |372|1741|14993|
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.30|0.35|60|512|
