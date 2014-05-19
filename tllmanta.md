@@ -1,0 +1,12 @@
+#Manta
+#####Also Known As: tllmanta
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmanta.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|1831|5818|19250|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.21|0.65|73.5|400|

@@ -1,0 +1,12 @@
+#Advanced Construction Hover
+#####Also Known As: aach
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aach.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|2396|18370|38495|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.23|0.02|48|220|

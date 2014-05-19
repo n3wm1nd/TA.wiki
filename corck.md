@@ -1,0 +1,12 @@
+#Construction Kbot
+#####Also Known As: corck
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corck.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|113|1622|3551|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.45|2.84|34.5|1045|

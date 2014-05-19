@@ -1,0 +1,12 @@
+#Consul
+#####Also Known As: consul
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/consul.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|236|4028|6793|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.16|0.82|83.4|635|

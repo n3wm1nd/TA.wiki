@@ -1,0 +1,12 @@
+#Advanced Hovercraft Platform - NS
+#####Also Known As: cahpns
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cahpns.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|4600|38135|17520|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

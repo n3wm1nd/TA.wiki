@@ -1,0 +1,12 @@
+#Advanced Shipyard
+#####Also Known As: corasy
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|4560|34939|35696|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

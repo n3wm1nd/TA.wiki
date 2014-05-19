@@ -1,0 +1,12 @@
+#Peeper
+#####Also Known As: armpeep
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|30|1475|2585|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.19|0.11|414|880|

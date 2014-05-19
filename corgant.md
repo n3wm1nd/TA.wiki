@@ -1,0 +1,12 @@
+#Experimental Gantry
+#####Also Known As: corgant
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|17000|195000|70000|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

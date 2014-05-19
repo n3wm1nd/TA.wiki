@@ -1,0 +1,12 @@
+#Construction Hovercraft
+#####Also Known As: tllchover
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllchover.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|187|3501|6780|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.23|63.5|400|

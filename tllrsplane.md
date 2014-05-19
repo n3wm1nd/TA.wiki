@@ -1,0 +1,12 @@
+#EC-33
+#####Also Known As: tllrsplane
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrsplane.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|315|1822|15918|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.04|336|340|

@@ -1,0 +1,12 @@
+#Shipyard
+#####Also Known As: corsy
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|600|750|6000|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0|0|0|0|

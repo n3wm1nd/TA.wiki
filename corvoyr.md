@@ -1,0 +1,12 @@
+#Voyeur
+#####Also Known As: corvoyr
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvoyr.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|93|1283|3945|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.04|45|583|

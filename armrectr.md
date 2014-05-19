@@ -1,0 +1,12 @@
+#Rector
+#####Also Known As: armrectr
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrectr.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|102|1400|2400|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.20|0.75|78|1122|

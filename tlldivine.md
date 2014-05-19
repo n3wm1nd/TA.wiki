@@ -1,0 +1,12 @@
+#Divine
+#####Also Known As: tlldivine
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldivine.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|292|355|3853|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.04|0.03|46.5|380|

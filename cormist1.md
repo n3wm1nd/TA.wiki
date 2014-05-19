@@ -1,0 +1,12 @@
+#Two Tailed Slasher
+#####Also Known As: cormist1
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist1.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|306|3675|4465|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.04|47.5|498|

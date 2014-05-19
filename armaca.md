@@ -1,0 +1,12 @@
+#Advanced Construction Aircraft
+#####Also Known As: armaca
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaca.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|2720|29096|27763|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.01|251.|138|

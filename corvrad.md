@@ -1,0 +1,12 @@
+#Informer
+#####Also Known As: corvrad
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvrad.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|86|1209|4223|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.02|0.03|37.5|210|

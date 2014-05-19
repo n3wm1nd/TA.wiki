@@ -1,0 +1,12 @@
+#Bulldog
+#####Also Known As: armbull
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime |
+| :--------- | :---------- | :-------- |
+|844|14593|17228|
+ 
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.03|0.16|61.1|378|
