@@ -4,11 +4,29 @@ Description :Stealth Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shrike.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|450|66000|17285|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|450|66000|17285|2550|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.08|450|1280|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|17.5|0.85|5|5.8823528289795|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|17.5|0.85|5|5.8823528289795|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|4|0.40|5|12.5|

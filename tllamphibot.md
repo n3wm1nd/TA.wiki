@@ -4,11 +4,23 @@ Description :Amphibious Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamphibot.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|680|1680|5982|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|680|1680|5982|1800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.45|45|400|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|300|6|1.14|150|131.57894897461|
+### Weapons
+ 
+####Weapon Name : Torpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|8|8|200|25|

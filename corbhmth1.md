@@ -4,11 +4,13 @@ Description :Geothermal Long Range Plasma Battery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|9000|120000|140000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|9000|120000|140000|7500|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : PlasmaBattery
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|2580|96|0.75|1100|1466.6666259766|

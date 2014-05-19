@@ -4,11 +4,17 @@ Description :Anti Sub Copter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpcop.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|395|6850|14850|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|395|6850|14850|392|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.10|270|885|
+### Weapons
+ 
+####Weapon Name : Torpedo Launcher x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|12|10|250|25|

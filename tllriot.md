@@ -4,11 +4,17 @@ Description :Medium Riot Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|350|1450|5840|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|350|1450|5840|1350|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.50|39|210|
+### Weapons
+ 
+####Weapon Name : Riot Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|340|92.5|1.79|80|44.692737579346|

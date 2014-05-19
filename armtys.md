@@ -4,11 +4,17 @@ Description :Land Attack Helicopter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtys.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|298|6731|10500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|298|6731|10500|1230|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.43|0.15|150|850|
+### Weapons
+ 
+####Weapon Name : Guided Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|310|24|1|120|120|

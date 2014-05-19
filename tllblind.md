@@ -4,11 +4,29 @@ Description :Heavy Armored Riot Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllblind.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|6540|45875|243145|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|6540|45875|243145|33900|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.45|29.7|950|
+### Weapons
+ 
+####Weapon Name : HeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|146|1.70|825|485.29409790039|
+### Weapons
+ 
+####Weapon Name : AA2Missile x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|8|1.10|5|4.5454545021057|
+### Weapons
+ 
+####Weapon Name : High Energy Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|5|1.95|805|412.82049560547|

@@ -4,11 +4,19 @@ Description :Anti-Swarm Double LLT
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|275|4332|6448|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|275|4332|6448|1500|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|475|6|0.28|80|285.71429443359|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|520|6|0.47|85|180.85105895996|

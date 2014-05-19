@@ -4,11 +4,29 @@ Description :Helicopter Resistant Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/apache.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1975|12165|39500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1975|12165|39500|4400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.20|120|1024|
+### Weapons
+ 
+####Weapon Name : RiotCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|430|64|1.29|75|58.139537811279|
+### Weapons
+ 
+####Weapon Name : RiotCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|430|64|1.29|75|58.139537811279|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|4|0.47|60|127.65957641602|

@@ -4,11 +4,13 @@ Description :Heavy Laser Tower
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhlt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|622|2724|9911|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|622|2724|9911|3080|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|630|7|1.5|530|353.33334350586|

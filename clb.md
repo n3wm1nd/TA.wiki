@@ -4,11 +4,17 @@ Description :Mobile LRPC
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/clb.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|5060|92460|75049|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|5060|92460|75049|6600|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.15|39|132|
+### Weapons
+ 
+####Weapon Name : IntimidatorCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|6800|112|7.5|1200|160|

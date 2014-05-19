@@ -4,11 +4,29 @@ Description :Cruiser
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrus.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1719|13608|19789|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1719|13608|19789|4506|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.18|86.4|454|
+### Weapons
+ 
+####Weapon Name : CruiserCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|740|8|1.20|220|183.33332824707|
+### Weapons
+ 
+####Weapon Name : L2DeckLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|4|0.40|60|150|
+### Weapons
+ 
+####Weapon Name : DepthCharge
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|16|2.5|220|88|

@@ -4,11 +4,17 @@ Description :Extended Armour Assault Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf116.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|947|4130|5700|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|947|4130|5700|2500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|1.75|43.3|330|
+### Weapons
+ 
+####Weapon Name : Disintegrator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|300|24|1.5|250|166.66667175293|

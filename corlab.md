@@ -4,9 +4,9 @@ Description :Produces T1 Kbots
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|580|1250|5500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|580|1250|5500|2600|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

@@ -4,11 +4,13 @@ Description :Anti-Air Flak Gun - Naval Series
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfflak.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|807|21781|21855|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|807|21781|21855|1730|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : FlakCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|975|96|0.30|5|16.666666030884|

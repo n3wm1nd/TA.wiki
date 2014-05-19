@@ -4,11 +4,23 @@ Description :Fast Assault Experimental Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkrmi.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1967|42560|67214|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1967|42560|67214|7024|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.56|90|960|
+### Weapons
+ 
+####Weapon Name : Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|48|16|2000|125|
+### Weapons
+ 
+####Weapon Name : Lightning Gun
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|350|4|1.20|400|333.33331298828|

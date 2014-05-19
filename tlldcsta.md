@@ -4,11 +4,13 @@ Description :Depth Charge Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|204|558|4120|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|204|558|4120|1200|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : DepthCharge
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|580|4|1.79|200|111.73184967041|

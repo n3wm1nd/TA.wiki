@@ -4,11 +4,17 @@ Description :Flamethrower Hovertank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormatch.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|348|3665|9500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|348|3665|9500|1800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.31|84|230|
+### Weapons
+ 
+####Weapon Name : FlameThrower x22
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|230|24|1.10|12|10.909090995789|

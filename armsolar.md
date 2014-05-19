@@ -4,11 +4,7 @@ Description :Produces Energy
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|145|0|2045|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|145|0|2045|306|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

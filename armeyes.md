@@ -4,11 +4,7 @@ Description :Perimeter Camera
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|30|800|1500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|30|800|1500|250|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

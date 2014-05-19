@@ -4,11 +4,13 @@ Description :T3  Anti-Nuke System
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd2.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|21937|789439|495678|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|21937|789439|495678|14800|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|72000|200|2|15000|7500|

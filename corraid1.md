@@ -4,11 +4,17 @@ Description :Medium Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corraid1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|365|2799|3312|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|365|2799|3312|2864|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.07|74.4|429.7|
+### Weapons
+ 
+####Weapon Name : LightCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|370|34|1.39|140|100.71942901611|

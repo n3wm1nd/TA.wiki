@@ -4,11 +4,13 @@ Description :Pop-Up Flamethrower Turret
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormaw.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|273|1412|4419|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|273|1412|4419|1450|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|9.99|9.99|0|9.999|
+### Weapons
+ 
+####Weapon Name : FlameThrower x12
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|410|32|0.69|25|36.231884002686|

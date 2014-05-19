@@ -4,11 +4,13 @@ Description :Long Range Plasma Deflector
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|12532|124382|354139|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|12532|124382|354139|9000|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : PlasmaRepulsor
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|4|1|100|100|

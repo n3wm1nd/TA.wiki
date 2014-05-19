@@ -4,11 +4,17 @@ Description :Heavy Artillery Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/heavyimpact.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|7000|72090|14600|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|7000|72090|14600|15000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.30|33|400|
+### Weapons
+ 
+####Weapon Name : HeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1450|128|7|3600|514.28570556641|

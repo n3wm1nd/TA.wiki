@@ -4,11 +4,17 @@ Description :Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllplunger.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|840|2041|9949|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|840|2041|9949|1225|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.68|72|356|
+### Weapons
+ 
+####Weapon Name : Torpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|8|2.79|255|91.397850036621|

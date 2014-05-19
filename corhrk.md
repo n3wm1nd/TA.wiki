@@ -4,11 +4,17 @@ Description :Heavy Rocket Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhrk.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|560|5507|6591|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|560|5507|6591|550|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|54|1103|
+### Weapons
+ 
+####Weapon Name : HeavyRockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1350|30|7|750|107.1428604126|

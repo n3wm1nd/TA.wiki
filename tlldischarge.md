@@ -4,11 +4,23 @@ Description :JetPack Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldischarge.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|650|5500|10000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|650|5500|10000|3200|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.60|48|816|
+### Weapons
+ 
+####Weapon Name : Spray Lightning
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|275|4|1.89|220|116.40211486816|
+### Weapons
+ 
+####Weapon Name : Stun Bomb
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|64|7|3200|457.1428527832|

@@ -4,11 +4,29 @@ Description :Amphibious Assault Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/marauder.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|910|19534|28957|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|910|19534|28957|7000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.21|0.71|90|1056|
+### Weapons
+ 
+####Weapon Name : MechPlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|350|6|0.80|185|231.25|
+### Weapons
+ 
+####Weapon Name : Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|0|4|1|1|1|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|24|2|85|42.5|

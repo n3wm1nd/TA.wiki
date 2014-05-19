@@ -4,11 +4,29 @@ Description :Amphibious Siege Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shiva.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2010|80874|15609|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2010|80874|15609|15800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.71|66.3|616|
+### Weapons
+ 
+####Weapon Name : HeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|650|88|3|900|300|
+### Weapons
+ 
+####Weapon Name : Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|0|4|1|1|1|
+### Weapons
+ 
+####Weapon Name : HeavyRockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|30|7|750|107.1428604126|

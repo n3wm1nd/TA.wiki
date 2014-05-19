@@ -4,11 +4,23 @@ Description :All-Terrain Kbot Biomechanics
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrabe.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|9000|98432|198800|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|9000|98432|198800|45000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.55|0.75|27|100|
+### Weapons
+ 
+####Weapon Name : Crabe Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1200|165|3.20|1450|453.125|
+### Weapons
+ 
+####Weapon Name : Heavy Rocket x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|60|12|1650|137.5|

@@ -4,11 +4,17 @@ Description :Laser Hovertank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhovergauss.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|215|2793|5223|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|215|2793|5223|875|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.30|75|280|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|430|6|0.47|75|159.57446289062|

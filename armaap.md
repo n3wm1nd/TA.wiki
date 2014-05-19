@@ -4,9 +4,9 @@ Description :Produces T2 Aircraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaap.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4405|64986|40851|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4405|64986|40851|3360|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

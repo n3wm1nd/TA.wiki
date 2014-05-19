@@ -4,11 +4,17 @@ Description :Shield Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2370|9300|77166|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2370|9300|77166|1555|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.45|24|500|
+### Weapons
+ 
+####Weapon Name : PlasmaRepulsor
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|10|4|1|100|100|

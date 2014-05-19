@@ -4,9 +4,9 @@ Description :Builds Hovercraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhp.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|955|3957|13890|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|955|3957|13890|3005|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

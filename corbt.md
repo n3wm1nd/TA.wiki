@@ -4,11 +4,17 @@ Description :Heavy Weapons Platform
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|14950|201900|155530|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|14950|201900|155530|38650|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.09|36|80|
+### Weapons
+ 
+####Weapon Name : Pepper spray
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1150|105|8|500|62.5|

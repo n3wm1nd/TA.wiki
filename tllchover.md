@@ -4,9 +4,9 @@ Description :Tech Level 1
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllchover.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|187|3501|6780|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|187|3501|6780|711|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

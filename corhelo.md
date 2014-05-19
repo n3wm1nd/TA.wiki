@@ -4,9 +4,9 @@ Description :Scout helicopter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhelo.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|42|3697|2510|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|42|3697|2510|230|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

@@ -4,11 +4,29 @@ Description :Heavy Artillery Batleship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|7604|69731|89730|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|7604|69731|89730|21420|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.04|45|60|
+### Weapons
+ 
+####Weapon Name : Bertha Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|2500|75|0.69|490|710.14495849609|
+### Weapons
+ 
+####Weapon Name : CruiserCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|740|8|1.20|220|183.33332824707|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|24|0.18|130|722.22216796875|

@@ -4,11 +4,23 @@ Description :Experimental Sniper Gaus Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/troman.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3000|32987|34228|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3000|32987|34228|15549|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.17|1.5|30|777|
+### Weapons
+ 
+####Weapon Name : SniperWeapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1050|8|10|2500|250|
+### Weapons
+ 
+####Weapon Name : GaussCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|365|4|0.94|280|297.8723449707|

@@ -4,11 +4,23 @@ Description :Stealth Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhawk.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|125|16000|11685|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|125|16000|11685|650|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.11|358.|1425|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|17.5|0.85|5|5.8823528289795|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|17.5|0.85|5|5.8823528289795|

@@ -4,11 +4,13 @@ Description :Floating Plasma Deflector
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflosh.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3645.5|29167|61719|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3645.5|29167|61719|3260.3000488281|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : PlasmaRepulsor
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|4|1|100|100|

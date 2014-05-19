@@ -4,11 +4,13 @@ Description :Light Anti-Air Tower
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|87|264|1646|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|87|264|1646|456|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|765|24|1.70|5|2.9411764144897|

@@ -4,11 +4,17 @@ Description :Rocket Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corstorm1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|161|1253|2222|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|161|1253|2222|980|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|49.5|1103|
+### Weapons
+ 
+####Weapon Name : Rockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|570|24|3|137|45.666667938232|

@@ -4,11 +4,17 @@ Description :Gigantic Siege Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hyperion.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|66400|110000|1212470|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|66400|110000|1212470|162000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.07|57|480|
+### Weapons
+ 
+####Weapon Name : Karganeth Siege Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|750|175|0.54|4500|8333.3330078125|

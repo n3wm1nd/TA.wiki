@@ -4,9 +4,9 @@ Description :Stealthy Rez Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornecro.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|102|1400|2400|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|102|1400|2400|200|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

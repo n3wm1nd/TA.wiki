@@ -4,11 +4,17 @@ Description :Mobile Fast Anti-Missile Defense
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2437|188000|205678|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2437|188000|205678|880|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.13|48.9|473|
+### Weapons
+ 
+####Weapon Name : Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|72000|200|2|15000|7500|

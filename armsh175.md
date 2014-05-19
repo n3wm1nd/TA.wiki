@@ -4,9 +4,9 @@ Description :Scout Helicopter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsh175.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|42|4567|2183|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|42|4567|2183|235|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

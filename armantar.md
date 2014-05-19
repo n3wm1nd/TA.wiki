@@ -4,11 +4,29 @@ Description :Heavy Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|9215|63547|30842|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|9215|63547|30842|52000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.02|24|300|
+### Weapons
+ 
+####Weapon Name : High Energy Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|4|0.89|500|561.79779052734|
+### Weapons
+ 
+####Weapon Name : High Energy Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|4|0.89|500|561.79779052734|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|60|0.69|200|289.85507202148|

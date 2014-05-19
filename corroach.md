@@ -4,11 +4,23 @@ Description :Crawling Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|65|5471|7899|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|65|5471|7899|560|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.45|66|1507|
+### Weapons
+ 
+####Weapon Name : Crawlingbomb Dummy Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|80|0|0.10|1|10|
+### Weapons
+ 
+####Weapon Name : Mine Detonator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1|2.5|0.10|1|10|

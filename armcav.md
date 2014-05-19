@@ -4,11 +4,23 @@ Description :All-Terrain - Multipurpose Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcav.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2177|14328|16520|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2177|14328|16520|6175|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.25|1.5|22.5|550|
+### Weapons
+ 
+####Weapon Name : High Energy Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|550|8|3.29|600|182.3708190918|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|48|5|1500|300|

@@ -4,9 +4,9 @@ Description :Produces AeroShips
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ashipyardlvl3.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|21200|99000|500000.5|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|21200|99000|500000.5|70000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

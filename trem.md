@@ -4,11 +4,17 @@ Description :Heavy Artillery Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/trem.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1951|45350|31103|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1951|45350|31103|2045|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.32|43.5|169.3|
+### Weapons
+ 
+####Weapon Name : RapidArtillery
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1300|80|0.40|295|737.5|

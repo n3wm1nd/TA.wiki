@@ -4,11 +4,17 @@ Description :Very Heavy Battle Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|11577|333286|388566|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|11577|333286|388566|111500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.78|72|534|
+### Weapons
+ 
+####Weapon Name : MechRapidLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|775|12|0.07|210|3000|

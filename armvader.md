@@ -4,11 +4,23 @@ Description :Crawling Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvader.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|61|5473|7901|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|61|5473|7901|400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.13|0.48|69.2|1540|
+### Weapons
+ 
+####Weapon Name : Crawlingbomb Dummy Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|80|0|0.10|1|10|
+### Weapons
+ 
+####Weapon Name : Mine Detonator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1|2.5|0.10|1|10|

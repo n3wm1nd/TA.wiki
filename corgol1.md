@@ -4,11 +4,17 @@ Description :Master Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2367|22892|36125|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2367|22892|36125|13800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.14|43.5|220|
+### Weapons
+ 
+####Weapon Name : HeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|186|4.69|1600|341.1513671875|

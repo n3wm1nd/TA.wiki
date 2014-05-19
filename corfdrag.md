@@ -4,11 +4,7 @@ Description :Perimeter Defense
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|20|630|1000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|20|630|1000|50|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

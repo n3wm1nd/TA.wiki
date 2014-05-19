@@ -4,11 +4,23 @@ Description :Very Heavy Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull2.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2540|23541|16842|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2540|23541|16842|10400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.90|48|350|
+### Weapons
+ 
+####Weapon Name : Plasma Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|480|49|0.69|325|471.01449584961|
+### Weapons
+ 
+####Weapon Name : Rogue Gatling Cannon x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|350|4|0.15|12|80|

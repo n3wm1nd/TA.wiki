@@ -4,11 +4,47 @@ Description :Hero (Arm)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/abroadside.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|276600|1610000|2300000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|276600|1610000|2300000|1000000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.03|29.8|86.44|
+### Weapons
+ 
+####Weapon Name : Heavy plasma cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1600|130|0.80|9000|11250|
+### Weapons
+ 
+####Weapon Name : Heavy plasma cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1600|130|0.80|9000|11250|
+### Weapons
+ 
+####Weapon Name : Heavy plasma cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1600|130|0.80|9000|11250|
+### Weapons
+ 
+####Weapon Name : Capital Ship Minigun x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|40|0.30|32|106.66666412354|
+### Weapons
+ 
+####Weapon Name : Capital Ship Minigun x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|40|0.30|32|106.66666412354|
+### Weapons
+ 
+####Weapon Name : Heavy plasma cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1600|130|0.80|9000|11250|

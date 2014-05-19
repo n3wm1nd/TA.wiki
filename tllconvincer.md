@@ -4,11 +4,17 @@ Description :Mobile Rocket Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconvincer.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|950|1887|9201|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|950|1887|9201|860|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.08|31.4|400|
+### Weapons
+ 
+####Weapon Name : Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1425|42.5|20.3|2145|105.66503143311|

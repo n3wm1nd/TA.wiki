@@ -4,11 +4,23 @@ Description :High Energy Laser Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/vaporiser.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|850|8435|24999|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|850|8435|24999|2400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.04|90|399|
+### Weapons
+ 
+####Weapon Name : Mounted antimatter accelerator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|30|4|1800|450|
+### Weapons
+ 
+####Weapon Name : Mounted antimatter accelerator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|30|4|1800|450|

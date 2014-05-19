@@ -4,11 +4,23 @@ Description :Advanced Amphibious Anti-Air Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaak.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|950|2250|5450|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|950|2250|5450|1140|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.45|49.5|925|
+### Weapons
+ 
+####Weapon Name : ExplosiveRockets x11
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|42|0.40|5|12.5|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|875|32|2|5|2.5|

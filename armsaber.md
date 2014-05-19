@@ -4,11 +4,17 @@ Description :Seaplane Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsaber.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|192|5984|11016|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|192|5984|11016|515|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.28|0.46|156.|931|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|420|4|1.04|90|86.538467407227|

@@ -4,11 +4,23 @@ Description :Battleship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbats.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|5181|20731|58730|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|5181|20731|58730|12460|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.09|86.4|310|
+### Weapons
+ 
+####Weapon Name : BattleshipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1090|48|0.40|300|750|
+### Weapons
+ 
+####Weapon Name : BattleshipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1090|48|0.40|300|750|

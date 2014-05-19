@@ -4,11 +4,13 @@ Description :Blazing Flame Tower
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllft.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|252|3146|5846|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|252|3146|5846|1025|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : FlameThrower x20
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|520|48|1|12|12|

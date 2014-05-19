@@ -4,11 +4,17 @@ Description :All-Terrain Rocket Spider
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsptk.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|375|4200|8775|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|375|4200|8775|1050|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.18|0.56|51.6|1122|
+### Weapons
+ 
+####Weapon Name : HeavyRocket x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|550|36|3|120|40|

@@ -4,11 +4,17 @@ Description :Mobile Tachyon Hovercraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/devastator.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1218|11596|27000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1218|11596|27000|2750|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.21|44.1|250|
+### Weapons
+ 
+####Weapon Name : ATAM
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|850|6|5.5|2500|454.54544067383|

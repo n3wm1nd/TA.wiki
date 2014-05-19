@@ -4,11 +4,17 @@ Description :All-Terrain Heavy Rocket Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhrk.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|642|1370|5519|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|642|1370|5519|655|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.45|57|658|
+### Weapons
+ 
+####Weapon Name : Vpulse Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1420|30|7|900|128.5714263916|

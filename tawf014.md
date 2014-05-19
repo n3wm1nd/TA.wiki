@@ -4,11 +4,17 @@ Description :Very Heavy Missile Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1167|24945|25956|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1167|24945|25956|3050|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.04|48|450|
+### Weapons
+ 
+####Weapon Name : Banisher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|840|48.5|7.5|1250|166.66667175293|

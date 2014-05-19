@@ -4,11 +4,35 @@ Description :Cruiser
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllequalizer.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1745|8805|19901|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1745|8805|19901|4310|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.75|73.5|328|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|785|4|0.73|185|253.42465209961|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|785|4|0.73|185|253.42465209961|
+### Weapons
+ 
+####Weapon Name : guided torpedo pack
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|16|2.5|280|112|
+### Weapons
+ 
+####Weapon Name : guided torpedo pack
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|16|2.5|280|112|

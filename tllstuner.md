@@ -4,11 +4,13 @@ Description :Stuner Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllstuner.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|662|3872|11528|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|662|3872|11528|2288|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : Stuner Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|660|14|2|1800|900|

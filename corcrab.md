@@ -4,11 +4,29 @@ Description :All-Terrain Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcrab.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2270|13510|20988|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2270|13510|20988|7655|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.25|0.45|36|1020|
+### Weapons
+ 
+####Weapon Name : Heavy Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|520|105|5|1150|230|
+### Weapons
+ 
+####Weapon Name : Light Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|4|0.34|90|264.70587158203|
+### Weapons
+ 
+####Weapon Name : Guided Torpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|575|8|3.27|310|94.801223754883|

@@ -4,9 +4,9 @@ Description :Tech Level 2
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllack.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|625|6024|15002|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|625|6024|15002|1114|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

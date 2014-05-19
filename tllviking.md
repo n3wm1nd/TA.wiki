@@ -4,11 +4,29 @@ Description :Battleship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllviking.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4712|25311|47303|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4712|25311|47303|14880|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.54|74.0|307|
+### Weapons
+ 
+####Weapon Name : BattleshipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1090|48|0.40|300|750|
+### Weapons
+ 
+####Weapon Name : CruiserCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|740|8|1.20|220|183.33332824707|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|785|4|0.89|180|202.24719238281|

@@ -4,11 +4,35 @@ Description :Commander
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3000|5000|100000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3000|5000|100000|3000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.18|1.12|39|1148|
+### Weapons
+ 
+####Weapon Name : J7Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|300|6|0.40|75|187.5|
+### Weapons
+ 
+####Weapon Name : Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|0|4|1|1|1|
+### Weapons
+ 
+####Weapon Name : Disintegrator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|250|18|1|999999|999999|
+### Weapons
+ 
+####Weapon Name : J7NSLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|260|6|1|125|125|

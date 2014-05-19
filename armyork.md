@@ -4,11 +4,29 @@ Description :Anti-Air Flak Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armyork.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|425|8510|13285|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|425|8510|13285|1510|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.37|62.0|618.2|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|24|0.5|5|10|
+### Weapons
+ 
+####Weapon Name : Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|0|4|1|1|1|
+### Weapons
+ 
+####Weapon Name : FlakCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|775|70|0.75|5|6.6666665077209|

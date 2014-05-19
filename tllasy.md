@@ -4,9 +4,9 @@ Description :Produces T2 Ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllasy.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4200|11240|13590|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4200|11240|13590|2901|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

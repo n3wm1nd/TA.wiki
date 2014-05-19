@@ -4,11 +4,17 @@ Description :Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corveng.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|85|1900|3333|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|85|1900|3333|200|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.02|300|839|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|502|17.5|0.60|5|8.3333330154419|

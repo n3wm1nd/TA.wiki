@@ -4,11 +4,23 @@ Description :Pro Football Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corjurgen.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3162|36114|31312|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3162|36114|31312|4594|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|0.45|84|900|
+### Weapons
+ 
+####Weapon Name : Roach kick
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1330|256|2|4500|2250|
+### Weapons
+ 
+####Weapon Name : J11Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|420|6|0.40|135|337.5|

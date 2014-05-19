@@ -4,9 +4,9 @@ Description :Heavy Crawling Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcrawlb.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|372|1741|14993|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|372|1741|14993|655|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

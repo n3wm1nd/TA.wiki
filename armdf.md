@@ -4,11 +4,7 @@ Description :Produces Energy / Storage
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdf.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|342|1000|7500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|342|1000|7500|4650|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

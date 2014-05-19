@@ -4,11 +4,35 @@ Description :Prototype Super-Heavy Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|157182|1577039|1192145|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|157182|1577039|1192145|750000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.71|60|340|
+### Weapons
+ 
+####Weapon Name : GaussCannon x7
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|990|156|0.69|525|760.86956787109|
+### Weapons
+ 
+####Weapon Name : ATAD
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1400|36|3|20000|6666.6665039062|
+### Weapons
+ 
+####Weapon Name : HeavyRockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1600|98|1.75|960|548.57141113281|
+### Weapons
+ 
+####Weapon Name : KrogCrush
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|125|62.5|0.10|500|5000|

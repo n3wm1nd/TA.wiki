@@ -4,11 +4,17 @@ Description :Light Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkam.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|125|2226|5046|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|125|2226|5046|350|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.37|184.|693|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|350|4|0.69|9|13.043478012085|

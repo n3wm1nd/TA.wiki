@@ -4,11 +4,23 @@ Description :Heavy Armored Air Transport
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrobber.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|650|8067|17143|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|650|8067|17143|2775|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.02|285|90|
+### Weapons
+ 
+####Weapon Name : Guided Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|530|24|2|160|80|
+### Weapons
+ 
+####Weapon Name : Guided Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|530|24|2|160|80|

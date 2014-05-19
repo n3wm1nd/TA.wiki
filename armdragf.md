@@ -4,9 +4,9 @@ Description :Medium Amphibious Air Transport
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdragf.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|97|1806|9301|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|97|1806|9301|700|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

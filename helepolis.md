@@ -4,11 +4,29 @@ Description :Mini Mobile Fortress
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/helepolis.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|12000|100000|68000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|12000|100000|68000|50000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |1.20|3|22.5|600|
+### Weapons
+ 
+####Weapon Name : Plasma Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1050|24|3|575|191.66667175293|
+### Weapons
+ 
+####Weapon Name : Commander - Laser Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|570|32|1|580|580|
+### Weapons
+ 
+####Weapon Name : Commander - Laser Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|570|32|1|580|580|

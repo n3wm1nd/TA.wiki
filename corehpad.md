@@ -4,9 +4,9 @@ Description :Produces Helicopters
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corehpad.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2980|21962|21981|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2980|21962|21981|1810|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

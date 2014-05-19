@@ -4,11 +4,13 @@ Description :Heavy Long Range Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrtha1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|18184|150680|185185|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|18184|150680|185185|16000|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : BerthaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|8500|146|6|5225|870.83331298828|

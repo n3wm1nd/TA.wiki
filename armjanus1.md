@@ -4,11 +4,23 @@ Description :Twin Heavy Rocket Launcher (Boost)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|466|3261|3545|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|466|3261|3545|1100|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.16|57|338.7|
+### Weapons
+ 
+####Weapon Name : HeavyRocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|440|95|12|470|39.166667938232|
+### Weapons
+ 
+####Weapon Name : HeavyRocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|440|95|12|470|39.166667938232|

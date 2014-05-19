@@ -4,11 +4,17 @@ Description :Heavy Strategic Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhurc.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|313|14365|34461|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|313|14365|34461|1371|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.00|270.|220|
+### Weapons
+ 
+####Weapon Name : AdvancedBombs x5
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1280|110|0.14|287|2050|

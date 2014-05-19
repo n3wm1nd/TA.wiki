@@ -4,11 +4,13 @@ Description :Advanced Torpedo Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatl.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|981|8594|9262|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|981|8594|9262|1520|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : LongRangeTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|915|16|3.09|750|242.71846008301|

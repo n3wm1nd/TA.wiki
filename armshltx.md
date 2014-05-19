@@ -4,9 +4,9 @@ Description :Produces Heavy T3 Units
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|16800|198000|69000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|16800|198000|69000|14400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

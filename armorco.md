@@ -4,11 +4,29 @@ Description :Experimental Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|24467|341957|319801|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|24467|341957|319801|172000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.71|37.2|396|
+### Weapons
+ 
+####Weapon Name : Gauss Cannon2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|590|24|0.89|250|280.89889526367|
+### Weapons
+ 
+####Weapon Name : ATAD
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|6|6|5000|833.33331298828|
+### Weapons
+ 
+####Weapon Name : HeavyRockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|48|2.75|360|130.90908813477|

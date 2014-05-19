@@ -4,11 +4,17 @@ Description :Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armthund.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|145|5075|4778|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|145|5075|4778|560|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.00|251.|829|
+### Weapons
+ 
+####Weapon Name : Bombs x6
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1280|94|4|145|36.25|

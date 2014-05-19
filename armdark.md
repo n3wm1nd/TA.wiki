@@ -4,11 +4,17 @@ Description :Rocket Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdark.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|267|4994|14223|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|267|4994|14223|1600|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.02|33|300|
+### Weapons
+ 
+####Weapon Name : Guided Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|750|24|6|315|52.5|

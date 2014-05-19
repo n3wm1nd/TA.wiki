@@ -4,11 +4,17 @@ Description :Fast Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcop1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|213|2649|11657|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|213|2649|11657|380|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.60|0.40|189|372|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|4|0.40|12|30|

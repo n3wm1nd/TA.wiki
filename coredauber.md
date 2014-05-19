@@ -4,11 +4,17 @@ Description :Heavy Laser Escort
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coredauber.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|485|4265|8427|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|485|4265|8427|5800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.54|32.2|999|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|430|12|1|600|600|

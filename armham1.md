@@ -4,11 +4,17 @@ Description :Light Plasma Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armham1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|248|2131|2210|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|248|2131|2210|1510|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.67|42|1094|
+### Weapons
+ 
+####Weapon Name : PlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|385|27|1.75|184|105.1428604126|

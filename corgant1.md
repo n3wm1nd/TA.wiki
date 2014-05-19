@@ -4,9 +4,9 @@ Description :Produces T4 Units
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|84000|580000|342000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|84000|580000|342000|106000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

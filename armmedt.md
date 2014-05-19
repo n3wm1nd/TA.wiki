@@ -4,11 +4,17 @@ Description :Medium Battle Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmedt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|416|3120|8540|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|416|3120|8540|3366|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.08|87|375|
+### Weapons
+ 
+####Weapon Name : LightCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|350|24|1.19|97|81.512603759766|

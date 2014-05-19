@@ -4,11 +4,7 @@ Description :Produces Highly Energy / Storage
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwfus1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|16000|183000|300000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|16000|183000|300000|9800|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

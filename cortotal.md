@@ -4,11 +4,17 @@ Description :Salvo Fire Artillery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4820|64100|35202|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4820|64100|35202|2943|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.05|33|400|
+### Weapons
+ 
+####Weapon Name : Totalitarian Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1850|90|0.80|172|215|

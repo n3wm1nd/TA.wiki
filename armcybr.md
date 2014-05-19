@@ -4,11 +4,17 @@ Description :Atomic Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2103|40371|76203|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2103|40371|76203|3600|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.04|310.|535|
+### Weapons
+ 
+####Weapon Name : PlasmaImplosionDumpRocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|128|8|7625|953.125|

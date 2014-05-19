@@ -4,9 +4,9 @@ Description :Produces T2 Ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armasy.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4610|35305|35972|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4610|35305|35972|4512|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

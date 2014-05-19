@@ -4,11 +4,17 @@ Description :Long Range Vertical Missile Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacid.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|6000|40000|89500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|6000|40000|89500|850|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|1.20|24|380|
+### Weapons
+ 
+####Weapon Name : Chemical Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|3000|240|2|2000|1000|

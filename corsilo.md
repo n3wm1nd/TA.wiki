@@ -4,11 +4,13 @@ Description :Nuclear ICBM Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|8210|79200|181243|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|8210|79200|181243|5560|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : CoreNuclearMissile
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|72000|825|2|12000|6000|

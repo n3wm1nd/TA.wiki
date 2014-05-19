@@ -4,11 +4,23 @@ Description :Anti T3/T4 Sniper Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgrim.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|22000|200000|222193|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|22000|200000|222193|11000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.45|24|1016|
+### Weapons
+ 
+####Weapon Name : Grim Canon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1350|37.5|8|7500|937.5|
+### Weapons
+ 
+####Weapon Name : Wolf Missile
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|50|3.09|350|113.26860809326|

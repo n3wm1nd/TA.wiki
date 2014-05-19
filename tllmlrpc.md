@@ -4,11 +4,17 @@ Description :Mobile LRPC
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmlrpc.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|6080|84140|68231|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|6080|84140|68231|6200|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.15|27|176|
+### Weapons
+ 
+####Weapon Name : BerthaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|5440|96|7|1384|197.7142791748|

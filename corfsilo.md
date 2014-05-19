@@ -4,11 +4,13 @@ Description :Ultimate Nuclear Missile Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfsilo.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|152460|989624|542439|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|152460|989624|542439|15100|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : Ultimate Nuclear Missile
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|80000|1510|2|30000|15000|

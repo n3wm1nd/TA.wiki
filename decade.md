@@ -4,11 +4,23 @@ Description :Corvette
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/decade.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|378|2055|6525|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|378|2055|6525|1650|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.08|0.05|97.5|530|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|320|6|0.70|52|74.285713195801|
+### Weapons
+ 
+####Weapon Name : LightLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|320|6|0.70|52|74.285713195801|

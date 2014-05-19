@@ -4,11 +4,23 @@ Description :Anti-Air Hovercraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armah.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|217|4237|3565|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|217|4237|3565|959|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.33|100.|490|
+### Weapons
+ 
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|24|0.5|5|10|
+### Weapons
+ 
+####Weapon Name : Missiles x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|700|24|2.20|5|2.2727272510529|

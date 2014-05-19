@@ -4,11 +4,17 @@ Description :Medium Amphibious Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corseal.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|450|12013|8762|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|450|12013|8762|2340|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.06|69|487|
+### Weapons
+ 
+####Weapon Name : PlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|440|32|0.89|116|130.33708190918|

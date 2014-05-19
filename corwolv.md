@@ -4,11 +4,17 @@ Description :Light Mobile Artillery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corwolv.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|159|2219|3254|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|159|2219|3254|550|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.02|56.0|466|
+### Weapons
+ 
+####Weapon Name : LightArtillery
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|710|34|3.5|150|42.8571434021|

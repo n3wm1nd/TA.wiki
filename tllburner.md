@@ -4,11 +4,17 @@ Description :Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllburner.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|375|2400|6500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|375|2400|6500|1250|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.34|0.54|55.5|1150|
+### Weapons
+ 
+####Weapon Name : FlameThroDwer x22
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|255|24|0.89|30|33.707866668701|

@@ -4,11 +4,17 @@ Description :Battle Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf009.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1686|11702|21087|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1686|11702|21087|2190|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.90|79.5|404|
+### Weapons
+ 
+####Weapon Name : AdvTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|690|8|1.5|650|433.33334350586|

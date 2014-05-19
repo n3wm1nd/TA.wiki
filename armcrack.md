@@ -4,11 +4,17 @@ Description :Rocket Artillery Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrack.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|215|2460|2450|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|215|2460|2450|400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|49.5|1103|
+### Weapons
+ 
+####Weapon Name : Lightartmissarm
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|700|44|4.5|240|53.333332061768|

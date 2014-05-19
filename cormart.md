@@ -4,11 +4,17 @@ Description :Mobile Artillery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormart.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|263|5505|4270|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|263|5505|4270|560|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.36|58.5|445|
+### Weapons
+ 
+####Weapon Name : PlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1265|64.5|2|90|45|

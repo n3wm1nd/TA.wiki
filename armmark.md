@@ -4,9 +4,9 @@ Description :Radar Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmark.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|95|1152|3800|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|95|1152|3800|320|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

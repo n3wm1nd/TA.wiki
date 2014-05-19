@@ -4,11 +4,17 @@ Description :Mobile Tachyon Weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmanni.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1129|12477|25706|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1129|12477|25706|2500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.41|45.5|151|
+### Weapons
+ 
+####Weapon Name : ATAM
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|950|6|5.5|2500|454.54544067383|

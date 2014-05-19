@@ -4,11 +4,17 @@ Description :Fast Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyro.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|189|2783|5027|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|189|2783|5027|1000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.44|1.94|81|1145|
+### Weapons
+ 
+####Weapon Name : FlameThrower x22
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|230|24|1.10|12|10.909090995789|

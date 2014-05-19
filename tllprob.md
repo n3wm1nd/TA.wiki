@@ -4,9 +4,9 @@ Description :Air Scout
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllprob.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|36|821|2302|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|36|821|2302|96|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

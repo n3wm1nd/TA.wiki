@@ -4,11 +4,17 @@ Description :Hovercraft Vpulse Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhoverrocket.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|305|3412|12521|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|305|3412|12521|482|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.27|64.5|360|
+### Weapons
+ 
+####Weapon Name : Vpulse Rocket
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|63|10.5|400|38.095237731934|

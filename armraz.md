@@ -4,11 +4,17 @@ Description :Battle Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3577|112344|58566|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3577|112344|58566|15800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.78|78|668|
+### Weapons
+ 
+####Weapon Name : MechRapidLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|475|16|0.15|100|666.66662597656|

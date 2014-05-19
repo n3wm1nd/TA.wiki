@@ -4,11 +4,23 @@ Description :Defiler Assault
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormonsta.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2574|27415|80561|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2574|27415|80561|18158|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.65|1.05|25.5|340|
+### Weapons
+ 
+####Weapon Name : Tanker Canon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|480|37.5|0.37|105|283.78378295898|
+### Weapons
+ 
+####Weapon Name : AA2Missile x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|8|2.54|5|1.9685039520264|

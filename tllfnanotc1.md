@@ -4,11 +4,7 @@ Description :Repairs and builds in large radius
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfnanotc1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1250|20000|13000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1250|20000|13000|950|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|4.5|0|1|

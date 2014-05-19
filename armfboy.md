@@ -4,11 +4,17 @@ Description :Heavy Plasma Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1418|11193|22397|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1418|11193|22397|7000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.37|30|320|
+### Weapons
+ 
+####Weapon Name : HeavyPlasma
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|700|120|6.75|800|118.51851654053|

@@ -4,11 +4,19 @@ Description :Heavy Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2318|16115|25717|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2318|16115|25717|3840|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : PopupCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1520|82|2.09|346|165.55024719238|
+### Weapons
+ 
+####Weapon Name : PopupCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1520|120|7|807|115.2857131958|

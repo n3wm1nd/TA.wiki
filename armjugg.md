@@ -4,11 +4,29 @@ Description :Experimental Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjugg.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|11200|133200|183296|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|11200|133200|183296|58639|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.56|48|960|
+### Weapons
+ 
+####Weapon Name : Gauss Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|700|75|1.60|780|487.5|
+### Weapons
+ 
+####Weapon Name : Juggernaught Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|4|3.09|2000|647.24920654297|
+### Weapons
+ 
+####Weapon Name : Heavy Rockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|800|40|3|1000|333.33334350586|

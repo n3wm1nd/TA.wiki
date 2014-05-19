@@ -4,11 +4,17 @@ Description :Battle Sub
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllorc.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4500|21407|41765|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4500|21407|41765|3500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.05|52.5|75|
+### Weapons
+ 
+####Weapon Name : advTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|690|8|1.5|1600|1066.6666259766|

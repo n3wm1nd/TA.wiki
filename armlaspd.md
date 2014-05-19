@@ -4,11 +4,17 @@ Description :All-terrain Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlaspd.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|872|7568|16309|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|872|7568|16309|2501|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.45|38.6|1020|
+### Weapons
+ 
+####Weapon Name : LightningGun
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|320|4|1.39|227|163.30935668945|

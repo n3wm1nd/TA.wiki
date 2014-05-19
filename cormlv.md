@@ -4,11 +4,17 @@ Description :Stealthy Minelayer/Minesweeper
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormlv.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|57|1217|3640|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|57|1217|3640|155|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|1.65|73.7|580|
+### Weapons
+ 
+####Weapon Name : MineSweep
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|200|256|3|1|0.33333334326744|

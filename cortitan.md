@@ -4,11 +4,17 @@ Description :Torpedo Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortitan.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|318|6788|22072|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|318|6788|22072|1760|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.07|317.|450|
+### Weapons
+ 
+####Weapon Name : TorpedoLauncher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|8|8|1500|187.5|

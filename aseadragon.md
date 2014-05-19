@@ -4,11 +4,53 @@ Description :Flagship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aseadragon.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|32122|238406|299523|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|32122|238406|299523|71250|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.06|69|272|
+### Weapons
+ 
+####Weapon Name : BattleshipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|2450|32|0.52|250|480.7692565918|
+### Weapons
+ 
+####Weapon Name : BattleShipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1300|48|1.20|300|249.99998474121|
+### Weapons
+ 
+####Weapon Name : BattleshipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|2450|32|0.52|250|480.7692565918|
+### Weapons
+ 
+####Weapon Name : BattleShipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1300|48|1.20|300|249.99998474121|
+### Weapons
+ 
+####Weapon Name : BattleShipCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1300|48|1.20|300|249.99998474121|
+### Weapons
+ 
+####Weapon Name : FlakCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|775|64|0.55|5|9.0909090042114|
+### Weapons
+ 
+####Weapon Name : FlakCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|775|64|0.55|5|9.0909090042114|

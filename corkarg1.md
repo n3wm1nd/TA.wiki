@@ -4,11 +4,29 @@ Description :All-Terrain Very Heavy Assault Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|13560|334764|350609|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|13560|334764|350609|91000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.71|54|528|
+### Weapons
+ 
+####Weapon Name : KarganethMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|32|0.15|140|933.33331298828|
+### Weapons
+ 
+####Weapon Name : Banisher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|100|6|4000|666.66668701172|
+### Weapons
+ 
+####Weapon Name : ExplosiveRockets x8
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1700|42|0.20|5|25|

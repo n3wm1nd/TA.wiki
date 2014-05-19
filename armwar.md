@@ -4,11 +4,17 @@ Description :Medium Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwar.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|248|2944|3828|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|248|2944|3828|1300|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.71|45|770|
+### Weapons
+ 
+####Weapon Name : MediumLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|330|4|0.30|55|183.33332824707|

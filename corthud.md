@@ -4,11 +4,17 @@ Description :Light Plasma Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corthud.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|132|1061|1971|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|132|1061|1971|900|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.67|45|1099|
+### Weapons
+ 
+####Weapon Name : PlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|18|1.75|104|59.428569793701|

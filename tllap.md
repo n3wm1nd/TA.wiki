@@ -4,9 +4,9 @@ Description :Produces Aircraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllap.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|880|1450|7450|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|880|1450|7450|1920|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

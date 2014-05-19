@@ -4,11 +4,23 @@ Description :All-Terrain Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerex.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|6596|95156|64500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|6596|95156|64500|25400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.08|29.3|256|
+### Weapons
+ 
+####Weapon Name : Plutonium Shell
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|780|52.5|1.10|990|900|
+### Weapons
+ 
+####Weapon Name : Spray Lightning
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|440|8.5|1|220|220|

@@ -4,11 +4,13 @@ Description :Rapid-Fire Long-Range Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|42890|563644|972961|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|42890|563644|972961|28440|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : RapidfireLRPC
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|7150|112|0.5|1700|3400|

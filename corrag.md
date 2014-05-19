@@ -4,11 +4,29 @@ Description :Anit-Air Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrag.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1050|35500|22000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1050|35500|22000|2500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.44|150|720|
+### Weapons
+ 
+####Weapon Name : Sonic
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|75|4|200|50|
+### Weapons
+ 
+####Weapon Name : Sonic
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|75|4|200|50|
+### Weapons
+ 
+####Weapon Name : 4 Missiles pack
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|550|8|0.75|5|6.6666665077209|

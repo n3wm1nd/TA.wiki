@@ -4,11 +4,17 @@ Description :Heavy Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aexxec.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|675|5311|8500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|675|5311|8500|3700|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|0.75|31.4|700|
+### Weapons
+ 
+####Weapon Name : Annihilator Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|255|4|0.33|150|454.54544067383|

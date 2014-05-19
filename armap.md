@@ -4,9 +4,9 @@ Description :Produces T1 Aircraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|850|1370|7240|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|850|1370|7240|1850|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

@@ -4,11 +4,23 @@ Description :Very Heavy Demolition Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgala.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|40000|1000000|500000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|40000|1000000|500000|163554|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.62|56.4|320|
+### Weapons
+ 
+####Weapon Name : Banisher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1000|100|1|2000|2000|
+### Weapons
+ 
+####Weapon Name : Ravager Beam
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1400|30|15|15000|1000|

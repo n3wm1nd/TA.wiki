@@ -4,11 +4,17 @@ Description :Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrawl.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|294|5778|21294|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|294|5778|21294|1030|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.44|160.|792|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|4|0.47|16|34.042552947998|

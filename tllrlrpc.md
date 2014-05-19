@@ -4,11 +4,13 @@ Description :Rapid-Fire Long Range Laser Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrlrpc.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|43584|233949|615189|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|43584|233949|615189|41980|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : Ultra lightning Weapon2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|3700|90|0.60|1600|2666.6665039062|

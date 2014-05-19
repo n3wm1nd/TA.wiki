@@ -4,11 +4,17 @@ Description :Heavy Weapons Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/krogtaar.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|6784|50499|101125|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|6784|50499|101125|40000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.14|0.71|39.9|1058|
+### Weapons
+ 
+####Weapon Name : KrogTaarBlaster
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|465|32|0.40|344|860|

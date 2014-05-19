@@ -4,11 +4,17 @@ Description :Heavy Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|844|14593|17228|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|844|14593|17228|5400|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.16|61.1|378|
+### Weapons
+ 
+####Weapon Name : PlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|460|70|1.12|240|214.2857208252|

@@ -4,9 +4,9 @@ Description :Naval Engineer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormls.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|289|3902|5352|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|289|3902|5352|1438|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

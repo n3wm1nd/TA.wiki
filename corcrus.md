@@ -4,11 +4,29 @@ Description :Cruiser
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcrus.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1794|13551|19950|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1794|13551|19950|4649|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.18|79.2|448|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|785|4|0.89|180|202.24719238281|
+### Weapons
+ 
+####Weapon Name : L2DeckLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|450|4|0.40|60|150|
+### Weapons
+ 
+####Weapon Name : DepthCharge
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|16|2.5|220|88|

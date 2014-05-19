@@ -4,11 +4,19 @@ Description :Cloakable Heavy Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2342|16821|27072|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2342|16821|27072|3600|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : PopupCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1520|76|1.79|345|192.73742675781|
+### Weapons
+ 
+####Weapon Name : PopupCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1520|112|7|865|123.5714263916|

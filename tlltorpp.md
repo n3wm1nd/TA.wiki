@@ -4,11 +4,17 @@ Description :Torpedo Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpp.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|500|2200|15227|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|500|2200|15227|2381|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.06|289.|590|
+### Weapons
+ 
+####Weapon Name : TorpedoLauncher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|8|8|1500|187.5|

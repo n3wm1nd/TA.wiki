@@ -4,11 +4,17 @@ Description :Very Heavy Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2067|19892|26125|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2067|19892|26125|9000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.14|34.5|220|
+### Weapons
+ 
+####Weapon Name : HeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|146|3|900|300|

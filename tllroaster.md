@@ -4,11 +4,29 @@ Description :Mobile Energy Weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllroaster.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1155|8797|31208|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1155|8797|31208|2685|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.27|48|200|
+### Weapons
+ 
+####Weapon Name : LightningGun
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1200|16|12|3000|250|
+### Weapons
+ 
+####Weapon Name : LightningGun
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|280|4|2|200|100|
+### Weapons
+ 
+####Weapon Name : LightningGun
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|280|4|2|200|100|

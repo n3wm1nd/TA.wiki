@@ -4,11 +4,29 @@ Description :Tactical Nuclear Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|32404|165704|195000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|32404|165704|195000|2870|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.54|54|200|
+### Weapons
+ 
+####Weapon Name : UW_Nuke
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|5120|384|2|6000|3000|
+### Weapons
+ 
+####Weapon Name : AdvTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|690|8|1.5|500|333.33334350586|
+### Weapons
+ 
+####Weapon Name : AdvancedTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|8|2|250|125|

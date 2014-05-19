@@ -4,9 +4,9 @@ Description :Radar Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armseer.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|115|1941|6186|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|115|1941|6186|880|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

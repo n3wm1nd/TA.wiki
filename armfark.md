@@ -4,9 +4,9 @@ Description :Combat Engineer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|201|2793|4302|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|201|2793|4302|640|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

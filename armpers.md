@@ -4,11 +4,17 @@ Description :Advanced Gunship [Anti T3/T4
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpers.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3925|12523|29826|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3925|12523|29826|6840|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.20|234|500|
+### Weapons
+ 
+####Weapon Name : Rockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|650|8|1.5|450|300|

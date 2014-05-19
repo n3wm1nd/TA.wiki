@@ -4,11 +4,17 @@ Description :Submarine Killer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsubk.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|1048|9481|17767|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|1048|9481|17767|895|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|1.34|93|298|
+### Weapons
+ 
+####Weapon Name : AdvancedTorpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|8|2|450|225|

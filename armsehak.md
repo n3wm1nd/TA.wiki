@@ -4,9 +4,9 @@ Description :Advanced Radar/Sonar Plane
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsehak.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|119|6624|9064|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|119|6624|9064|520|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

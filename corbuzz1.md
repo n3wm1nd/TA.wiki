@@ -4,11 +4,13 @@ Description :T3 Rapid-Fire Long-Range Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|273412|1881404|2780630|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|273412|1881404|2780630|104960|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : RapidfireLRPC
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|9900|128|0.5|6200|12400|

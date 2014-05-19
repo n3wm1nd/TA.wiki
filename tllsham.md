@@ -4,9 +4,9 @@ Description :Resurrection Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsham.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|120|1500|2416|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|120|1500|2416|250|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

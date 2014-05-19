@@ -4,11 +4,23 @@ Description :Laser Battleship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbats2.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|5181|27540|49640|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|5181|27540|49640|7210|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.35|61.5|362|
+### Weapons
+ 
+####Weapon Name : HighEnergyLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|950|4|1.10|300|272.7272644043|
+### Weapons
+ 
+####Weapon Name : Ship Light Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|620|4|0.92|90|97.82608795166|

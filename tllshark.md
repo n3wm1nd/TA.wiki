@@ -4,9 +4,9 @@ Description :Kamikaze Sub
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshark.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|90|5643|8455|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|90|5643|8455|250|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

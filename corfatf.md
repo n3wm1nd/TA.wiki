@@ -4,11 +4,7 @@ Description :Enhanced Radar Targeting
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfatf.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|749|7080|10302|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|749|7080|10302|1375|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

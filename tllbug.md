@@ -4,11 +4,17 @@ Description :Fast Scout Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbug.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|31|112|1350|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|31|112|1350|75|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|1.20|135|1300|
+### Weapons
+ 
+####Weapon Name : Laser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|150|4|0.69|300|434.78262329102|

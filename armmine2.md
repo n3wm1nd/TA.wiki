@@ -4,11 +4,19 @@ Description :Medium Mine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine2.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|15|1000|100|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|15|1000|100|10|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|
+### Weapons
+ 
+####Weapon Name : Crawlingbomb Dummy Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|64|0|0.10|1|10|
+### Weapons
+ 
+####Weapon Name : Mine Detonator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1|2.5|0.10|1|10|

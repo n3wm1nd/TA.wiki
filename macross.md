@@ -4,11 +4,29 @@ Description :Krogoth Class All-Terrain Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/macross.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|15489|241568|102487|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|15489|241568|102487|69950|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.30|0.95|31.4|205|
+### Weapons
+ 
+####Weapon Name : GaussCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|590|24|1.39|140|100.71942901611|
+### Weapons
+ 
+####Weapon Name : Macross Arm Canon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|600|37.5|1.14|1000|877.19299316406|
+### Weapons
+ 
+####Weapon Name : Macross Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|620|74|1.04|900|865.38464355469|

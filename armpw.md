@@ -4,11 +4,17 @@ Description :Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpw.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|45|897|1420|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|45|897|1420|300|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.36|0.60|84|1056|
+### Weapons
+ 
+####Weapon Name : peewee x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|180|4|0.31|11|35.483871459961|

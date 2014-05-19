@@ -4,11 +4,17 @@ Description :Rapid Plasma Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpbot.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|270|975|3877|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|270|975|3877|1325|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.68|48|1020|
+### Weapons
+ 
+####Weapon Name : Light Gauss
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|365|24|0.60|45|75|

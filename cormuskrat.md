@@ -4,9 +4,9 @@ Description :Amphibious Construction Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormuskrat.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|161|3216|6864|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|161|3216|6864|995|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

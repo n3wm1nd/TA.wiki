@@ -4,9 +4,9 @@ Description :Radar Jammer Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconfuser.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|177|527|5775|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|177|527|5775|611|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

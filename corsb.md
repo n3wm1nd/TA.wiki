@@ -4,11 +4,17 @@ Description :Seaplane Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsb.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|182|7936|9022|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|182|7936|9022|760|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.01|261.|368|
+### Weapons
+ 
+####Weapon Name : SeaAdvancedBombs x5
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1280|50|0.14|210|1500|

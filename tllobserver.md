@@ -4,9 +4,9 @@ Description :Mobile Radar Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobserver.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|190|1009|3655|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|190|1009|3655|805|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

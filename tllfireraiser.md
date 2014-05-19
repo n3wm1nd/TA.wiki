@@ -4,11 +4,17 @@ Description :Rocket Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfireraiser.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|155|841|2450|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|155|841|2450|823|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.17|0.62|48|1005|
+### Weapons
+ 
+####Weapon Name : Rockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|485|24|3.79|144|37.994724273682|

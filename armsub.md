@@ -4,11 +4,17 @@ Description :Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsub.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|651|3724|9894|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|651|3724|9894|835|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.67|83.0|255|
+### Weapons
+ 
+####Weapon Name : Torpedo
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|500|8|2.5|300|120|

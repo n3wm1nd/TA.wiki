@@ -4,11 +4,23 @@ Description :Stealth Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladvfight.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|380|2500|8854|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|380|2500|8854|800|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.08|414|1400|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|562|17.5|0.85|5|5.8823528289795|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|550|4|0.5|5|10|

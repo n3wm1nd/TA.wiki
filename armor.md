@@ -4,9 +4,9 @@ Description :Very Heavy Air Transport, Min load 2000 - Max Load 14000
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armor.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|2500|40000|25000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|2500|40000|25000|5000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

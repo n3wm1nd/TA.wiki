@@ -4,11 +4,17 @@ Description :Anti-Air Misile tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ahermes.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|122|1710|5141|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|122|1710|5141|1310|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.03|72|525|
+### Weapons
+ 
+####Weapon Name : AA2Missile x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|840|32|0.80|5|6.25|

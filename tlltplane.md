@@ -4,9 +4,9 @@ Description :Air Transport
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltplane.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|67|1292|5700|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|67|1292|5700|344|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

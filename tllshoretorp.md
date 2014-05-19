@@ -4,11 +4,13 @@ Description :Shore Torpedo Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|602|5724|9911|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|602|5724|9911|1380|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|
+### Weapons
+ 
+####Weapon Name : Shore Torpedo Launcher
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|615|8|3.5|475|135.7142791748|

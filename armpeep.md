@@ -4,9 +4,9 @@ Description :Scout Plane
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|30|1475|2585|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|30|1475|2585|80|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

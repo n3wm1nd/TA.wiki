@@ -4,11 +4,29 @@ Description :All-Terrain Bantha Brother's
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjag.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|19412|236421|286143|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|19412|236421|286143|66912|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|0.65|39|450|
+### Weapons
+ 
+####Weapon Name : Advanced Krogoth Plasma Shot
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|910|50|0.80|490|612.5|
+### Weapons
+ 
+####Weapon Name : Hyper Beam Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|972|7.5|2.5|2643|1057.1999511719|
+### Weapons
+ 
+####Weapon Name : Advanced Krogoth Heavy Rockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1127|40|3|240|80|

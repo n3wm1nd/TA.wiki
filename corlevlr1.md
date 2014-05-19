@@ -4,11 +4,17 @@ Description :Riot Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlevlr1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|448|3187|3009|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|448|3187|3009|2005|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|1.08|42.7|366.2|
+### Weapons
+ 
+####Weapon Name : RiotCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|375|90|2|345|172.5|

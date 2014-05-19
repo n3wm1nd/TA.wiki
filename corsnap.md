@@ -4,11 +4,17 @@ Description :Hovertank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsnap.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|296|3106|3791|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|296|3106|3791|1462|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.30|69|500|
+### Weapons
+ 
+####Weapon Name : MediumPlasmaCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|320|16|1.39|98|70.503601074219|

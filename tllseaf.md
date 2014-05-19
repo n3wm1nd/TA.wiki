@@ -4,11 +4,23 @@ Description :Seaplane Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseaf.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|275|2000|14731|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|275|2000|14731|500|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.04|345|512|
+### Weapons
+ 
+####Weapon Name : GuidedMissiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|550|17.5|0.85|5|5.8823528289795|
+### Weapons
+ 
+####Weapon Name : Guided Missiles
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|530|24|1|5|5|

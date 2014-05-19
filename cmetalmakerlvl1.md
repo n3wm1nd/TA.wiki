@@ -4,11 +4,7 @@ Description :Converts upto 256 Energy to Metal
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmetalmakerlvl1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|188|5988|4800|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|188|5988|4800|324|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0.5|0.5|0|0|

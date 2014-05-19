@@ -4,11 +4,17 @@ Description :All-Terrain Long Range Plasma Cannon Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|4328|50341|106237|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|4328|50341|106237|1950|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.22|22.8|510|
+### Weapons
+ 
+####Weapon Name : Menacer Cannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|2800|50|8|700|87.5|

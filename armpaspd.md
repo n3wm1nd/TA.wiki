@@ -4,11 +4,17 @@ Description :Paralysis Sniper
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|796|7075|10378|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|796|7075|10378|271|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.14|0.45|45|1011|
+### Weapons
+ 
+####Weapon Name : Sub-Zero Weapon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|900|16|10|2400|240|

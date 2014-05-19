@@ -4,11 +4,29 @@ Description :Heavy Assault Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|80691|967949|1276057|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|80691|967949|1276057|420000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.65|42.5|1056|
+### Weapons
+ 
+####Weapon Name : ImpulsionBlaster
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|865|82|0.40|736|1840|
+### Weapons
+ 
+####Weapon Name : DEEEEEEEEEEEEEWWWWWMMMM
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1100|32|3|15000|5000|
+### Weapons
+ 
+####Weapon Name : HeavyRockets
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1400|98|1.75|960|548.57141113281|

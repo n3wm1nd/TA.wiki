@@ -4,9 +4,9 @@ Description :Builds Seaplanes
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corplat.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|5760|39321|20102|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|5760|39321|20102|2000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

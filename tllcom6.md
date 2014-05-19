@@ -4,11 +4,35 @@ Description :Commander
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom6.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|30000|400000|325000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|30000|400000|325000|12000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|1.20|54|1398|
+### Weapons
+ 
+####Weapon Name : Commander Lightning Beam
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|435|6|0.55|400|727.27270507812|
+### Weapons
+ 
+####Weapon Name : PersonalShield
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|10|4|1|100|100|
+### Weapons
+ 
+####Weapon Name : Disintegrator
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|310|18|0.40|999999|2499997.5|
+### Weapons
+ 
+####Weapon Name : J7NSLaser
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|400|6|0.89|250|280.89889526367|

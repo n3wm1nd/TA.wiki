@@ -4,11 +4,17 @@ Description :Very Fast Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflash1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|199|1480|1963|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|199|1480|1963|820|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.30|129|720|
+### Weapons
+ 
+####Weapon Name : flash x5
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|180|4|0.31|12|38.709678649902|

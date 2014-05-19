@@ -4,11 +4,7 @@ Description :Increases Energy Storage (1M)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armses.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|9500|450000|90000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|9500|450000|90000|1700|
  
-## Movement Info
-| Acceleration | BrakeRate | MaxVelocity | TurnRate |
-| :----------- | :-------- | :---------- | :------- |
-|0|0|0|0|

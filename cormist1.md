@@ -4,11 +4,17 @@ Description :Missile Truck
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|306|3675|4465|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|306|3675|4465|1420|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.04|47.5|498|
+### Weapons
+ 
+####Weapon Name : Missiles x2
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|640|12|3.20|40|12.5|

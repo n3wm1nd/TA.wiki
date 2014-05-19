@@ -4,11 +4,23 @@ Description :Heavy Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcopter.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|640|2492|15211|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|640|2492|15211|2155|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.40|210|720|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|4|0.80|25|31.25|
+### Weapons
+ 
+####Weapon Name : E.M.G. x3
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|380|4|0.80|25|31.25|

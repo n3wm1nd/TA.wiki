@@ -4,9 +4,9 @@ Description :Amphibious Construction Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbeaver.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|141|2928|6708|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|141|2928|6708|925|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

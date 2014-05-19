@@ -4,11 +4,17 @@ Description :All-Terrain Heavy Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|3120|54739|61218|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|3120|54739|61218|15000|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.30|33|231|
+### Weapons
+ 
+####Weapon Name : ShockerHeavyCannon
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|1350|96|4|1250|312.5|

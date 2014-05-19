@@ -4,11 +4,17 @@ Description :Sonic Riot Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsonic.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime |
-| :--------- | :---------- | :-------- |
-|420|9500|8129|
+| Metal Cost | Energy Cost | Buildtime | HitPoints |
+| :--------- | :---------- | :-------- | :-------- |
+|420|9500|8129|1350|
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.81|0.56|49.2|220|
+### Weapons
+ 
+####Weapon Name : Sonic Wave Projector
+| Range | Aoe | Reload | Default Damage | Dps |
+| :----------- | :-------- | :---------- | :------- | :------- |
+|480|117.5|1.89|20|10.582010269165|
