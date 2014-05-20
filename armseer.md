@@ -1,8 +1,8 @@
 #Seer
 #####Also Known As: armseer
 Description :Radar Vehicle
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armseer.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

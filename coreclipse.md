@@ -1,8 +1,8 @@
 #Eclipse
 #####Also Known As: coreclipse
 Description :Very Heavy Bomber
- 
 ArmorClass :bombers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreclipse.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

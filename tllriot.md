@@ -1,8 +1,8 @@
 #Pacifier
 #####Also Known As: tllriot
 Description :Medium Riot Tank
- 
 ArmorClass :raider_resistant
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

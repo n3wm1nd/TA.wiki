@@ -1,8 +1,8 @@
 #Jurgen
 #####Also Known As: corjurgen
 Description :Pro Football Kbot
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corjurgen.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

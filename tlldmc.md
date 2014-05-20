@@ -1,8 +1,8 @@
 #DMC
 #####Also Known As: tlldmc
 Description :Dark Matter Cannon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldmc.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

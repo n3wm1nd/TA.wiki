@@ -1,8 +1,8 @@
 #Nano Turret Level 2
 #####Also Known As: cornanotc1
 Description :Repairs and builds in large radius
- 
 ArmorClass :nanos
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

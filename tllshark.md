@@ -1,8 +1,8 @@
 #Shark
 #####Also Known As: tllshark
 Description :Kamikaze Sub
- 
 ArmorClass :subs
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshark.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

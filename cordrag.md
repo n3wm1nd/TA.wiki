@@ -1,8 +1,8 @@
 #Dragon's Teeth
 #####Also Known As: cordrag
 Description :Perimeter Defense
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Coodos
 #####Also Known As: armcd
 Description :Heavy Laser Tank
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcd.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

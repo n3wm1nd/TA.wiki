@@ -1,8 +1,8 @@
 #Underwater Metal Extractor
 #####Also Known As: armuwmex
 Description :Extracts Metal
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmex.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

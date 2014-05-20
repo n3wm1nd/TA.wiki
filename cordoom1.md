@@ -1,8 +1,8 @@
 #Advanced Doomsday Machine
 #####Also Known As: cordoom1
 Description :Hight Energy Weapon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

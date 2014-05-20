@@ -1,8 +1,8 @@
 #Antarion
 #####Also Known As: armantar
 Description :Heavy Assault Tank
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

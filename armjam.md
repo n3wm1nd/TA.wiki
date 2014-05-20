@@ -1,8 +1,8 @@
 #Jammer
 #####Also Known As: armjam
 Description :Radar Jammer Vehicle
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjam.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Prototype Gantry
 #####Also Known As: corgant1
 Description :Produces T4 Units
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

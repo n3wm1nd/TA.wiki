@@ -1,8 +1,8 @@
 #Vehicle Plant
 #####Also Known As: armvp
 Description :Produces T1 Vehicles
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

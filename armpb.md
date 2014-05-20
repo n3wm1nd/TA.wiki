@@ -1,8 +1,8 @@
 #Pit Bull
 #####Also Known As: armpb
 Description :Pop-Up Gauss Cannon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

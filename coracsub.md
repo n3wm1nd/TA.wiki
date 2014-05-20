@@ -1,8 +1,8 @@
 #Advanced Construction Sub
 #####Also Known As: coracsub
 Description :Tech Level 2
- 
 ArmorClass :subs
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coracsub.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

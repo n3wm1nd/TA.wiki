@@ -1,8 +1,8 @@
 #Construction Ship
 #####Also Known As: armcs
 Description :Tech Level 1
- 
 ArmorClass :ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcs.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

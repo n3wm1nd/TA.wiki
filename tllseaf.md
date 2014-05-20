@@ -1,8 +1,8 @@
 #Gull
 #####Also Known As: tllseaf
 Description :Seaplane Fighter
- 
 ArmorClass :fighters
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseaf.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

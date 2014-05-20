@@ -1,8 +1,8 @@
 #Juggernaut
 #####Also Known As: gorg
 Description :(barely) Mobile Heavy Turret
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/gorg.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

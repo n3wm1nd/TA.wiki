@@ -1,8 +1,8 @@
 #Center Station
 #####Also Known As: tlltarg
 Description :Automatic Targeting, Very Long Range Radar/Sonar
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltarg.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Obliterator
 #####Also Known As: tllobliterator
 Description :Energy weapon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobliterator.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

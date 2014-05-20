@@ -1,8 +1,8 @@
 #Jade Eagle
 #####Also Known As: armjade
 Description :Laser Gunship
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjade.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

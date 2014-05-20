@@ -1,8 +1,8 @@
 #Triumph
 #####Also Known As: armtrmph
 Description :Super Battleship
- 
 ArmorClass :experimental_ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtrmph.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

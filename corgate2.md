@@ -1,8 +1,8 @@
 #Small Shield
 #####Also Known As: corgate2
 Description :Small Plasma Deflector
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

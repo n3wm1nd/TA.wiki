@@ -1,8 +1,8 @@
 #Advanced T2 Research Center
 #####Also Known As: armrech18
 Description :Unlocks Advanced Units
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech18.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

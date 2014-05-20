@@ -1,8 +1,8 @@
 #Blaze
 #####Also Known As: armblz
 Description :Napalm Bomber
- 
 ArmorClass :bombers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armblz.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

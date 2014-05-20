@@ -1,8 +1,8 @@
 #Maggot
 #####Also Known As: tllhovergauss
 Description :Laser Hovertank
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhovergauss.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

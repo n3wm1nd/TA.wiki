@@ -1,8 +1,8 @@
 #T3 Protector
 #####Also Known As: armamd2
 Description :T3  Anti-Nuke System
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

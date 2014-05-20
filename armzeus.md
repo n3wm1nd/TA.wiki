@@ -1,8 +1,8 @@
 #Zeus
 #####Also Known As: armzeus
 Description :Assault Kbot
- 
 ArmorClass :sniper_resistant
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armzeus.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

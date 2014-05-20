@@ -1,8 +1,8 @@
 #L.F.T.
 #####Also Known As: tlllft
 Description :Blazing Flame Tower
- 
 ArmorClass :flamethrowers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllft.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

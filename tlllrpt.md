@@ -1,8 +1,8 @@
 #L.R.P.T.
 #####Also Known As: tlllrpt
 Description :Long Range Plasma Canon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllrpt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

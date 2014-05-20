@@ -1,8 +1,8 @@
 #NS Besom
 #####Also Known As: tlllmtns
 Description :Light Anti-Air Tower - Naval Series
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

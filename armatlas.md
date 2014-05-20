@@ -1,8 +1,8 @@
 #Atlas
 #####Also Known As: armatlas
 Description :Air Transport
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatlas.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

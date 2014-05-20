@@ -1,8 +1,8 @@
 #Banshee
 #####Also Known As: armkam
 Description :Light Gunship
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkam.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

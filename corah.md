@@ -1,8 +1,8 @@
 #Slinger
 #####Also Known As: corah
 Description :Anti-Air Hovercraft
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corah.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Bladewing
 #####Also Known As: bladew
 Description :Light Paralyzer Drone
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/bladew.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

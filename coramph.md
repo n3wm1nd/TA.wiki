@@ -1,8 +1,8 @@
 #Gimp
 #####Also Known As: coramph
 Description :Amphibious Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramph.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

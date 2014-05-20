@@ -1,8 +1,8 @@
 #Metal Extractor
 #####Also Known As: armmex1
 Description :Overcharged Metal Extractor, Amphibious
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

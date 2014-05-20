@@ -1,8 +1,8 @@
 #Kalupper
 #####Also Known As: cbuilderlvl1
 Description :Combar Engineer
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

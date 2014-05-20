@@ -1,8 +1,8 @@
 #Floating Radar Tower
 #####Also Known As: corfrad
 Description :Early Warning System
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrad.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

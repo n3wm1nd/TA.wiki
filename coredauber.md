@@ -1,8 +1,8 @@
 #Dauber
 #####Also Known As: coredauber
 Description :Heavy Laser Escort
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coredauber.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

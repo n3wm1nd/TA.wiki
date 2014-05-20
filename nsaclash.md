@@ -1,8 +1,8 @@
 #Halberd
 #####Also Known As: nsaclash
 Description :Assault Hovertank
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsaclash.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

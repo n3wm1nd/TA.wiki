@@ -1,8 +1,8 @@
 #Sparrow
 #####Also Known As: tllfight
 Description :Fighter
- 
 ArmorClass :fighters
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfight.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

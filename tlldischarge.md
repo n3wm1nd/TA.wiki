@@ -1,8 +1,8 @@
 #Discharge
 #####Also Known As: tlldischarge
 Description :JetPack Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldischarge.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

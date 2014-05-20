@@ -1,8 +1,8 @@
 #Remover
 #####Also Known As: corfsilo
 Description :Ultimate Nuclear Missile Launcher
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfsilo.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

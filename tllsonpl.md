@@ -1,8 +1,8 @@
 #Swallow
 #####Also Known As: tllsonpl
 Description :Sonar Aircraft
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsonpl.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Dominator
 #####Also Known As: corhrk
 Description :Heavy Rocket Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhrk.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

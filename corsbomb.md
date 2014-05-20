@@ -1,8 +1,8 @@
 #Black Lily
 #####Also Known As: corsbomb
 Description :Invisible Heavy Bomber
- 
 ArmorClass :bombers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsbomb.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

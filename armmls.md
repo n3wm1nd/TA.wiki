@@ -1,8 +1,8 @@
 #Valiant
 #####Also Known As: armmls
 Description :Naval Engineer
- 
 ArmorClass :ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmls.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

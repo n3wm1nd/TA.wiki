@@ -1,8 +1,8 @@
 #Sharpshooter
 #####Also Known As: armsnipe
 Description :Sniper Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsnipe.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Advanced Tidal Generator
 #####Also Known As: coratidal
 Description :Produces Energy
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratidal.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

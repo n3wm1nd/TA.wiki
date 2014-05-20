@@ -1,8 +1,8 @@
 #Experimental Vehicle Plant
 #####Also Known As: corevp
 Description :Produces T3 Vehicles
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corevp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

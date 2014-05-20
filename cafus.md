@@ -1,8 +1,8 @@
 #Advanced Fusion Reactor
 #####Also Known As: cafus
 Description :Enhanced Energy Output / Storage
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cafus.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

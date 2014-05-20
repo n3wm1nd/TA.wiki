@@ -1,8 +1,8 @@
 #Heavy Sumo
 #####Also Known As: corsumo1
 Description :Very Heavily Armored Assault Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

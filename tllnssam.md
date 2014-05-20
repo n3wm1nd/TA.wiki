@@ -1,8 +1,8 @@
 #NS Wiper
 #####Also Known As: tllnssam
 Description :Floating SAM Tower
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllnssam.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

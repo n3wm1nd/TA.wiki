@@ -1,8 +1,8 @@
 #SH-175 Recon
 #####Also Known As: armsh175
 Description :Scout Helicopter
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsh175.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

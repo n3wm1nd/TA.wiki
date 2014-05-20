@@ -1,8 +1,8 @@
 #Big Bertha TECH 3
 #####Also Known As: armbrtha1
 Description :Heavy Long Range Plasma Cannon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrtha1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

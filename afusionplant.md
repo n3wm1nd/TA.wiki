@@ -1,8 +1,8 @@
 #Mega Fusion Reactor
 #####Also Known As: afusionplant
 Description :Produces Energy
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/afusionplant.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

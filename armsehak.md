@@ -1,8 +1,8 @@
 #Seahawk
 #####Also Known As: armsehak
 Description :Advanced Radar/Sonar Plane
- 
 ArmorClass :unclassed_air
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsehak.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

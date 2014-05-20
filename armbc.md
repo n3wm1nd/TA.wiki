@@ -1,8 +1,8 @@
 #Nemo
 #####Also Known As: armbc
 Description :Heavy Artillery Batleship
- 
 ArmorClass :experimental_ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

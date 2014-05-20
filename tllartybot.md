@@ -1,8 +1,8 @@
 #Troll
 #####Also Known As: tllartybot
 Description :Heavy Gauss Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllartybot.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

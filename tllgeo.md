@@ -1,8 +1,8 @@
 #Geothermal Foundry
 #####Also Known As: tllgeo
 Description :Produces Energy/Metal
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgeo.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

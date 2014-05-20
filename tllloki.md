@@ -1,8 +1,8 @@
 #Loki
 #####Also Known As: tllloki
 Description :Mobile Artillery
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllloki.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

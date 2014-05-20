@@ -1,8 +1,8 @@
 #Orcone
 #####Also Known As: armorco
 Description :Experimental Assault Kbot
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -23,7 +23,7 @@ ArmorClass :experimental_land
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.71|37.2|396|
 #### Weapons 1
-####Weapon Name : Gauss Cannon2
+####Weapon Name : GaussCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
 |590|24|0.89|1|1|

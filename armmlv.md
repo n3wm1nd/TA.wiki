@@ -1,8 +1,8 @@
 #Podger
 #####Also Known As: armmlv
 Description :Stealthy Minelayer/Minesweeper
- 
 ArmorClass :minelayers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

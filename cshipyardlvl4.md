@@ -1,8 +1,8 @@
 #Shipyard
 #####Also Known As: cshipyardlvl4
 Description :Builds AeroShips
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cshipyardlvl4.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

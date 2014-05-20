@@ -1,8 +1,8 @@
 #Toaster
 #####Also Known As: cortoast
 Description :Heavy Plasma Cannon
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

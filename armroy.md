@@ -1,8 +1,8 @@
 #Crusader
 #####Also Known As: armroy
 Description :Destroyer
- 
 ArmorClass :ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armroy.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

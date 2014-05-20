@@ -1,8 +1,8 @@
 #Valiant
 #####Also Known As: tllvaliant
 Description :tllvaliant
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

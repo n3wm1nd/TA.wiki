@@ -1,8 +1,8 @@
 #Advanced Vehicle Plant
 #####Also Known As: coravp
 Description :Produces T2 Vehicles
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coravp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

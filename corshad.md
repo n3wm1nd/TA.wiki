@@ -1,8 +1,8 @@
 #Shadow
 #####Also Known As: corshad
 Description :Bomber
- 
 ArmorClass :bombers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshad.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Grimani
 #####Also Known As: corgfbt
 Description :Magnesium FireBall Tank (anti spam)
- 
 ArmorClass :raider_resistant
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgfbt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

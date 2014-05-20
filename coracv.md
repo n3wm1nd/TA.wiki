@@ -1,8 +1,8 @@
 #Advanced Construction Vehicle
 #####Also Known As: coracv
 Description :Tech Level 2
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coracv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

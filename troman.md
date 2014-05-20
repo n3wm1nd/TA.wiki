@@ -1,8 +1,8 @@
 #Troman
 #####Also Known As: troman
 Description :Experimental Sniper Gaus Kbot
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/troman.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

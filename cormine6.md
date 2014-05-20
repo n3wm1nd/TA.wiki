@@ -1,8 +1,8 @@
 #Deployed Skuttle
 #####Also Known As: cormine6
 Description :Camouflaged Nuke Warhead
- 
 ArmorClass :mines
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine6.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -1,8 +1,8 @@
 #Nano Turret Level 3
 #####Also Known As: corfnanotc2
 Description :Repairs and builds in large radius
- 
 ArmorClass :nanos
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfnanotc2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

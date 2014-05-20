@@ -1,8 +1,8 @@
 #Violator
 #####Also Known As: tllviolator
 Description :Destroyer
- 
 ArmorClass :ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllviolator.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

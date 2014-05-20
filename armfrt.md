@@ -1,8 +1,8 @@
 #Sentry
 #####Also Known As: armfrt
 Description :Floating Anti-Air Tower
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

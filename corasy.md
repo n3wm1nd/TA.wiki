@@ -1,8 +1,8 @@
 #Advanced Shipyard
 #####Also Known As: corasy
 Description :Produces Advanced Ships
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

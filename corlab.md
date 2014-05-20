@@ -1,8 +1,8 @@
 #Kbot Lab
 #####Also Known As: corlab
 Description :Produces T1 Kbots
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

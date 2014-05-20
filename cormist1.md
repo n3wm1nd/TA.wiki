@@ -1,8 +1,8 @@
 #Two Tailed Slasher
 #####Also Known As: cormist1
 Description :Missile Truck
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

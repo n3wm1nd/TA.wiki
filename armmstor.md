@@ -1,8 +1,8 @@
 #Metal Storage
 #####Also Known As: armmstor
 Description :Increases Metal Storage (3000)
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmstor.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

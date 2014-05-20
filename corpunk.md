@@ -1,8 +1,8 @@
 #Punkie
 #####Also Known As: corpunk
 Description :Stealthy Scout Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpunk.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

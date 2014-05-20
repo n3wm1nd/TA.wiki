@@ -1,8 +1,8 @@
 #Advanced Antimater Fusion
 #####Also Known As: armuwfus1
 Description :Produces Highly Energy / Storage
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwfus1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

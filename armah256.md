@@ -1,8 +1,8 @@
 #AH-256 Club
 #####Also Known As: armah256
 Description :Heavy Helicopter Gunship
- 
 ArmorClass :flak_resistant
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armah256.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

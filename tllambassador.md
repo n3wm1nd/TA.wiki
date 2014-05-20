@@ -1,8 +1,8 @@
 #Ambassador
 #####Also Known As: tllambassador
 Description :Armored Transport Ship
- 
 ArmorClass :ships
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllambassador.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

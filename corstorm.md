@@ -1,8 +1,8 @@
 #Storm
 #####Also Known As: corstorm
 Description :Rocket Kbot
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corstorm.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

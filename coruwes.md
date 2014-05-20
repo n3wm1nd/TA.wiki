@@ -1,8 +1,8 @@
 #Underwater Energy Storage
 #####Also Known As: coruwes
 Description :Increases Energy Storage (16000)
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwes.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

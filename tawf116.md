@@ -1,8 +1,8 @@
 #Separator
 #####Also Known As: tawf116
 Description :Extended Armour Assault Vehicle
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf116.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

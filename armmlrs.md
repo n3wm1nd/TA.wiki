@@ -1,8 +1,8 @@
 #M270 MLRS
 #####Also Known As: armmlrs
 Description :Multi Launch Rocket System
- 
 ArmorClass :experimental_land
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

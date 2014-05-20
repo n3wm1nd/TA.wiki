@@ -1,8 +1,8 @@
 #Absolutor
 #####Also Known As: nsacskv
 Description :Skirmish Tank
- 
 ArmorClass :default
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacskv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

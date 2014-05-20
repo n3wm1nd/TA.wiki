@@ -1,8 +1,8 @@
 #Liche
 #####Also Known As: armcybr
 Description :Atomic Bomber
- 
 ArmorClass :bombers
+ 
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
