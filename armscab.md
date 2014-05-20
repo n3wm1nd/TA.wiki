@@ -4,15 +4,19 @@ Description :Mobile Anti-Missile Defense
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|1437|88000|95678|780|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|1437|88000|95678|780|1437|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|200|0|1000|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

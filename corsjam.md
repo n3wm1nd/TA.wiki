@@ -4,15 +4,19 @@ Description :Radar Jammer Ship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsjam.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|135|2254|7025|570|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|135|2254|7025|570|135|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|20|0|20|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

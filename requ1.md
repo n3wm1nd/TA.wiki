@@ -4,15 +4,19 @@ Description :Tactical Mobile Nuclear Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|3901|43467|98945|2500|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|3901|43467|98945|2500|3901|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0.80000001192093|0|0|2|10|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

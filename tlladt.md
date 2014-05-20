@@ -4,12 +4,16 @@ Description :Perimeter Defense
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladt.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|29|695|995|100|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|29|695|995|100|29|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|

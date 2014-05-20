@@ -4,15 +4,19 @@ Description :Heavy Artillery Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/heavyimpact.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|7000|72090|14600|15000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|7000|72090|14600|15000|7000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

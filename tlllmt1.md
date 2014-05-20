@@ -4,15 +4,19 @@ Description :Boosted Light Anti-Air Tower
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|174|343|1646|798|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|174|343|1646|798|174|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|50|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |

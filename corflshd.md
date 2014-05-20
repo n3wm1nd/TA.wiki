@@ -4,15 +4,19 @@ Description :Floating Plasma Deflector
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|3649.6999511719|29195|61782|3477.6000976562|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|3649.6999511719|29195|61782|3477.6000976562|3649.6999511719|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaRepulsor
 | Range | Aoe | Reload | Burst | Projectiles |

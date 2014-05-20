@@ -4,15 +4,19 @@ Description :Advanced Nuclear ICBM Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo1.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|13200|175000|181243|7250|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|13200|175000|181243|7250|13200|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : CoreNuclearMissile
 | Range | Aoe | Reload | Burst | Projectiles |

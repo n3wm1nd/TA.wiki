@@ -4,15 +4,19 @@ Description :Anti Experimental Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nebraska.png)
 ## Unit Cost
-| Metal Cost | Energy Cost | Buildtime | HitPoints |
-| :--------- | :---------- | :-------- | :-------- |
-|18789|199413|254864|65000|
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|18789|199413|254864|65000|18789|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Annihilator Weapon Nebraska
 | Range | Aoe | Reload | Burst | Projectiles |
