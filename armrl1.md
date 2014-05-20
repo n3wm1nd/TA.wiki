@@ -13,9 +13,16 @@ Description :Boosted Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|985|24|2.59|2|1|5|5|3.8610038757324|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|985|24|2.59|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|3.8610038757324|
+|Fighters|230|177.60618591309|
+|Bombers|230|177.60618591309|
+|Flak Resistant|230|177.60618591309|
+|Unclassed Air|230|177.60618591309|

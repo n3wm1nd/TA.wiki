@@ -17,9 +17,13 @@ Description :Medium Infantry Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.71|45|770|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : MediumLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|330|4|0.30|1|1|55|55|183.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|330|4|0.30|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|55|183.33332824707|
+|Subs|5|16.666666030884|

@@ -17,9 +17,14 @@ Description :Stealthy Capture Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.45|45|1016|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : EMPBlaster
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|425|96|5|1|1|5000|5000|1000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|425|96|5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5000|1000|
+|Subs|5|1|
+|Commanders|30|6|

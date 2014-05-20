@@ -17,21 +17,34 @@ Description :Command Carrier
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.05|54|64|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Guided Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1500|32|0.85|1|1|300|300|352.94116210938|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1500|32|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|352.94116210938|
+|Subs|5|5.8823528289795|
+|Commanders|10|11.764705657959|
+#### Weapons 2
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|0|4|1|1|1|1|1|1|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|0|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|1|
+#### Weapons 3
 ####Weapon Name : Operational Nuclear Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|5120|384|2|1|1|4800|4800|2400|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|5120|384|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|4800|2400|
+|Subs|5|2.5|
+|Commanders|1600|800|

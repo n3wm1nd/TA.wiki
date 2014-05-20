@@ -17,27 +17,41 @@ Description :Cruiser
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.75|73.5|328|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|785|4|0.73|1|1|185|185|253.42465209961|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|785|4|0.73|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|185|253.42465209961|
+|Subs|5|6.8493146896362|
+#### Weapons 2
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|785|4|0.73|1|1|185|185|253.42465209961|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|785|4|0.73|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|185|253.42465209961|
+|Subs|5|6.8493146896362|
+#### Weapons 3
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|400|16|2.5|1|1|280|280|112|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|400|16|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|280|112|
+#### Weapons 4
 ####Weapon Name : guided torpedo pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|400|16|2.5|1|1|280|280|112|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|400|16|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|280|112|

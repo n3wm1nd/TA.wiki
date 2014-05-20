@@ -17,33 +17,53 @@ Description :Experimental Assault Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.71|33.5|380|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|590|56|1|5|1|525|525|2625|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|590|56|1|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|525|2625|
+|Subs|5|25|
+#### Weapons 2
 ####Weapon Name : ATAD
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|6|4|1|1|5000|5000|1250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|6|4|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5000|1250|
+|Subs|5|1.25|
+|Commanders|999|249.75|
+#### Weapons 3
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|48|2|1|1|560|560|280|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|48|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|560|280|
+#### Weapons 4
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|125|62.5|0.10|1|1|500|500|5000|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|125|62.5|0.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|500|5000|
+|Subs|5|50|
+#### Weapons 5
 ####Weapon Name : KrogCrush
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|125|62.5|0.10|1|1|500|500|5000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|125|62.5|0.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|500|5000|
+|Subs|5|50|

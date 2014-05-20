@@ -17,15 +17,23 @@ Description :Heavy Rocket Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.02|39|450|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1230|160|7|2|1|1150|1150|328.57144165039|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1230|160|7|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1150|328.57144165039|
+|Subs|5|1.4285714626312|
+#### Weapons 2
 ####Weapon Name : Heavy Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1230|160|7|2|1|1150|1150|328.57144165039|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1230|160|7|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1150|328.57144165039|
+|Subs|5|1.4285714626312|

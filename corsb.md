@@ -17,9 +17,18 @@ Description :Seaplane Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.01|261.|368|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : SeaAdvancedBombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|50|0.14|5|1|210|210|7500|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|50|0.14|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|210|7500|
+|Fighters|5|178.5714263916|
+|Bombers|5|178.5714263916|
+|Flak Resistant|5|178.5714263916|
+|Unclassed Air|5|178.5714263916|
+|Bomb Resistant|70|2500|
+|Commanders|105|3750|

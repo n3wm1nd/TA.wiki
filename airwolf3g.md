@@ -17,21 +17,42 @@ Description :Super Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.07|450|1220|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|17.5|0.5|1|1|5|5|10|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|17.5|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|10|
+|Fighters|345|690|
+|Bombers|460|920|
+|Flak Resistant|230|460|
+|Unclassed Air|230|460|
+#### Weapons 2
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|17.5|0.5|1|1|5|5|10|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|17.5|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|10|
+|Fighters|345|690|
+|Bombers|460|920|
+|Flak Resistant|230|460|
+|Unclassed Air|230|460|
+#### Weapons 3
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|4|0.30|1|1|5|5|16.666666030884|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|4|0.30|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|16.666666030884|
+|Fighters|525|1749.9998779297|
+|Bombers|700|2333.3332519531|
+|Flak Resistant|350|1166.6666259766|
+|Unclassed Air|350|1166.6666259766|

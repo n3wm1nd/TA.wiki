@@ -17,15 +17,24 @@ Description :Very Heavy Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.90|48|350|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|480|49|0.69|1|1|325|325|471.01449584961|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|480|49|0.69|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|325|471.01449584961|
+|Subs|5|7.246376991272|
+#### Weapons 2
 ####Weapon Name : Rogue Gatling Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|350|4|0.15|3|1|12|12|239.99998474121|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|350|4|0.15|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12|239.99998474121|
+|Subs|5|99.999992370605|
+|Commanders|2|40|

@@ -17,9 +17,13 @@ Description :Multi Launch Rocket System
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.34|0.02|31.7|250|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : 227mm rockets3
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2000|163|30|2|1|3000|3000|200|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2000|163|30|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|3000|200|
+|Subs|5|0.33333334326744|

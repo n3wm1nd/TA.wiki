@@ -17,15 +17,23 @@ Description :All-Terrain Kbot Biomechanics
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.55|0.75|27|100|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Crabe Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1200|165|3.20|1|1|1450|1450|453.125|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1200|165|3.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1450|453.125|
+|Subs|5|1.5625|
+#### Weapons 2
 ####Weapon Name : Heavy Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|60|12|3|1|1650|1650|412.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|60|12|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1650|412.5|
+|Subs|5|1.25|

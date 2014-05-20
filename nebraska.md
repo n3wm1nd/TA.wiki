@@ -13,9 +13,16 @@ Description :Anti Experimental Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Annihilator Weapon Nebraska
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1850|15|5|1|1|8750|35000|1750|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1850|15|5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|8750|1750|
+|Subs|5|1|
+|Experimental Ships|35000|7000|
+|Experimental Land|35000|7000|
+|Commanders|3500|700|

@@ -17,9 +17,18 @@ Description :Napalm Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.03|345|420|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Napalm Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|125|5.5|7|1|168|168|213.81817626953|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|125|5.5|7|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|168|213.81817626953|
+|Fighters|5|6.3636364936829|
+|Bombers|5|6.3636364936829|
+|Flak Resistant|5|6.3636364936829|
+|Unclassed Air|5|6.3636364936829|
+|Bomb Resistant|56|71.272727966309|
+|Commanders|84|106.90908813477|

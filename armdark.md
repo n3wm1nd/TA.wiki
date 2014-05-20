@@ -17,9 +17,13 @@ Description :Rocket Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.02|33|300|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|750|24|6|1|1|315|315|52.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|750|24|6|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|315|52.5|
+|Subs|5|0.83333331346512|

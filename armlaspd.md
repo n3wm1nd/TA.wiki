@@ -17,9 +17,13 @@ Description :All-terrain Assault Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.45|38.6|1020|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightningGun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|320|4|1.39|1|1|227|227|163.30935668945|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|320|4|1.39|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|227|163.30935668945|
+|Subs|5|3.5971224308014|

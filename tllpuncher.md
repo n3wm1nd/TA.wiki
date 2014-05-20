@@ -17,9 +17,16 @@ Description :Mobile Flak Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.62|59.7|550|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|775|58|0.69|1|1|5|5|7.246376991272|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|775|58|0.69|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|7.246376991272|
+|Fighters|570|826.08697509766|
+|Bombers|570|826.08697509766|
+|Flak Resistant|190|275.3623046875|
+|Unclassed Air|570|826.08697509766|

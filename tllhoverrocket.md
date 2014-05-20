@@ -17,9 +17,13 @@ Description :Hovercraft Vpulse Launcher
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.27|64.5|360|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Vpulse Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|63|10.5|1|1|400|400|38.095237731934|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|63|10.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|400|38.095237731934|
+|Subs|5|0.47619047760963|

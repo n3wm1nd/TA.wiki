@@ -17,33 +17,56 @@ Description :Super Battleship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.07|54|96|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Plasma Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|4080|64|0.60|1|1|600|600|999.99993896484|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|4080|64|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|600|999.99993896484|
+|Subs|5|8.3333330154419|
+|Commanders|450|750|
+#### Weapons 2
 ####Weapon Name : Heavy Plasma Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|4080|64|0.60|1|1|600|600|999.99993896484|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|4080|64|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|600|999.99993896484|
+|Subs|5|8.3333330154419|
+|Commanders|450|750|
+#### Weapons 3
 ####Weapon Name : BattleShip Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1330|32|0.5|1|1|300|300|600|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1330|32|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|600|
+|Subs|5|10|
+#### Weapons 4
 ####Weapon Name : BattleShip Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1330|32|0.5|1|1|300|300|600|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1330|32|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|600|
+|Subs|5|10|
+#### Weapons 5
 ####Weapon Name : Heavy Guided Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1500|32|0.85|1|1|180|180|211.76469421387|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1500|32|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|180|211.76469421387|
+|Subs|5|5.8823528289795|
+|Commanders|10|11.764705657959|

@@ -17,15 +17,23 @@ Description :Laser Battleship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.35|61.5|362|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|950|4|1.10|1|1|300|300|272.7272644043|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|950|4|1.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|272.7272644043|
+|Subs|5|4.5454545021057|
+#### Weapons 2
 ####Weapon Name : Ship Light Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|620|4|0.92|1|1|90|90|97.82608795166|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|620|4|0.92|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|90|97.82608795166|
+|Subs|5|5.4347825050354|

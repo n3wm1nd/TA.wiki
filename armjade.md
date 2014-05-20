@@ -17,9 +17,17 @@ Description :Laser Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.14|0.38|192|400|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : JadeEagle-Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|360|7.5|1|1|1|140|140|140|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|360|7.5|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|140|140|
+|Fighters|5|5|
+|Bombers|5|5|
+|Flak Resistant|5|5|
+|Unclassed Air|5|5|
+|Commanders|70|70|

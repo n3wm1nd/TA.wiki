@@ -17,21 +17,37 @@ Description :All-Terrain Assault Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.71|45|528|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : KarganethMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|32|0.30|1|1|120|120|399.99996948242|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|32|0.30|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|120|399.99996948242|
+|Subs|5|16.666666030884|
+#### Weapons 2
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|50|10|1|1|1200|1200|120|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|50|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1200|120|
+|Subs|5|0.5|
+|Commanders|1000|100|
+#### Weapons 3
 ####Weapon Name : ExplosiveRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|765|72|3.20|3|1|5|5|4.6875|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|765|72|3.20|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|4.6875|
+|Fighters|275|257.8125|
+|Bombers|275|257.8125|
+|Flak Resistant|275|257.8125|
+|Unclassed Air|275|257.8125|

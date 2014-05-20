@@ -17,9 +17,13 @@ Description :Medium Amphibious Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.06|69|487|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|440|32|0.89|1|1|116|116|130.33708190918|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|440|32|0.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|116|130.33708190918|
+|Subs|5|5.6179776191711|

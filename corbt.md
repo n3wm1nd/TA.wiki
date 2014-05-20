@@ -17,9 +17,14 @@ Description :Heavy Weapons Platform
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.09|36|80|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Pepper spray
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1150|105|8|1|30|500|500|1875|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1150|105|8|1|30|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|500|1875|
+|Subs|5|18.75|
+|Commanders|100|375|

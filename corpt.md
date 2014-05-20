@@ -17,21 +17,35 @@ Description :Scout Boat/Light Anti-Air
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.07|151.|622|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|220|4|0.89|1|1|55|55|61.797752380371|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|220|4|0.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|55|61.797752380371|
+|Subs|5|5.6179776191711|
+#### Weapons 2
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|0|4|1|1|1|1|1|1|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|0|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|1|
+#### Weapons 3
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|760|24|2|1|1|5|5|2.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|760|24|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.5|
+|Fighters|105|52.5|
+|Bombers|105|52.5|
+|Flak Resistant|105|52.5|
+|Unclassed Air|105|52.5|

@@ -17,15 +17,23 @@ Description :Fast Assault Experimental Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.56|90|960|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|48|16|1|1|2000|2000|125|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|48|16|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2000|125|
+|Subs|5|0.3125|
+#### Weapons 2
 ####Weapon Name : Lightning Gun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|350|4|1.20|1|1|400|400|333.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|350|4|1.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|400|333.33331298828|
+|Subs|5|4.1666665077209|

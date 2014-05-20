@@ -17,9 +17,13 @@ Description :Rocket Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.56|54|1106|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|570|24|3.79|1|1|192|192|50.659629821777|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|570|24|3.79|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|192|50.659629821777|
+|Subs|5|1.3192611932755|

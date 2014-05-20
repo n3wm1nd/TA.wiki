@@ -17,9 +17,13 @@ Description :Sonic Riot Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.81|0.56|49.2|220|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Sonic Wave Projector
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|480|117.5|1.89|1|1|20|20|10.582010269165|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|480|117.5|1.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|20|10.582010269165|
+|Subs|5|2.6455025672913|

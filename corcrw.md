@@ -17,21 +17,45 @@ Description :Flying Fortress
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.37|114.|297|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|525|4|1.29|1|1|700|700|542.63568115234|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|525|4|1.29|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|700|542.63568115234|
+|Fighters|5|3.875969171524|
+|Bombers|5|3.875969171524|
+|Flak Resistant|5|3.875969171524|
+|Unclassed Air|5|3.875969171524|
+|Commanders|350|271.31784057617|
+#### Weapons 2
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|575|4|0.64|1|1|110|110|171.875|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|575|4|0.64|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|110|171.875|
+|Fighters|5|7.8125|
+|Bombers|5|7.8125|
+|Flak Resistant|5|7.8125|
+|Unclassed Air|5|7.8125|
+|Commanders|55|85.9375|
+#### Weapons 3
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|575|4|0.64|1|1|110|110|171.875|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|575|4|0.64|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|110|171.875|
+|Fighters|5|7.8125|
+|Bombers|5|7.8125|
+|Flak Resistant|5|7.8125|
+|Unclassed Air|5|7.8125|
+|Commanders|55|85.9375|

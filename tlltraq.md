@@ -17,9 +17,13 @@ Description :Inflitration Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.62|45|1005|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : High Energy Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|6|0.80|1|1|330|330|412.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|6|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|330|412.5|
+|Subs|5|6.25|

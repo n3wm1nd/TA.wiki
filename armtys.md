@@ -17,9 +17,17 @@ Description :Land Attack Helicopter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.43|0.15|150|850|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|310|24|1|1|1|120|120|120|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|310|24|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|120|120|
+|Fighters|5|5|
+|Bombers|5|5|
+|Flak Resistant|5|5|
+|Unclassed Air|5|5|
+|Commanders|60|60|

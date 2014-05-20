@@ -17,15 +17,26 @@ Description :Anti T3/T4 Sniper Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.45|24|1016|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Grim Canon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1350|37.5|8|1|1|7500|30000|937.5|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1350|37.5|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|7500|937.5|
+|Subs|5|0.625|
+|Experimental Ships|30000|3750|
+|Experimental Land|30000|3750|
+|Commanders|3000|375|
+#### Weapons 2
 ####Weapon Name : Wolf Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|50|3.09|1|1|350|350|113.26860809326|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|50|3.09|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|350|113.26860809326|
+|Subs|5|1.6181230545044|

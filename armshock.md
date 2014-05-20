@@ -17,9 +17,13 @@ Description :All-Terrain Heavy Plasma Cannon
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.30|33|231|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ShockerHeavyCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1350|96|4|1|1|1250|1250|312.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1350|96|4|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1250|312.5|
+|Subs|5|1.25|

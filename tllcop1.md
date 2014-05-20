@@ -17,9 +17,17 @@ Description :Fast Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.60|0.40|189|372|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|4|0.40|3|1|12|12|90|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|4|0.40|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12|90|
+|Fighters|5|37.5|
+|Bombers|5|37.5|
+|Flak Resistant|5|37.5|
+|Unclassed Air|5|37.5|
+|Commanders|6|45|

@@ -13,9 +13,12 @@ Description :Shore Torpedo Launcher
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|200|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Shore Torpedo Launcher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|615|8|3.5|1|1|475|475|135.7142791748|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|615|8|3.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|475|135.7142791748|

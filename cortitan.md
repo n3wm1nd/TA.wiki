@@ -17,9 +17,14 @@ Description :Torpedo Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.07|317.|450|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|8|8|1|1|1500|1500|187.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|8|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1500|187.5|
+|Bomb Resistant|500|62.5|
+|Commanders|750|93.75|

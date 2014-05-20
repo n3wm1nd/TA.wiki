@@ -13,9 +13,15 @@ Description :Pop-Up Heavy Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1520|76|1.79|1|1|345|345|192.73742675781|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1520|76|1.79|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|345|192.73742675781|
+|Ships|517.5|289.10614013672|
+|Subs|5|2.7932960987091|
+|Experimental Ships|690|385.47485351562|

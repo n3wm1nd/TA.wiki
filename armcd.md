@@ -17,9 +17,14 @@ Description :Heavy Laser Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.75|22.5|409|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|450|19|0.75|1|1|2200|2200|2933.3332519531|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|450|19|0.75|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2200|2933.3332519531|
+|Subs|5|6.6666665077209|
+|Commanders|700|933.33331298828|

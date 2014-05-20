@@ -17,15 +17,24 @@ Description :All-Terrain Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.08|29.3|256|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Plutonium Shell
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|780|52.5|1.10|1|1|990|990|900|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|780|52.5|1.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|990|900|
+|Subs|5|4.5454545021057|
+#### Weapons 2
 ####Weapon Name : Spray Lightning
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|440|8.5|1|1|1|220|220|220|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|440|8.5|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|220|220|
+|Subs|5|5|
+|Commanders|280|280|

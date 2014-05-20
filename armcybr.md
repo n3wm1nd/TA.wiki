@@ -17,9 +17,18 @@ Description :Atomic Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.04|310.|535|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaImplosionDumpRocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|128|8|1|1|7625|7625|953.125|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|128|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|7625|953.125|
+|Fighters|200|25|
+|Bombers|200|25|
+|Flak Resistant|200|25|
+|Unclassed Air|200|25|
+|Bomb Resistant|2541.6667480469|317.70834350586|
+|Commanders|1750|218.75|

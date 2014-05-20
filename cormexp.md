@@ -13,15 +13,24 @@ Description :Convertible Metal Extractor
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|12|0|0|500|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|650|6|0.55|1|1|275|275|500|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|650|6|0.55|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|275|500|
+|Subs|5|9.0909090042114|
+#### Weapons 2
 ####Weapon Name : RocketBattery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|650|64|0.20|1|1|375|375|1875|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|650|64|0.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|375|1875|
+|Subs|5|25|
+|Commanders|750|3750|

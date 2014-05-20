@@ -17,9 +17,14 @@ Description :Rocket Battle Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.05|42|343|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|625|16|1.60|1|1|250|250|156.25|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|625|16|1.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|250|156.25|
+|Subs|5|3.125|
+|Commanders|380|237.5|

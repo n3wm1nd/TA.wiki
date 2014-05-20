@@ -13,9 +13,13 @@ Description :Floating Plasma Deflector
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|2000|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaRepulsor
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|400|4|1|1|1|100|100|100|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|400|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|100|100|
+|Subs|5|5|

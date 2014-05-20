@@ -13,9 +13,14 @@ Description :Armed Metal Extractor
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|5|0|0|75|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|460|6|0.37|1|1|75|75|202.70269775391|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|460|6|0.37|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|75|202.70269775391|
+|Subs|5|13.513513565063|
+|Commanders|140|378.37838745117|

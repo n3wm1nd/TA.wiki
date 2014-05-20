@@ -17,21 +17,33 @@ Description :Heavy Assault Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.54|34.5|444|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : mECh-High Energy Tesla Coil
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|2.5|3|1|1|800|800|266.66665649414|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|2.5|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|800|266.66665649414|
+|Subs|5|1.6666666269302|
+#### Weapons 2
 ####Weapon Name : MechPlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|6|0.60|1|1|250|250|416.66665649414|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|6|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|250|416.66665649414|
+|Subs|5|8.3333330154419|
+#### Weapons 3
 ####Weapon Name : Mech-Guided Rocket Launcher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|724|60|1.39|1|1|500|500|359.71221923828|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|724|60|1.39|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|500|359.71221923828|
+|Subs|5|3.5971224308014|

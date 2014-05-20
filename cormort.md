@@ -17,9 +17,13 @@ Description :Mobile Mortar Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.13|0.67|64.5|1099|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|850|18|1.60|1|1|105|105|65.625|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|850|18|1.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|105|65.625|
+|Subs|5|3.125|

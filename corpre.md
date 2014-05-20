@@ -13,9 +13,16 @@ Description :Very Heavy Anti-Air Flak Gun
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : AdvancedFlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|96|0.25|1|1|5|5|20|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|96|0.25|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|20|
+|Fighters|2100|8400|
+|Bombers|2100|8400|
+|Flak Resistant|700|2800|
+|Unclassed Air|2100|8400|

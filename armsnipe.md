@@ -17,9 +17,15 @@ Description :Sniper Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.56|37.7|1338|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : SniperWeapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|8|10|1|1|2500|2500|250|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|8|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2500|250|
+|Subs|5|0.5|
+|Sniper Resistant|833.33331298828|83.33332824707|
+|Commanders|1025|102.5|

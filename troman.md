@@ -17,15 +17,26 @@ Description :Experimental Sniper Gaus Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.17|1.5|30|777|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : SniperWeapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1050|8|10|1|1|2500|5400|250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1050|8|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2500|250|
+|Subs|5|0.5|
+|Experimental Ships|5400|540|
+|Experimental Land|5400|540|
+|Commanders|1025|102.5|
+#### Weapons 2
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|365|4|0.94|1|1|280|280|297.8723449707|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|365|4|0.94|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|280|297.8723449707|
+|Subs|5|5.319149017334|

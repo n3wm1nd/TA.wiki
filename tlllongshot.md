@@ -17,9 +17,13 @@ Description :Medium Artillary Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.5|1.5|36|325|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Emp Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|6750|120|8|1|1|950|950|118.75|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|6750|120|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|950|118.75|
+|Subs|5|0.625|

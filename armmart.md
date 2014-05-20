@@ -17,9 +17,13 @@ Description :Mobile Artillery
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.36|54.2|402|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|60|1.64|1|1|80|80|48.780487060547|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|60|1.64|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|80|48.780487060547|
+|Subs|5|3.0487804412842|

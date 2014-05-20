@@ -13,9 +13,16 @@ Description :T3 Rapid-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RapidfireLRPC
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|9800|112|0.5|1|1|6100|6100|12200|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|9800|112|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|6100|12200|
+|Ships|9150|18300|
+|Subs|5|10|
+|Experimental Ships|12200|24400|
+|Commanders|3050|6100|

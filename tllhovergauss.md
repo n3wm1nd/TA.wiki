@@ -17,9 +17,14 @@ Description :Laser Hovertank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.30|75|280|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|430|6|0.47|1|1|75|75|159.57446289062|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|430|6|0.47|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|75|159.57446289062|
+|Subs|5|10.638298034668|
+|Commanders|140|297.8723449707|

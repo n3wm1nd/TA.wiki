@@ -17,9 +17,13 @@ Description :Rocket Artillery Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|49.5|1103|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Lightartmissarm
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|700|44|4.5|1|1|240|240|53.333332061768|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|700|44|4.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|240|53.333332061768|
+|Subs|5|1.111111164093|

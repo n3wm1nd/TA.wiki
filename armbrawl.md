@@ -17,9 +17,17 @@ Description :Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.44|160.|792|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|4|0.47|3|1|16|16|102.12766265869|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|4|0.47|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|16|102.12766265869|
+|Fighters|5|31.914894104004|
+|Bombers|5|31.914894104004|
+|Flak Resistant|5|31.914894104004|
+|Unclassed Air|5|31.914894104004|
+|Commanders|8|51.063831329346|

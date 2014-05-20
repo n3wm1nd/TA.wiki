@@ -13,9 +13,16 @@ Description :Long-Range Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ADVSAM
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|3000|400|10|1|1|5|5|0.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|3000|400|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|0.5|
+|Fighters|2100|210|
+|Bombers|2100|210|
+|Flak Resistant|2100|210|
+|Unclassed Air|2100|210|

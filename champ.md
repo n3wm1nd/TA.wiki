@@ -17,9 +17,13 @@ Description :Very Heavy Gauss Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.07|30|244|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy-Gauss
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|750|17.5|1|1|1|430|430|430|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|750|17.5|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|430|430|
+|Subs|5|5|

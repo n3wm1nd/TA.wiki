@@ -13,9 +13,15 @@ Description :Nuclear Missile Launcher
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : CoreNuclearMissile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|72000|925|2|1|1|15000|15000|7500|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|72000|925|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|15000|7500|
+|Subs|5|2.5|
+|Bomb Resistant|5000|2500|
+|Commanders|2900|1450|

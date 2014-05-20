@@ -17,9 +17,17 @@ Description :Stealthy Armed Transport
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.62|241.|420|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|520|16|10|1|1|6400|6400|640|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|520|16|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|6400|640|
+|Fighters|5|0.5|
+|Bombers|5|0.5|
+|Flak Resistant|5|0.5|
+|Unclassed Air|5|0.5|
+|Commanders|30|3|

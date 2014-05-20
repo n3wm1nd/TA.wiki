@@ -17,15 +17,31 @@ Description :Heavy Armored Air Transport
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.02|285|90|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|24|2|1|1|160|160|80|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|24|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|160|80|
+|Fighters|5|2.5|
+|Bombers|5|2.5|
+|Flak Resistant|5|2.5|
+|Unclassed Air|5|2.5|
+|Commanders|80|40|
+#### Weapons 2
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|24|2|1|1|160|160|80|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|24|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|160|80|
+|Fighters|5|2.5|
+|Bombers|5|2.5|
+|Flak Resistant|5|2.5|
+|Unclassed Air|5|2.5|
+|Commanders|80|40|

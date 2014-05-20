@@ -17,15 +17,23 @@ Description :Heavy Battle Hovertank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.15|48|250|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GaussCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|85|3.59|1|1|790|790|220.05570983887|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|85|3.59|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|790|220.05570983887|
+|Subs|5|1.3927576541901|
+#### Weapons 2
 ####Weapon Name : Guided Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|65|4|1|1|950|950|237.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|65|4|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|950|237.5|
+|Subs|5|1.25|

@@ -17,9 +17,14 @@ Description :Light Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.16|90|484|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|230|4|0.76|1|1|75|75|98.684211730957|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|230|4|0.76|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|75|98.684211730957|
+|Subs|5|6.5789475440979|
+|Raider Resistant|37.5|49.342105865479|

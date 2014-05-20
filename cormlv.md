@@ -17,9 +17,13 @@ Description :Stealthy Minelayer/Minesweeper
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|1.65|73.7|580|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : MineSweep
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|200|256|3|1|1|1|1|0.33333334326744|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|256|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.33333334326744|
+|Subs|5|1.6666666269302|

@@ -17,9 +17,13 @@ Description :Mobile Siege Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.02|51|192|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Plasma Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1120|119.5|4.25|1|1|2025|2025|476.47058105469|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1120|119.5|4.25|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2025|476.47058105469|
+|Subs|5|1.1764706373215|

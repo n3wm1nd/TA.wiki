@@ -17,9 +17,16 @@ Description :All-Terrain Anti-Air Flak Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.45|49.2|1020|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|775|58|0.69|1|1|5|5|7.246376991272|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|775|58|0.69|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|7.246376991272|
+|Fighters|630|913.04345703125|
+|Bombers|630|913.04345703125|
+|Flak Resistant|210|304.34783935547|
+|Unclassed Air|630|913.04345703125|

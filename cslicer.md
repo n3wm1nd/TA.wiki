@@ -17,9 +17,13 @@ Description :Fast Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.5|0.56|75|220|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|180|4|0.40|3|1|18|18|135|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|180|4|0.40|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|18|135|
+|Subs|5|37.5|

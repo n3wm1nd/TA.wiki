@@ -13,21 +13,39 @@ Description :Heavy Rocket Defense Weapon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|30|0|0|0|200|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Tachyon Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1200|24|2|1|1|330|330|165|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1200|24|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|330|165|
+|Ships|495|247.5|
+|Subs|5|2.5|
+|Experimental Ships|660|330|
+#### Weapons 2
 ####Weapon Name : Mammoth Rocket Pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1050|50.5|9|1|1|2100|2100|233.33332824707|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1050|50.5|9|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2100|233.33332824707|
+|Ships|3150|350|
+|Subs|5|0.55555558204651|
+|Experimental Ships|4200|466.66665649414|
+#### Weapons 3
 ####Weapon Name : Mammoth Rocket Pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1050|50.5|9|1|1|2100|2100|233.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1050|50.5|9|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2100|233.33332824707|
+|Ships|3150|350|
+|Subs|5|0.55555558204651|
+|Experimental Ships|4200|466.66665649414|

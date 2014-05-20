@@ -17,9 +17,14 @@ Description :Mobile Rocket Launcher
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.08|31.4|400|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1425|42.5|20.3|1|1|2145|2145|105.66503143311|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1425|42.5|20.3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2145|105.66503143311|
+|Subs|5|0.24630542099476|
+|Commanders|500|24.630542755127|

@@ -17,9 +17,13 @@ Description :Mobile LRPC
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.15|39|132|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : IntimidatorCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|6800|112|7.5|1|1|1200|1200|160|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|6800|112|7.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1200|160|
+|Subs|5|0.66666668653488|

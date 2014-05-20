@@ -17,9 +17,14 @@ Description :Missile Truck
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.04|48.1|497|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|640|12|4.5|2|1|45|45|20|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|640|12|4.5|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|45|20|
+|Subs|5|2.222222328186|
+|Commanders|30|13.333333015442|

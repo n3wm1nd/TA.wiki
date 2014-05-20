@@ -17,21 +17,36 @@ Description :Heavy Armored Riot Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.45|29.7|950|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|146|1.70|1|1|825|825|485.29409790039|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|146|1.70|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|825|485.29409790039|
+|Subs|5|2.9411764144897|
+#### Weapons 2
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|8|1.10|2|1|5|5|9.0909090042114|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|8|1.10|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|9.0909090042114|
+|Fighters|100|181.81817626953|
+|Bombers|100|181.81817626953|
+|Flak Resistant|100|181.81817626953|
+|Unclassed Air|100|181.81817626953|
+#### Weapons 3
 ####Weapon Name : High Energy Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|450|5|1.95|1|1|805|805|412.82049560547|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|450|5|1.95|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|805|412.82049560547|
+|Subs|5|2.5641024112701|

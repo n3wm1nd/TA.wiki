@@ -17,9 +17,13 @@ Description :Light Plasma Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.67|45|1099|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|18|1.75|1|1|104|104|59.428569793701|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|18|1.75|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|104|59.428569793701|
+|Subs|5|2.8571429252625|

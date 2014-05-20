@@ -17,9 +17,16 @@ Description :Seaplane Swarmer
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.07|324|1547|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|520|17.5|0.85|1|1|5|5|5.8823528289795|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|520|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|140|164.70587158203|
+|Bombers|420|494.11764526367|
+|Flak Resistant|210|247.05882263184|
+|Unclassed Air|210|247.05882263184|

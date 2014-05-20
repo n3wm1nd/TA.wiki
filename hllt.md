@@ -13,15 +13,25 @@ Description :Anti-Swarm Double LLT
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|100|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|475|6|0.28|1|1|80|80|285.71429443359|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|475|6|0.28|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|80|285.71429443359|
+|Subs|5|17.8571434021|
+|Commanders|140|500|
+#### Weapons 2
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|520|6|0.47|1|1|85|85|180.85105895996|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|520|6|0.47|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|85|180.85105895996|
+|Subs|5|10.638298034668|
+|Commanders|150|319.14892578125|

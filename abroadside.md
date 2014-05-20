@@ -17,39 +17,67 @@ Description :Hero (Arm)
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.00|0.03|29.8|86.44|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|130|0.80|1|1|9000|9000|11250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|130|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|9000|11250|
+|Subs|5|6.25|
+|Commanders|1100|1375|
+#### Weapons 2
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|130|0.80|1|1|9000|9000|11250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|130|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|9000|11250|
+|Subs|5|6.25|
+|Commanders|1100|1375|
+#### Weapons 3
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|130|0.80|1|1|9000|9000|11250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|130|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|9000|11250|
+|Subs|5|6.25|
+|Commanders|1100|1375|
+#### Weapons 4
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|40|0.30|2|1|32|32|213.33332824707|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|40|0.30|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|32|213.33332824707|
+|Subs|5|33.333332061768|
+#### Weapons 5
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|40|0.30|2|1|32|32|213.33332824707|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|40|0.30|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|32|213.33332824707|
+|Subs|5|33.333332061768|
+#### Weapons 6
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|130|0.80|1|1|9000|9000|11250|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|130|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|9000|11250|
+|Subs|5|6.25|
+|Commanders|1100|1375|

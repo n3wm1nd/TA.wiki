@@ -13,9 +13,16 @@ Description :Medium-Fire Long-Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RapidfireLRPC
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|7000|128|1|1|1|1500|1500|1500|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|7000|128|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1500|1500|
+|Ships|2250|2250|
+|Subs|5|5|
+|Experimental Ships|3000|3000|
+|Commanders|750|750|

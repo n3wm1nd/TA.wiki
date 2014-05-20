@@ -17,15 +17,24 @@ Description :Heavy Combat Mechbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.21|0.08|40.5|390|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Gauss Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|700|62.5|0.60|1|1|600|600|999.99993896484|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|700|62.5|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|600|999.99993896484|
+|Subs|5|8.3333330154419|
+#### Weapons 2
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|580|72.5|1.5|1|1|345|345|230|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|580|72.5|1.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|345|230|
+|Subs|5|3.3333332538605|
+|Commanders|225|150|

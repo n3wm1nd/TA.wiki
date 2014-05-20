@@ -17,15 +17,26 @@ Description :Defiler Assault
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.65|1.05|25.5|340|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Tanker Canon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|480|37.5|0.37|1|1|105|105|283.78378295898|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|480|37.5|0.37|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|105|283.78378295898|
+|Subs|5|13.513513565063|
+#### Weapons 2
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|8|2.54|2|1|5|5|3.9370079040527|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|8|2.54|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|3.9370079040527|
+|Fighters|360|283.4645690918|
+|Bombers|240|188.97637939453|
+|Flak Resistant|240|188.97637939453|
+|Unclassed Air|240|188.97637939453|

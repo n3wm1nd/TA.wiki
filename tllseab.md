@@ -17,21 +17,38 @@ Description :Torpedo Seaplane
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.03|297|452|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|8|8|1|1|960|960|120|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|8|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|960|120|
+|Bomb Resistant|320|40|
+|Commanders|480|60|
+#### Weapons 2
 ####Weapon Name : TorpedoLauncher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|8|8|1|1|960|960|120|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|8|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|960|120|
+|Bomb Resistant|320|40|
+|Commanders|480|60|
+#### Weapons 3
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|24|1|1|1|5|5|5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|24|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5|
+|Fighters|100|100|
+|Bombers|200|200|
+|Flak Resistant|100|100|
+|Unclassed Air|100|100|

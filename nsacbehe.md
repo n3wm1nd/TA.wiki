@@ -17,9 +17,13 @@ Description :Very Heavy Assault Hovercraft
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.68|49.5|169|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|146|3|1|1|840|840|280|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|146|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|840|280|
+|Subs|5|1.6666666269302|

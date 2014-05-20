@@ -17,15 +17,27 @@ Description :Very Heavy Demolition Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.62|56.4|320|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Banisher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|100|1|1|1|2000|2000|2000|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|100|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2000|2000|
+|Subs|5|5|
+|Commanders|1000|1000|
+#### Weapons 2
 ####Weapon Name : Ravager Beam
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1400|30|15|1|1|15000|60000|1000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1400|30|15|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|15000|1000|
+|Subs|5|0.33333334326744|
+|Experimental Ships|60000|4000|
+|Experimental Land|60000|4000|
+|Commanders|6000|400|

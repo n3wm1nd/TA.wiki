@@ -17,9 +17,13 @@ Description :Transport Hovercraft
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.18|62.0|395|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : L1DeckLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|400|4|0.80|1|1|60|60|75|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|400|4|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|60|75|
+|Subs|5|6.25|

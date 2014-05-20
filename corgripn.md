@@ -17,9 +17,18 @@ Description :EMP Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.02|362.|396|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : EMPbomb
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|120|7|5|1|4000|4000|2857.1428222656|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|120|7|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|4000|2857.1428222656|
+|Fighters|5|3.5714285373688|
+|Bombers|5|3.5714285373688|
+|Flak Resistant|5|3.5714285373688|
+|Unclassed Air|5|3.5714285373688|
+|Bomb Resistant|1333.3332519531|952.380859375|
+|Commanders|2000|1428.5714111328|

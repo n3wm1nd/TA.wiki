@@ -17,9 +17,17 @@ Description :Seaplane Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.12|0.39|152.|828|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|430|64|1.29|1|1|105|105|81.395347595215|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|430|64|1.29|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|105|81.395347595215|
+|Fighters|5|3.875969171524|
+|Bombers|5|3.875969171524|
+|Flak Resistant|5|3.875969171524|
+|Unclassed Air|5|3.875969171524|
+|Commanders|52.5|40.697673797607|

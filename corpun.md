@@ -13,15 +13,29 @@ Description :Medium Range Plasma Battery
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|200|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1245|70|3.54|1|1|289|289|81.63842010498|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1245|70|3.54|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|289|81.63842010498|
+|Ships|433.5|122.45762634277|
+|Subs|5|1.4124294519424|
+|Experimental Ships|578|163.27684020996|
+|Commanders|578|163.27684020996|
+#### Weapons 2
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1245|104|7|1|1|463|463|66.142860412598|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1245|104|7|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|463|66.142860412598|
+|Ships|694.5|99.214286804199|
+|Subs|5|0.71428573131561|
+|Experimental Ships|926|132.2857208252|
+|Commanders|926|132.2857208252|

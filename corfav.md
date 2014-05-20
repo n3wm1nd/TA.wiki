@@ -17,9 +17,14 @@ Description :Light Scout Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.43|146.|1097|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|180|4|1|1|1|35|35|35|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|180|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|35|35|
+|Subs|5|5|
+|Raider Resistant|17.5|17.5|

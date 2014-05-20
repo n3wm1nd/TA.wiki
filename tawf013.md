@@ -17,9 +17,13 @@ Description :Light Artillery Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.04|58.7|393.7|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightArtillery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|710|40|3|1|1|130|130|43.333332061768|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|710|40|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|130|43.333332061768|
+|Subs|5|1.6666666269302|

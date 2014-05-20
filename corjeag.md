@@ -17,9 +17,16 @@ Description :Anti-Air Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.03|66.5|536|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Jeager-Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|950|32|0.89|1|1|5|5|5.6179776191711|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|950|32|0.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.6179776191711|
+|Fighters|120|134.8314666748|
+|Bombers|120|134.8314666748|
+|Flak Resistant|120|134.8314666748|
+|Unclassed Air|120|134.8314666748|

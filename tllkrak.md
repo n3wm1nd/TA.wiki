@@ -13,9 +13,15 @@ Description :Floating Plasma Battery
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Mortar Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1320|25|1.89|1|1|1000|1000|529.10052490234|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1320|25|1.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1000|529.10052490234|
+|Ships|1500|793.65081787109|
+|Subs|5|2.6455025672913|
+|Experimental Ships|2000|1058.2010498047|

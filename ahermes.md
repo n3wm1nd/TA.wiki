@@ -17,9 +17,16 @@ Description :Anti-Air Misile tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.03|72|525|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|840|32|0.80|2|1|5|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|840|32|0.80|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|12.5|
+|Fighters|50|125|
+|Bombers|50|125|
+|Flak Resistant|50|125|
+|Unclassed Air|50|125|

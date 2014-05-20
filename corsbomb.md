@@ -17,9 +17,18 @@ Description :Invisible Heavy Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.00|195|140|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Very Heavy Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|150|10|3|1|3000|3000|900|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|150|10|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|3000|900|
+|Fighters|5|1.5|
+|Bombers|5|1.5|
+|Flak Resistant|5|1.5|
+|Unclassed Air|5|1.5|
+|Bomb Resistant|1000|300|
+|Commanders|1000|300|

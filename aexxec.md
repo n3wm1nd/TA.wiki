@@ -17,9 +17,14 @@ Description :Heavy Assault Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|0.75|31.4|700|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Annihilator Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|255|4|0.33|1|1|150|150|454.54544067383|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|255|4|0.33|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|150|454.54544067383|
+|Subs|5|15.151515007019|
+|Commanders|50|151.51515197754|

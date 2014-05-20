@@ -17,9 +17,17 @@ Description :Light Paralyzer Drone
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.26|0.55|310.|1144|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|410|7.5|1.20|1|1|400|400|333.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|410|7.5|1.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|400|333.33331298828|
+|Fighters|5|4.1666665077209|
+|Bombers|5|4.1666665077209|
+|Flak Resistant|5|4.1666665077209|
+|Unclassed Air|5|4.1666665077209|
+|Commanders|200|166.66665649414|

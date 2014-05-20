@@ -17,9 +17,16 @@ Description :Heavy Flak Hovercraft
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|0.30|48.2|489|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|975|96|0.40|1|1|5|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|975|96|0.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|12.5|
+|Fighters|690|1725|
+|Bombers|690|1725|
+|Flak Resistant|230|575|
+|Unclassed Air|690|1725|

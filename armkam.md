@@ -17,9 +17,17 @@ Description :Light Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.37|184.|693|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|350|4|0.69|3|1|9|9|39.130435943604|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|350|4|0.69|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|9|39.130435943604|
+|Fighters|5|21.739130020142|
+|Bombers|5|21.739130020142|
+|Flak Resistant|5|21.739130020142|
+|Unclassed Air|5|21.739130020142|
+|Commanders|4.5|19.565217971802|

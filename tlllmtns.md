@@ -13,9 +13,16 @@ Description :Light Anti-Air Tower - Naval Series
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|50|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|765|24|1.70|1|1|5|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|765|24|1.70|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.9411764144897|
+|Fighters|230|135.29411315918|
+|Bombers|230|135.29411315918|
+|Flak Resistant|230|135.29411315918|
+|Unclassed Air|230|135.29411315918|

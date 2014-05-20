@@ -17,33 +17,69 @@ Description :Advanced Amphibious Anti-Air Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.56|47.4|1021|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|800|24|0.5|1|1|5|5|10|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|800|24|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|10|
+|Fighters|75|150|
+|Bombers|75|150|
+|Flak Resistant|25|50|
+|Unclassed Air|75|150|
+#### Weapons 2
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|875|32|3|1|1|5|5|1.6666666269302|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|875|32|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|1.6666666269302|
+|Fighters|100|33.333332061768|
+|Bombers|100|33.333332061768|
+|Flak Resistant|100|33.333332061768|
+|Unclassed Air|100|33.333332061768|
+#### Weapons 3
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|770|12|1.60|1|1|5|5|3.125|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|770|12|1.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|3.125|
+|Fighters|75|46.875|
+|Bombers|75|46.875|
+|Flak Resistant|75|46.875|
+|Unclassed Air|75|46.875|
+#### Weapons 4
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|770|12|1.60|1|1|5|5|3.125|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|770|12|1.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|3.125|
+|Fighters|75|46.875|
+|Bombers|75|46.875|
+|Flak Resistant|75|46.875|
+|Unclassed Air|75|46.875|
+#### Weapons 5
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|680|64|2.5|1|1|5|5|2|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|680|64|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2|
+|Fighters|660|264|
+|Bombers|660|264|
+|Flak Resistant|220|88|
+|Unclassed Air|660|264|
+|Commanders|10|4|

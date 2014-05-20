@@ -17,21 +17,33 @@ Description :All-Terrain Bantha Brother's
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|0.65|39|450|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Advanced Krogoth Plasma Shot
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|910|50|0.80|1|1|490|490|612.5|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|910|50|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|490|612.5|
+|Subs|5|6.25|
+#### Weapons 2
 ####Weapon Name : Hyper Beam Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|972|7.5|2.5|1|1|2643|2643|1057.1999511719|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|972|7.5|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2643|1057.1999511719|
+|Subs|5|2|
+#### Weapons 3
 ####Weapon Name : Advanced Krogoth Heavy Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1127|40|3|1|1|240|240|80|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1127|40|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|240|80|
+|Subs|5|1.6666666269302|

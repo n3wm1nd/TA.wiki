@@ -17,9 +17,18 @@ Description :Heavy Carpet Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.00|357|100|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|75|20|22|1|600|600|660|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|75|20|22|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|600|660|
+|Fighters|5|5.5|
+|Bombers|5|5.5|
+|Flak Resistant|5|5.5|
+|Unclassed Air|5|5.5|
+|Bomb Resistant|200|220|
+|Commanders|200|220|

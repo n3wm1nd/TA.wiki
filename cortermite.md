@@ -17,9 +17,13 @@ Description :All-Terrain Assault Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.17|0.52|48.2|1056|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeatRay
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|340|21|1.64|1|1|532|532|324.39025878906|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|340|21|1.64|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|532|324.39025878906|
+|Subs|5|3.0487804412842|

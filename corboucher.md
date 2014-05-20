@@ -13,9 +13,16 @@ Description :Anti Experimental Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Cartouche Aluminium
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2000|15|5|1|1|7000|28000|1400|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2000|15|5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|7000|1400|
+|Subs|5|1|
+|Experimental Ships|28000|5600|
+|Experimental Land|28000|5600|
+|Commanders|2800|560|

@@ -17,9 +17,13 @@ Description :Heavy Rocket Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|48|979|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RavenCatapultRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1350|110|15|32|1|450|450|960|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1350|110|15|32|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|450|960|
+|Subs|5|10.666666984558|

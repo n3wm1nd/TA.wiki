@@ -17,9 +17,18 @@ Description :Strategic Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.04|281.|402|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : AdvancedBombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|97|0.14|5|1|230|230|8214.2861328125|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|97|0.14|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|230|8214.2861328125|
+|Fighters|5|178.5714263916|
+|Bombers|5|178.5714263916|
+|Flak Resistant|5|178.5714263916|
+|Unclassed Air|5|178.5714263916|
+|Bomb Resistant|76.666702270508|2738.0964355469|
+|Commanders|115|4107.1430664062|

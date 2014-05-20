@@ -17,9 +17,18 @@ Description :Fast Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.00|384|390|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Advanced Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|95|5.5|6|1|260|260|283.63635253906|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|95|5.5|6|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|260|283.63635253906|
+|Fighters|5|5.4545454978943|
+|Bombers|5|5.4545454978943|
+|Flak Resistant|5|5.4545454978943|
+|Unclassed Air|5|5.4545454978943|
+|Bomb Resistant|86.666702270508|94.545501708984|
+|Commanders|130|141.81817626953|

@@ -17,9 +17,13 @@ Description :Mobile Command Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.09|0.23|51|128|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|48|0.89|1|1|950|950|1067.4157714844|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|48|0.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|950|1067.4157714844|
+|Subs|5|5.6179776191711|

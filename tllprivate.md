@@ -17,9 +17,14 @@ Description :Infantry Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|1.20|85.5|1120|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : peewee
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|180|4|0.31|3|1|10|10|96.774192810059|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|180|4|0.31|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|10|96.774192810059|
+|Subs|5|48.387096405029|
+|Raider Resistant|5|48.387096405029|

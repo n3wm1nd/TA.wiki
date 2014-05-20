@@ -17,15 +17,27 @@ Description :Laser Destroyer
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.32|91.5|345|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|320|6|0.70|1|1|105|105|150|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|320|6|0.70|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|105|150|
+|Subs|5|7.1428570747375|
+|Commanders|70|100|
+#### Weapons 2
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|8|1.70|2|1|5|5|5.8823528289795|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|8|1.70|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|350|411.76470947266|
+|Bombers|350|411.76470947266|
+|Flak Resistant|350|411.76470947266|
+|Unclassed Air|350|411.76470947266|

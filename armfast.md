@@ -17,9 +17,14 @@ Description :Fast Raider Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.36|1.12|108.|1430|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : EMGBurst
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|220|8|0.5|5|1|12|12|120|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|220|8|0.5|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12|120|
+|Subs|5|50|
+|Raider Resistant|6|60|

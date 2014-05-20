@@ -13,9 +13,13 @@ Description :Advanced Torpedo Launcher
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0.10000000149012|0|0.10000000149012|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LongRangeTorpedo
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|890|8|5.59|1|1|1400|1400|250.44721984863|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|890|8|5.59|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1400|250.44721984863|
+|Commanders|2800|500.89443969727|

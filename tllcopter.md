@@ -17,15 +17,31 @@ Description :Heavy Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.40|210|720|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|4|0.80|3|1|25|25|93.75|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|4|0.80|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|25|93.75|
+|Fighters|5|18.75|
+|Bombers|5|18.75|
+|Flak Resistant|5|18.75|
+|Unclassed Air|5|18.75|
+|Commanders|12.5|46.875|
+#### Weapons 2
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|4|0.80|3|1|25|25|93.75|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|4|0.80|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|25|93.75|
+|Fighters|5|18.75|
+|Bombers|5|18.75|
+|Flak Resistant|5|18.75|
+|Unclassed Air|5|18.75|
+|Commanders|12.5|46.875|

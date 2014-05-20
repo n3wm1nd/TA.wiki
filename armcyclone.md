@@ -17,9 +17,18 @@ Description :Cyclone Precise Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.01|225|185|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Mk-83
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2100|50|21|1|1|18000|18000|857.14288330078|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2100|50|21|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|18000|857.14288330078|
+|Fighters|5|0.23809523880482|
+|Bombers|5|0.23809523880482|
+|Flak Resistant|5|0.23809523880482|
+|Unclassed Air|5|0.23809523880482|
+|Bomb Resistant|6000|285.71429443359|
+|Commanders|6000|285.71429443359|

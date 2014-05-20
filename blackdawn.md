@@ -17,9 +17,19 @@ Description :Advanced Gunship [Anti T3/T4
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.21|143.|590|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Sabot rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|570|8|1|1|1|300|1400|300|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|570|8|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|300|
+|Fighters|5|5|
+|Bombers|5|5|
+|Flak Resistant|5|5|
+|Unclassed Air|5|5|
+|Experimental Ships|1400|1400|
+|Experimental Land|1400|1400|
+|Commanders|140|140|

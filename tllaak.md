@@ -17,15 +17,29 @@ Description :Advanced Amphibious Anti-Air Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.45|49.5|925|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ExplosiveRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|42|0.40|11|1|5|5|137.5|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|42|0.40|11|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|137.5|
+|Fighters|30|825|
+|Bombers|30|825|
+|Flak Resistant|30|825|
+|Unclassed Air|30|825|
+#### Weapons 2
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|875|32|2|1|1|5|5|2.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|875|32|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.5|
+|Fighters|100|50|
+|Bombers|100|50|
+|Flak Resistant|100|50|
+|Unclassed Air|100|50|

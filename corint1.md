@@ -13,9 +13,16 @@ Description :Heavy Long Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : IntimidatorCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|8600|162|6.5|1|1|5400|5400|830.76922607422|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|8600|162|6.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5400|830.76922607422|
+|Ships|8100|1246.1538085938|
+|Subs|5|0.76923078298569|
+|Experimental Ships|10800|1661.5384521484|
+|Commanders|2700|415.38461303711|

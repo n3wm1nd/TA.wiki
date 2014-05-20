@@ -17,21 +17,34 @@ Description :Assault Captain
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.54|54|950|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlameThrower
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|395|24|1.10|22|1|18|18|360|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|395|24|1.10|22|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|18|360|
+|Subs|5|100|
+|Flamethrowers|6|120|
+|Raider Resistant|8|160|
+#### Weapons 2
 ####Weapon Name : Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|0|4|1|1|1|1|1|1|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|0|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|1|
+#### Weapons 3
 ####Weapon Name : RavenCatapultRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1050|48|15|10|1|450|450|300|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1050|48|15|10|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|450|300|
+|Subs|5|3.3333332538605|

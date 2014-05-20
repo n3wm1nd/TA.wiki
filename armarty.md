@@ -17,9 +17,13 @@ Description :Level 1 Artillery
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.02|42|450|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Light Artillery Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1090|36|3|1|1|112|112|37.333332061768|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1090|36|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|112|37.333332061768|
+|Subs|5|1.6666666269302|

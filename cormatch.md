@@ -17,9 +17,14 @@ Description :Flamethrower Hovertank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.31|84|230|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlameThrower
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|230|24|1.10|22|1|12|12|240|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|230|24|1.10|22|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12|240|
+|Subs|5|100|
+|Flamethrowers|4|80|

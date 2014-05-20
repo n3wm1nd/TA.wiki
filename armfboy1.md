@@ -17,9 +17,14 @@ Description :Very Heavy Plasma Kbot (heavy boost)
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.37|39|320|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyPlasma
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|170|11.7|1|1|1780|1780|152.13674926758|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|170|11.7|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1780|152.13674926758|
+|Subs|5|0.42735043168068|
+|Commanders|400|34.188034057617|

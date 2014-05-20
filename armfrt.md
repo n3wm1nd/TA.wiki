@@ -13,9 +13,16 @@ Description :Floating Anti-Air Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0.10000000149012|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|765|24|1.70|1|1|5|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|765|24|1.70|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.9411764144897|
+|Fighters|140|82.352935791016|
+|Bombers|140|82.352935791016|
+|Flak Resistant|140|82.352935791016|
+|Unclassed Air|140|82.352935791016|

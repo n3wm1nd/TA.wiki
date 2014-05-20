@@ -17,15 +17,29 @@ Description :Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.03|276|750|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|17.5|1|1|1|5|5|5|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|17.5|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5|
+|Fighters|50|50|
+|Bombers|150|150|
+|Flak Resistant|75|75|
+|Unclassed Air|75|75|
+#### Weapons 2
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|17.5|1|1|1|5|5|5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|17.5|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5|
+|Fighters|50|50|
+|Bombers|150|150|
+|Flak Resistant|75|75|
+|Unclassed Air|75|75|

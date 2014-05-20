@@ -17,9 +17,16 @@ Description :Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.07|288|891|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|17.5|0.92|1|1|5|5|5.4347825050354|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|17.5|0.92|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.4347825050354|
+|Fighters|60|65.217391967773|
+|Bombers|180|195.65217590332|
+|Flak Resistant|90|97.82608795166|
+|Unclassed Air|90|97.82608795166|

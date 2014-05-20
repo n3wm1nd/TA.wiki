@@ -17,9 +17,13 @@ Description :Very Heavy Amphibious Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.21|58.5|400|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PoisonArrowCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|575|80|1.79|1|1|370|370|206.70391845703|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|575|80|1.79|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|370|206.70391845703|
+|Subs|5|2.7932960987091|

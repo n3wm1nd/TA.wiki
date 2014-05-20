@@ -17,9 +17,13 @@ Description :Heavy Missile Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.05|57.1|375.1|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Banisher Thermite Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|64|7.5|1|1|1000|1000|133.33332824707|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|64|7.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1000|133.33332824707|
+|Subs|5|0.66666668653488|

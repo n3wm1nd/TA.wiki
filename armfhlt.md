@@ -13,9 +13,13 @@ Description :Floating Heavy Laser Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0.10000000149012|0|0|0|200|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|620|4|1|1|1|210|210|210|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|620|4|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|210|210|
+|Subs|5|5|

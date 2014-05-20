@@ -17,9 +17,17 @@ Description :Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.35|155.|594|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RiotRocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|410|64|1.10|1|1|122|122|110.90908813477|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|410|64|1.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|122|110.90908813477|
+|Fighters|5|4.5454545021057|
+|Bombers|5|4.5454545021057|
+|Flak Resistant|5|4.5454545021057|
+|Unclassed Air|5|4.5454545021057|
+|Commanders|61|55.454544067383|

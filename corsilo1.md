@@ -13,9 +13,15 @@ Description :Advanced Nuclear ICBM Launcher
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : CoreNuclearMissile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|72000|1145|3|1|1|27000|27000|9000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|72000|1145|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|27000|9000|
+|Subs|5|1.6666666269302|
+|Bomb Resistant|9000|3000|
+|Commanders|4000|1333.3333740234|

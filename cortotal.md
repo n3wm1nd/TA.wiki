@@ -17,9 +17,13 @@ Description :Salvo Fire Artillery
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.05|33|400|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Totalitarian Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1850|90|0.80|1|1|172|172|215|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1850|90|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|172|215|
+|Subs|5|6.25|

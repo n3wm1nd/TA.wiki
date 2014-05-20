@@ -17,21 +17,42 @@ Description :Stealth Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.08|450|1280|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|562|17.5|0.85|1|1|5|5|5.8823528289795|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|562|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|600|705.88232421875|
+|Bombers|800|941.17645263672|
+|Flak Resistant|400|470.58822631836|
+|Unclassed Air|400|470.58822631836|
+#### Weapons 2
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|562|17.5|0.85|1|1|5|5|5.8823528289795|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|562|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|600|705.88232421875|
+|Bombers|800|941.17645263672|
+|Flak Resistant|400|470.58822631836|
+|Unclassed Air|400|470.58822631836|
+#### Weapons 3
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|562|4|0.40|1|1|5|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|562|4|0.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|12.5|
+|Fighters|675|1687.5|
+|Bombers|900|2250|
+|Flak Resistant|450|1125|
+|Unclassed Air|450|1125|

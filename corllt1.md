@@ -13,9 +13,14 @@ Description :Rapid-fire Light Laser Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|100|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|515|6|0.28|1|1|87|87|310.71429443359|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|515|6|0.28|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|87|310.71429443359|
+|Subs|5|17.8571434021|
+|Commanders|140|500|

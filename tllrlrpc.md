@@ -13,9 +13,14 @@ Description :Rapid-Fire Long Range Laser Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|200|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Ultra lightning Weapon2
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|3700|90|0.60|1|1|1600|1600|2666.6665039062|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|3700|90|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1600|2666.6665039062|
+|Subs|5|8.3333330154419|
+|Commanders|600|999.99993896484|

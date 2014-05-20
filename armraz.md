@@ -17,9 +17,13 @@ Description :Battle Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.78|78|668|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : MechRapidLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|475|16|0.15|1|1|100|100|666.66662597656|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|475|16|0.15|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|100|666.66662597656|
+|Subs|5|33.333332061768|

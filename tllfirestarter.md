@@ -17,9 +17,16 @@ Description :Amphibious Anti-Air Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.75|57|1016|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|760|24|1.79|1|1|5|5|2.7932960987091|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|760|24|1.79|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.7932960987091|
+|Fighters|190|106.14525604248|
+|Bombers|190|106.14525604248|
+|Flak Resistant|190|106.14525604248|
+|Unclassed Air|190|106.14525604248|

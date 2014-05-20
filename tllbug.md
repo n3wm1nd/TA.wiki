@@ -17,9 +17,15 @@ Description :Fast Scout Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.40|1.20|135|1300|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Laser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|150|4|0.69|1|1|300|300|434.78262329102|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|150|4|0.69|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|434.78262329102|
+|Subs|5|7.246376991272|
+|Raider Resistant|270|391.30435180664|
+|Commanders|20|28.985507965088|

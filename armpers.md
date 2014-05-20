@@ -17,9 +17,19 @@ Description :Advanced Gunship [Anti T3/T4
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.20|234|500|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Rockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|650|8|1.5|1|1|450|1200|300|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|650|8|1.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|450|300|
+|Fighters|5|3.3333332538605|
+|Bombers|5|3.3333332538605|
+|Flak Resistant|5|3.3333332538605|
+|Unclassed Air|5|3.3333332538605|
+|Experimental Ships|1200|800|
+|Experimental Land|1200|800|
+|Commanders|120|80|

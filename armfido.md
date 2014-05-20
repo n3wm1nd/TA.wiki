@@ -17,9 +17,13 @@ Description :Mortar/Skirmish Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|1.12|69|990|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : BallisticCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|650|24|3.20|1|1|255|255|79.6875|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|650|24|3.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|255|79.6875|
+|Subs|5|1.5625|

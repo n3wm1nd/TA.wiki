@@ -17,9 +17,16 @@ Description :All-terrain Anti-Air Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.16|0.49|44.0|1020|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|765|24|1.70|1|1|5|5|2.9411764144897|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|765|24|1.70|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|2.9411764144897|
+|Fighters|180|105.88234710693|
+|Bombers|180|105.88234710693|
+|Flak Resistant|180|105.88234710693|
+|Unclassed Air|180|105.88234710693|

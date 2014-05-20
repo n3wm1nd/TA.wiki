@@ -17,9 +17,13 @@ Description :Very Heavy Battle Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.78|72|534|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : MechRapidLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|775|12|0.07|1|1|210|210|3000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|775|12|0.07|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|210|3000|
+|Subs|5|71.428573608398|

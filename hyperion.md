@@ -17,9 +17,13 @@ Description :Gigantic Siege Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.07|57|480|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Karganeth Siege Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|750|175|0.54|1|1|4500|4500|8333.3330078125|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|750|175|0.54|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|4500|8333.3330078125|
+|Subs|5|9.259259223938|

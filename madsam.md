@@ -13,9 +13,16 @@ Description :Hardened Missile Battery
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|5|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|8|2.54|4|1|5|5|7.8740158081055|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|8|2.54|4|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|7.8740158081055|
+|Fighters|360|566.92913818359|
+|Bombers|240|377.95275878906|
+|Flak Resistant|240|377.95275878906|
+|Unclassed Air|240|377.95275878906|

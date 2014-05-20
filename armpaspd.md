@@ -17,9 +17,15 @@ Description :Paralysis Sniper
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.14|0.45|45|1011|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Sub-Zero Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|16|10|1|1|2400|2400|240|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|16|10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2400|240|
+|Subs|5|0.5|
+|Sniper Resistant|800|80|
+|Commanders|1000|100|

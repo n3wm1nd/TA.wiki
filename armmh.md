@@ -17,9 +17,13 @@ Description :Hovercraft Rocket Launcher
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.33|72.6|470|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RocketArtillery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|710|32|6|1|1|300|300|50|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|710|32|6|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|50|
+|Subs|5|0.83333331346512|

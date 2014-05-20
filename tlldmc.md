@@ -13,9 +13,16 @@ Description :Dark Matter Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Dark Matter Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1620|195|16|1|1|12500|65000|781.25|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1620|195|16|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12500|781.25|
+|Subs|5|0.3125|
+|Experimental Ships|65000|4062.5|
+|Experimental Land|65000|4062.5|
+|Commanders|3500|218.75|

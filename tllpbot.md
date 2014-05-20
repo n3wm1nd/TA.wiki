@@ -17,9 +17,13 @@ Description :Rapid Plasma Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.68|48|1020|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Light Gauss
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|365|24|0.60|1|1|45|45|75|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|365|24|0.60|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|45|75|
+|Subs|5|8.3333330154419|

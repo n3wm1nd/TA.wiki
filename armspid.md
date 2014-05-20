@@ -17,9 +17,14 @@ Description :All-Terrain EMP Bot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.18|0.56|79.5|1122|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Paralyzer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|220|4|1.75|1|1|1750|1750|1000|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|220|4|1.75|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1750|1000|
+|Subs|5|2.8571429252625|
+|Commanders|30|17.1428565979|

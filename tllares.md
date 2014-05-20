@@ -17,9 +17,14 @@ Description :Fast Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.30|88.5|775|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|334|24|1.19|1|1|97|97|81.512603759766|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|334|24|1.19|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|97|81.512603759766|
+|Subs|5|4.2016806602478|
+|Raider Resistant|48.5|40.756301879883|

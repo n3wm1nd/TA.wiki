@@ -17,9 +17,13 @@ Description :Heavy Weapons Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.14|0.71|39.9|1058|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : KrogTaarBlaster
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|465|32|0.40|1|1|344|344|860|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|465|32|0.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|344|860|
+|Subs|5|12.5|

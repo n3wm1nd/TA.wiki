@@ -17,9 +17,13 @@ Description :Hovertank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.08|0.33|75.9|525|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : MediumPlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|320|16|1.39|1|1|98|98|70.503601074219|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|320|16|1.39|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|98|70.503601074219|
+|Subs|5|3.5971224308014|

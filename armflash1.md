@@ -17,9 +17,14 @@ Description :Very Fast Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.15|0.30|129|720|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : flash
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|180|4|0.31|5|1|12|12|193.54838562012|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|180|4|0.31|5|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|12|193.54838562012|
+|Subs|5|80.645156860352|
+|Raider Resistant|6|96.774192810059|

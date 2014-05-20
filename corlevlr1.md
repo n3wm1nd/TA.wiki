@@ -17,9 +17,14 @@ Description :Riot Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.03|1.08|42.7|366.2|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|375|90|2|1|1|345|345|172.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|375|90|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|345|172.5|
+|Subs|5|2.5|
+|Commanders|234|117|

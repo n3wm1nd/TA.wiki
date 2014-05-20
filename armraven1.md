@@ -2,7 +2,7 @@
 #####Also Known As: armraven1
 Description :Rocket Kbot
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints |
 | :--------- | :---------- | :-------- | :-------- |
@@ -17,9 +17,13 @@ Description :Rocket Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.56|33|979|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RavenCatapultRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|920|48|20|16|1|160|160|128|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|920|48|20|16|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|160|128|
+|Subs|5|4|

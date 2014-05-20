@@ -17,9 +17,13 @@ Description :Heavy Artillery Mech
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.30|33|400|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1450|128|7|1|1|3600|3600|514.28570556641|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1450|128|7|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|3600|514.28570556641|
+|Subs|5|0.71428573131561|

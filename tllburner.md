@@ -17,9 +17,15 @@ Description :Assault Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.34|0.54|55.5|1150|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : FlameThroDwer
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|255|24|0.89|22|1|30|30|741.57305908203|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|255|24|0.89|22|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|30|741.57305908203|
+|Subs|5|123.59550476074|
+|Flamethrowers|10|247.19100952148|
+|Raider Resistant|15|370.78652954102|

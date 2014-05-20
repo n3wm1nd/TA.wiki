@@ -17,9 +17,13 @@ Description :Medium Amphibious Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.07|0.84|40.5|880|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PincerCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|305|4|1.5|1|1|250|250|166.66667175293|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|305|4|1.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|250|166.66667175293|
+|Subs|5|3.3333332538605|

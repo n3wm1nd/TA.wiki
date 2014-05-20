@@ -17,15 +17,29 @@ Description :Seaplane Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.04|345|512|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|17.5|0.85|1|1|5|5|5.8823528289795|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|110|129.41175842285|
+|Bombers|330|388.23529052734|
+|Flak Resistant|165|194.11764526367|
+|Unclassed Air|165|194.11764526367|
+#### Weapons 2
 ####Weapon Name : Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|530|24|1|1|1|5|5|5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|530|24|1|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5|
+|Fighters|90|90|
+|Bombers|270|270|
+|Flak Resistant|135|135|
+|Unclassed Air|135|135|

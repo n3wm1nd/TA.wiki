@@ -17,15 +17,26 @@ Description :Missile Ship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.35|28.5|292|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Vpulse Rocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|63|5.5|1|1|700|700|127.27272796631|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|63|5.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|700|127.27272796631|
+|Subs|5|0.90909093618393|
+#### Weapons 2
 ####Weapon Name : AA2Missile
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|840|32|0.80|2|1|5|5|12.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|840|32|0.80|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|12.5|
+|Fighters|410|1025|
+|Bombers|410|1025|
+|Flak Resistant|410|1025|
+|Unclassed Air|410|1025|

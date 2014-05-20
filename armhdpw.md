@@ -17,9 +17,13 @@ Description :The Hunter Hell
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.11|0.56|52.5|1050|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Electro-Magnetic Compression Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|715|4|0.15|4|1|23|23|613.33331298828|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|715|4|0.15|4|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|23|613.33331298828|
+|Subs|5|133.33332824707|

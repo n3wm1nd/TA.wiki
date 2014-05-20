@@ -17,21 +17,42 @@ Description :Anti-Air/Universal Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.5|150|720|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Advanced Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|8|3|1|1|200|200|66.666664123535|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|8|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|200|66.666664123535|
+|Fighters|400|133.33332824707|
+|Bombers|400|133.33332824707|
+|Flak Resistant|600|200|
+|Unclassed Air|600|200|
+#### Weapons 2
 ####Weapon Name : 4 Missiles pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|8|0.89|1|1|5|5|5.6179776191711|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|8|0.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.6179776191711|
+|Fighters|200|224.71910095215|
+|Bombers|200|224.71910095215|
+|Flak Resistant|400|449.4382019043|
+|Unclassed Air|400|449.4382019043|
+#### Weapons 3
 ####Weapon Name : Advanced Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|8|3|1|1|200|200|66.666664123535|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|8|3|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|200|66.666664123535|
+|Fighters|400|133.33332824707|
+|Bombers|400|133.33332824707|
+|Flak Resistant|600|200|
+|Unclassed Air|600|200|

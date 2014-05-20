@@ -17,9 +17,13 @@ Description :Medium Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.08|78|454|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : LightCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|370|34|1.39|1|1|140|140|100.71942901611|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|370|34|1.39|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|140|100.71942901611|
+|Subs|5|3.5971224308014|

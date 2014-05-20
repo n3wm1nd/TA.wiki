@@ -17,9 +17,14 @@ Description :Tactical Mobile Nuclear Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.02|24.8|165|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : TacticalNuke
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|3000|240|2|1|1|5000|5000|2500|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|3000|240|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5000|2500|
+|Subs|5|2.5|
+|Commanders|499|249.5|

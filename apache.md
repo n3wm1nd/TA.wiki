@@ -17,21 +17,47 @@ Description :Helicopter Resistant Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.20|120|1024|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|430|64|1.29|1|1|75|75|58.139537811279|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|430|64|1.29|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|75|58.139537811279|
+|Fighters|5|3.875969171524|
+|Bombers|5|3.875969171524|
+|Flak Resistant|5|3.875969171524|
+|Unclassed Air|5|3.875969171524|
+|Subs|5|3.875969171524|
+|Commanders|37.5|29.06976890564|
+#### Weapons 2
 ####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|430|64|1.29|1|1|75|75|58.139537811279|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|430|64|1.29|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|75|58.139537811279|
+|Fighters|5|3.875969171524|
+|Bombers|5|3.875969171524|
+|Flak Resistant|5|3.875969171524|
+|Unclassed Air|5|3.875969171524|
+|Subs|5|3.875969171524|
+|Commanders|37.5|29.06976890564|
+#### Weapons 3
 ####Weapon Name : E.M.G.
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|4|0.47|3|1|60|60|382.97872924805|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|4|0.47|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|60|382.97872924805|
+|Fighters|5|31.914894104004|
+|Bombers|5|31.914894104004|
+|Flak Resistant|5|31.914894104004|
+|Unclassed Air|5|31.914894104004|
+|Commanders|30|191.48936462402|

@@ -17,15 +17,29 @@ Description :Stealth Fighter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.11|358.|1425|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|562|17.5|0.85|1|1|5|5|5.8823528289795|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|562|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|120|141.17646789551|
+|Bombers|360|423.52938842773|
+|Flak Resistant|180|211.76469421387|
+|Unclassed Air|180|211.76469421387|
+#### Weapons 2
 ####Weapon Name : GuidedMissiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|562|17.5|0.85|1|1|5|5|5.8823528289795|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|562|17.5|0.85|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|5.8823528289795|
+|Fighters|120|141.17646789551|
+|Bombers|360|423.52938842773|
+|Flak Resistant|180|211.76469421387|
+|Unclassed Air|180|211.76469421387|

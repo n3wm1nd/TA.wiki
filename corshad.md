@@ -17,9 +17,18 @@ Description :Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.01|241.|807|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Bombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1280|94|4|6|1|150|150|225|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1280|94|4|6|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|150|225|
+|Fighters|5|7.5|
+|Bombers|5|7.5|
+|Flak Resistant|5|7.5|
+|Unclassed Air|5|7.5|
+|Bomb Resistant|50|75|
+|Commanders|75|112.5|

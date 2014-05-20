@@ -17,45 +17,79 @@ Description :Flagship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.02|0.06|69|272|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2450|32|0.52|1|1|250|250|480.7692565918|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2450|32|0.52|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|250|480.7692565918|
+|Subs|5|9.615385055542|
+#### Weapons 2
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|48|1.20|1|1|300|300|249.99998474121|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|48|1.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|249.99998474121|
+|Subs|5|4.1666665077209|
+#### Weapons 3
 ####Weapon Name : BattleshipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2450|32|0.52|1|1|250|250|480.7692565918|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2450|32|0.52|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|250|480.7692565918|
+|Subs|5|9.615385055542|
+#### Weapons 4
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|48|1.20|1|1|300|300|249.99998474121|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|48|1.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|249.99998474121|
+|Subs|5|4.1666665077209|
+#### Weapons 5
 ####Weapon Name : BattleShipCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|48|1.20|1|1|300|300|249.99998474121|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|48|1.20|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|249.99998474121|
+|Subs|5|4.1666665077209|
+#### Weapons 6
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|775|64|0.55|1|1|5|5|9.0909090042114|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|775|64|0.55|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|9.0909090042114|
+|Fighters|675|1227.2727050781|
+|Bombers|675|1227.2727050781|
+|Flak Resistant|225|409.09091186523|
+|Unclassed Air|675|1227.2727050781|
+#### Weapons 7
 ####Weapon Name : FlakCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|775|64|0.55|1|1|5|5|9.0909090042114|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|775|64|0.55|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|9.0909090042114|
+|Fighters|675|1227.2727050781|
+|Bombers|675|1227.2727050781|
+|Flak Resistant|225|409.09091186523|
+|Unclassed Air|675|1227.2727050781|

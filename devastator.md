@@ -17,9 +17,14 @@ Description :Mobile Tachyon Hovercraft
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.21|44.1|250|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ATAM
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|850|6|5.5|1|1|2500|2500|454.54544067383|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|850|6|5.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2500|454.54544067383|
+|Subs|5|0.90909093618393|
+|Commanders|1000|181.81817626953|

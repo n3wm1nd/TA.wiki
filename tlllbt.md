@@ -13,15 +13,29 @@ Description :Plasma Tower
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1220|64|3.25|1|1|263|263|80.923080444336|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1220|64|3.25|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|263|80.923080444336|
+|Ships|394.5|121.38461303711|
+|Subs|5|1.5384615659714|
+|Experimental Ships|526|161.84616088867|
+|Commanders|526|161.84616088867|
+#### Weapons 2
 ####Weapon Name : PlasmaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1220|96|7|1|1|461|461|65.857139587402|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1220|96|7|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|461|65.857139587402|
+|Ships|691.5|98.785713195801|
+|Subs|5|0.71428573131561|
+|Experimental Ships|922|131.7142791748|
+|Commanders|922|131.7142791748|

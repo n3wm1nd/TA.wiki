@@ -17,9 +17,17 @@ Description :Land Atack  Helicopter
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.5|150|1600|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Medium Machine Gun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|300|2.5|0.34|1|1|35|35|102.94117736816|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|300|2.5|0.34|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|35|102.94117736816|
+|Fighters|5|14.705882072449|
+|Bombers|5|14.705882072449|
+|Flak Resistant|5|14.705882072449|
+|Unclassed Air|5|14.705882072449|
+|Commanders|17.5|51.470588684082|

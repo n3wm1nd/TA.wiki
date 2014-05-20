@@ -13,15 +13,28 @@ Description :Heavy Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1520|82|2.09|1|1|346|346|165.55024719238|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1520|82|2.09|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|346|165.55024719238|
+|Ships|519|248.32536315918|
+|Subs|5|2.3923447132111|
+|Experimental Ships|692|331.10049438477|
+#### Weapons 2
 ####Weapon Name : PopupCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1520|120|7|1|1|807|807|115.2857131958|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1520|120|7|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|807|115.2857131958|
+|Ships|1210.5|172.9285736084|
+|Subs|5|0.71428573131561|
+|Experimental Ships|1614|230.5714263916|
+|Commanders|1402|200.2857208252|

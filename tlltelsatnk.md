@@ -17,9 +17,14 @@ Description :Telsa Assault Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.60|1.5|40.7|475|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Telsa Energy Weapon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|825|15|2.5|1|1|1600|1600|640|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|825|15|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1600|640|
+|Subs|5|2|
+|Commanders|350|140|

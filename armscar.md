@@ -17,9 +17,14 @@ Description :Fusilage Combat Tank
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.02|40.5|340|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Long Range Tank Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|700|45|12|1|1|1480|1480|123.33333587646|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|700|45|12|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1480|123.33333587646|
+|Subs|5|0.41666665673256|
+|Commanders|450|37.5|

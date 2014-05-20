@@ -13,9 +13,16 @@ Description :Geothermal Plasma Battery
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|1024|0|2048|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : PlasmaBattery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1780|96|0.5|1|1|450|450|900|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1780|96|0.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|450|900|
+|Ships|675|1350|
+|Subs|5|10|
+|Experimental Ships|900|1800|
+|Commanders|900|1800|

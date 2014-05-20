@@ -13,9 +13,16 @@ Description :Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ExplosiveRockets
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1700|42|0.40|8|1|5|5|100|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1700|42|0.40|8|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|100|
+|Fighters|110|2200|
+|Bombers|165|3300|
+|Flak Resistant|110|2200|
+|Unclassed Air|110|2200|

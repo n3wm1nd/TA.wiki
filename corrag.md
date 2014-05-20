@@ -17,21 +17,44 @@ Description :Anit-Air Gunship
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.44|150|720|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Sonic
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|75|4|1|1|200|200|50|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|75|4|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|200|50|
+|Fighters|400|100|
+|Bombers|400|100|
+|Flak Resistant|600|150|
+|Unclassed Air|600|150|
+|Commanders|100|25|
+#### Weapons 2
 ####Weapon Name : Sonic
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|500|75|4|1|1|200|200|50|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|75|4|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|200|50|
+|Fighters|400|100|
+|Bombers|400|100|
+|Flak Resistant|600|150|
+|Unclassed Air|600|150|
+|Commanders|100|25|
+#### Weapons 3
 ####Weapon Name : 4 Missiles pack
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|550|8|0.75|1|1|5|5|6.6666665077209|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|550|8|0.75|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|6.6666665077209|
+|Fighters|150|200|
+|Bombers|150|200|
+|Flak Resistant|300|400|
+|Unclassed Air|300|400|

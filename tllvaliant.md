@@ -17,27 +17,49 @@ Description :tllvaliant
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.37|40.2|100|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Capital Ship Minigun
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|900|40|0.5|2|1|32|32|128|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|900|40|0.5|2|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|32|128|
+|Subs|5|20|
+#### Weapons 2
 ####Weapon Name : Heavy plasma cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1600|130|0.80|1|1|5000|5000|6250|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1600|130|0.80|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5000|6250|
+|Subs|5|6.25|
+|Commanders|900|1125|
+#### Weapons 3
 ####Weapon Name : HighEnergyLaser
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|525|4|1.79|1|1|700|700|391.06146240234|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|525|4|1.79|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|700|391.06146240234|
+|Fighters|5|2.7932960987091|
+|Bombers|5|2.7932960987091|
+|Flak Resistant|5|2.7932960987091|
+|Unclassed Air|5|2.7932960987091|
+|Commanders|350|195.53073120117|
+#### Weapons 4
 ####Weapon Name : Mini Ion Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1000|150|36|1|1|10000|10000|277.77777099609|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|150|36|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|10000|277.77777099609|
+|Subs|5|0.13888889551163|
+|Commanders|2200|61.111110687256|

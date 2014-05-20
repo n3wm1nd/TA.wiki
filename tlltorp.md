@@ -13,9 +13,13 @@ Description :Torpedo Launcher
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0.10000000149012|0|0.10000000149012|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Level1TorpedoLauncher
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|600|8|1.89|1|1|280|280|148.14814758301|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|8|1.89|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|280|148.14814758301|
+|Commanders|260|137.5661315918|

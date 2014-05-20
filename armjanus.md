@@ -17,15 +17,25 @@ Description :Twin Medium Rocket Launcher
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.01|0.16|58.7|338.7|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|75|8.5|1|1|300|300|35.294116973877|
-### Weapons
- 
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|75|8.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|35.294116973877|
+|Subs|5|0.58823531866074|
+|Commanders|204|24|
+#### Weapons 2
 ####Weapon Name : HeavyRocket
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|380|75|8.5|1|1|300|300|35.294116973877|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|380|75|8.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|35.294116973877|
+|Subs|5|0.58823531866074|
+|Commanders|204|24|

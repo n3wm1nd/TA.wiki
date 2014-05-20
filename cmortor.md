@@ -13,9 +13,15 @@ Description :Range Mortar Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|10|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Mortar Cannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1520|25|2.5|1|1|300|300|120|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1520|25|2.5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|300|120|
+|Ships|450|180|
+|Subs|5|2|
+|Experimental Ships|600|240|

@@ -17,9 +17,16 @@ Description :Anti-Air Hovercraft
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.27|87|320|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|700|24|2.20|3|1|5|5|6.81818151474|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|700|24|2.20|3|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5|6.81818151474|
+|Fighters|85|115.90908813477|
+|Bombers|85|115.90908813477|
+|Flak Resistant|85|115.90908813477|
+|Unclassed Air|85|115.90908813477|

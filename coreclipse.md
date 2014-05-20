@@ -17,9 +17,18 @@ Description :Very Heavy Bomber
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.06|0.02|255|215|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : ClusterBombs
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|2100|100|21|8|1|2400|2400|914.28570556641|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|2100|100|21|8|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|2400|914.28570556641|
+|Fighters|5|1.9047619104385|
+|Bombers|5|1.9047619104385|
+|Flak Resistant|5|1.9047619104385|
+|Unclassed Air|5|1.9047619104385|
+|Bomb Resistant|800|304.76190185547|
+|Commanders|800|304.76190185547|

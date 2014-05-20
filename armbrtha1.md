@@ -13,9 +13,16 @@ Description :Heavy Long Range Plasma Cannon
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
 |0|0|0|0|0|0|
  
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : BerthaCannon
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|8500|146|6|1|1|5225|5225|870.83331298828|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|8500|146|6|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|5225|870.83331298828|
+|Ships|7837.5|1306.25|
+|Subs|5|0.83333331346512|
+|Experimental Ships|10450|1741.6666259766|
+|Commanders|2612.5|435.41665649414|

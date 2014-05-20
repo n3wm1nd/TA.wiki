@@ -17,9 +17,15 @@ Description :Heavy Sniper Support Kbot
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.5|0.45|57|1019|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Ball
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1200|8|10.6|1|1|4995|4995|471.22640991211|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1200|8|10.6|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|4995|471.22640991211|
+|Subs|5|0.47169810533524|
+|Sniper Resistant|1665|157.0754699707|
+|Commanders|1600|150.94338989258|

@@ -17,9 +17,13 @@ Description :Heavy Artillery Vehicle
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.05|0.32|43.5|169.3|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : RapidArtillery
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1300|80|0.40|1|1|295|295|737.5|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1300|80|0.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|295|737.5|
+|Subs|5|12.5|

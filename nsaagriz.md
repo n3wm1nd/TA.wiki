@@ -17,9 +17,13 @@ Description :Armored Mobile Blaster
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |0.04|0.28|27|600|
-### Weapons
- 
+#### Weapons 1
 ####Weapon Name : Heavy Blaster Doomer's creation
-| Range | Aoe | Reload | Burst | Projectiles | Default Damage | Anti T3 Damage| Dps |
-| :----------- | :-------- | :---------- | :---------- | :----------| :-------  | :------- | :------- |
-|1400|8|0|20|1|1260|1260|+inf|
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1400|8|0|20|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1260|+inf|
+|Subs|5|+inf|
