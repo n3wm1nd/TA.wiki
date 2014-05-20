@@ -3,6 +3,8 @@
 Description :Long Range Plasma Canon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllrpt.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

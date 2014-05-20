@@ -3,6 +3,8 @@
 Description :Energy Weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

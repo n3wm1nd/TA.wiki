@@ -3,6 +3,8 @@
 Description :Seismic System
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrichter.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

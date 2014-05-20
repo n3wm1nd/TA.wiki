@@ -3,6 +3,8 @@
 Description :Increases Energy & Metal Storage [250000/50000
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllemstor.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

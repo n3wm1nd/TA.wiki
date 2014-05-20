@@ -3,6 +3,8 @@
 Description :Strategic Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpnix.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

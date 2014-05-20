@@ -3,6 +3,8 @@
 Description :AK X-1 General Heavy Assault Vengence
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/akmech.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

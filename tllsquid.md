@@ -3,6 +3,8 @@
 Description :Sonar Jamming Sub
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsquid.png)
+ 
+ 
 ArmorClass :subs
  
 ## Unit Cost

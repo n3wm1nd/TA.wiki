@@ -3,6 +3,8 @@
 Description :Rapid Assault Flak-Resistant Gunship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/blade.png)
+ 
+ 
 ArmorClass :flak_resistant
  
 ## Unit Cost

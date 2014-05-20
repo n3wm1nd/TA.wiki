@@ -3,6 +3,8 @@
 Description :Enhanced Radar Targeting
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfatf.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

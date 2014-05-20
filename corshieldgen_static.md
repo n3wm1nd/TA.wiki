@@ -3,6 +3,8 @@
 Description :Small Plasma Deflector
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen_static.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Rapid-Fire Long-Range Plasma Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Torpedo Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpp.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

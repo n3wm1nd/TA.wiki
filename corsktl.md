@@ -3,6 +3,8 @@
 Description :Advanced Crawling Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)
+ 
+ 
 ArmorClass :crawlingbombs
  
 ## Unit Cost

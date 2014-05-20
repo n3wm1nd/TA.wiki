@@ -3,6 +3,8 @@
 Description :Tactical Nuclear Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)
+ 
+ 
 ArmorClass :experimental_ships
  
 ## Unit Cost

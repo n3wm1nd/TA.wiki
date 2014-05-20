@@ -3,6 +3,8 @@
 Description :Medium Mine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine2.png)
+ 
+ 
 ArmorClass :mines
  
 ## Unit Cost

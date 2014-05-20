@@ -3,6 +3,8 @@
 Description :Medium Amphibious Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corseal.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

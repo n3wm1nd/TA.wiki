@@ -3,6 +3,8 @@
 Description :Very Heavy Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreclipse.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

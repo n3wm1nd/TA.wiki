@@ -3,6 +3,8 @@
 Description :Medium Assault Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corraid1.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

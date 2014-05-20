@@ -3,6 +3,8 @@
 Description :Camouflaged Nuke Warhead
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine6.png)
+ 
+ 
 ArmorClass :mines
  
 ## Unit Cost

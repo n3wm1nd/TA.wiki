@@ -3,6 +3,8 @@
 Description :Heavy Strategic Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhurc.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

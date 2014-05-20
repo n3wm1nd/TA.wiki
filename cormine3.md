@@ -3,6 +3,8 @@
 Description :Heavy Mine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine3.png)
+ 
+ 
 ArmorClass :mines
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Armored Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcan.png)
+ 
+ 
 ArmorClass :sniper_resistant
  
 ## Unit Cost

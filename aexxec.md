@@ -3,6 +3,8 @@
 Description :Heavy Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aexxec.png)
+ 
+ 
 ArmorClass :raider_resistant
  
 ## Unit Cost

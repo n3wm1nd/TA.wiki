@@ -3,6 +3,8 @@
 Description :Medium Battle Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmedt.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfig.png)
+ 
+ 
 ArmorClass :fighters
  
 ## Unit Cost

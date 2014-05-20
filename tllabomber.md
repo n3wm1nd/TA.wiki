@@ -3,6 +3,8 @@
 Description :Advanced Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllabomber.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

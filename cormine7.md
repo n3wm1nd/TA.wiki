@@ -3,6 +3,8 @@
 Description :Singularity Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine7.png)
+ 
+ 
 ArmorClass :mines
  
 ## Unit Cost

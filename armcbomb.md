@@ -3,6 +3,8 @@
 Description :Fast Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcbomb.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

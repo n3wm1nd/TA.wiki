@@ -3,6 +3,8 @@
 Description :Very Heavily Armored Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Increase Metal Storage (100000)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cadvmsto.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

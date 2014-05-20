@@ -3,6 +3,8 @@
 Description :Energy weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobliterator.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

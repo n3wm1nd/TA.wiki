@@ -3,6 +3,8 @@
 Description :High-Voltage Lightning Tower
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

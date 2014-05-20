@@ -3,6 +3,8 @@
 Description :Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armthund.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

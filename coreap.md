@@ -3,6 +3,8 @@
 Description :Produces T3 Aircraft
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreap.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

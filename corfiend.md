@@ -3,6 +3,8 @@
 Description :Fast Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfiend.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

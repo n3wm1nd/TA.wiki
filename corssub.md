@@ -3,6 +3,8 @@
 Description :Battle Submarine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corssub.png)
+ 
+ 
 ArmorClass :subs
  
 ## Unit Cost

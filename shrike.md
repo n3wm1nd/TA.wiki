@@ -3,6 +3,8 @@
 Description :Stealth Fighter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shrike.png)
+ 
+ 
 ArmorClass :fighters
  
 ## Unit Cost

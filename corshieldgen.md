@@ -3,6 +3,8 @@
 Description :Shield Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

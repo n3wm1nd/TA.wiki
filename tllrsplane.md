@@ -3,6 +3,8 @@
 Description :Radar/Sonar Stealth Plane
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrsplane.png)
+ 
+ 
 ArmorClass :unclassed_air
  
 ## Unit Cost

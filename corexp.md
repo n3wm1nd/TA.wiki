@@ -3,6 +3,8 @@
 Description :Armed Metal Extractor
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corexp.png)
+ 
+ 
 ArmorClass :raider_resistant
  
 ## Unit Cost

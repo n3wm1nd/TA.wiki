@@ -3,6 +3,8 @@
 Description :Paralysis Sniper
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

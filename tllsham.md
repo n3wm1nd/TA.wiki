@@ -3,6 +3,8 @@
 Description :Resurrection Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsham.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

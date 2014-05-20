@@ -3,6 +3,8 @@
 Description :Cloakable Assault KBot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/taipan.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Bomb-Resistant Medium-Range Missile Battery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerad.png)
+ 
+ 
 ArmorClass :bomb_resistant
  
 ## Unit Cost

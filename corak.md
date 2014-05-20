@@ -3,6 +3,8 @@
 Description :Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corak.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

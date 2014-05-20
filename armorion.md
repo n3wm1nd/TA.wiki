@@ -3,6 +3,8 @@
 Description :Heavy Carpet Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorion.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

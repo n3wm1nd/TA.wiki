@@ -3,6 +3,8 @@
 Description :Very Heavy Gauss Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/champ.png)
+ 
+ 
 ArmorClass :experimental_land
  
 ## Unit Cost

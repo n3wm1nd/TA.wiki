@@ -3,6 +3,8 @@
 Description :Safe Geothermal Powerplant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgmm.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

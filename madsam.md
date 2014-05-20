@@ -3,6 +3,8 @@
 Description :Hardened Missile Battery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/madsam.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Beam Laser Turret
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf001.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Cyclone Precise Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcyclone.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

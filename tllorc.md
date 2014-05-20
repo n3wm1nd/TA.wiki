@@ -3,6 +3,8 @@
 Description :Battle Sub
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllorc.png)
+ 
+ 
 ArmorClass :subs
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Medium Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwar.png)
+ 
+ 
 ArmorClass :raider_resistant
  
 ## Unit Cost

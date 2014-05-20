@@ -3,6 +3,8 @@
 Description :Long Range EMP Paralizer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_intimidator.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

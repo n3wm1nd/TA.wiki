@@ -3,6 +3,8 @@
 Description :Heavy Laser Escort
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coredauber.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Sniper Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsnipe.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

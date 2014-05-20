@@ -3,6 +3,8 @@
 Description :Very Heavy Demolition Mech
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgala.png)
+ 
+ 
 ArmorClass :experimental_land
  
 ## Unit Cost

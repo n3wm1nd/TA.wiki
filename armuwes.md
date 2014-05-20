@@ -3,6 +3,8 @@
 Description :Increases Energy Storage (18000)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwes.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

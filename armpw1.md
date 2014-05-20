@@ -3,6 +3,8 @@
 Description :Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpw1.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

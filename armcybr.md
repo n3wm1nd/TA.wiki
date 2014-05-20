@@ -3,6 +3,8 @@
 Description :Atomic Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

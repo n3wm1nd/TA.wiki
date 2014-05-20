@@ -3,6 +3,8 @@
 Description :Assault Captain
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Heavy Gauss Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllartybot.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Produces T3 Vehicles
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corevp.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :EMP Mine
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine5.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Heavy Crawling Bomb
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcrawlb.png)
+ 
+ 
 ArmorClass :crawlingbombs
  
 ## Unit Cost

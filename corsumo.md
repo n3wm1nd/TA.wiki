@@ -3,6 +3,8 @@
 Description :Heavily Armored Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo.png)
+ 
+ 
 ArmorClass :raider_resistant
  
 ## Unit Cost

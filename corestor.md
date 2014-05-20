@@ -3,6 +3,8 @@
 Description :Increases Energy Storage (16000)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corestor.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

@@ -3,6 +3,8 @@
 Description :Submarine Killer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmanta.png)
+ 
+ 
 ArmorClass :subs
  
 ## Unit Cost

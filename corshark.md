@@ -3,6 +3,8 @@
 Description :Submarine Killer
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshark.png)
+ 
+ 
 ArmorClass :subs
  
 ## Unit Cost

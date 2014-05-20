@@ -3,6 +3,8 @@
 Description :Fast Assault Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyro.png)
+ 
+ 
 ArmorClass :flamethrowers
  
 ## Unit Cost

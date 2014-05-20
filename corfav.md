@@ -3,6 +3,8 @@
 Description :Light Scout Vehicle
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfav.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

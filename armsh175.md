@@ -3,6 +3,8 @@
 Description :Scout Helicopter
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsh175.png)
+ 
+ 
 ArmorClass :unclassed_air
  
 ## Unit Cost

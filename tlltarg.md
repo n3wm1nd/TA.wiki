@@ -3,6 +3,8 @@
 Description :Automatic Targeting, Very Long Range Radar/Sonar
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltarg.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

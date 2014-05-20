@@ -3,6 +3,8 @@
 Description :Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerad1.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

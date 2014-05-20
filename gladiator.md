@@ -3,6 +3,8 @@
 Description :Medium Infantry Kbot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/gladiator.png)
+ 
+ 
 ArmorClass :raider_resistant
  
 ## Unit Cost

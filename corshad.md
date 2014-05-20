@@ -3,6 +3,8 @@
 Description :Bomber
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshad.png)
+ 
+ 
 ArmorClass :bombers
  
 ## Unit Cost

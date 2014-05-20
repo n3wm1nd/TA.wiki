@@ -3,6 +3,8 @@
 Description :Small Plasma Deflector
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate2.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost

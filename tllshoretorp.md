@@ -3,6 +3,8 @@
 Description :Shore Torpedo Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)
+ 
+ 
 ArmorClass :default
  
 ## Unit Cost
