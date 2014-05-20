@@ -1,9 +1,10 @@
 #Targeting Facility
 #####Also Known As: cortarg
 Description :Enhanced Radar Targeting, more facilities enhance accuracy
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortarg.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

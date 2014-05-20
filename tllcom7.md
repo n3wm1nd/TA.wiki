@@ -1,9 +1,10 @@
 #Supreme Commander
 #####Also Known As: tllcom7
 Description :Commander
-ArmorClass :commanders
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom7.png)
+ArmorClass :commanders
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

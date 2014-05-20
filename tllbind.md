@@ -1,9 +1,10 @@
 #Binder
 #####Also Known As: tllbind
 Description :Heavy Laser Kbot
-ArmorClass :sniper_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbind.png)
+ArmorClass :sniper_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

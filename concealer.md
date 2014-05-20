@@ -1,9 +1,10 @@
 #Concealer
 #####Also Known As: concealer
 Description :Radar-Jamming Hovercraft
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/concealer.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

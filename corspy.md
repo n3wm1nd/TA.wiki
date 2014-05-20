@@ -1,9 +1,10 @@
 #Parasite
 #####Also Known As: corspy
 Description :Radar-Invisible Spy Kbot
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corspy.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Advanced Underwater Mex
 #####Also Known As: tllauwmex
 Description :Advanced Metal Extractor/ Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllauwmex.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

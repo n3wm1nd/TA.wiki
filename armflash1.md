@@ -1,9 +1,10 @@
 #Agile Flash
 #####Also Known As: armflash1
 Description :Very Fast Assault Tank
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflash1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

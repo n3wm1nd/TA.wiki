@@ -1,9 +1,10 @@
 #Nano Turret Level 1
 #####Also Known As: armfnanotc
 Description :Repairs and builds in large radius
-ArmorClass :nanos
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfnanotc.png)
+ArmorClass :nanos
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

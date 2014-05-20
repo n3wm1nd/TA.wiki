@@ -1,9 +1,10 @@
 #Advanced Construction Aircraft
 #####Also Known As: tllaca
 Description :Tech Level 2
-ArmorClass :unclassed_air
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaca.png)
+ArmorClass :unclassed_air
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

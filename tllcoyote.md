@@ -1,9 +1,10 @@
 #Coyote
 #####Also Known As: tllcoyote
 Description :Heavy Assault Tank
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcoyote.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

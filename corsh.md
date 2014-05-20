@@ -1,9 +1,10 @@
 #Scrubber
 #####Also Known As: corsh
 Description :Fast Attack Hovercraft
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsh.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

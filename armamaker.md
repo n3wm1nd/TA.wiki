@@ -1,9 +1,10 @@
 #Advanced Metal Maker
 #####Also Known As: armamaker
 Description :Converts upto 200 Energy to Metal
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamaker.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Leviathan
 #####Also Known As: corssub
 Description :Battle Submarine
-ArmorClass :subs
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corssub.png)
+ArmorClass :subs
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

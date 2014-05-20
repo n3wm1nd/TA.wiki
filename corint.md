@@ -1,9 +1,10 @@
 #Intimidator
 #####Also Known As: corint
 Description :Long Range Plasma Cannon
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

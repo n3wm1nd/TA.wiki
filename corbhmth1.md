@@ -1,9 +1,10 @@
 #Long Range Behemoth
 #####Also Known As: corbhmth1
 Description :Geothermal Long Range Plasma Battery
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

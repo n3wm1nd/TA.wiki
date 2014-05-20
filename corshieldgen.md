@@ -1,9 +1,10 @@
 #Oust
 #####Also Known As: corshieldgen
 Description :Shield Kbot
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

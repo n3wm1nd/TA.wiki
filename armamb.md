@@ -1,9 +1,10 @@
 #Ambusher
 #####Also Known As: armamb
 Description :Cloakable Heavy Plasma Cannon
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

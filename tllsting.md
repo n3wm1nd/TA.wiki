@@ -1,9 +1,10 @@
 #Stinger
 #####Also Known As: tllsting
 Description :Anti-Air Ship
-ArmorClass :ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsting.png)
+ArmorClass :ships
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

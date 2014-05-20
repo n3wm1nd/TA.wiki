@@ -1,9 +1,10 @@
 #Nano Turret Level 2
 #####Also Known As: tllnanotc1
 Description :Repairs and builds in large radius
-ArmorClass :nanos
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllnanotc1.png)
+ArmorClass :nanos
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

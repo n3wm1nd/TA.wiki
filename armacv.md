@@ -1,9 +1,10 @@
 #Advanced Construction Vehicle
 #####Also Known As: armacv
 Description :Tech Level 2
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacv.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

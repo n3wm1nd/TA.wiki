@@ -1,9 +1,10 @@
 #Hybrid Solar Collector/Tidal Generator
 #####Also Known As: tllsolarns
 Description :Produce Energy
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

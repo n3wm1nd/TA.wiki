@@ -1,9 +1,10 @@
 #Underwater Light Fusion Plant
 #####Also Known As: coruwlightfus
 Description :Produces Energy / Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwlightfus.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

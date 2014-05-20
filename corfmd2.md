@@ -1,9 +1,10 @@
 #T3 Defensor
 #####Also Known As: corfmd2
 Description :T3 Anti-Nuke System
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd2.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

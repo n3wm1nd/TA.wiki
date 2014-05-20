@@ -1,9 +1,10 @@
 #Immolator
 #####Also Known As: core_immolator
 Description :Plasma Tower
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_immolator.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

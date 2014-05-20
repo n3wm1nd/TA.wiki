@@ -1,9 +1,10 @@
 #High Tech Construction Plant
 #####Also Known As: tllhtcp
 Description :Produces High Tech Units
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

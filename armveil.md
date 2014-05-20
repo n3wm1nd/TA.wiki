@@ -1,9 +1,10 @@
 #Veil
 #####Also Known As: armveil
 Description :Long-Range Jamming Tower
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armveil.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

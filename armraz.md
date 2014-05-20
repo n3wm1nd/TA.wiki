@@ -1,9 +1,10 @@
 #Razorback
 #####Also Known As: armraz
 Description :Battle Mech
-ArmorClass :experimental_land
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz.png)
+ArmorClass :experimental_land
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

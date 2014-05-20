@@ -1,9 +1,10 @@
 #Squid
 #####Also Known As: tllsquid
 Description :Sonar Jamming Sub
-ArmorClass :subs
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsquid.png)
+ArmorClass :subs
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

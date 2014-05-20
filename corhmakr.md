@@ -1,9 +1,10 @@
 #Hardened Metal Maker
 #####Also Known As: corhmakr
 Description :Converts upto 3072 Energy to Metal
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhmakr.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

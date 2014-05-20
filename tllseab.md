@@ -1,9 +1,10 @@
 #Osprey
 #####Also Known As: tllseab
 Description :Torpedo Seaplane
-ArmorClass :bombers
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseab.png)
+ArmorClass :bombers
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

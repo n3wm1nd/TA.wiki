@@ -1,9 +1,10 @@
 #Arm Cyclone
 #####Also Known As: armcyclone
 Description :Cyclone Precise Bomber
-ArmorClass :bombers
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcyclone.png)
+ArmorClass :bombers
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

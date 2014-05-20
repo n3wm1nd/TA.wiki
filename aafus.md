@@ -1,9 +1,10 @@
 #Advanced Fusion Reactor
 #####Also Known As: aafus
 Description :Enhanced Energy Output / Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aafus.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

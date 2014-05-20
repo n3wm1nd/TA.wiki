@@ -1,9 +1,10 @@
 #Hurricane
 #####Also Known As: corhurc
 Description :Heavy Strategic Bomber
-ArmorClass :bombers
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhurc.png)
+ArmorClass :bombers
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

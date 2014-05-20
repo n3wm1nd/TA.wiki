@@ -1,9 +1,10 @@
 #Long Tom
 #####Also Known As: speeder
 Description :Heavy Laser Hovertank
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/speeder.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

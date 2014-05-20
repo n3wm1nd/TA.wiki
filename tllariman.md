@@ -1,9 +1,10 @@
 #Ariman
 #####Also Known As: tllariman
 Description :Medium Assault Tank
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllariman.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

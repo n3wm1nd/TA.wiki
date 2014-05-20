@@ -1,9 +1,10 @@
 #Cloakable Metal Maker
 #####Also Known As: armckmakr
 Description :Converts upto 400 Energy to Metal
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armckmakr.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

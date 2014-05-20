@@ -1,9 +1,10 @@
 #Dragon's Teeth
 #####Also Known As: tlldt
 Description :Dragon's Teeth
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldt.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

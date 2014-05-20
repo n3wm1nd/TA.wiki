@@ -1,9 +1,10 @@
 #Fatboy
 #####Also Known As: armfboy
 Description :Heavy Plasma Kbot
-ArmorClass :raider_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy.png)
+ArmorClass :raider_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

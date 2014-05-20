@@ -1,9 +1,10 @@
 #OPS Center T4
 #####Also Known As: acovertopscentre
 Description :Builds T4 Con
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/acovertopscentre.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

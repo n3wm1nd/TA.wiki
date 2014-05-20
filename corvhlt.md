@@ -1,9 +1,10 @@
 #Gatling Gaat Gun
 #####Also Known As: corvhlt
 Description :Very Heavy Laser Tower
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvhlt.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Spider Lab CORE
 #####Also Known As: armblab
 Description :Produces All-Terrain Kbots
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armblab.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

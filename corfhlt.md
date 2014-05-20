@@ -1,9 +1,10 @@
 #Thunderbolt
 #####Also Known As: corfhlt
 Description :Floating Heavy Laser Tower
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

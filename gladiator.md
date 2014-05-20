@@ -1,9 +1,10 @@
 #Gladiator
 #####Also Known As: gladiator
 Description :Medium Infantry Kbot
-ArmorClass :raider_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/gladiator.png)
+ArmorClass :raider_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

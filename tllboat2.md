@@ -1,9 +1,10 @@
 #Shrinker
 #####Also Known As: tllboat2
 Description :Laser Destroyer
-ArmorClass :ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllboat2.png)
+ArmorClass :ships
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

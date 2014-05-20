@@ -1,9 +1,10 @@
 #Oust Static
 #####Also Known As: corshieldgen_static
 Description :Small Plasma Deflector
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen_static.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

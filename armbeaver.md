@@ -1,9 +1,10 @@
 #Beaver
 #####Also Known As: armbeaver
 Description :Amphibious Construction Vehicle
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbeaver.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

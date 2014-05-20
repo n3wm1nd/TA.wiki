@@ -1,9 +1,10 @@
 #Advanced Fortitude
 #####Also Known As: corfmd1
 Description :Fast Anti-Nuke System
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Gaat Gun
 #####Also Known As: corhlt
 Description :Heavy Laser Tower
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhlt.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

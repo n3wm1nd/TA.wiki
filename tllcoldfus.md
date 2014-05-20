@@ -1,9 +1,10 @@
 #Super Heavy Elemental Reactor
 #####Also Known As: tllcoldfus
 Description :Produces Metal and Energy/ Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcoldfus.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Jellyfish
 #####Also Known As: cordl
 Description :Depthcharge Launcher
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

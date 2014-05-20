@@ -1,9 +1,10 @@
 #Scarab
 #####Also Known As: armscab
 Description :Mobile Anti-Missile Defense
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Experimental Aircraft Plant
 #####Also Known As: armeap
 Description :Produces T3 Aircraft
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeap.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

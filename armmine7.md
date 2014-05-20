@@ -1,9 +1,10 @@
 #Singularity Bomb
 #####Also Known As: armmine7
 Description :Singularity Bomb
-ArmorClass :mines
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine7.png)
+ArmorClass :mines
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

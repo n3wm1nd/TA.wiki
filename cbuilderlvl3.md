@@ -1,9 +1,10 @@
 #Builder Level 3
 #####Also Known As: cbuilderlvl3
 Description :Cruiser
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl3.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

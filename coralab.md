@@ -1,9 +1,10 @@
 #Advanced Kbot Lab
 #####Also Known As: coralab
 Description :Produces T2 Kbots
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coralab.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

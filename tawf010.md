@@ -1,9 +1,10 @@
 #Enforcer
 #####Also Known As: tawf010
 Description :Heavy Rocket Defense Weapon
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf010.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

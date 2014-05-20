@@ -1,9 +1,10 @@
 #Avenger
 #####Also Known As: corveng
 Description :Fighter
-ArmorClass :fighters
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corveng.png)
+ArmorClass :fighters
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

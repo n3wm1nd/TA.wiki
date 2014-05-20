@@ -1,9 +1,10 @@
 #Otter
 #####Also Known As: tllotter
 Description :Scout Ship
-ArmorClass :ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllotter.png)
+ArmorClass :ships
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

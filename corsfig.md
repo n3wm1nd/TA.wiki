@@ -1,9 +1,10 @@
 #Voodoo
 #####Also Known As: corsfig
 Description :Seaplane Swarmer
-ArmorClass :fighters
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsfig.png)
+ArmorClass :fighters
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

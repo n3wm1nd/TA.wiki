@@ -1,9 +1,10 @@
 #Advanced Hovercraft Platform
 #####Also Known As: aahp
 Description :Builds T2 Hovercrafts
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aahp.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Albatross
 #####Also Known As: armseap
 Description :Torpedo Seaplane
-ArmorClass :bombers
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armseap.png)
+ArmorClass :bombers
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

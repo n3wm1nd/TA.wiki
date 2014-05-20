@@ -1,9 +1,10 @@
 #Flakker NS
 #####Also Known As: armfflak
 Description :Anti-Air Flak Gun - Naval Series
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfflak.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

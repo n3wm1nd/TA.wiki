@@ -1,9 +1,10 @@
 #Advanced Hovercraft Platform - NS
 #####Also Known As: aahpns
 Description :Builds T2 Hovercrafts
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aahpns.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

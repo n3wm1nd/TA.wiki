@@ -1,9 +1,10 @@
 #Intelligence Jump
 #####Also Known As: corupmex
 Description :Enables jumps on large radius
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Advanced Annihilator
 #####Also Known As: armanni1
 Description :Super Tachyon Accelerator
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

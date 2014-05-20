@@ -1,9 +1,10 @@
 #Sumo
 #####Also Known As: corsumo
 Description :Heavily Armored Assault Kbot
-ArmorClass :raider_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo.png)
+ArmorClass :raider_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

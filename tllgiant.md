@@ -1,9 +1,10 @@
 #Giant
 #####Also Known As: tllgiant
 Description :Aircraft Carrier with Anti-Nuke
-ArmorClass :ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgiant.png)
+ArmorClass :ships
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

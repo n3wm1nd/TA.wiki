@@ -1,9 +1,10 @@
 #Intruder
 #####Also Known As: intruder
 Description :Amphibious Heavy Assault Transport
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/intruder.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Goliath
 #####Also Known As: corgol
 Description :Very Heavy Assault Tank
-ArmorClass :raider_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png)
+ArmorClass :raider_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

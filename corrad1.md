@@ -1,9 +1,10 @@
 #Advanced Radar Tower
 #####Also Known As: corrad1
 Description :Medium Warning System
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

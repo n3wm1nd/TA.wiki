@@ -1,9 +1,10 @@
 #Floating Metal Maker
 #####Also Known As: armfmkr
 Description :Converts upto 100 Energy to Metal
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

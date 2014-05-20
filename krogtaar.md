@@ -1,9 +1,10 @@
 #KrogTaar
 #####Also Known As: krogtaar
 Description :Heavy Weapons Mech
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/krogtaar.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

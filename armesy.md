@@ -1,9 +1,10 @@
 #Experimental Shipyard
 #####Also Known As: armesy
 Description :Produces T3 Ships, water depth 86 or more required
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armesy.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

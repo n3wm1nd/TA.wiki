@@ -1,9 +1,10 @@
 #Termite
 #####Also Known As: cortermite
 Description :All-Terrain Assault Vehicle
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortermite.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

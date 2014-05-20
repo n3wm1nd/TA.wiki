@@ -1,9 +1,10 @@
 #Orion
 #####Also Known As: armorion
 Description :Heavy Carpet Bomber
-ArmorClass :bombers
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorion.png)
+ArmorClass :bombers
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

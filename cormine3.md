@@ -1,9 +1,10 @@
 #1100
 #####Also Known As: cormine3
 Description :Heavy Mine
-ArmorClass :mines
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine3.png)
+ArmorClass :mines
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Super Vulcan
 #####Also Known As: armvulc1
 Description :T3 Rapid-Fire Long-Range Plasma Cannon
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

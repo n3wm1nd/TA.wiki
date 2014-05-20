@@ -1,9 +1,10 @@
 #Warrior
 #####Also Known As: armwar
 Description :Medium Infantry Kbot
-ArmorClass :raider_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwar.png)
+ArmorClass :raider_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

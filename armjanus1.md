@@ -1,9 +1,10 @@
 #Ruinous Janus
 #####Also Known As: armjanus1
 Description :Twin Heavy Rocket Launcher (Boost)
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

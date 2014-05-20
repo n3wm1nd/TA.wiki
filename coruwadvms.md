@@ -1,9 +1,10 @@
 #Hardened Metal Storage
 #####Also Known As: coruwadvms
 Description :Increases Metal Storage (10000)
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadvms.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

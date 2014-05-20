@@ -1,9 +1,10 @@
 #Rapid Chainsaw
 #####Also Known As: armcir1
 Description :Rapid-Fire Bomb-Resistant Medium-Range Missile Battery
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcir1.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

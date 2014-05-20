@@ -1,9 +1,10 @@
 #Nixer
 #####Also Known As: cormh
 Description :Hovercraft Rocket Launcher
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormh.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

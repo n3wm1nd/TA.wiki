@@ -1,9 +1,10 @@
 #Ra
 #####Also Known As: armaaspd
 Description :All-terrain Anti-Air Kbot
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaaspd.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

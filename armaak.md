@@ -1,9 +1,10 @@
 #Archangel
 #####Also Known As: armaak
 Description :Advanced Amphibious Anti-Air Kbot
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaak.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

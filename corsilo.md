@@ -1,9 +1,10 @@
 #Silencer
 #####Also Known As: corsilo
 Description :Nuclear ICBM Launcher
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

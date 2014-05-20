@@ -1,9 +1,10 @@
 #Longshot
 #####Also Known As: tlllongshot
 Description :Medium Artillary Assault Tank
-ArmorClass :experimental_land
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllongshot.png)
+ArmorClass :experimental_land
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

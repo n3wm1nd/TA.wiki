@@ -1,9 +1,10 @@
 #Mininuke mine
 #####Also Known As: armmine6
 Description :Camouflaged Nuke Warhead
-ArmorClass :mines
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine6.png)
+ArmorClass :mines
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

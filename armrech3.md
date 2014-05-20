@@ -1,9 +1,10 @@
 #Advanced T1 Research Center
 #####Also Known As: armrech3
 Description :Unlocks Advanced Units
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

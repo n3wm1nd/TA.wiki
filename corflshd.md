@@ -1,9 +1,10 @@
 #Cerebus
 #####Also Known As: corflshd
 Description :Floating Plasma Deflector
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #NS H.L.T.
 #####Also Known As: tllhltns
 Description :Heavy Laser Tower - Naval Series
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhltns.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

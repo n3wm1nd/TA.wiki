@@ -1,9 +1,10 @@
 #Rapier
 #####Also Known As: corape
 Description :Gunship
-ArmorClass :unclassed_air
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corape.png)
+ArmorClass :unclassed_air
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

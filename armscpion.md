@@ -1,9 +1,10 @@
 #Scorpion
 #####Also Known As: armscpion
 Description :Very Heavy Stealth Amphibious Tank
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscpion.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

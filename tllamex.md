@@ -1,9 +1,10 @@
 #Moho Mine
 #####Also Known As: tllamex
 Description :Advanced Metal Extractor/ Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamex.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

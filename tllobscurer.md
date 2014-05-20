@@ -1,9 +1,10 @@
 #Obscurer
 #####Also Known As: tllobscurer
 Description :Mobile Radar Jammer
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobscurer.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

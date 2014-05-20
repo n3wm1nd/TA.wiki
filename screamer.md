@@ -1,9 +1,10 @@
 #Screamer
 #####Also Known As: screamer
 Description :Long-Range Missile Tower
-ArmorClass :bomb_resistant
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/screamer.png)
+ArmorClass :bomb_resistant
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Ferret
 #####Also Known As: ferret
 Description :Land Atack  Helicopter
-ArmorClass :unclassed_air
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ferret.png)
+ArmorClass :unclassed_air
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

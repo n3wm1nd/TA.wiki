@@ -1,9 +1,10 @@
 #Air Wolf
 #####Also Known As: airwolf3g
 Description :Super Fighter
-ArmorClass :fighters
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/airwolf3g.png)
+ArmorClass :fighters
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

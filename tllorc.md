@@ -1,9 +1,10 @@
 #Orc
 #####Also Known As: tllorc
 Description :Battle Sub
-ArmorClass :subs
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllorc.png)
+ArmorClass :subs
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -1,9 +1,10 @@
 #Grim Reaper
 #####Also Known As: armrecl
 Description :Ressurection Sub
-ArmorClass :subs
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrecl.png)
+ArmorClass :subs
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

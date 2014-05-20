@@ -1,9 +1,10 @@
 #Repas
 #####Also Known As: cormin
 Description :Air Mine Layer
-ArmorClass :unclassed_air
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormin.png)
+ArmorClass :unclassed_air
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

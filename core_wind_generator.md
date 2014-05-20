@@ -1,9 +1,10 @@
 #UPG Wind Generator
 #####Also Known As: core_wind_generator
 Description :Produces Energy
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_wind_generator.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

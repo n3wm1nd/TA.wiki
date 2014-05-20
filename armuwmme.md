@@ -1,9 +1,10 @@
 #Underwater Moho Mine
 #####Also Known As: armuwmme
 Description :Advanced Metal Extractor / Storage
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmme.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

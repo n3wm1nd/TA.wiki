@@ -1,9 +1,10 @@
 #Air Repair Pad
 #####Also Known As: armasp
 Description :Automatically Repairs Aircraft
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armasp.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

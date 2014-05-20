@@ -1,9 +1,10 @@
 #Black Hydra
 #####Also Known As: corblackhy
 Description :Flagship
-ArmorClass :experimental_ships
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corblackhy.png)
+ArmorClass :experimental_ships
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

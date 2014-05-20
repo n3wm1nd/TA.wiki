@@ -1,9 +1,10 @@
 #Fred
 #####Also Known As: corfred
 Description :Advanced T1 Amphibious Construction Vehicle
-ArmorClass :default
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfred.png)
+ArmorClass :default
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

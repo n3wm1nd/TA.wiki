@@ -1,9 +1,10 @@
 #Vanguard
 #####Also Known As: armshock
 Description :All-Terrain Heavy Plasma Cannon
-ArmorClass :experimental_land
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)
+ArmorClass :experimental_land
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
