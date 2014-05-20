@@ -2,6 +2,7 @@
 #####Also Known As: armraven1
 Description :Rocket Kbot
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: armfido
 Description :Mortar/Skirmish Kbot
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfido.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

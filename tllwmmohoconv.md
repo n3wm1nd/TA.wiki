@@ -2,6 +2,7 @@
 #####Also Known As: tllwmmohoconv
 Description :Converts upto 1000 Energy into Metal
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllwmmohoconv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

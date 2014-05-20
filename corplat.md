@@ -2,6 +2,7 @@
 #####Also Known As: corplat
 Description :Builds Seaplanes
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corplat.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

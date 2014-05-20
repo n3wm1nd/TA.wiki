@@ -2,6 +2,7 @@
 #####Also Known As: arm_big_bertha
 Description :Long Range EMP Paralizer
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/arm_big_bertha.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: ametalmakerlvl1
 Description :Converts upto 200 Energy to Metal
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ametalmakerlvl1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

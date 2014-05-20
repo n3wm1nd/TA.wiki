@@ -2,6 +2,7 @@
 #####Also Known As: akmech
 Description :AK X-1 General Heavy Assault Vengence
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/akmech.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

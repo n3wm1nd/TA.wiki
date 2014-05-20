@@ -2,6 +2,7 @@
 #####Also Known As: tllck
 Description :Tech Level 1
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllck.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

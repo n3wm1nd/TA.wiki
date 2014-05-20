@@ -2,6 +2,7 @@
 #####Also Known As: cahpns
 Description :Builds T2 Hovercraft - Naval Series
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cahpns.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: armsl
 Description :Assault Transport
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsl.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

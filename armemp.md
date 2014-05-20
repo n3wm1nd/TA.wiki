@@ -2,6 +2,7 @@
 #####Also Known As: armemp
 Description :EMP Missile Launcher
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armemp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

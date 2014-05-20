@@ -2,6 +2,7 @@
 #####Also Known As: armflash
 Description :Fast Assault Tank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflash.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: armmship
 Description :Cruise Missile Ship
  
+ArmorClass :ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmship.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

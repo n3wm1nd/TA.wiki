@@ -2,6 +2,7 @@
 #####Also Known As: corbt
 Description :Heavy Weapons Platform
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

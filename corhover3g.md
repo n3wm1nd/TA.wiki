@@ -2,6 +2,7 @@
 #####Also Known As: corhover3g
 Description :Heavy Laser Hovercraft
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhover3g.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: armfnanotc2
 Description :Repairs and builds in large radius
  
+ArmorClass :nanos
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfnanotc2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

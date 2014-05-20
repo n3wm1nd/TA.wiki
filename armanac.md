@@ -2,6 +2,7 @@
 #####Also Known As: armanac
 Description :Hovertank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanac.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

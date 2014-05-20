@@ -2,6 +2,7 @@
 #####Also Known As: armses
 Description :Increases Energy Storage (1M)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armses.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

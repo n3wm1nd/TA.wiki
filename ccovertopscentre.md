@@ -2,6 +2,7 @@
 #####Also Known As: ccovertopscentre
 Description :Produces T4 Con
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ccovertopscentre.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

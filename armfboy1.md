@@ -2,6 +2,7 @@
 #####Also Known As: armfboy1
 Description :Very Heavy Plasma Kbot (heavy boost)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

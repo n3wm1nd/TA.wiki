@@ -2,6 +2,7 @@
 #####Also Known As: armorco
 Description :Experimental Assault Kbot
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

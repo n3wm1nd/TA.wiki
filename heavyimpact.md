@@ -2,6 +2,7 @@
 #####Also Known As: heavyimpact
 Description :Heavy Artillery Mech
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/heavyimpact.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

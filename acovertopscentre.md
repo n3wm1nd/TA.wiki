@@ -2,6 +2,7 @@
 #####Also Known As: acovertopscentre
 Description :Builds T4 Con
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/acovertopscentre.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

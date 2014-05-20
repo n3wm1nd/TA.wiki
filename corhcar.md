@@ -2,6 +2,7 @@
 #####Also Known As: corhcar
 Description :Command Carrier
  
+ArmorClass :experimental_ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: cormena
 Description :All-Terrain Long Range Plasma Cannon Kbot
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

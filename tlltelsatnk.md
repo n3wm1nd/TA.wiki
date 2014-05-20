@@ -2,6 +2,7 @@
 #####Also Known As: tlltelsatnk
 Description :Telsa Assault Tank
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltelsatnk.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

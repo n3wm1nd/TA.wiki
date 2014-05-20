@@ -2,6 +2,7 @@
 #####Also Known As: armgate2
 Description :Small Plasma Deflector
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate2.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: corack
 Description :Tech Level 2
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corack.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: tlltorpp
 Description :Torpedo Bomber
  
+ArmorClass :bombers
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: corflak
 Description :Anti-Air Flak Gun
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflak.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

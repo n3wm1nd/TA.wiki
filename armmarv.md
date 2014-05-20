@@ -2,6 +2,7 @@
 #####Also Known As: armmarv
 Description :Advanced T1  Amphibious Construction Vehicle
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmarv.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

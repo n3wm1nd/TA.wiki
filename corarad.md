@@ -2,6 +2,7 @@
 #####Also Known As: corarad
 Description :Long-Range Radar
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corarad.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

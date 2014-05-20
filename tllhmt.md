@@ -2,6 +2,7 @@
 #####Also Known As: tllhmt
 Description :Long-Range Anti-Air Tower
  
+ArmorClass :bomb_resistant
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhmt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

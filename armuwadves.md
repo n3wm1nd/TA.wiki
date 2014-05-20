@@ -2,6 +2,7 @@
 #####Also Known As: armuwadves
 Description :Increases Energy Storage (75000)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwadves.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

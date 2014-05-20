@@ -2,6 +2,7 @@
 #####Also Known As: armpaspd
 Description :Paralysis Sniper
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

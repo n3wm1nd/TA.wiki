@@ -2,6 +2,7 @@
 #####Also Known As: armamspd
 Description :All-Terrain Battle Amphibious Kbot
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamspd.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

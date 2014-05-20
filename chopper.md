@@ -2,6 +2,7 @@
 #####Also Known As: chopper
 Description :Heavy Helicopter Gunship
  
+ArmorClass :flak_resistant
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/chopper.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

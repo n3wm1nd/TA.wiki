@@ -2,6 +2,7 @@
 #####Also Known As: corfnanotc
 Description :Repairs and builds in large radius
  
+ArmorClass :nanos
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfnanotc.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

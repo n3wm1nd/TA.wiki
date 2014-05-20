@@ -2,6 +2,7 @@
 #####Also Known As: armtys
 Description :Land Attack Helicopter
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtys.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: ashipyardlvl3
 Description :Produces AeroShips
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ashipyardlvl3.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

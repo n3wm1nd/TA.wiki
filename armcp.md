@@ -2,6 +2,7 @@
 #####Also Known As: armcp
 Description :Produces Helicopters
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

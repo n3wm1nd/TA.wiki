@@ -2,6 +2,7 @@
 #####Also Known As: corboucher
 Description :Anti Experimental Cannon
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corboucher.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

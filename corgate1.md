@@ -2,6 +2,7 @@
 #####Also Known As: corgate1
 Description :Long Range Plasma Deflector
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

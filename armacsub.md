@@ -2,6 +2,7 @@
 #####Also Known As: armacsub
 Description :Tech Level 2
  
+ArmorClass :subs
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacsub.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

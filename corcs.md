@@ -2,6 +2,7 @@
 #####Also Known As: corcs
 Description :Tech Level 1
  
+ArmorClass :ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcs.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

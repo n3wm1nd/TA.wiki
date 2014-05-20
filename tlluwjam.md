@@ -2,6 +2,7 @@
 #####Also Known As: tlluwjam
 Description :Sonar Jammer
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwjam.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

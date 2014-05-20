@@ -2,6 +2,7 @@
 #####Also Known As: tllhtcb
 Description :Tech Level 3
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcb.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

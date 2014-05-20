@@ -2,6 +2,7 @@
 #####Also Known As: cormakr
 Description :Converts upto 64 Energy to Metal
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormakr.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

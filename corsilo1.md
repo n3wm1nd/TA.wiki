@@ -2,6 +2,7 @@
 #####Also Known As: corsilo1
 Description :Advanced Nuclear ICBM Launcher
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

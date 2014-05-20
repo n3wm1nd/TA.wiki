@@ -2,6 +2,7 @@
 #####Also Known As: corint1
 Description :Heavy Long Range Plasma Cannon
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

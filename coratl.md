@@ -2,6 +2,7 @@
 #####Also Known As: coratl
 Description :Advanced Torpedo Launcher
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

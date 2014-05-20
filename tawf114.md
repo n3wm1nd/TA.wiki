@@ -2,6 +2,7 @@
 #####Also Known As: tawf114
 Description :Heavy Missile Tank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf114.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

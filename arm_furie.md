@@ -2,6 +2,7 @@
 #####Also Known As: arm_furie
 Description :The Legendary Kbot
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/arm_furie.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

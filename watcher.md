@@ -2,6 +2,7 @@
 #####Also Known As: watcher
 Description :Batlefield Radar and Sonar Hovercraft
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/watcher.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -16,7 +17,7 @@ Description :Batlefield Radar and Sonar Hovercraft
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|1600|1240|2.9296875|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

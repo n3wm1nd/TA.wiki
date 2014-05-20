@@ -2,6 +2,7 @@
 #####Also Known As: armfav
 Description :Light Scout Vehicle
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfav.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

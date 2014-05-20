@@ -2,6 +2,7 @@
 #####Also Known As: shrike
 Description :Stealth Fighter
  
+ArmorClass :fighters
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shrike.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

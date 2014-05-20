@@ -2,6 +2,7 @@
 #####Also Known As: armwin
 Description :Produces Energy
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwin.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

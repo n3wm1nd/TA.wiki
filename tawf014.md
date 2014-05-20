@@ -2,6 +2,7 @@
 #####Also Known As: tawf014
 Description :Very Heavy Missile Tank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

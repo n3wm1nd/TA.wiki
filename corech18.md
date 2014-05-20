@@ -2,6 +2,7 @@
 #####Also Known As: corech18
 Description :Unlock's Advanced Units
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

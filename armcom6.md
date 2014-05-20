@@ -2,6 +2,7 @@
 #####Also Known As: armcom6
 Description :Commander
  
+ArmorClass :commanders
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom6.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

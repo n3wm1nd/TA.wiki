@@ -2,6 +2,7 @@
 #####Also Known As: armllt
 Description :Light Laser Tower
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

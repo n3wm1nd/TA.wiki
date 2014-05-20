@@ -2,6 +2,7 @@
 #####Also Known As: armpeep
 Description :Scout Plane
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

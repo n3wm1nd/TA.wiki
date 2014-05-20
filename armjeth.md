@@ -2,6 +2,7 @@
 #####Also Known As: armjeth
 Description :Amphibious Anti-air Kbot
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjeth.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

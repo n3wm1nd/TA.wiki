@@ -2,6 +2,7 @@
 #####Also Known As: abuilderlvl1
 Description :Combat Engineer
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

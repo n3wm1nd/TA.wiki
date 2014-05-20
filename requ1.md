@@ -2,6 +2,7 @@
 #####Also Known As: requ1
 Description :Tactical Mobile Nuclear Tank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: tllacs
 Description :Tech Level 2
  
+ArmorClass :ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacs.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: cormine1
 Description :Light Mine
  
+ArmorClass :mines
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

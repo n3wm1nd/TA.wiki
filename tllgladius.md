@@ -2,6 +2,7 @@
 #####Also Known As: tllgladius
 Description :Fast Scout Vehicle
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgladius.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

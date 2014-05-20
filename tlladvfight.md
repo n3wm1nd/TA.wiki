@@ -2,6 +2,7 @@
 #####Also Known As: tlladvfight
 Description :Stealth Fighter
  
+ArmorClass :fighters
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladvfight.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

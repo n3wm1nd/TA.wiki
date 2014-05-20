@@ -2,6 +2,7 @@
 #####Also Known As: armsubk
 Description :Submarine Killer
  
+ArmorClass :subs
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsubk.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

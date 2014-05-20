@@ -2,6 +2,7 @@
 #####Also Known As: ananotower
 Description :Hardened Nanotower
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

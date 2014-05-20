@@ -2,6 +2,7 @@
 #####Also Known As: tlldemon
 Description :Heavy Prototype Anti-Kbot Assault Tank
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldemon.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: armmex
 Description :Extracts Metal
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

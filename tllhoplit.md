@@ -2,6 +2,7 @@
 #####Also Known As: tllhoplit
 Description :Anti-Air Rocket Tank
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhoplit.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

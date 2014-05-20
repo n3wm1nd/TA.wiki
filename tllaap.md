@@ -2,6 +2,7 @@
 #####Also Known As: tllaap
 Description :Produces T2 Aircraft
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaap.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

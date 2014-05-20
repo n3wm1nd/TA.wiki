@@ -2,6 +2,7 @@
 #####Also Known As: cmortor
 Description :Range Mortar Cannon
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmortor.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

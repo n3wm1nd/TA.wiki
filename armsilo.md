@@ -2,6 +2,7 @@
 #####Also Known As: armsilo
 Description :Nuclear ICBM Launcher
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

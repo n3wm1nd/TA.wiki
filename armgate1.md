@@ -2,6 +2,7 @@
 #####Also Known As: armgate1
 Description :Long Range Plasma Deflector
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

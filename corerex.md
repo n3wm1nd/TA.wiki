@@ -2,6 +2,7 @@
 #####Also Known As: corerex
 Description :All-Terrain Assault Tank
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerex.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

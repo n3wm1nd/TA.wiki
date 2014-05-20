@@ -2,6 +2,7 @@
 #####Also Known As: tawf015
 Description :Anti-Air/Universal Gunship
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf015.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

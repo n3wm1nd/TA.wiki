@@ -2,6 +2,7 @@
 #####Also Known As: armraz1
 Description :Very Heavy Battle Mech
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

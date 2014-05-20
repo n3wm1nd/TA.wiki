@@ -2,6 +2,7 @@
 #####Also Known As: tllmstor
 Description :Increases Metal Storage (4000)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmstor.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

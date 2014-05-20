@@ -2,6 +2,7 @@
 #####Also Known As: abuilderlvl3
 Description :Cruiser
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl3.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

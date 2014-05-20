@@ -2,6 +2,7 @@
 #####Also Known As: decade
 Description :Corvette
  
+ArmorClass :ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/decade.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

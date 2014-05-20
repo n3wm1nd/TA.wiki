@@ -2,6 +2,7 @@
 #####Also Known As: cornanotc3
 Description :Repairs and builds in large radius
  
+ArmorClass :nanos
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc3.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

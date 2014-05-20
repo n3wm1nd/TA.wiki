@@ -2,6 +2,7 @@
 #####Also Known As: corfav
 Description :Light Scout Vehicle
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfav.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

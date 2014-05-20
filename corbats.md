@@ -2,6 +2,7 @@
 #####Also Known As: corbats
 Description :Battleship
  
+ArmorClass :ships
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbats.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

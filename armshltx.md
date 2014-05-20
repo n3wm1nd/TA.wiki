@@ -2,6 +2,7 @@
 #####Also Known As: armshltx
 Description :Produces Heavy T3 Units
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

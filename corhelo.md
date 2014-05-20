@@ -2,6 +2,7 @@
 #####Also Known As: corhelo
 Description :Scout helicopter
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhelo.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

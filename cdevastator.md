@@ -2,6 +2,7 @@
 #####Also Known As: cdevastator
 Description :Hero (Core)
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cdevastator.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

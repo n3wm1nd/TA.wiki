@@ -2,6 +2,7 @@
 #####Also Known As: hllt
 Description :Anti-Swarm Double LLT
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

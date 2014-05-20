@@ -2,6 +2,7 @@
 #####Also Known As: corcsa
 Description :Tech Level 2
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcsa.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: corkarg
 Description :All-Terrain Assault Mech
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

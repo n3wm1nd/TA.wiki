@@ -2,6 +2,7 @@
 #####Also Known As: corlevlr
 Description :Riot Tank
  
+ArmorClass :raider_resistant
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlevlr.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

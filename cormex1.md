@@ -2,6 +2,7 @@
 #####Also Known As: cormex1
 Description :Overcharged Metal Extractor, Amphibious
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

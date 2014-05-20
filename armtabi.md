@@ -2,6 +2,7 @@
 #####Also Known As: armtabi
 Description :Total Annihilation TSAR bomber (ARMS)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtabi.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

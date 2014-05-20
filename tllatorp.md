@@ -2,6 +2,7 @@
 #####Also Known As: tllatorp
 Description :Torpedo & Depth Charge Launcher
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllatorp.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

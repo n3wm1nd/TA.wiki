@@ -2,6 +2,7 @@
 #####Also Known As: coruwadves
 Description :Increases Energy Storage (64000)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadves.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

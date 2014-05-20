@@ -2,6 +2,7 @@
 #####Also Known As: tllmex
 Description :Extracts Metal
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmex.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

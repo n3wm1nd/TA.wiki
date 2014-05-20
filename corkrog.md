@@ -2,6 +2,7 @@
 #####Also Known As: corkrog
 Description :Experimental Assault Kbot
  
+ArmorClass :experimental_land
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

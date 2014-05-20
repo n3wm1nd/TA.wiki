@@ -2,6 +2,7 @@
 #####Also Known As: tllasy
 Description :Produces T2 Ships
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllasy.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: corsent
 Description :Anti-Air Flak Vehicle
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsent.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: cormine7
 Description :Singularity Bomb
  
+ArmorClass :mines
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine7.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

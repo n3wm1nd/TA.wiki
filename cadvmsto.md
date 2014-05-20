@@ -2,6 +2,7 @@
 #####Also Known As: cadvmsto
 Description :Increase Metal Storage (100000)
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cadvmsto.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

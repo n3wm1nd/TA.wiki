@@ -2,6 +2,7 @@
 #####Also Known As: armsam1
 Description :Missile Truck
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsam1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

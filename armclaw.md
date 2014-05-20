@@ -2,6 +2,7 @@
 #####Also Known As: armclaw
 Description :Pop-Up Lightning Turret
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armclaw.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

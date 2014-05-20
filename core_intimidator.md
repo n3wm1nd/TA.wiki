@@ -2,6 +2,7 @@
 #####Also Known As: core_intimidator
 Description :Long Range EMP Paralizer
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_intimidator.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

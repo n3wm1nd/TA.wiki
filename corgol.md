@@ -2,6 +2,7 @@
 #####Also Known As: corgol
 Description :Very Heavy Assault Tank
  
+ArmorClass :raider_resistant
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

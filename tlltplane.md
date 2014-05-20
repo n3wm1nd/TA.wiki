@@ -2,6 +2,7 @@
 #####Also Known As: tlltplane
 Description :Air Transport
  
+ArmorClass :unclassed_air
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltplane.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -2,6 +2,7 @@
 #####Also Known As: corrl1
 Description :Boosted Anti-Air Tower
  
+ArmorClass :default
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

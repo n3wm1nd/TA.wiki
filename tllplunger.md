@@ -2,6 +2,7 @@
 #####Also Known As: tllplunger
 Description :Submarine
  
+ArmorClass :subs
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllplunger.png)
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
