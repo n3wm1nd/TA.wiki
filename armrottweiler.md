@@ -16,7 +16,7 @@ Description :Medium Combat Riot Tank
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.16015625|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -16,7 +16,7 @@ Description :Anti T3/T4 Sniper Kbot
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|8.0859375|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

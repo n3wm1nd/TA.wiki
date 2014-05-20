@@ -16,4 +16,4 @@ Description :Early Warning System
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|2100|0|7.96875|0|0|

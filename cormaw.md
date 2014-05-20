@@ -16,7 +16,7 @@ Description :Pop-Up Flamethrower Turret
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.9453125|8|0|
 #### Weapons 1
 ####Weapon Name : FlameThrower
 | Range | Aoe | Reload | Burst | Projectiles |

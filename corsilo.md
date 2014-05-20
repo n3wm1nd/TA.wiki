@@ -16,7 +16,7 @@ Description :Nuclear ICBM Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|50|0|5.33203125|0|0|
 #### Weapons 1
 ####Weapon Name : CoreNuclearMissile
 | Range | Aoe | Reload | Burst | Projectiles |

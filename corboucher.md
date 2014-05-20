@@ -16,7 +16,7 @@ Description :Anti Experimental Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|23.4375|0|0|
 #### Weapons 1
 ####Weapon Name : Cartouche Aluminium
 | Range | Aoe | Reload | Burst | Projectiles |

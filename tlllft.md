@@ -16,7 +16,7 @@ Description :Blazing Flame Tower
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|5.859375|0|0|
 #### Weapons 1
 ####Weapon Name : FlameThrower
 | Range | Aoe | Reload | Burst | Projectiles |

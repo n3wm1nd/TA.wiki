@@ -16,4 +16,4 @@ Description :Increases Energy & Metal Storage [250000/50000
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|2.4609375|0|0|

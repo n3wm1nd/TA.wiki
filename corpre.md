@@ -16,7 +16,7 @@ Description :Very Heavy Anti-Air Flak Gun
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|1000|0|7.8125|0|0|
 #### Weapons 1
 ####Weapon Name : AdvancedFlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |

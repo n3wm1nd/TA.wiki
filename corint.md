@@ -16,7 +16,7 @@ Description :Long Range Plasma Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|3.19921875|0|0|
 #### Weapons 1
 ####Weapon Name : IntimidatorCannon
 | Range | Aoe | Reload | Burst | Projectiles |

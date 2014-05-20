@@ -16,7 +16,7 @@ Description :Pop-Up Sabot Battery
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|6.3984375|0|0|
 #### Weapons 1
 ####Weapon Name : Sabot
 | Range | Aoe | Reload | Burst | Projectiles |

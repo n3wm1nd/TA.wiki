@@ -16,7 +16,7 @@ Description :Long-Range Missile Tower
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|9.375|0|0|
 #### Weapons 1
 ####Weapon Name : ADVSAM
 | Range | Aoe | Reload | Burst | Projectiles |

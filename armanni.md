@@ -16,7 +16,7 @@ Description :Tachyon Accelerator
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|1500|0|9.140625|0|0|
 #### Weapons 1
 ####Weapon Name : ATA
 | Range | Aoe | Reload | Burst | Projectiles |

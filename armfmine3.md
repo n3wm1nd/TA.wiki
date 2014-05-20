@@ -16,7 +16,7 @@ Description :Heavy Mine - Naval Series
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|0.9140625|0|0|
 #### Weapons 1
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

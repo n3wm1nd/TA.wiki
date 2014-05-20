@@ -16,7 +16,7 @@ Description :Heavy Rocket Defense Weapon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.6875|0|0|
 #### Weapons 1
 ####Weapon Name : Tachyon Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

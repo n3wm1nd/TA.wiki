@@ -16,7 +16,7 @@ Description :Energy weapon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|650|0|7.96875|0|0|
 #### Weapons 1
 ####Weapon Name : ATAD
 | Range | Aoe | Reload | Burst | Projectiles |

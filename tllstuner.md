@@ -16,7 +16,7 @@ Description :Stuner Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.8046875|0|0|
 #### Weapons 1
 ####Weapon Name : Stuner Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

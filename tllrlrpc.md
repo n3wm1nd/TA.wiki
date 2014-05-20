@@ -16,7 +16,7 @@ Description :Rapid-Fire Long Range Laser Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|2.4609375|0|0|
 #### Weapons 1
 ####Weapon Name : Ultra lightning Weapon2
 | Range | Aoe | Reload | Burst | Projectiles |

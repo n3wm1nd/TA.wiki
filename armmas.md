@@ -16,7 +16,7 @@ Description :Deep Core Metal Extractor, Amphibious
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|3.7734375|0|0|
 #### Weapons 1
 ####Weapon Name : ExtractorShield
 | Range | Aoe | Reload | Burst | Projectiles |

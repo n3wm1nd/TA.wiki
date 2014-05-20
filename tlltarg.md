@@ -16,4 +16,4 @@ Description :Automatic Targeting, Very Long Range Radar/Sonar
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|5800|4800|1.2890625|0|0|

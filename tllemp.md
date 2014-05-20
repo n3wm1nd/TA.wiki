@@ -16,7 +16,7 @@ Description :Long range EMP Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.1015625|0|0|
 #### Weapons 1
 ####Weapon Name : EMPMissile
 | Range | Aoe | Reload | Burst | Projectiles |

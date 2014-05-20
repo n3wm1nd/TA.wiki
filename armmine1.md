@@ -16,7 +16,7 @@ Description :Light Mine
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|0.97499996423721|0|0|
 #### Weapons 1
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

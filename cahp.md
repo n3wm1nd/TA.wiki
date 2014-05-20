@@ -16,4 +16,4 @@ Description :Builds T2 Hovercraft
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|50|0|2.578125|0|0|

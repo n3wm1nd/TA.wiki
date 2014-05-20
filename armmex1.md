@@ -16,4 +16,4 @@ Description :Overcharged Metal Extractor, Amphibious
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|3.19921875|0|0|

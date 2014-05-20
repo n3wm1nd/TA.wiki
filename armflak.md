@@ -16,7 +16,7 @@ Description :Anti-Air Flak Gun
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|7.8125|0|0|
 #### Weapons 1
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -16,7 +16,7 @@ Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|3.515625|0|0|
 #### Weapons 1
 ####Weapon Name : Ion Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

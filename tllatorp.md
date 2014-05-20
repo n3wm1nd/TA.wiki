@@ -16,7 +16,7 @@ Description :Torpedo & Depth Charge Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|750|1.7578125|0|0|
 #### Weapons 1
 ####Weapon Name : Torpedo Launcher
 | Range | Aoe | Reload | Burst | Projectiles |

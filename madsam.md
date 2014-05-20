@@ -16,7 +16,7 @@ Description :Hardened Missile Battery
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|8.0078125|0|0|
 #### Weapons 1
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |

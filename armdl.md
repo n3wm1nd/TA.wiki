@@ -16,7 +16,7 @@ Description :Depthcharge Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|515|7.23046875|0|0|
 #### Weapons 1
 ####Weapon Name : DepthCharge
 | Range | Aoe | Reload | Burst | Projectiles |

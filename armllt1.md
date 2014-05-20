@@ -16,7 +16,7 @@ Description :Boosted Light Laser Tower
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|6.9609375|0|0|
 #### Weapons 1
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |

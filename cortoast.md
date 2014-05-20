@@ -16,7 +16,7 @@ Description :Heavy Plasma Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|4.875|0|0|
 #### Weapons 1
 ####Weapon Name : PopupCannon
 | Range | Aoe | Reload | Burst | Projectiles |

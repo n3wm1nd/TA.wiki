@@ -16,7 +16,7 @@ Description :Dark Matter Cannon
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|17.578125|0|0|
 #### Weapons 1
 ####Weapon Name : Dark Matter Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

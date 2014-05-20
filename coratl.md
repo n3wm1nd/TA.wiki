@@ -16,7 +16,7 @@ Description :Advanced Torpedo Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|0|6.85546875|0|0|
 #### Weapons 1
 ####Weapon Name : LongRangeTorpedo
 | Range | Aoe | Reload | Burst | Projectiles |

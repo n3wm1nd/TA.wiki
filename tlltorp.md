@@ -16,7 +16,7 @@ Description :Torpedo Launcher
 ## Sensors
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0|0|0|
+|0|450|1.7578125|0|0|
 #### Weapons 1
 ####Weapon Name : Level1TorpedoLauncher
 | Range | Aoe | Reload | Burst | Projectiles |
