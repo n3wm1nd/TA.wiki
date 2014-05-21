@@ -8,12 +8,9 @@ Description :Commander
 ArmorClass :commanders
  
 ## Provided Tech
-Tech :- battle commander
- 
-Tech :- assault commander
- 
-Tech :- star commander
- 
+Tech :- battle commander 
+Tech :- assault commander 
+Tech :- star commander 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

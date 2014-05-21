@@ -8,8 +8,7 @@ Description :Blazing Flame Tower
 ArmorClass :flamethrowers
  
 ## Required Tech
-Tech :- assault commander
- 
+Tech :- assault commander 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

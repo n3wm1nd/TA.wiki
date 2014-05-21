@@ -8,8 +8,7 @@ Description :Fusilage Combat Tank
 ArmorClass :default
  
 ## Required Tech
-Tech :- advanced t1 unit research centre
- 
+Tech :- advanced t1 unit research centre 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

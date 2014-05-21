@@ -8,8 +8,7 @@ Description :Armored Mobile Blaster
 ArmorClass :experimental_land
  
 ## Required Tech
-Tech :- advanced t3 unit research centre
- 
+Tech :- advanced t3 unit research centre 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
