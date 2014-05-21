@@ -7,6 +7,7 @@ Description :Increases Energy Storage (1.1M)
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

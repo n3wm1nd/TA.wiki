@@ -7,6 +7,7 @@ Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

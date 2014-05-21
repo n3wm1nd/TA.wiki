@@ -7,6 +7,7 @@ Description :Hardened Nanotower
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -7,6 +7,9 @@ Description :Heavy Laser Tank
  
 ArmorClass :default
  
+## Required Tech
+Tech :- advanced t2 unit research centre
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

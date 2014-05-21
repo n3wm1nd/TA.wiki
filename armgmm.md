@@ -7,6 +7,7 @@ Description :Safe Geothermal Powerplant
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -7,6 +7,7 @@ Description :Stealthy Minelayer/Minesweeper
  
 ArmorClass :minelayers
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

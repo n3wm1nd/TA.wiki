@@ -7,6 +7,7 @@ Description :Bomb-Resistant Medium-Range Missile Battery
  
 ArmorClass :bomb_resistant
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

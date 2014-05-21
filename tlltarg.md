@@ -7,6 +7,7 @@ Description :Automatic Targeting, Very Long Range Radar/Sonar
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

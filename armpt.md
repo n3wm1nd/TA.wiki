@@ -7,6 +7,7 @@ Description :Scout Boat/Light Anti-Air Ship
  
 ArmorClass :ships
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

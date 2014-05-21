@@ -7,6 +7,7 @@ Description :Skirmish Kbot (Combat Auto-Repair)
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -7,6 +7,7 @@ Description :Cruise Missile Ship
  
 ArmorClass :ships
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

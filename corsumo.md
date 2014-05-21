@@ -7,6 +7,7 @@ Description :Heavily Armored Assault Kbot
  
 ArmorClass :raider_resistant
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

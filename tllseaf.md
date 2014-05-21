@@ -7,6 +7,7 @@ Description :Seaplane Fighter
  
 ArmorClass :fighters
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -7,6 +7,7 @@ Description :Medium Riot Tank
  
 ArmorClass :raider_resistant
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

@@ -7,6 +7,7 @@ Description :Heavy Helicopter Gunship
  
 ArmorClass :flak_resistant
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

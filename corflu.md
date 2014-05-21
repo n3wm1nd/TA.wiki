@@ -7,6 +7,7 @@ Description :Total Annihilation TSAR Bomber (CORE)
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |

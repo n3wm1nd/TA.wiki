@@ -7,6 +7,7 @@ Description :Enhanced Radar Targeting, more facilities enhance accuracy
  
 ArmorClass :default
  
+ 
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
