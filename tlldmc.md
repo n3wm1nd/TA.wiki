@@ -8,7 +8,8 @@ Description :Dark Matter Cannon
 ArmorClass :default
  
 ## Required Tech
-Tech :- star commander 
+Tech :- star commander
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

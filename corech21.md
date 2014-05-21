@@ -8,9 +8,12 @@ Description :Unlock's Advanced Units
 ArmorClass :default
  
 ## Provided Tech
-Tech :- advanced t1 unit research centre 
-Tech :- advanced t2 unit research centre 
-Tech :- advanced t3 unit research centre 
+Tech :- advanced t1 unit research centre
+ 
+Tech :- advanced t2 unit research centre
+ 
+Tech :- advanced t3 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
