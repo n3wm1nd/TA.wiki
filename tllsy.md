@@ -26,6 +26,19 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|210|210|210|210|210|128|
+###Can Build
+![tllcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcs.png)  [[tllcs]]
+ 
+![tllplunger](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllplunger.png)  [[tllplunger]]
+ 
+![tllotter](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllotter.png)  [[tllotter]]
+ 
+![tllboat2](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllboat2.png)  [[tllboat2]]
+ 
+![tllviolator](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllviolator.png)  [[tllviolator]]
+ 
+![tllambassador](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllambassador.png)  [[tllambassador]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

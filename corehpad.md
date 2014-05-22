@@ -26,6 +26,15 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|190|190|190|190|190|128|
+###Can Build
+![corhelo](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhelo.png)  [[corhelo]]
+ 
+![armtys](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtys.png)  [[armtys]]
+ 
+![chopper](https://github.com/n3wm1nd/TA/raw/master/unitpics/chopper.png)  [[chopper]]
+ 
+![apache](https://github.com/n3wm1nd/TA/raw/master/unitpics/apache.png)  [[apache]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

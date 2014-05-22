@@ -26,6 +26,15 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|100|100|100|100|100|128|
+###Can Build
+![armsh175](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsh175.png)  [[armsh175]]
+ 
+![ferret](https://github.com/n3wm1nd/TA/raw/master/unitpics/ferret.png)  [[ferret]]
+ 
+![armah256](https://github.com/n3wm1nd/TA/raw/master/unitpics/armah256.png)  [[armah256]]
+ 
+![smasher](https://github.com/n3wm1nd/TA/raw/master/unitpics/smasher.png)  [[smasher]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

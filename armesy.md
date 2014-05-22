@@ -26,6 +26,17 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![armtrmph](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtrmph.png)  [[armtrmph]]
+ 
+![armhcar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhcar.png)  [[armhcar]]
+ 
+![aseadragon](https://github.com/n3wm1nd/TA/raw/master/unitpics/aseadragon.png)  [[aseadragon]]
+ 
+![uppercut](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)  [[uppercut]]
+ 
+![armbc](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)  [[armbc]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

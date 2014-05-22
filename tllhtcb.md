@@ -26,6 +26,13 @@ ArmorClass :experimental_land
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |197|false|320|320|320|320|320|197|
+###Can Build
+![tllmegacoldfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmegacoldfus.png)  [[tllmegacoldfus]]
+ 
+![tllgate1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgate1.png)  [[tllgate1]]
+ 
+![tlldb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldb.png)  [[tlldb]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

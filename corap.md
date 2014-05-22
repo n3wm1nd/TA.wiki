@@ -26,6 +26,23 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|250|250|250|250|250|128|
+###Can Build
+![corca](https://github.com/n3wm1nd/TA/raw/master/unitpics/corca.png)  [[corca]]
+ 
+![corfink](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfink.png)  [[corfink]]
+ 
+![corveng](https://github.com/n3wm1nd/TA/raw/master/unitpics/corveng.png)  [[corveng]]
+ 
+![corshad](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshad.png)  [[corshad]]
+ 
+![corvalk](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvalk.png)  [[corvalk]]
+ 
+![bladew](https://github.com/n3wm1nd/TA/raw/master/unitpics/bladew.png)  [[bladew]]
+ 
+![corfiend](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfiend.png)  [[corfiend]]
+ 
+![corfalc](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfalc.png)  [[corfalc]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

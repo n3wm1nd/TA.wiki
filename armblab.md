@@ -26,6 +26,25 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|200|200|200|200|200|128|
+###Can Build
+![armcspid](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcspid.png)  [[armcspid]]
+ 
+![armrezspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrezspd.png)  [[armrezspd]]
+ 
+![armflspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflspd.png)  [[armflspd]]
+ 
+![armpaspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png)  [[armpaspd]]
+ 
+![armamspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamspd.png)  [[armamspd]]
+ 
+![cortermite](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortermite.png)  [[cortermite]]
+ 
+![cormena](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png)  [[cormena]]
+ 
+![corroach](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)  [[corroach]]
+ 
+![corsktl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)  [[corsktl]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

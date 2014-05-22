@@ -26,6 +26,47 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |112|false|150|150|150|150|150|112|
+###Can Build
+![armsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png)  [[armsolar]]
+ 
+![armmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex.png)  [[armmex]]
+ 
+![armalab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armalab.png)  [[armalab]]
+ 
+![armnanotc](https://github.com/n3wm1nd/TA/raw/master/unitpics/armnanotc.png)  [[armnanotc]]
+ 
+![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
+ 
+![armveil](https://github.com/n3wm1nd/TA/raw/master/unitpics/armveil.png)  [[armveil]]
+ 
+![armfort](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfort.png)  [[armfort]]
+ 
+![armarad](https://github.com/n3wm1nd/TA/raw/master/unitpics/armarad.png)  [[armarad]]
+ 
+![armmine2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine2.png)  [[armmine2]]
+ 
+![tawf001](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf001.png)  [[tawf001]]
+ 
+![armpb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)  [[armpb]]
+ 
+![armanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)  [[armanni]]
+ 
+![armamb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)  [[armamb]]
+ 
+![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
+ 
+![armflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflak.png)  [[armflak]]
+ 
+![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
+ 
+![armck](https://github.com/n3wm1nd/TA/raw/master/unitpics/armck.png)  [[armck]]
+ 
+![armfast](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfast.png)  [[armfast]]
+ 
+![armfboy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy.png)  [[armfboy]]
+ 
+![armsnipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsnipe.png)  [[armsnipe]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

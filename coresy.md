@@ -26,6 +26,15 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![cortyrnt](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortyrnt.png)  [[cortyrnt]]
+ 
+![corhcar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png)  [[corhcar]]
+ 
+![uppercut](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)  [[uppercut]]
+ 
+![corblackhy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corblackhy.png)  [[corblackhy]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

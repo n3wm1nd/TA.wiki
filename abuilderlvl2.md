@@ -26,6 +26,21 @@ ArmorClass :unclassed_air
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |100|false|100|100|100|100|100|100|
+###Can Build
+![armamaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamaker.png)  [[armamaker]]
+ 
+![armawin](https://github.com/n3wm1nd/TA/raw/master/unitpics/armawin.png)  [[armawin]]
+ 
+![armmex1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex1.png)  [[armmex1]]
+ 
+![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
+ 
+![armlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlightfus.png)  [[armlightfus]]
+ 
+![armatidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatidal.png)  [[armatidal]]
+ 
+![armuwlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwlightfus.png)  [[armuwlightfus]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -35,6 +35,63 @@ ArmorClass :commanders
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |137|false|350|350|350|350|350|137|
+###Can Build
+![corsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsolar.png)  [[corsolar]]
+ 
+![cortide](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortide.png)  [[cortide]]
+ 
+![corwin](https://github.com/n3wm1nd/TA/raw/master/unitpics/corwin.png)  [[corwin]]
+ 
+![cormstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormstor.png)  [[cormstor]]
+ 
+![corestor](https://github.com/n3wm1nd/TA/raw/master/unitpics/corestor.png)  [[corestor]]
+ 
+![coruwms](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwms.png)  [[coruwms]]
+ 
+![coruwes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwes.png)  [[coruwes]]
+ 
+![cormex](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex.png)  [[cormex]]
+ 
+![coruwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmex.png)  [[coruwmex]]
+ 
+![coramaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramaker.png)  [[coramaker]]
+ 
+![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
+ 
+![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
+ 
+![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
+ 
+![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
+ 
+![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
+ 
+![corrad](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad.png)  [[corrad]]
+ 
+![corsonar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsonar.png)  [[corsonar]]
+ 
+![cordrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)  [[cordrag]]
+ 
+![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
+ 
+![corllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt.png)  [[corllt]]
+ 
+![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
+ 
+![corrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl.png)  [[corrl]]
+ 
+![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
+ 
+![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
+ 
+![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
+ 
+![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
+ 
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

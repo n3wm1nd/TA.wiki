@@ -26,6 +26,31 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![armaca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaca.png)  [[armaca]]
+ 
+![abuilderlvl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl1.png)  [[abuilderlvl1]]
+ 
+![armmin](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmin.png)  [[armmin]]
+ 
+![armbrawl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrawl.png)  [[armbrawl]]
+ 
+![armpnix](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpnix.png)  [[armpnix]]
+ 
+![armlance](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlance.png)  [[armlance]]
+ 
+![armhawk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhawk.png)  [[armhawk]]
+ 
+![armawac](https://github.com/n3wm1nd/TA/raw/master/unitpics/armawac.png)  [[armawac]]
+ 
+![armdfly](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdfly.png)  [[armdfly]]
+ 
+![blade](https://github.com/n3wm1nd/TA/raw/master/unitpics/blade.png)  [[blade]]
+ 
+![corgripn](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgripn.png)  [[corgripn]]
+ 
+![armcybr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png)  [[armcybr]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

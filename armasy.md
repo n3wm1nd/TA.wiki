@@ -26,6 +26,29 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|600|600|600|600|600|128|
+###Can Build
+![armacsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacsub.png)  [[armacsub]]
+ 
+![armrecl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrecl.png)  [[armrecl]]
+ 
+![armmls](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmls.png)  [[armmls]]
+ 
+![armsubk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsubk.png)  [[armsubk]]
+ 
+![tawf009](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf009.png)  [[tawf009]]
+ 
+![armaas](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaas.png)  [[armaas]]
+ 
+![armcrus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrus.png)  [[armcrus]]
+ 
+![armbats](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbats.png)  [[armbats]]
+ 
+![armmship](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmship.png)  [[armmship]]
+ 
+![armcarry](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcarry.png)  [[armcarry]]
+ 
+![armsjam](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsjam.png)  [[armsjam]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

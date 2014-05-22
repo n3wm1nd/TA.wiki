@@ -26,6 +26,21 @@ ArmorClass :unclassed_air
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |100|false|100|100|100|100|100|100|
+###Can Build
+![coramaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramaker.png)  [[coramaker]]
+ 
+![corawin](https://github.com/n3wm1nd/TA/raw/master/unitpics/corawin.png)  [[corawin]]
+ 
+![cormex1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex1.png)  [[cormex1]]
+ 
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
+![corlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlightfus.png)  [[corlightfus]]
+ 
+![coratidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratidal.png)  [[coratidal]]
+ 
+![coruwlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwlightfus.png)  [[coruwlightfus]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

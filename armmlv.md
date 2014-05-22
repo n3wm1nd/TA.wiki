@@ -26,6 +26,15 @@ ArmorClass :minelayers
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |38|false|40|40|40|40|40|38|
+###Can Build
+![armmine1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine1.png)  [[armmine1]]
+ 
+![armmine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine3.png)  [[armmine3]]
+ 
+![armdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdrag.png)  [[armdrag]]
+ 
+![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

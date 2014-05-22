@@ -35,6 +35,9 @@ Tech :- advanced t4 unit research centre
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|160|160|160|160|160|128|
+###Can Build
+![cbuilderlvl3](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl3.png)  [[cbuilderlvl3]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

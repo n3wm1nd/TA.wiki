@@ -26,6 +26,25 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|250|250|250|250|250|128|
+###Can Build
+![armca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armca.png)  [[armca]]
+ 
+![armpeep](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png)  [[armpeep]]
+ 
+![armfig](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfig.png)  [[armfig]]
+ 
+![armthund](https://github.com/n3wm1nd/TA/raw/master/unitpics/armthund.png)  [[armthund]]
+ 
+![armatlas](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatlas.png)  [[armatlas]]
+ 
+![armkam](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkam.png)  [[armkam]]
+ 
+![armblz](https://github.com/n3wm1nd/TA/raw/master/unitpics/armblz.png)  [[armblz]]
+ 
+![armdragf](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdragf.png)  [[armdragf]]
+ 
+![armjade](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjade.png)  [[armjade]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -26,6 +26,45 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![armack](https://github.com/n3wm1nd/TA/raw/master/unitpics/armack.png)  [[armack]]
+ 
+![armfark](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark.png)  [[armfark]]
+ 
+![armfast](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfast.png)  [[armfast]]
+ 
+![armamph](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamph.png)  [[armamph]]
+ 
+![armzeus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armzeus.png)  [[armzeus]]
+ 
+![armmav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmav.png)  [[armmav]]
+ 
+![armfido](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfido.png)  [[armfido]]
+ 
+![armsnipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsnipe.png)  [[armsnipe]]
+ 
+![armfboy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy.png)  [[armfboy]]
+ 
+![armaak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaak.png)  [[armaak]]
+ 
+![armscab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png)  [[armscab]]
+ 
+![armaser](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaser.png)  [[armaser]]
+ 
+![armspy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armspy.png)  [[armspy]]
+ 
+![armmark](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmark.png)  [[armmark]]
+ 
+![armcav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcav.png)  [[armcav]]
+ 
+![taipan](https://github.com/n3wm1nd/TA/raw/master/unitpics/taipan.png)  [[taipan]]
+ 
+![akmech](https://github.com/n3wm1nd/TA/raw/master/unitpics/akmech.png)  [[akmech]]
+ 
+![armhdpw](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhdpw.png)  [[armhdpw]]
+ 
+![armmech](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmech.png)  [[armmech]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

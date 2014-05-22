@@ -49,6 +49,57 @@ ArmorClass :commanders
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |132|false|300|300|300|300|300|132|
+###Can Build
+![armsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png)  [[armsolar]]
+ 
+![armtide](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtide.png)  [[armtide]]
+ 
+![armwin](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwin.png)  [[armwin]]
+ 
+![armmstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmstor.png)  [[armmstor]]
+ 
+![armestor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armestor.png)  [[armestor]]
+ 
+![armuwms](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwms.png)  [[armuwms]]
+ 
+![armuwes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwes.png)  [[armuwes]]
+ 
+![armmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex.png)  [[armmex]]
+ 
+![armuwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmex.png)  [[armuwmex]]
+ 
+![armmakr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmakr.png)  [[armmakr]]
+ 
+![armfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)  [[armfmkr]]
+ 
+![armlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png)  [[armlab]]
+ 
+![armvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)  [[armvp]]
+ 
+![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
+ 
+![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+ 
+![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
+ 
+![armrad](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrad.png)  [[armrad]]
+ 
+![armsonar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsonar.png)  [[armsonar]]
+ 
+![armdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdrag.png)  [[armdrag]]
+ 
+![armfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfdrag.png)  [[armfdrag]]
+ 
+![armllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt.png)  [[armllt]]
+ 
+![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
+ 
+![armrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png)  [[armrl]]
+ 
+![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
+ 
+![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

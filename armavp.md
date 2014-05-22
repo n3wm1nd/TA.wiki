@@ -26,6 +26,45 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![armacv](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacv.png)  [[armacv]]
+ 
+![consul](https://github.com/n3wm1nd/TA/raw/master/unitpics/consul.png)  [[consul]]
+ 
+![armcroc](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcroc.png)  [[armcroc]]
+ 
+![armlatnk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlatnk.png)  [[armlatnk]]
+ 
+![armbull](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)  [[armbull]]
+ 
+![armbull2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull2.png)  [[armbull2]]
+ 
+![tawf014](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)  [[tawf014]]
+ 
+![armst](https://github.com/n3wm1nd/TA/raw/master/unitpics/armst.png)  [[armst]]
+ 
+![armmart](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmart.png)  [[armmart]]
+ 
+![armmerl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmerl.png)  [[armmerl]]
+ 
+![armmanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmanni.png)  [[armmanni]]
+ 
+![armyork](https://github.com/n3wm1nd/TA/raw/master/unitpics/armyork.png)  [[armyork]]
+ 
+![armseer](https://github.com/n3wm1nd/TA/raw/master/unitpics/armseer.png)  [[armseer]]
+ 
+![armjam](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjam.png)  [[armjam]]
+ 
+![armorca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorca.png)  [[armorca]]
+ 
+![tankanotor](https://github.com/n3wm1nd/TA/raw/master/unitpics/tankanotor.png)  [[tankanotor]]
+ 
+![vaporiser](https://github.com/n3wm1nd/TA/raw/master/unitpics/vaporiser.png)  [[vaporiser]]
+ 
+![armscpion](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscpion.png)  [[armscpion]]
+ 
+![armcd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcd.png)  [[armcd]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

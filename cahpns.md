@@ -26,6 +26,25 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![cach](https://github.com/n3wm1nd/TA/raw/master/unitpics/cach.png)  [[cach]]
+ 
+![cormatch](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormatch.png)  [[cormatch]]
+ 
+![corhover3g](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhover3g.png)  [[corhover3g]]
+ 
+![nsacanglr](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacanglr.png)  [[nsacanglr]]
+ 
+![corfrog](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrog.png)  [[corfrog]]
+ 
+![watcher](https://github.com/n3wm1nd/TA/raw/master/unitpics/watcher.png)  [[watcher]]
+ 
+![blotter](https://github.com/n3wm1nd/TA/raw/master/unitpics/blotter.png)  [[blotter]]
+ 
+![nsacbehe](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacbehe.png)  [[nsacbehe]]
+ 
+![coradon](https://github.com/n3wm1nd/TA/raw/master/unitpics/coradon.png)  [[coradon]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

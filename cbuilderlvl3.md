@@ -26,6 +26,35 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |190|false|2000|2000|2000|2000|2000|190|
+###Can Build
+![cfusionplant](https://github.com/n3wm1nd/TA/raw/master/unitpics/cfusionplant.png)  [[cfusionplant]]
+ 
+![cmetalmakerlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmetalmakerlvl2.png)  [[cmetalmakerlvl2]]
+ 
+![cornanotc3](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc3.png)  [[cornanotc3]]
+ 
+![corgate1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate1.png)  [[corgate1]]
+ 
+![corint1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint1.png)  [[corint1]]
+ 
+![corbuzz1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz1.png)  [[corbuzz1]]
+ 
+![corgant1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)  [[corgant1]]
+ 
+![cordoom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)  [[cordoom1]]
+ 
+![corfsilo](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfsilo.png)  [[corfsilo]]
+ 
+![corfmd2](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd2.png)  [[corfmd2]]
+ 
+![corses](https://github.com/n3wm1nd/TA/raw/master/unitpics/corses.png)  [[corses]]
+ 
+![cormas](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormas.png)  [[cormas]]
+ 
+![corpre](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpre.png)  [[corpre]]
+ 
+![cadvmsto](https://github.com/n3wm1nd/TA/raw/master/unitpics/cadvmsto.png)  [[cadvmsto]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

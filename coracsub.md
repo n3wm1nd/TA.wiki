@@ -26,6 +26,41 @@ ArmorClass :subs
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |312|false|450|450|450|450|450|312|
+###Can Build
+![coruwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwfus.png)  [[coruwfus]]
+ 
+![crnns](https://github.com/n3wm1nd/TA/raw/master/unitpics/crnns.png)  [[crnns]]
+ 
+![coruwmme](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmme.png)  [[coruwmme]]
+ 
+![coruwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmmm.png)  [[coruwmmm]]
+ 
+![coruwadves](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadves.png)  [[coruwadves]]
+ 
+![coruwadvms](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadvms.png)  [[coruwadvms]]
+ 
+![corfatf](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfatf.png)  [[corfatf]]
+ 
+![corplat](https://github.com/n3wm1nd/TA/raw/master/unitpics/corplat.png)  [[corplat]]
+ 
+![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![corasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)  [[corasy]]
+ 
+![csubpen](https://github.com/n3wm1nd/TA/raw/master/unitpics/csubpen.png)  [[csubpen]]
+ 
+![corason](https://github.com/n3wm1nd/TA/raw/master/unitpics/corason.png)  [[corason]]
+ 
+![corenaa](https://github.com/n3wm1nd/TA/raw/master/unitpics/corenaa.png)  [[corenaa]]
+ 
+![coratl](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png)  [[coratl]]
+ 
+![corflshd](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)  [[corflshd]]
+ 
+![coresy](https://github.com/n3wm1nd/TA/raw/master/unitpics/coresy.png)  [[coresy]]
+ 
+![corech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)  [[corech18]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -29,6 +29,11 @@ Tech :- advanced t3 unit research centre
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |112|false|1790|1790|1790|1790|1790|112|
+###Can Build
+![corroach](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)  [[corroach]]
+ 
+![corsktl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)  [[corsktl]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

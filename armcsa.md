@@ -26,6 +26,37 @@ ArmorClass :unclassed_air
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |60|false|60|60|60|60|60|60|
+###Can Build
+![armuwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwfus.png)  [[armuwfus]]
+ 
+![armuwmme](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmme.png)  [[armuwmme]]
+ 
+![armuwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmmm.png)  [[armuwmmm]]
+ 
+![armfatf](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfatf.png)  [[armfatf]]
+ 
+![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
+ 
+![armaap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaap.png)  [[armaap]]
+ 
+![armeap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeap.png)  [[armeap]]
+ 
+![armplat](https://github.com/n3wm1nd/TA/raw/master/unitpics/armplat.png)  [[armplat]]
+ 
+![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+ 
+![armasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armasy.png)  [[armasy]]
+ 
+![armason](https://github.com/n3wm1nd/TA/raw/master/unitpics/armason.png)  [[armason]]
+ 
+![armfflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfflak.png)  [[armfflak]]
+ 
+![armatl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatl.png)  [[armatl]]
+ 
+![armmine2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine2.png)  [[armmine2]]
+ 
+![armflosh](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflosh.png)  [[armflosh]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

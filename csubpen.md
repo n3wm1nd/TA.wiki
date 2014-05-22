@@ -26,6 +26,25 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|150|150|150|150|150|128|
+###Can Build
+![cormuskrat](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormuskrat.png)  [[cormuskrat]]
+ 
+![corfred](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfred.png)  [[corfred]]
+ 
+![corgarp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgarp.png)  [[corgarp]]
+ 
+![corseal](https://github.com/n3wm1nd/TA/raw/master/unitpics/corseal.png)  [[corseal]]
+ 
+![corparrow](https://github.com/n3wm1nd/TA/raw/master/unitpics/corparrow.png)  [[corparrow]]
+ 
+![corcrash](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcrash.png)  [[corcrash]]
+ 
+![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]
+ 
+![intruder](https://github.com/n3wm1nd/TA/raw/master/unitpics/intruder.png)  [[intruder]]
+ 
+![corsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsub.png)  [[corsub]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

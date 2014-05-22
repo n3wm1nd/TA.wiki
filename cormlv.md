@@ -26,6 +26,15 @@ ArmorClass :minelayers
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |38|false|40|40|40|40|40|38|
+###Can Build
+![cormine1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine1.png)  [[cormine1]]
+ 
+![cormine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine3.png)  [[cormine3]]
+ 
+![cordrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)  [[cordrag]]
+ 
+![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

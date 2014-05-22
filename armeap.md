@@ -26,6 +26,19 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|600|600|600|600|600|128|
+###Can Build
+![tawf015](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf015.png)  [[tawf015]]
+ 
+![airwolf3g](https://github.com/n3wm1nd/TA/raw/master/unitpics/airwolf3g.png)  [[airwolf3g]]
+ 
+![armpers](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpers.png)  [[armpers]]
+ 
+![armorion](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorion.png)  [[armorion]]
+ 
+![armcyclone](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcyclone.png)  [[armcyclone]]
+ 
+![armor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armor.png)  [[armor]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

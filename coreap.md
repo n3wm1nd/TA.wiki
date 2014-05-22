@@ -26,6 +26,19 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|600|600|600|600|600|128|
+###Can Build
+![shrike](https://github.com/n3wm1nd/TA/raw/master/unitpics/shrike.png)  [[shrike]]
+ 
+![blackdawn](https://github.com/n3wm1nd/TA/raw/master/unitpics/blackdawn.png)  [[blackdawn]]
+ 
+![corrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrag.png)  [[corrag]]
+ 
+![corsbomb](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsbomb.png)  [[corsbomb]]
+ 
+![coreclipse](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreclipse.png)  [[coreclipse]]
+ 
+![corbtrans](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbtrans.png)  [[corbtrans]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -26,6 +26,25 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|420|420|420|420|420|128|
+###Can Build
+![tllacv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacv.png)  [[tllacv]]
+ 
+![tllthumper](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllthumper.png)  [[tllthumper]]
+ 
+![tllcoyote](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcoyote.png)  [[tllcoyote]]
+ 
+![tllconvincer](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconvincer.png)  [[tllconvincer]]
+ 
+![tllloki](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllloki.png)  [[tllloki]]
+ 
+![tllroaster](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllroaster.png)  [[tllroaster]]
+ 
+![tllpuncher](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpuncher.png)  [[tllpuncher]]
+ 
+![tlldivine](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldivine.png)  [[tlldivine]]
+ 
+![tllobscurer](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobscurer.png)  [[tllobscurer]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

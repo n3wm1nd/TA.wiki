@@ -26,6 +26,21 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|250|250|250|250|250|128|
+###Can Build
+![corcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcs.png)  [[corcs]]
+ 
+![corsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsub.png)  [[corsub]]
+ 
+![corpt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpt.png)  [[corpt]]
+ 
+![coresupp](https://github.com/n3wm1nd/TA/raw/master/unitpics/coresupp.png)  [[coresupp]]
+ 
+![corroy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroy.png)  [[corroy]]
+ 
+![cortship](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortship.png)  [[cortship]]
+ 
+![corasship](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasship.png)  [[corasship]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

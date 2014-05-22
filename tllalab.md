@@ -26,6 +26,37 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![tllack](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllack.png)  [[tllack]]
+ 
+![tllburner](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllburner.png)  [[tllburner]]
+ 
+![tllarchnano](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarchnano.png)  [[tllarchnano]]
+ 
+![tllamphibot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamphibot.png)  [[tllamphibot]]
+ 
+![tllhrk](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhrk.png)  [[tllhrk]]
+ 
+![tllbind](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbind.png)  [[tllbind]]
+ 
+![tllcrawlb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcrawlb.png)  [[tllcrawlb]]
+ 
+![tllsniper](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsniper.png)  [[tllsniper]]
+ 
+![tllartybot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllartybot.png)  [[tllartybot]]
+ 
+![tllaak](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaak.png)  [[tllaak]]
+ 
+![tlltraq](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltraq.png)  [[tlltraq]]
+ 
+![tllturtle](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllturtle.png)  [[tllturtle]]
+ 
+![tlldischarge](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldischarge.png)  [[tlldischarge]]
+ 
+![tllobserver](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobserver.png)  [[tllobserver]]
+ 
+![tllconfuser](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconfuser.png)  [[tllconfuser]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

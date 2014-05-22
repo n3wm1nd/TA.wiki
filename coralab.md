@@ -26,6 +26,45 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
+###Can Build
+![corack](https://github.com/n3wm1nd/TA/raw/master/unitpics/corack.png)  [[corack]]
+ 
+![corfast](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast.png)  [[corfast]]
+ 
+![corpyro](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyro.png)  [[corpyro]]
+ 
+![coramph](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramph.png)  [[coramph]]
+ 
+![corcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcan.png)  [[corcan]]
+ 
+![corsumo](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo.png)  [[corsumo]]
+ 
+![cormort](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormort.png)  [[cormort]]
+ 
+![corhrk](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhrk.png)  [[corhrk]]
+ 
+![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]
+ 
+![corvoyr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvoyr.png)  [[corvoyr]]
+ 
+![corspy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corspy.png)  [[corspy]]
+ 
+![corspec](https://github.com/n3wm1nd/TA/raw/master/unitpics/corspec.png)  [[corspec]]
+ 
+![corprot](https://github.com/n3wm1nd/TA/raw/master/unitpics/corprot.png)  [[corprot]]
+ 
+![coredauber](https://github.com/n3wm1nd/TA/raw/master/unitpics/coredauber.png)  [[coredauber]]
+ 
+![cormonsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormonsta.png)  [[cormonsta]]
+ 
+![armkrmi](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkrmi.png)  [[armkrmi]]
+ 
+![krogtaar](https://github.com/n3wm1nd/TA/raw/master/unitpics/krogtaar.png)  [[krogtaar]]
+ 
+![corpyrox](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)  [[corpyrox]]
+ 
+![corshieldgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)  [[corshieldgen]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -26,6 +26,27 @@ ArmorClass :unclassed_air
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |160|false|10|10|10|10|10|160|
+###Can Build
+![armmine1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine1.png)  [[armmine1]]
+ 
+![armmine2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine2.png)  [[armmine2]]
+ 
+![armmine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine3.png)  [[armmine3]]
+ 
+![armmine5](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine5.png)  [[armmine5]]
+ 
+![armdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdrag.png)  [[armdrag]]
+ 
+![armfmine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmine3.png)  [[armfmine3]]
+ 
+![armfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfdrag.png)  [[armfdrag]]
+ 
+![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
+ 
+![armmine7](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine7.png)  [[armmine7]]
+ 
+![armmine6](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine6.png)  [[armmine6]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

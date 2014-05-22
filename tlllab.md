@@ -26,6 +26,23 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|210|210|210|210|210|128|
+###Can Build
+![tllck](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllck.png)  [[tllck]]
+ 
+![tllsham](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsham.png)  [[tllsham]]
+ 
+![tllprivate](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllprivate.png)  [[tllprivate]]
+ 
+![tllfireraiser](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfireraiser.png)  [[tllfireraiser]]
+ 
+![tllpbot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpbot.png)  [[tllpbot]]
+ 
+![tllfirestarter](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfirestarter.png)  [[tllfirestarter]]
+ 
+![tlllasbot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllasbot.png)  [[tlllasbot]]
+ 
+![tllbug](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbug.png)  [[tllbug]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

@@ -26,6 +26,19 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|200|200|200|200|200|128|
+###Can Build
+![armcsa](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcsa.png)  [[armcsa]]
+ 
+![armsehak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsehak.png)  [[armsehak]]
+ 
+![armsfig](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsfig.png)  [[armsfig]]
+ 
+![armseap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armseap.png)  [[armseap]]
+ 
+![armsaber](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsaber.png)  [[armsaber]]
+ 
+![armsb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsb.png)  [[armsb]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

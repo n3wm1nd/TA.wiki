@@ -35,6 +35,71 @@ Tech :- supreme commander
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |362|false|650|650|650|650|650|362|
+###Can Build
+![tllsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolar.png)  [[tllsolar]]
+ 
+![tlltide](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltide.png)  [[tlltide]]
+ 
+![tllwindtrap](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllwindtrap.png)  [[tllwindtrap]]
+ 
+![tllmstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmstor.png)  [[tllmstor]]
+ 
+![tllestor](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllestor.png)  [[tllestor]]
+ 
+![tlluwmstorage](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwmstorage.png)  [[tlluwmstorage]]
+ 
+![tlluwestorage](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwestorage.png)  [[tlluwestorage]]
+ 
+![tllmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmex.png)  [[tllmex]]
+ 
+![tlluwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwmex.png)  [[tlluwmex]]
+ 
+![tllmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmm.png)  [[tllmm]]
+ 
+![tllwmconv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllwmconv.png)  [[tllwmconv]]
+ 
+![tlllab](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllab.png)  [[tlllab]]
+ 
+![tllvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvp.png)  [[tllvp]]
+ 
+![tllap](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllap.png)  [[tllap]]
+ 
+![tllsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsy.png)  [[tllsy]]
+ 
+![tlltower](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltower.png)  [[tlltower]]
+ 
+![tllradar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllradar.png)  [[tllradar]]
+ 
+![tllsonar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsonar.png)  [[tllsonar]]
+ 
+![tlldt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldt.png)  [[tlldt]]
+ 
+![tlldtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldtns.png)  [[tlldtns]]
+ 
+![tllllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png)  [[tllllt]]
+ 
+![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
+ 
+![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
+ 
+![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
+ 
+![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
+ 
+![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
+ 
+![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
+ 
+![tllsolarns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)  [[tllsolarns]]
+ 
+![tllhltns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhltns.png)  [[tllhltns]]
+ 
+![tllck](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllck.png)  [[tllck]]
+ 
+![tllfireraiser](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfireraiser.png)  [[tllfireraiser]]
+ 
+![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

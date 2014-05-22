@@ -26,6 +26,37 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |180|false|2000|2000|2000|2000|2000|180|
+###Can Build
+![afusionplant](https://github.com/n3wm1nd/TA/raw/master/unitpics/afusionplant.png)  [[afusionplant]]
+ 
+![ametalmakerlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/ametalmakerlvl2.png)  [[ametalmakerlvl2]]
+ 
+![armnanotc3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armnanotc3.png)  [[armnanotc3]]
+ 
+![ashipyardlvl3](https://github.com/n3wm1nd/TA/raw/master/unitpics/ashipyardlvl3.png)  [[ashipyardlvl3]]
+ 
+![armgate1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate1.png)  [[armgate1]]
+ 
+![armbrtha1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrtha1.png)  [[armbrtha1]]
+ 
+![armvulc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc1.png)  [[armvulc1]]
+ 
+![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
+ 
+![armanni1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)  [[armanni1]]
+ 
+![armfsilo](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfsilo.png)  [[armfsilo]]
+ 
+![armamd2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd2.png)  [[armamd2]]
+ 
+![armmas](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmas.png)  [[armmas]]
+ 
+![armses](https://github.com/n3wm1nd/TA/raw/master/unitpics/armses.png)  [[armses]]
+ 
+![armhys](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhys.png)  [[armhys]]
+ 
+![cadvmsto](https://github.com/n3wm1nd/TA/raw/master/unitpics/cadvmsto.png)  [[cadvmsto]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

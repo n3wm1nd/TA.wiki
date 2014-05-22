@@ -26,6 +26,17 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|420|420|420|420|420|128|
+###Can Build
+![tllcsa](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcsa.png)  [[tllcsa]]
+ 
+![tllseaf](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseaf.png)  [[tllseaf]]
+ 
+![tllsonpl](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsonpl.png)  [[tllsonpl]]
+ 
+![tllseab](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseab.png)  [[tllseab]]
+ 
+![tlltorpcop](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpcop.png)  [[tlltorpcop]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

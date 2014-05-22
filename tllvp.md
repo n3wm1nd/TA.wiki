@@ -26,6 +26,23 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|220|220|220|220|220|128|
+###Can Build
+![tllcv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcv.png)  [[tllcv]]
+ 
+![tllgladius](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgladius.png)  [[tllgladius]]
+ 
+![tllares](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllares.png)  [[tllares]]
+ 
+![tllsalamander](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsalamander.png)  [[tllsalamander]]
+ 
+![tllariman](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllariman.png)  [[tllariman]]
+ 
+![tllannouncer](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllannouncer.png)  [[tllannouncer]]
+ 
+![tllhoplit](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhoplit.png)  [[tllhoplit]]
+ 
+![tllriot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png)  [[tllriot]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
