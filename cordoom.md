@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|cordoom1|
+|time|140|
+|xp|1.0700000524521|
 
 
 ![cordoom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)  [[cordoom1]]
  
-|time|140|
-|xp|1.0700000524521|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

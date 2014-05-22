@@ -11,12 +11,12 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|corsumo1|
+|time|60|
+|xp|0.60000002384186|
 
 
 ![corsumo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png)  [[corsumo1]]
  
-|time|60|
-|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

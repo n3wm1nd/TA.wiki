@@ -13,12 +13,12 @@ ArmorClass :default
 |time|60|
 |energy|10000|
 |into|requ1|
+|xp|0.60000002384186|
+|metal|2000|
 
 
 ![requ1](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png)  [[requ1]]
  
-|xp|0.60000002384186|
-|metal|2000|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

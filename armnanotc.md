@@ -13,12 +13,12 @@ ArmorClass :nanos
 |time|30|
 |tech|1|
 |into|armnanotc1|
+|energy|11000|
+|metal|380|
 
 
 ![armnanotc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armnanotc1.png)  [[armnanotc1]]
  
-|energy|11000|
-|metal|380|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

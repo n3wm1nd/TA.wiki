@@ -13,12 +13,12 @@ ArmorClass :default
 |time|30|
 |xp|0.60000002384186|
 |into|amortor|
+|energy|9000|
+|metal|900|
 
 
 ![amortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/amortor.png)  [[amortor]]
  
-|energy|9000|
-|metal|900|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

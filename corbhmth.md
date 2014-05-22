@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|corbhmth1|
+|time|110|
+|xp|0.30000001192093|
 
 
 ![corbhmth1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)  [[corbhmth1]]
  
-|time|110|
-|xp|0.30000001192093|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

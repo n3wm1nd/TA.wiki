@@ -12,12 +12,12 @@ ArmorClass :default
 | :---------  | :---------- |
 |tech|2|
 |into|corsilo1|
+|time|30|
+|xp|0.15000000596046|
 
 
 ![corsilo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo1.png)  [[corsilo1]]
  
-|time|30|
-|xp|0.15000000596046|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

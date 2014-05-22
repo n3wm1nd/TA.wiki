@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|coraak|
+|time|30|
+|xp|0.20000000298023|
 
 
 ![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]
  
-|time|30|
-|xp|0.20000000298023|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

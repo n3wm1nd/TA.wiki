@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|corint1|
+|time|30|
+|xp|0.5|
 
 
 ![corint1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint1.png)  [[corint1]]
  
-|time|30|
-|xp|0.5|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

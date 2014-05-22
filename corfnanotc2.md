@@ -13,12 +13,12 @@ ArmorClass :nanos
 |time|120|
 |tech|3|
 |into|corfnanotc3|
+|energy|99000|
+|metal|3520|
 
 
 ![corfnanotc3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfnanotc3.png)  [[corfnanotc3]]
  
-|energy|99000|
-|metal|3520|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

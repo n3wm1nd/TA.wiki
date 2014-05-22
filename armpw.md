@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armpw1|
+|time|10|
+|xp|0.0099999997764826|
 
 
 ![armpw1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpw1.png)  [[armpw1]]
  
-|time|10|
-|xp|0.0099999997764826|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

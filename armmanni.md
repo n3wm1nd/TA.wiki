@@ -13,12 +13,12 @@ ArmorClass :default
 |time|60|
 |energy|7500|
 |into|armraz|
+|xp|0.75|
+|metal|2500|
 
 
 ![armraz](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz.png)  [[armraz]]
  
-|xp|0.75|
-|metal|2500|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -13,12 +13,12 @@ ArmorClass :nanos
 |time|30|
 |tech|1|
 |into|cornanotc1|
+|energy|11000|
+|metal|680|
 
 
 ![cornanotc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc1.png)  [[cornanotc1]]
  
-|energy|11000|
-|metal|680|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

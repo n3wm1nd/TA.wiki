@@ -13,12 +13,12 @@ ArmorClass :default
 |time|60|
 |energy|7500|
 |into|corkarg|
+|xp|0.80000001192093|
+|metal|2000|
 
 
 ![corkarg](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg.png)  [[corkarg]]
  
-|xp|0.80000001192093|
-|metal|2000|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -12,11 +12,11 @@ ArmorClass :default
 | :---------  | :---------- |
 |tech|2|
 |into|armamd1|
+|time|40|
 
 
 ![armamd1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd1.png)  [[armamd1]]
  
-|time|40|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

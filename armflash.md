@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armflash1|
+|time|10|
+|xp|0.050000000745058|
 
 
 ![armflash1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflash1.png)  [[armflash1]]
  
-|time|10|
-|xp|0.050000000745058|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

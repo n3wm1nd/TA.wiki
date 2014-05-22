@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armshock|
+|time|150|
+|xp|0.75|
 
 
 ![armshock](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)  [[armshock]]
  
-|time|150|
-|xp|0.75|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

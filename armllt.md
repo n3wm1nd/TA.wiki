@@ -12,12 +12,12 @@ ArmorClass :default
 | :---------  | :---------- |
 |xp|0.5|
 |into|armllt1|
+|time|15|
+|metal|65|
 
 
 ![armllt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt1.png)  [[armllt1]]
  
-|time|15|
-|metal|65|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

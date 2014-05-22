@@ -12,11 +12,11 @@ ArmorClass :default
 | :---------  | :---------- |
 |tech|1|
 |into|corshieldgen_static|
+|time|25|
 
 
 ![corshieldgen_static](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen_static.png)  [[corshieldgen_static]]
  
-|time|25|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

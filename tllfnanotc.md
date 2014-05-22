@@ -13,12 +13,12 @@ ArmorClass :nanos
 |time|30|
 |tech|1|
 |into|tllfnanotc1|
+|energy|13000|
+|metal|800|
 
 
 ![tllfnanotc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfnanotc1.png)  [[tllfnanotc1]]
  
-|energy|13000|
-|metal|800|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

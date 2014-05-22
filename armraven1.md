@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armraven|
+|time|150|
+|xp|0.69999998807907|
 
 
 ![armraven](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven.png)  [[armraven]]
  
-|time|150|
-|xp|0.69999998807907|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

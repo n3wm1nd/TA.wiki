@@ -11,12 +11,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armvulc2|
+|time|30|
+|xp|0.14000000059605|
 
 
 ![armvulc2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)  [[armvulc2]]
  
-|time|30|
-|xp|0.14000000059605|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

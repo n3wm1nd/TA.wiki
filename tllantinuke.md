@@ -12,11 +12,11 @@ ArmorClass :default
 | :---------  | :---------- |
 |tech|2|
 |into|tllantinuke1|
+|time|40|
 
 
 ![tllantinuke1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllantinuke1.png)  [[tllantinuke1]]
  
-|time|40|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
