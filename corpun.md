@@ -7,6 +7,18 @@ Description :Medium Range Plasma Battery
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
+|into|cmortor|
+
+
+![cmortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmortor.png)  [[cmortor]]
+ 
+|energy|9000|
+|metal|900|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

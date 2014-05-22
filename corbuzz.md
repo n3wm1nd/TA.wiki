@@ -7,6 +7,16 @@ Description :Medium-Fire Long-Range Plasma Cannon
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corbuzz2|
+
+
+![corbuzz2](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz2.png)  [[corbuzz2]]
+ 
+|time|30|
+|xp|0.14000000059605|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

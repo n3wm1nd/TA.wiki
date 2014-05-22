@@ -7,6 +7,15 @@ Description :Safe Geothermal Powerplant
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|180|
+|into|armfor|
+
+
+![armfor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfor.png)  [[armfor]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

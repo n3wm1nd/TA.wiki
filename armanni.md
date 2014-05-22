@@ -7,6 +7,16 @@ Description :Tachyon Accelerator
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armanni1|
+
+
+![armanni1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)  [[armanni1]]
+ 
+|time|120|
+|xp|1.0700000524521|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

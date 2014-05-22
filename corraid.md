@@ -7,6 +7,28 @@ Description :Medium Assault Tank
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corraid1|
+
+
+![corraid1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corraid1.png)  [[corraid1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|15|
+|xp|0.10000000149012|
+|energy|2000|
+|into|correap|
+
+
+![correap](https://github.com/n3wm1nd/TA/raw/master/unitpics/correap.png)  [[correap]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

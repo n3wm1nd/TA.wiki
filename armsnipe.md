@@ -7,6 +7,18 @@ Description :Sniper Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|90|
+|energy|20000|
+|into|armjugg|
+
+
+![armjugg](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjugg.png)  [[armjugg]]
+ 
+|xp|1.5|
+|metal|6500|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

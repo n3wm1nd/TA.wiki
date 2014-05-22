@@ -7,6 +7,17 @@ Description :Commander
  
 ArmorClass :commanders
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|12000|
+|into|tllcom3|
+
+
+![tllcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom3.png)  [[tllcom3]]
+ 
+|time|30|
+|metal|1350|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

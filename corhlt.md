@@ -7,6 +7,29 @@ Description :Heavy Laser Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.30000001192093|
+|into|corvhlt|
+
+
+![corvhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvhlt.png)  [[corvhlt]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|20|
+|metal|260|
+|xp|0.60000002384186|
+|into|corvipe|
+
+
+![corvipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvipe.png)  [[corvipe]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|420|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

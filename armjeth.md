@@ -7,6 +7,16 @@ Description :Amphibious Anti-air Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armaak|
+
+
+![armaak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaak.png)  [[armaak]]
+ 
+|time|30|
+|xp|0.20000000298023|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

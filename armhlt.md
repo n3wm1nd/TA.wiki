@@ -7,6 +7,29 @@ Description :Heavy Laser Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.30000001192093|
+|into|armvhlt|
+
+
+![armvhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvhlt.png)  [[armvhlt]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|20|
+|metal|250|
+|xp|0.60000002384186|
+|into|armpb|
+
+
+![armpb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)  [[armpb]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|400|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

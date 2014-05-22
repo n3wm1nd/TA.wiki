@@ -7,6 +7,15 @@ Description :Unlock's Advanced Units
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|45|
+|into|corech18|
+
+
+![corech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)  [[corech18]]
+ 
 ## Provided Tech
 Tech :- advanced t1 unit research centre
  

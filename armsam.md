@@ -7,6 +7,39 @@ Description :Missile Truck
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armsam1|
+
+
+![armsam1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsam1.png)  [[armsam1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|time|30|
+|energy|5000|
+|into|armacv|
+
+
+![armacv](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacv.png)  [[armacv]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.89999997615814|
+|metal|1650|
+|energy|2500|
+|into|tawf014|
+
+
+![tawf014](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)  [[tawf014]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|0.75|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

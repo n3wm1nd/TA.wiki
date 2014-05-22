@@ -7,6 +7,36 @@ Description :Twin Medium Rocket Launcher
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armjanus1|
+
+
+![armjanus1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png)  [[armjanus1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.30000001192093|
+|into|consul|
+
+
+![consul](https://github.com/n3wm1nd/TA/raw/master/unitpics/consul.png)  [[consul]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|0.80000001192093|
+|into|armorca|
+
+
+![armorca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorca.png)  [[armorca]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

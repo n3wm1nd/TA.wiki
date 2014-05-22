@@ -7,6 +7,16 @@ Description :Plasma Deflector
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|2|
+|into|corgate1|
+
+
+![corgate1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate1.png)  [[corgate1]]
+ 
+|time|120|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

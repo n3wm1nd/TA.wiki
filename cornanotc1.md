@@ -7,6 +7,31 @@ Description :Repairs and builds in large radius
  
 ArmorClass :nanos
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|tech|2|
+|into|cornanotc2|
+
+
+![cornanotc2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc2.png)  [[cornanotc2]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|43000|
+|metal|1320|
+|time|30|
+|tech|2|
+|into|cnanotower|
+
+
+![cnanotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png)  [[cnanotower]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|36000|
+|metal|1500|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -7,6 +7,18 @@ Description :Repairs and builds in large radius
  
 ArmorClass :nanos
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|tech|1|
+|into|corfnanotc1|
+
+
+![corfnanotc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfnanotc1.png)  [[corfnanotc1]]
+ 
+|energy|11000|
+|metal|680|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

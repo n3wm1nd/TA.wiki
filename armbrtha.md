@@ -7,6 +7,16 @@ Description :Long Range Plasma Cannon
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armbrtha1|
+
+
+![armbrtha1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbrtha1.png)  [[armbrtha1]]
+ 
+|time|30|
+|xp|0.5|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

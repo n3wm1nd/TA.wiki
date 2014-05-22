@@ -7,6 +7,15 @@ Description :Unlock's Advanced Units
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|240|
+|into|CCovertOpsCentre|
+
+
+![CCovertOpsCentre](https://github.com/n3wm1nd/TA/raw/master/unitpics/CCovertOpsCentre.png)  [[CCovertOpsCentre]]
+ 
 ## Provided Tech
 Tech :- advanced t1 unit research centre
  

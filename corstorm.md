@@ -7,6 +7,37 @@ Description :Rocket Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corstorm1|
+
+
+![corstorm1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corstorm1.png)  [[corstorm1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.30000001192093|
+|into|corfast|
+
+
+![corfast](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast.png)  [[corfast]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|1.1000000238419|
+|energy|3000|
+|into|cortermite|
+
+
+![cortermite](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortermite.png)  [[cortermite]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

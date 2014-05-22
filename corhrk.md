@@ -7,6 +7,18 @@ Description :Heavy Rocket Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|energy|5000|
+|into|corjurgen|
+
+
+![corjurgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corjurgen.png)  [[corjurgen]]
+ 
+|xp|0.85000002384186|
+|metal|1500|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

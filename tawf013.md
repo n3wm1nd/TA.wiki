@@ -7,6 +7,27 @@ Description :Light Artillery Vehicle
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|tawf0131|
+
+
+![tawf0131](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf0131.png)  [[tawf0131]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|into|armmart|
+
+
+![armmart](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmart.png)  [[armmart]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

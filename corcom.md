@@ -7,6 +7,29 @@ Description :Commander
  
 ArmorClass :commanders
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|12000|
+|into|corcom3|
+
+
+![corcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom3.png)  [[corcom3]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|1350|
+|energy|24500|
+|into|corcom1|
+
+
+![corcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom1.png)  [[corcom1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|1100|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

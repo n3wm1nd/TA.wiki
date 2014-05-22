@@ -7,6 +7,16 @@ Description :Assault Kbot
  
 ArmorClass :sniper_resistant
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armzeus1|
+
+
+![armzeus1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armzeus1.png)  [[armzeus1]]
+ 
+|time|30|
+|xp|0.25|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

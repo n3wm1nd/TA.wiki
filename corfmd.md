@@ -7,6 +7,16 @@ Description :Anti-Nuke System
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|2|
+|into|corfmd1|
+
+
+![corfmd1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd1.png)  [[corfmd1]]
+ 
+|time|40|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

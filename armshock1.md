@@ -7,6 +7,16 @@ Description :Heavy Plasma Cannon
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armshock|
+
+
+![armshock](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)  [[armshock]]
+ 
+|time|150|
+|xp|0.75|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

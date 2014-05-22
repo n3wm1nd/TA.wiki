@@ -7,6 +7,16 @@ Description :Very Heavy Assault Tank
  
 ArmorClass :raider_resistant
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corgol1|
+
+
+![corgol1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol1.png)  [[corgol1]]
+ 
+|time|60|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

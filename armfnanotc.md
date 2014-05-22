@@ -7,6 +7,18 @@ Description :Repairs and builds in large radius
  
 ArmorClass :nanos
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|tech|1|
+|into|armfnanotc1|
+
+
+![armfnanotc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfnanotc1.png)  [[armfnanotc1]]
+ 
+|energy|11000|
+|metal|380|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

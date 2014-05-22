@@ -7,6 +7,37 @@ Description :Light Mobile Artillery
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corwolv1|
+
+
+![corwolv1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corwolv1.png)  [[corwolv1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|into|cormart|
+
+
+![cormart](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormart.png)  [[cormart]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
+|energy|2500|
+|into|trem|
+
+
+![trem](https://github.com/n3wm1nd/TA/raw/master/unitpics/trem.png)  [[trem]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|0.85000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -7,6 +7,15 @@ Description :Mobile Anti-Missile Defense
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|80|
+|into|armscab1|
+
+
+![armscab1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab1.png)  [[armscab1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

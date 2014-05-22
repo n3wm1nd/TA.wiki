@@ -7,6 +7,17 @@ Description :Medium Infantry Kbot
  
 ArmorClass :raider_resistant
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|2000|
+|into|armmav|
+
+
+![armmav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmav.png)  [[armmav]]
+ 
+|time|30|
+|xp|0.5|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

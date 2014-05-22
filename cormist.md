@@ -7,6 +7,39 @@ Description :Missile Truck
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|cormist1|
+
+
+![cormist1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist1.png)  [[cormist1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|time|60|
+|energy|5000|
+|into|coracv|
+
+
+![coracv](https://github.com/n3wm1nd/TA/raw/master/unitpics/coracv.png)  [[coracv]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.89999997615814|
+|metal|1670|
+|energy|2500|
+|into|tawf114|
+
+
+![tawf114](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf114.png)  [[tawf114]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.75|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -7,6 +7,15 @@ Description :Commander
  
 ArmorClass :commanders
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|90|
+|into|armcom5|
+
+
+![armcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom5.png)  [[armcom5]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

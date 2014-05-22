@@ -7,6 +7,28 @@ Description :Medium Assault Tank
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armstump1|
+
+
+![armstump1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armstump1.png)  [[armstump1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|15|
+|xp|0.10000000149012|
+|energy|2000|
+|into|armbull|
+
+
+![armbull](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)  [[armbull]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -7,6 +7,17 @@ Description :Light Laser Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.5|
+|into|corllt1|
+
+
+![corllt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt1.png)  [[corllt1]]
+ 
+|time|15|
+|metal|70|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

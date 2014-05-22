@@ -7,6 +7,37 @@ Description :Rocket Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armrock1|
+
+
+![armrock1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrock1.png)  [[armrock1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.30000001192093|
+|into|armfark|
+
+
+![armfark](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark.png)  [[armfark]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|1.1000000238419|
+|energy|3000|
+|into|armsptk|
+
+
+![armsptk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsptk.png)  [[armsptk]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

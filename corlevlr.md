@@ -7,6 +7,37 @@ Description :Riot Tank
  
 ArmorClass :raider_resistant
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corlevlr1|
+
+
+![corlevlr1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlevlr1.png)  [[corlevlr1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.30000001192093|
+|into|consul1|
+
+
+![consul1](https://github.com/n3wm1nd/TA/raw/master/unitpics/consul1.png)  [[consul1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|xp|0.80000001192093|
+|energy|2000|
+|into|corgfbt|
+
+
+![corgfbt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgfbt.png)  [[corgfbt]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

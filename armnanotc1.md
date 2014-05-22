@@ -7,6 +7,31 @@ Description :Repairs and builds in large radius
  
 ArmorClass :nanos
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|tech|2|
+|into|armnanotc2|
+
+
+![armnanotc2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armnanotc2.png)  [[armnanotc2]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|43000|
+|metal|1320|
+|time|30|
+|tech|2|
+|into|ananotower|
+
+
+![ananotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)  [[ananotower]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|36000|
+|metal|1500|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

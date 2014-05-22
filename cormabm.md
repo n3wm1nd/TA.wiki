@@ -7,6 +7,15 @@ Description :Mobile Anti-missile Defense
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|80|
+|into|cormabm1|
+
+
+![cormabm1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm1.png)  [[cormabm1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

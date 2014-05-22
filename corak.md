@@ -7,6 +7,16 @@ Description :Infantry Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corak1|
+
+
+![corak1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corak1.png)  [[corak1]]
+ 
+|time|10|
+|xp|0.0099999997764826|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

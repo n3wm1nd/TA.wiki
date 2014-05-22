@@ -7,6 +7,15 @@ Description :Commander
  
 ArmorClass :commanders
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|into|tllcom5|
+
+
+![tllcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom5.png)  [[tllcom5]]
+ 
 ## Provided Tech
 Tech :- battle commander
  

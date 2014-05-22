@@ -7,6 +7,38 @@ Description :Light Plasma Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armham1|
+
+
+![armham1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armham1.png)  [[armham1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|into|armfido|
+
+
+![armfido](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfido.png)  [[armfido]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
+|time|60|
+|energy|5000|
+|into|armack|
+
+
+![armack](https://github.com/n3wm1nd/TA/raw/master/unitpics/armack.png)  [[armack]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.85000002384186|
+|metal|1200|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

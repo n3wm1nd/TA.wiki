@@ -7,6 +7,38 @@ Description :Light Plasma Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corthud1|
+
+
+![corthud1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corthud1.png)  [[corthud1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|10|
+|xp|0.25|
+|into|cormort|
+
+
+![cormort](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormort.png)  [[cormort]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|xp|0.60000002384186|
+|time|60|
+|energy|5000|
+|into|corack|
+
+
+![corack](https://github.com/n3wm1nd/TA/raw/master/unitpics/corack.png)  [[corack]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|xp|0.85000002384186|
+|metal|1150|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

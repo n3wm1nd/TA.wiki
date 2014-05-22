@@ -7,6 +7,15 @@ Description :Bomb-Resistant Medium-Range Missile Battery
  
 ArmorClass :bomb_resistant
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|60|
+|into|corerad1|
+
+
+![corerad1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerad1.png)  [[corerad1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

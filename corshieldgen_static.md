@@ -7,6 +7,16 @@ Description :Small Plasma Deflector
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|1|
+|into|corshieldgen|
+
+
+![corshieldgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)  [[corshieldgen]]
+ 
+|time|25|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

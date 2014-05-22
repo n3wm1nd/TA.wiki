@@ -7,6 +7,29 @@ Description :Commander
  
 ArmorClass :commanders
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|energy|12000|
+|into|armcom4|
+
+
+![armcom4](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom4.png)  [[armcom4]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|1350|
+|energy|24500|
+|into|armcom1|
+
+
+![armcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom1.png)  [[armcom1]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|30|
+|metal|1100|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
