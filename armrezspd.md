@@ -22,6 +22,10 @@ ArmorClass :default
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
 |50|0|3.515625|0|0|
+##Construction
+| buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
+| :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
+|77|false|200|200|200|200|200|77|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

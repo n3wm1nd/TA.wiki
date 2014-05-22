@@ -45,6 +45,10 @@ ArmorClass :commanders
 | Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
 |700|300|5.2734375|0|0|
+##Construction
+| buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
+| :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
+|132|false|300|300|300|300|300|132|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

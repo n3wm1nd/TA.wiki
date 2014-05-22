@@ -30,7 +30,7 @@ Tech :- advanced t3 unit research centre
 | :----------- | :-------- | :---------- | :------- |
 |0.10|0.71|37.2|396|
 #### Weapons 1
-####Weapon Name : GaussCannon
+####Weapon Name : Gauss Cannon2
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
 |590|24|0.89|1|1|
