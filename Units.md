@@ -1,4 +1,4 @@
-#Tech Annihilation v2.23-dev
+#Tech Annihilation v2.27.1
 | Unit Pic | Name | Human name | Description |
 | :------- | :--- | :--------- | :---------- |
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Commander|

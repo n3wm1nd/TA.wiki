@@ -26,7 +26,7 @@ ArmorClass :default
 ####Weapon Name : IntimidatorCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|3100|125|9|1|1|
+|5100|125|9|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

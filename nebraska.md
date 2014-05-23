@@ -8,7 +8,7 @@ Description :Anti Experimental Cannon
 ArmorClass :default
  
 ## Required Tech
-Tech :- advanced t3 unit research centre
+Tech :- advanced t4 unit research centre
  
  
 ## Unit Cost
