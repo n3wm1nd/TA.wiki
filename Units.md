@@ -1,9 +1,9 @@
 #Tech Annihilation v2.27.1
-| Unit Pic | Name | Human name | Description |
+| Unit Pic | UnitName | Name | Side |
 | :------- | :--- | :--------- | :---------- |
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Commander|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png) | [[corcom]] |Commander|Commander|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | [[tllcom]] |Commander|Commander|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Arm|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png) | [[corcom]] |Commander|Core|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | [[tllcom]] |Commander|The Lost Legacy|
  
  
 | Unit Pic | Name | Human name | Description |
