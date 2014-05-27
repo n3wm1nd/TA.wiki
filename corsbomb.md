@@ -7,6 +7,9 @@ Description :Invisible Heavy Bomber
  
 ArmorClass :bombers
  
+## Required Tech
+Tech :- advanced t3 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -25,7 +28,7 @@ ArmorClass :bombers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.00|195|140|
+|0.06|0.01|195|140|
 #### Weapons 1
 ####Weapon Name : Very Heavy Bombs
 | Range | Aoe | Reload | Burst | Projectiles |

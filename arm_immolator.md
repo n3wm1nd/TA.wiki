@@ -2,7 +2,7 @@
 #####Also Known As: arm_immolator
 Description :Plasma Tower
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/arm_immolator.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_immolator.png)
  
  
 ArmorClass :default
@@ -26,7 +26,7 @@ ArmorClass :default
 ####Weapon Name : IntimidatorCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|5100|125|9|1|1|
+|3100|125|9|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

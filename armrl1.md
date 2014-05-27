@@ -2,7 +2,7 @@
 #####Also Known As: armrl1
 Description :Boosted Anti-Air Tower
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png)
  
  
 ArmorClass :default

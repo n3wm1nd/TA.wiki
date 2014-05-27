@@ -2,7 +2,7 @@
 #####Also Known As: tllupgweb
 Description :High-Voltage Lightning Tower
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllweb.png)
  
  
 ArmorClass :default

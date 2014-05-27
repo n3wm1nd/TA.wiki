@@ -2,7 +2,7 @@
 #####Also Known As: corgate2
 Description :Small Plasma Deflector
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate2.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate.png)
  
  
 ArmorClass :default

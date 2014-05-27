@@ -2,7 +2,7 @@
 #####Also Known As: tllcom5
 Description :Commander
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom5.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png)
  
  
 ArmorClass :commanders

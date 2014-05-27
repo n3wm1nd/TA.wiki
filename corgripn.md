@@ -25,7 +25,7 @@ ArmorClass :bombers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.02|362.|396|
+|0.06|0.03|362.|396|
 #### Weapons 1
 ####Weapon Name : EMPbomb
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -25,4 +25,4 @@ ArmorClass :unclassed_air
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.06|76.5|420|
+|0.20|0.62|76.5|420|

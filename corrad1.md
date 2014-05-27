@@ -2,7 +2,7 @@
 #####Also Known As: corrad1
 Description :Medium Warning System
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad.png)
  
  
 ArmorClass :default

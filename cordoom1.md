@@ -2,7 +2,7 @@
 #####Also Known As: cordoom1
 Description :Hight Energy Weapon
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom.png)
  
  
 ArmorClass :default

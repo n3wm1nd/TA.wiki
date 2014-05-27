@@ -2,7 +2,7 @@
 #####Also Known As: corkarg1
 Description :All-Terrain Very Heavy Assault Mech
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg.png)
  
  
 ArmorClass :experimental_land

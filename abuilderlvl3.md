@@ -60,4 +60,4 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.00|0.01|127.|199.5|
+|0.01|0.34|97.6|199.5|

@@ -2,7 +2,7 @@
 #####Also Known As: armshock1
 Description :Heavy Plasma Cannon
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)
  
  
 ArmorClass :default

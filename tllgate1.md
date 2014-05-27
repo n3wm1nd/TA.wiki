@@ -2,7 +2,7 @@
 #####Also Known As: tllgate1
 Description :High Strength Plasma Deflector
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgate1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgate.png)
  
  
 ArmorClass :default

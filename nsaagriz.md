@@ -2,7 +2,7 @@
 #####Also Known As: nsaagriz
 Description :Armored Mobile Blaster
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsaagriz.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/krypto-blaster.png)
  
  
 ArmorClass :experimental_land

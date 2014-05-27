@@ -2,7 +2,7 @@
 #####Also Known As: corflshd
 Description :Floating Plasma Deflector
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflosh.png)
  
  
 ArmorClass :default

@@ -2,7 +2,7 @@
 #####Also Known As: tllnanotc2
 Description :Repairs and builds in large radius
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllnanotc2.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc.png)
  
  
 ArmorClass :nanos

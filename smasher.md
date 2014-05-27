@@ -30,33 +30,18 @@ ArmorClass :flak_resistant
 ####Weapon Name : RiotCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|430|64|1.29|1|1|
+|430|64|0.64|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|120|93.023262023926|
-|Fighters|5|3.875969171524|
-|Bombers|5|3.875969171524|
-|Flak Resistant|5|3.875969171524|
-|Unclassed Air|5|3.875969171524|
-|Subs|5|3.875969171524|
-|Commanders|60|46.511631011963|
+|Default|120|187.5|
+|Fighters|5|7.8125|
+|Bombers|5|7.8125|
+|Flak Resistant|5|7.8125|
+|Unclassed Air|5|7.8125|
+|Subs|5|7.8125|
+|Commanders|60|93.75|
 #### Weapons 2
-####Weapon Name : RiotCannon
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|430|64|1.29|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|120|93.023262023926|
-|Fighters|5|3.875969171524|
-|Bombers|5|3.875969171524|
-|Flak Resistant|5|3.875969171524|
-|Unclassed Air|5|3.875969171524|
-|Subs|5|3.875969171524|
-|Commanders|60|46.511631011963|
-#### Weapons 3
 ####Weapon Name : E.M.G.
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|

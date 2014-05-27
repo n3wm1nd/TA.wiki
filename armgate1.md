@@ -2,7 +2,7 @@
 #####Also Known As: armgate1
 Description :Long Range Plasma Deflector
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate.png)
  
  
 ArmorClass :default

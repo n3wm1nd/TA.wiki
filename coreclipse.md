@@ -7,6 +7,9 @@ Description :Very Heavy Bomber
  
 ArmorClass :bombers
  
+## Required Tech
+Tech :- advanced t3 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -25,7 +28,7 @@ ArmorClass :bombers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.02|255|215|
+|0.06|0.04|255|215|
 #### Weapons 1
 ####Weapon Name : ClusterBombs
 | Range | Aoe | Reload | Burst | Projectiles |

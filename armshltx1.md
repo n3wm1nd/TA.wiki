@@ -2,7 +2,7 @@
 #####Also Known As: armshltx1
 Description :Produces T4 Units
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx.png)
  
  
 ArmorClass :default

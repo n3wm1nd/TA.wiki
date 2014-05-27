@@ -27,7 +27,7 @@ ArmorClass :flak_resistant
 | :----------- | :-------- | :---------- | :------- |
 |0.20|0.20|135|1024|
 #### Weapons 1
-####Weapon Name : RiotCannon
+####Weapon Name : Axe Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
 |430|64|1.29|1|1|
@@ -42,7 +42,7 @@ ArmorClass :flak_resistant
 |Subs|5|3.875969171524|
 |Commanders|25|19.379844665527|
 #### Weapons 2
-####Weapon Name : RiotCannon
+####Weapon Name : Axe Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
 |430|64|1.29|1|1|

@@ -2,7 +2,7 @@
 #####Also Known As: cormabm1
 Description :Mobile Fast Anti-missile Defense
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm.png)
  
  
 ArmorClass :default

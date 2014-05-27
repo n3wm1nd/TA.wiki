@@ -2,7 +2,7 @@
 #####Also Known As: armrech18
 Description :Unlocks Advanced Units
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech18.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech.png)
  
  
 ArmorClass :default

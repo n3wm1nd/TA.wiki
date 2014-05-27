@@ -25,7 +25,7 @@ ArmorClass :fighters
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.02|300|839|
+|0.06|0.06|300|839|
 #### Weapons 1
 ####Weapon Name : GuidedMissiles
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -2,7 +2,7 @@
 #####Also Known As: corint1
 Description :Heavy Long Range Plasma Cannon
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint.png)
  
  
 ArmorClass :default

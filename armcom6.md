@@ -2,7 +2,7 @@
 #####Also Known As: armcom6
 Description :Commander
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom6.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png)
  
  
 ArmorClass :commanders

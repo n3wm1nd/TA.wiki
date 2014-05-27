@@ -1,6 +1,6 @@
 #Nemo
 #####Also Known As: armbc
-Description :Heavy Artillery Batleship
+Description :Heavy Artillery Battleship
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)
  

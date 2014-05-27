@@ -7,6 +7,9 @@ Description :Heavy Carpet Bomber
  
 ArmorClass :bombers
  
+## Required Tech
+Tech :- advanced t3 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -25,7 +28,7 @@ ArmorClass :bombers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.00|357|100|
+|0.06|0.01|357|100|
 #### Weapons 1
 ####Weapon Name : Heavy Bombs
 | Range | Aoe | Reload | Burst | Projectiles |

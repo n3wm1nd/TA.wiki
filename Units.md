@@ -1,4 +1,4 @@
-#Tech Annihilation v2.27.1
+#Tech Annihilation v2.27.3
 | Unit Pic | UnitName | Name | Side |
 | :------- | :--- | :--------- | :---------- |
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Arm|
@@ -6,7 +6,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | [[tllcom]] |Commander|The Lost Legacy|
  
  
-| Unit Pic | Name | Human name | Description |
+| Unit Pic | UnitName | Name | Description |
 | :------- | :--- | :--------- | :---------- |
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aach.png) | aach |Advanced Construction Hover|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aafus.png) | aafus |Advanced Fusion Reactor|Enhanced Energy Output / Storage|
@@ -74,7 +74,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth.png) | armbanth |Bantha|Assault Mech|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth1.png) | armbanth1 |Super Bantha|Heavy Assault Mech|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbats.png) | armbats |Millennium|Battleship|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png) | armbc |Nemo|Heavy Artillery Batleship|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png) | armbc |Nemo|Heavy Artillery Battleship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbeaver.png) | armbeaver |Beaver|Amphibious Construction Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armblab.png) | armblab |Spider Lab CORE|Produces All-Terrain Kbots|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armblz.png) | armblz |Blaze|Napalm Bomber|

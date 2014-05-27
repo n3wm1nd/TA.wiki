@@ -2,7 +2,7 @@
 #####Also Known As: corcom1
 Description :Commander
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png)
  
  
 ArmorClass :commanders

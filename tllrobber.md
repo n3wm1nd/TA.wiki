@@ -25,7 +25,7 @@ ArmorClass :unclassed_air
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.06|0.02|285|90|
+|0.20|0.55|255|90|
 #### Weapons 1
 ####Weapon Name : Guided Missiles
 | Range | Aoe | Reload | Burst | Projectiles |

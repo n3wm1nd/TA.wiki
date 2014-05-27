@@ -2,7 +2,7 @@
 #####Also Known As: armvulc2
 Description :Rapid-Fire Long-Range Plasma Cannon
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc.png)
  
  
 ArmorClass :default

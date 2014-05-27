@@ -2,7 +2,7 @@
 #####Also Known As: corbhmth1
 Description :Geothermal Long Range Plasma Battery
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth.png)
  
  
 ArmorClass :default

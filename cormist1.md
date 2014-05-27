@@ -2,7 +2,7 @@
 #####Also Known As: cormist1
 Description :Missile Truck
  
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist1.png)
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormist.png)
  
  
 ArmorClass :default
