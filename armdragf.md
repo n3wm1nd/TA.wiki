@@ -28,4 +28,4 @@ Tech :- advanced t1 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.01|0.00|354|138|
+|0.10|0.28|354|480|

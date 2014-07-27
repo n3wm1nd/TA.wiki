@@ -1,4 +1,4 @@
-#Tech Annihilation v2.27.3
+#Tech Annihilation v2.29.1
 | Unit Pic | UnitName | Name | Side |
 | :------- | :--- | :--------- | :---------- |
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Arm|
@@ -159,7 +159,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate.png) | armgate |Keeper|Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate.png) | armgate1 |Super Shield|Long Range Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgate.png) | armgate2 |Small Shield|Small Plasma Deflector|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png) | armgen |Energy Driller|Produces Energy|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png) | armgen |Energy Driller|Hybrid Energy Producer/Metal Maker|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgeo.png) | armgeo |Geothermal Powerplant|Produces Energy / Storage|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgmm.png) | armgmm |Prude|Safe Geothermal Powerplant|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgor.png) | armgor |Gorilla|Experimental Kbot|
@@ -236,7 +236,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png) | armpb |Pit Bull|Pop-Up Gauss Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png) | armpcan |Big Bertha|Long Range Plasma Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png) | armpeep |Peeper|Scout Plane|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpers.png) | armpers |Perseus|Advanced Gunship [Anti T3/T4|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpers.png) | armpers |Perseus|Advanced Gunship - Anti T3/T4|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpincer.png) | armpincer |Pincer|Light Amphibious Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armplat.png) | armplat |Seaplane Platform|Builds Seaplanes|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpnix.png) | armpnix |Phoenix|Strategic Bomber|
@@ -491,7 +491,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate.png) | corgate2 |Small Shield|Small Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgator.png) | corgator |Instigator|Light Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgator1.png) | corgator1 |Insistent Instigator|Light Tank|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png) | corgen |Energy Driller|Produces Energy|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png) | corgen |Energy Driller|Hybrid Energy Producer/Metal Maker|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgeo.png) | corgeo |Geothermal Powerplant|Produces Energy / Storage|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgfbt.png) | corgfbt |Grimani|Magnesium FireBall Tank (anti spam)|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png) | corgol |Goliath|Very Heavy Assault Tank|
@@ -570,7 +570,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png) | corpyrox |Demon|Assault Captain|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad.png) | corrad |Radar Tower|Early Warning System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad.png) | corrad1 |Advanced Radar Tower|Medium Warning System|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrag.png) | corrag |Dragona|Anit-Air Gunship|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrag.png) | corrag |Dragona|Anti-Air Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corraid.png) | corraid |Raider|Medium Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corraid1.png) | corraid1 |Rugged Raider|Medium Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/correap.png) | correap |Reaper|Heavy Assault Tank|

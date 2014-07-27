@@ -5,7 +5,7 @@ Description :Cruiser
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl3.png)
  
  
-ArmorClass :default
+ArmorClass :unclassed_air
  
  
 ## Unit Cost
@@ -35,11 +35,15 @@ ArmorClass :default
  
 ![corgate1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate1.png)  [[corgate1]]
  
+![cshipyardlvl4](https://github.com/n3wm1nd/TA/raw/master/unitpics/cshipyardlvl4.png)  [[cshipyardlvl4]]
+ 
 ![corint1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint1.png)  [[corint1]]
  
 ![corbuzz1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz1.png)  [[corbuzz1]]
  
 ![corgant1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)  [[corgant1]]
+ 
+![corflu](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflu.png)  [[corflu]]
  
 ![cordoom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)  [[cordoom1]]
  

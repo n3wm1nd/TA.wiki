@@ -30,11 +30,11 @@ ArmorClass :experimental_ships
 ####Weapon Name : UW_Nuke
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|5120|384|2|1|1|
+|4400|384|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|6000|3000|
+|Default|3000|1500|
 |Subs|5|2.5|
 |Commanders|1600|800|
 #### Weapons 2

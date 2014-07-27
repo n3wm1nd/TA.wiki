@@ -11,7 +11,7 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|154|7072|14098|135|154|
+|2154|19072|18098|135|2154|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -25,7 +25,7 @@ ArmorClass :unclassed_air
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|60|false|60|60|60|60|60|60|
+|60|false|160|160|160|160|160|60|
 ###Can Build
 ![armuwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwfus.png)  [[armuwfus]]
  

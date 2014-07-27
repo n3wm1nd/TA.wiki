@@ -25,7 +25,7 @@ ArmorClass :experimental_land
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.05|0.08|29.3|256|
+|0.05|0.11|34.2|256|
 #### Weapons 1
 ####Weapon Name : Plutonium Shell
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,13 +34,13 @@ ArmorClass :experimental_land
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|990|900|
+|Default|700|636.36364746094|
 |Subs|5|4.5454545021057|
 #### Weapons 2
-####Weapon Name : Spray Lightning
+####Weapon Name : LaZeR
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|440|8.5|1|1|1|
+|440|6|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

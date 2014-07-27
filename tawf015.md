@@ -34,34 +34,19 @@ ArmorClass :unclassed_air
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|66.666664123535|
+|Default|600|200|
 |Fighters|400|133.33332824707|
 |Bombers|400|133.33332824707|
-|Flak Resistant|600|200|
-|Unclassed Air|600|200|
 #### Weapons 2
 ####Weapon Name : 4 Missiles pack
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|550|8|0.89|1|1|
+|550|8|0.44|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.6179776191711|
-|Fighters|200|224.71910095215|
-|Bombers|200|224.71910095215|
-|Flak Resistant|400|449.4382019043|
-|Unclassed Air|400|449.4382019043|
-#### Weapons 3
-####Weapon Name : Advanced Guided Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|600|8|3|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|200|66.666664123535|
-|Fighters|400|133.33332824707|
-|Bombers|400|133.33332824707|
-|Flak Resistant|600|200|
-|Unclassed Air|600|200|
+|Default|5|11.363636016846|
+|Fighters|200|454.54547119141|
+|Bombers|200|454.54547119141|
+|Flak Resistant|400|909.09094238281|
+|Unclassed Air|400|909.09094238281|

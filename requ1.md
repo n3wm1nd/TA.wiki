@@ -33,10 +33,10 @@ Tech :- advanced t2 unit research centre
 ####Weapon Name : TacticalNuke
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|3000|240|2|1|1|
+|2550|240|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5000|2500|
+|Default|2500|1250|
 |Subs|5|2.5|
 |Commanders|499|249.5|

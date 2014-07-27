@@ -1,6 +1,6 @@
 #Energy Driller
 #####Also Known As: corgen
-Description :Produces Energy
+Description :Hybrid Energy Producer/Metal Maker
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)
  

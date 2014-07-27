@@ -5,7 +5,7 @@ Description :Cruiser
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl3.png)
  
  
-ArmorClass :default
+ArmorClass :unclassed_air
  
  
 ## Unit Cost
@@ -42,6 +42,8 @@ ArmorClass :default
 ![armvulc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc1.png)  [[armvulc1]]
  
 ![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
+ 
+![armtabi](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtabi.png)  [[armtabi]]
  
 ![armanni1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)  [[armanni1]]
  

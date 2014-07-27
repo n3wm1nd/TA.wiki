@@ -25,7 +25,7 @@ ArmorClass :experimental_land
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.01|0.07|30|244|
+|0.05|0.13|42|244|
 #### Weapons 1
 ####Weapon Name : Heavy-Gauss
 | Range | Aoe | Reload | Burst | Projectiles |

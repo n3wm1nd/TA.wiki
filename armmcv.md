@@ -25,14 +25,14 @@ ArmorClass :experimental_land
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.09|0.23|51|128|
+|0.09|0.23|45.8|128|
 #### Weapons 1
 ####Weapon Name : BattleShipCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1600|48|0.89|1|1|
+|1400|24|0.89|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|950|1067.4157714844|
+|Default|650|730.33709716797|
 |Subs|5|5.6179776191711|

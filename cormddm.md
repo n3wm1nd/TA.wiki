@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2250|16000|37500|5900|2250|
+|2560|17000|37500|7500|2560|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -28,18 +28,18 @@ Tech :- advanced t2 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.00|0.11|39|130|
+|0.00|0.11|39|200|
 #### Weapons 1
-####Weapon Name : SniperWeapon
+####Weapon Name : MINI ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|8|10|1|1|
+|900|6|4|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|2500|250|
-|Subs|5|0.5|
-|Commanders|1025|102.5|
+|Default|1100|275|
+|Subs|5|1.25|
+|Commanders|500|125|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |

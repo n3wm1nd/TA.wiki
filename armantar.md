@@ -14,7 +14,7 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|9215|63547|30842|52000|9215|
+|9215|63547|120000|52000|9215|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -28,7 +28,7 @@ Tech :- advanced t3 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.00|0.02|24|300|
+|0.00|0.16|48|280|
 #### Weapons 1
 ####Weapon Name : High Energy Laser
 | Range | Aoe | Reload | Burst | Projectiles |

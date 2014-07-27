@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1155|8797|31208|2685|1155|
+|1355|8797|31208|2685|1355|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,7 +30,7 @@ ArmorClass :default
 ####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1200|16|12|1|1|
+|1000|16|12|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

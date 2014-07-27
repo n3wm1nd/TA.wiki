@@ -1,6 +1,6 @@
 #Perseus
 #####Also Known As: armpers
-Description :Advanced Gunship [Anti T3/T4
+Description :Advanced Gunship - Anti T3/T4
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpers.png)
  
@@ -27,10 +27,10 @@ ArmorClass :unclassed_air
 | :----------- | :-------- | :---------- | :------- |
 |0.23|0.20|234|500|
 #### Weapons 1
-####Weapon Name : Rockets
+####Weapon Name : Axe Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|650|8|1.5|1|1|
+|650|49|1.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

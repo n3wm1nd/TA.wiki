@@ -26,6 +26,9 @@ ArmorClass :default
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|240|240|240|240|240|128|
+###Can Build
+![cdevastator](https://github.com/n3wm1nd/TA/raw/master/unitpics/cdevastator.png)  [[cdevastator]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

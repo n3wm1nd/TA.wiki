@@ -100,6 +100,10 @@ Tech :- supreme commander
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
+![tllion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)  [[tllion]]
+ 
+![tllvaliant](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png)  [[tllvaliant]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

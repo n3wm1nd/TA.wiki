@@ -45,3 +45,7 @@ ArmorClass :default
  
 ![coradon](https://github.com/n3wm1nd/TA/raw/master/unitpics/coradon.png)  [[coradon]]
  
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|0.5|0.5|0|0|

@@ -33,9 +33,9 @@ Tech :- advanced t3 unit research centre
 ####Weapon Name : Heavy Blaster Doomer's creation
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1400|8|0|20|1|
+|1400|8|0.25|20|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1260|+inf|
-|Subs|5|+inf|
+|Default|1260|100800|
+|Subs|5|400|

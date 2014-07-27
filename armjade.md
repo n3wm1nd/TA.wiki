@@ -28,7 +28,7 @@ Tech :- advanced t1 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|0.14|0.38|192|400|
+|0.14|0.38|192|750|
 #### Weapons 1
 ####Weapon Name : JadeEagle-Laser
 | Range | Aoe | Reload | Burst | Projectiles |

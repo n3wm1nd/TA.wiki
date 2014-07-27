@@ -26,7 +26,7 @@ ArmorClass :default
 ####Weapon Name : Shore Torpedo Launcher
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|615|8|3.5|1|1|
+|615|4|3.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

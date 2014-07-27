@@ -51,6 +51,8 @@ ArmorClass :unclassed_air
  
 ![armanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)  [[armanni]]
  
+![nebraska](https://github.com/n3wm1nd/TA/raw/master/unitpics/nebraska.png)  [[nebraska]]
+ 
 ![armamb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)  [[armamb]]
  
 ![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
