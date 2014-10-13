@@ -1,86 +1,58 @@
-##Chat
+##Mouse Control
+Mouse Button 1 (left)	Select unit/s (also perform selected order, eg: build selected building)
 
-##Unit Control
-left mouse (+drag): select unit(s) and show control menu
-left mouse (single click): deselect units
+Mouse Button 2 (right)	Default order. Depending on target:
+- Move. (drag mouse for line formation)
+- Attack / Repair / Reclaim. (drag to target an area)
+- Build incomplete building or unit.
+- Guard.
+- If an order has been manually selected/hotkeyed, click to cancel.
 
-##Orders (use with a unit selected, to choose an order)
-The default order is move.
-a: attack
-y: set priority target
-j: cancel priority target
-s: stop (clears order queue)
-d: dgun 
-e: reclaim (eat!)
-r: repair
-p: patrol
-f: fight
-w: wait (pause current command)
-ctrl + d: self destruct
+Scroll Wheel	Zoom in/out
+##Keys/Hotkeys
+L	Toggle LOS
 
-##Giving orders (use with unit(s) and an order selected)
-left mouse (+ drag): give order to selected unit(s)
-right mouse + drag: give line order to selected unit(s)
-right mouse, single click: deselect order
+SHIFT + (Mouse 1 or 2)	- Queue order. Queue as many as you like.
+(shift+drag to queue a line of buildings)
+- Add unit/s to group
 
-##Queueing orders (use when giving orders)
-(some order) + shift: add order to end of order queue
-(some order) + space: insert order at start of order queue
+CTRL + Mouse 1	Remove unit/s from group
 
-##Unit Selection and Unit Groups
-ctrl + c: select com
-ctrl + z: select all units of the same type as the currently selected unit
-ctrl + b: select all constructors
-double left click: select all units of targetted type within current view
-ctrl + num: add selected units to group (num=1,2,3...)
-num: select all units assigned to group num
+[ and ]	Rotate building (first select something to build and then rotate)
 
-##Constructor orders (use with a constructor selected)
-z: cycle through mexes 
-x: cycle through energy production 
-c: cycle through commonly used radar/defence/etc
-v: cycle through labs
-[ and ]: change facing of buildings
+A	Attack (attack unit/ground)
+M	Move
+F	Fight (as move, but units will stop to kill enemies along the way)
+G	Guard
+P	Patrol. (Moves back and forth between current position and patrol position)
+S	Stop
+E	Reclaim
+R	Repair
+D	D-Gun
+X	On/Off. (as the unit on/off button)
+K	Cloak on/off
+W	Stop waiting
 
-##Build Spacing (use when giving a build order to a constructor)
-b: space buildings further apart
-n: spare buliding closer together
-(some build order) + alt (+drag left mouse): build in square grid formation
-(some build order) + shift (+drag left mouse):build multiple stuff with single order
-
-
-##Random stuff
-l: show LOS view
-i: show info on map/game
-f11: show widget control panel
-ctrl + f11: enter widget tweak mode (escape to exit)
-` + dbl click: place marker point on map
-` + drag left mouse: draw on map
-` + drag right mouse erase marker points & drawings
-h: control panel to share metal/energy/selected units to allies
-shift+escape: Show quit/resign menu
-alt and -/+: Change replay speed
-
-##Sound
-f6: Toggle sound on/off
--/+: Volume control
-
-##Other Function Keys
-f1: show height changes
-f2 (with unit selected): show passability map for unit
-f3: cycle through recently placed marker points
-f4: show metal map
-f5: show/hide GUI
-
-##Camera
-ctrl + f1,2,3,4,5: change camera mode, q for FPS mode
-scrollwheel or page up/down: zoom camera (hold shift for fast zoom)
-arrows: move camera (hold shift for fast move)
-ctrl + scrollwheel: rotate camera angle
-middle click: drag camera
-tab: toggle full map view
-
-
+CTRL + D	Self Destruct
+SHIFT + W	Queue 'wait' command
+CTRL + number (1-0)	Assign group
+number (1-0)	Select group
+Double Click	Select all units of targetted type in view
+CTRL + Z	Select all units of selected type on map.
+CTRL + A	Select all units on map.
+ALT + SHIFT (+ mouse click & drag)	Build a rectangular area of buildings.
+SHIFT (+ mouse click & drag)	Build a line of buildings.
+SHIFT + CTRL (+ mouse click & drag)	Build a line of buildings with fixed angles of 90 degrees.
+CTRL + SHIFT (+ mouse click)	Build a circular area of buildings around some other building (must point on the building with mouse cursor).
+TAB	Zooms out to see the whole map.
+F1	Shows heightmap
+F2	Shows areas where you can build (if the building what you want to build is selected)
+F3	Goes to the latest spot of action (also goes to the latest markers)
+F4	Shows metalmap
+F5	Hides User Interface
+CTRL+F5	Changes to a cooler camera mode
+F6	Turns sounds off (currently a bug causes sounds be on when zoomed in the spot where sound comes from (for example an explosion))
+F11	Show list of Widgets, use to enable/disable Widgets, press ESC to close it.
 ##Console Commands
 /clock: show/hide the clock
 /info: show/hide player connection status
