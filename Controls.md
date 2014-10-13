@@ -11,8 +11,8 @@ Mouse Button 2 (right)	Default order. Depending on target:
 Scroll Wheel	Zoom in/out
 
 ##Console Commands
- /clock: show/hide the clock
- /info: show/hide player connection status
- /fps: show/hide fps
- /luaui reload: reload luaui
+/clock: show/hide the clock
+/info: show/hide player connection status
+/fps: show/hide fps
+/luaui reload: reload luaui
  /luaui disable: disable luaui
