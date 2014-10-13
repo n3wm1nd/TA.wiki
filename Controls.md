@@ -18,7 +18,7 @@ SHIFT + (Mouse 1 or 2)	- Queue order. Queue as many as you like.
 
 CTRL + Mouse 1	Remove unit/s from group
 
-A	Attack (attack unit/ground)
+A       Attack (attack unit/ground)
 M	Move
 F	Fight (as move, but units will stop to kill enemies along the way)
 G	Guard
