@@ -1,0 +1,38 @@
+#Manta
+#####Also Known As: tllmanta
+Description :Submarine Killer
+ 
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmanta.png)
+ 
+ 
+ArmorClass :subs
+ 
+ 
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|1831|5818|19250|1305|1831|
+ 
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|0|
+ 
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|470|1.7578125|0|0|
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|198|594|73.5|65.919975280762|
+#### Weapons 1
+####Weapon Name : AdvancedTorpedo
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|600|8|2|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|800|400|
+|Subs|1600|800|

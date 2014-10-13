@@ -1,0 +1,39 @@
+#Trawler
+#####Also Known As: tlltorpp
+Description :Torpedo Bomber
+ 
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpp.png)
+ 
+ 
+ArmorClass :bombers
+ 
+ 
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|500|2200|15227|2381|500|
+ 
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0.5|0|0.5|0|0|
+ 
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|4.1015625|0|0|
+## Movement Info
+| Acceleration | BrakeRate | MaxVelocity | TurnRate |
+| :----------- | :-------- | :---------- | :------- |
+|58.499996185303|58.499996185303|289.5|97.231971740723|
+#### Weapons 1
+####Weapon Name : TorpedoLauncher
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|500|8|8|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1500|187.5|
+|Bomb Resistant|500|62.5|
+|Commanders|750|93.75|

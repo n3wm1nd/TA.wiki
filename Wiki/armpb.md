@@ -1,0 +1,36 @@
+#Pit Bull
+#####Also Known As: armpb
+Description :Pop-Up Gauss Cannon
+ 
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)
+ 
+ 
+ArmorClass :default
+ 
+ 
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|870|17896|18961|2535|870|
+ 
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|0|0|0|0|25|
+ 
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|7.0078125|0|0|
+#### Weapons 1
+####Weapon Name : GaussCannon
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|730|12|1.25|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|700|560|
+|Ships|1050|840|
+|Subs|5|4|
+|Experimental Ships|1400|1120|

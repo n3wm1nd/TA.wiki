@@ -1,0 +1,24 @@
+#Underwater Metal Extractor
+#####Also Known As: tlluwmex
+Description :Extracts Metal
+ 
+![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwmex.png)
+ 
+ 
+ArmorClass :default
+ 
+ 
+## Unit Cost
+| Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
+| :--------- | :---------- | :-------- | :-------- | :--- |
+|44|2447|3644|348|58|
+ 
+## Energy/MetalCost
+| Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
+| :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
+|0|2.0999999046326|0|0|0|0|
+ 
+## Sensors
+| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+|0|0|1.171875|0|0|
