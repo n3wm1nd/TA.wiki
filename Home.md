@@ -1,3 +1,3 @@
 # Index
 ## [[Controls]]
-## [[UnitWiki]]
+## [[Units]]
