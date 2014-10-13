@@ -1,7 +1,3 @@
 # Index
-
-####[[Home]]
-
-####[[Controls]]
-
-####[[Unit Wiki]]
+## [[Controls]]
+## [[Unit Wiki]]
