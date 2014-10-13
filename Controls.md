@@ -18,8 +18,6 @@ SHIFT + (Mouse 1 or 2)	- Queue order. Queue as many as you like.
 
 CTRL + Mouse 1	Remove unit/s from group
 
-[ and ]	Rotate building (first select something to build and then rotate)
-
 A	Attack (attack unit/ground)
 M	Move
 F	Fight (as move, but units will stop to kill enemies along the way)
@@ -53,9 +51,10 @@ F5	Hides User Interface
 CTRL+F5	Changes to a cooler camera mode
 F6	Turns sounds off (currently a bug causes sounds be on when zoomed in the spot where sound comes from (for example an explosion))
 F11	Show list of Widgets, use to enable/disable Widgets, press ESC to close it.
+
 ##Console Commands
-/clock: show/hide the clock
-/info: show/hide player connection status
-/fps: show/hide fps
-/luaui reload: reload luaui
-/luaui disable: disable luaui
+ /clock: show/hide the clock
+ /info: show/hide player connection status
+ /fps: show/hide fps
+ /luaui reload: reload luaui
+ /luaui disable: disable luaui
