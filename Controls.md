@@ -1,4 +1,4 @@
-##Mouse Control
+#Mouse Control
 Mouse Button 1 (left)	Select unit/s (also perform selected order, eg: build selected building)
 
 Mouse Button 2 (right)	Default order. Depending on target:
