@@ -1,7 +1,7 @@
 ###Sniper Resistant Units
 All units in this class take 66% less damage from sniper weapons
 
-## [Binder](#tllbind)
+## [Binder](tllbind)
 
 ![tllbind](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbind.png)
 
