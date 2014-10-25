@@ -21,4 +21,4 @@ Scroll Wheel	Zoom in/out
 #Widget Controls
 
 ##Blast Radius
-Once unit is selected Press space + x before placing unit to see explosion radius
+Displays blast radius of select units (META+X) and while placing buildings (META)
