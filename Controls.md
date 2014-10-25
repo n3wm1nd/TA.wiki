@@ -17,3 +17,8 @@ Scroll Wheel	Zoom in/out
 - /fps: show/hide fps
 - /luaui reload: reload luaui
 - /luaui disable: disable luaui
+
+#Widget Controls
+
+##Blast Radius
+Once unit is selected Press space + x before placing unit to see explosion radius
