@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|1200|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|7.79296875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|10.390625|0|0|
 #### Weapons 1
 ####Weapon Name : IntimidatorCannon
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -19,9 +19,9 @@ ArmorClass :experimental_ships
 |0|0.40000000596046|0|250|0|2500|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|750|5.859375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|750|7.8125|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

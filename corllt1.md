@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|100|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|6.9609375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|9.28125|0|0|
 #### Weapons 1
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |

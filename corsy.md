@@ -7,6 +7,9 @@ Description :Produces T1 Ships
  
 ArmorClass :default
  
+## Provided Tech
+Tech :- t1 factory
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -19,15 +22,17 @@ ArmorClass :default
 |0|0|0.5|0|100|100|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.2449216842651|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.3265624046326|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|250|250|250|250|250|128|
 ###Can Build
 ![corcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcs.png)  [[corcs]]
+ 
+![correcl](https://github.com/n3wm1nd/TA/raw/master/unitpics/correcl.png)  [[correcl]]
  
 ![corsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsub.png)  [[corsub]]
  

@@ -29,9 +29,9 @@ ArmorClass :default
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|50|0|2.28515625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|50|0|3.046875|0|0|
 #### Weapons 1
 ####Weapon Name : Rocket
 | Range | Aoe | Reload | Burst | Projectiles |

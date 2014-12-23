@@ -22,13 +22,13 @@ Tech :- advanced t2 unit research centre
 |0|0.5|0|0.5|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|2.56640625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|3.421875|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|36|16.199998855591|51|84.212776184082|
+|90|270|82.5|84.212776184082|
 #### Weapons 1
 ####Weapon Name : Gauss Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

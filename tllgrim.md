@@ -19,26 +19,26 @@ ArmorClass :experimental_land
 |0|1.1000000238419|0|0.40000000596046|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|8.0859375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|10.78125|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |189|405.00003051758|24|167.43675231934|
 #### Weapons 1
-####Weapon Name : Grim Canon
+####Weapon Name : Grim Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1350|37.5|8|1|1|
+|1550|16|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|7500|937.5|
-|Subs|5|0.625|
-|Experimental Ships|30000|3750|
-|Experimental Land|30000|3750|
-|Commanders|3000|375|
+|Default|7500|750|
+|Subs|5|0.5|
+|Experimental Ships|30000|3000|
+|Experimental Land|30000|3000|
+|Commanders|3000|300|
 #### Weapons 2
 ####Weapon Name : Wolf Missile
 | Range | Aoe | Reload | Burst | Projectiles |

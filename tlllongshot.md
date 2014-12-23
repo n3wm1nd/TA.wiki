@@ -19,9 +19,9 @@ ArmorClass :experimental_land
 |0|0|0|1|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.3359375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|5.78125|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -34,5 +34,5 @@ ArmorClass :experimental_land
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|950|118.75|
+|Default|1800|225|
 |Subs|5|0.625|

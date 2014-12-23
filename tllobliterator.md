@@ -19,9 +19,9 @@ ArmorClass :default
 |0|150|0|0|0|120|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|650|0|7.96875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|650|0|10.625|0|0|
 #### Weapons 1
 ####Weapon Name : ATAD
 | Range | Aoe | Reload | Burst | Projectiles |

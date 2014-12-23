@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|200|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.453125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|5.9375|0|0|
 #### Weapons 1
 ####Weapon Name : Shore Torpedo Launcher
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -19,9 +19,9 @@ ArmorClass :flamethrowers
 |0|0|0|0|0|15|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.9453125|8|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|6.59375|8|0|
 #### Weapons 1
 ####Weapon Name : FlameThrower
 | Range | Aoe | Reload | Burst | Projectiles |

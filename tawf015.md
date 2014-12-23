@@ -19,24 +19,24 @@ ArmorClass :unclassed_air
 |0|0.60000002384186|0|0.60000002384186|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|6.4453125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|8.59375|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
 |180|450|150|118.65596008301|
 #### Weapons 1
-####Weapon Name : Advanced Guided Missiles
+####Weapon Name : RiotCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|600|8|3|1|1|
+|600|8|0.64|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|600|200|
-|Fighters|400|133.33332824707|
-|Bombers|400|133.33332824707|
+|Default|600|937.5|
+|Fighters|400|625|
+|Bombers|400|625|
 #### Weapons 2
 ####Weapon Name : 4 Missiles pack
 | Range | Aoe | Reload | Burst | Projectiles |

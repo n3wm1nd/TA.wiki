@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|11.328125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|6.25|0|0|
 #### Weapons 1
 ####Weapon Name : Dragon Breath Flak Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

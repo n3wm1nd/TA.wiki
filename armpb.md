@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|25|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|7.0078125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|9.34375|0|0|
 #### Weapons 1
 ####Weapon Name : GaussCannon
 | Range | Aoe | Reload | Burst | Projectiles |

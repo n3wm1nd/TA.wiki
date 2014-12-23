@@ -19,9 +19,9 @@ ArmorClass :default
 |0|12|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|950|0|8.203125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|950|0|5.46875|0|0|
 #### Weapons 1
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |

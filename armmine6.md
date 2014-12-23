@@ -8,13 +8,13 @@ Description :Camouflaged Nuke Warhead
 ArmorClass :mines
  
 ## Required Tech
-Tech :- advanced t2 unit research centre
+Tech :- t2 factory
  
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1000|8000|500|150|1000|
+|500|8000|500|150|500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -22,9 +22,9 @@ Tech :- advanced t2 unit research centre
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|0.97499996423721|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|1.2999999523163|0|0|
 #### Weapons 1
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

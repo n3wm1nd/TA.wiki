@@ -28,8 +28,8 @@ ArmorClass :bomb_resistant
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
 |0|0|8.59375|0|0|
 #### Weapons 1
 ####Weapon Name : ExplosiveRockets

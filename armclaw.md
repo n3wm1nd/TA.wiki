@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|15|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|5.15625|8|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|6.875|8|0|
 #### Weapons 1
 ####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |

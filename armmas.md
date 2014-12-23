@@ -19,9 +19,9 @@ ArmorClass :default
 |0|250|0|0|2500|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.7734375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|5.03125|0|0|
 #### Weapons 1
 ####Weapon Name : ExtractorShield
 | Range | Aoe | Reload | Burst | Projectiles |

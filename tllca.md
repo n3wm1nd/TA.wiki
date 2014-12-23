@@ -19,9 +19,9 @@ ArmorClass :unclassed_air
 |0|0.10000000149012|0.18000000715256|6|50|50|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.28125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.375|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -86,6 +86,8 @@ ArmorClass :unclassed_air
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
 ![tllsolarns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)  [[tllsolarns]]
+ 
+![tlljuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png)  [[tlljuno]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

@@ -35,9 +35,9 @@ Tech :- star commander
 |0|0|12|1000|5000|10000|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|1060|540|9.9609375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|1060|540|13.28125|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -107,6 +107,10 @@ Tech :- star commander
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
+![tllpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpcan.png)  [[tllpcan]]
+ 
+![irritator](https://github.com/n3wm1nd/TA/raw/master/unitpics/irritator.png)  [[irritator]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -150,3 +154,12 @@ Tech :- star commander
 | :---------- | :----- | :-- |
 |Default|250|280.89889526367|
 |Subs|150|168.53932189941|
+#### Weapons 5
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|24|6.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.15625|
