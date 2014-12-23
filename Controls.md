@@ -17,3 +17,8 @@ Scroll Wheel	Zoom in/out
 - /fps: show/hide fps
 - /luaui reload: reload luaui
 - /luaui disable: disable luaui
+
+#Widget Controls
+
+##Blast Radius
+Displays blast radius of select units (META+X) and while placing buildings (META)
