@@ -284,3 +284,5 @@ Take 0.85000002384186% of damage when Closed
 Take 0.5% of damage when Closed
 ## [Advanced Solar Collector](armadvsol)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armadvsol.png)
+
+Take 0.89999997615814% of damage when Closed
