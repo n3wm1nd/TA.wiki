@@ -2,10 +2,6 @@
 ## Warning WIP
 
 ###A list of all unit which take special damaged when armored / closed
-## [Ranger](armmship)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmship.png)
-
-Take 0.5% of damage when Closed
 ## [Revenger](tllsilo)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsilo.png)
 
@@ -14,18 +10,10 @@ Take 0.28000000119209% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)
 
 Take 0.5% of damage when Closed
-## [Crabe](armcrabe)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrabe.png)
-
-Take 0.5% of damage when Closed
 ## [Toaster](cortoast)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png)
 
 Take 0.25% of damage when Closed
-## [Spreader](tllaak)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaak.png)
-
-Take 0.89999997615814% of damage when Closed
 ## [Aircraft Plant](tllap)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllap.png)
 
@@ -41,27 +29,11 @@ Take 0.46000000834465% of damage when Closed
 ## [Advanced Annihilator](armanni1)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)
 
-Take 0.25% of damage when Closed
-## [Super Krogoth](corkrog1)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog.png)
-
-Take 1% of damage when Closed
-## [Visitor](tllvisitor)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvisitor.png)
-
-Take 0.5% of damage when Closed
-## [Cybran Monkeylord Shielded Mech](monkeylord)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ml_rampage_wotan.png)
-
 Take 1% of damage when Closed
 ## [Hardened Metal Maker](corhmakr)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhmakr.png)
 
 Take 0.10000000149012% of damage when Closed
-## [Turtle](tllturtle)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllturtle.png)
-
-Take 0.5% of damage when Closed
 ## [Adder](tllpulaser)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpulaser.png)
 
@@ -78,14 +50,6 @@ Take 0.5% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobliterator.png)
 
 Take 0.20000000298023% of damage when Closed
-## [Tyrant](cortyrnt)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortyrnt.png)
-
-Take 0.5% of damage when Closed
-## [Krogoth](corkrog)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog.png)
-
-Take 1% of damage when Closed
 ## [Happlic](tllplasma)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllplasma.png)
 
@@ -98,10 +62,6 @@ Take 1% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormexp.png)
 
 Take 0.30000001192093% of damage when Closed
-## [Sleeper](tllstuner)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllstuner.png)
-
-Take 0.125% of damage when Closed
 ## [Annihilator](armanni)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)
 
@@ -118,10 +78,6 @@ Take 0.40000000596046% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex1.png)
 
 Take 0.40000000596046% of damage when Closed
-## [Hyperion](hyperion)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hyperion.png)
-
-Take 0.5% of damage when Closed
 ## [Cloakable Metal Maker](armckmakr)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armckmakr.png)
 
@@ -134,10 +90,6 @@ Take 0.27500000596046% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png)
 
 Take 0.5% of damage when Closed
-## [Bumblebee](tllhtml)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtml.png)
-
-Take 0.75% of damage when Closed
 ## [Dragon's Claw](armclaw)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armclaw.png)
 
@@ -150,10 +102,6 @@ Take 0.30000001192093% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsolar.png)
 
 Take 0.5% of damage when Closed
-## [Irritator Shielded Mech](irritator)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/irritator.png)
-
-Take 1% of damage when Closed
 ## [Demon](corpyrox)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)
 
@@ -182,10 +130,6 @@ Take 0.69999998807907% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarad.png)
 
 Take 0.80000001192093% of damage when Closed
-## [Raptor](armraptor)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraptor.png)
-
-Take 1% of damage when Closed
 ## [Peacemaker](tllantinuke)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllantinuke.png)
 
@@ -194,10 +138,6 @@ Take 0.80000001192093% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ametalmakerlvl2.png)
 
 Take 0.25% of damage when Closed
-## [Advanced Fusion Reactor](cafus)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cafus.png)
-
-Take 0.94999998807907% of damage when Closed
 ## [Advanced Solar/Wind Generator](tlladvsolar)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladvsolar.png)
 
@@ -210,10 +150,6 @@ Take 0.34999999403954% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coradvsol.png)
 
 Take 0.89999997615814% of damage when Closed
-## [Galacticus](corgala)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgala.png)
-
-Take 1% of damage when Closed
 ## [Pack0 Anticombomb](packo)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)
 
@@ -236,10 +172,6 @@ Take 0.30000001192093% of damage when Closed
 Take 0.64999997615814% of damage when Closed
 ## [Solar Collector](tllsolar)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolar.png)
-
-Take 0.5% of damage when Closed
-## [Atlantis](armhcar)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhcar.png)
 
 Take 0.5% of damage when Closed
 ## [Dildo](cormas)
@@ -270,22 +202,10 @@ Take 0.079999998211861% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png)
 
 Take 0.5% of damage when Closed
-## [Archdemon](cordem)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordem.png)
-
-Take 0.5% of damage when Closed
 ## [Inferal Demon](corpyrox1)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)
 
 Take 0.66600000858307% of damage when Closed
-## [Triumph](armtrmph)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtrmph.png)
-
-Take 0.5% of damage when Closed
-## [Scar](armscar)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscar.png)
-
-Take 0.80000001192093% of damage when Closed
 ## [Messenger](cormship)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormship.png)
 
@@ -312,10 +232,6 @@ Take 0.5% of damage when Closed
 Take 0.30000001192093% of damage when Closed
 ## [Viper](corvipe)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvipe.png)
-
-Take 0.5% of damage when Closed
-## [Nexus](corhcar)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png)
 
 Take 0.5% of damage when Closed
 ## [Advanced Peacemaker](tllantinuke1)
@@ -354,14 +270,6 @@ Take 0.94999998807907% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmetalmakerlvl2.png)
 
 Take 0.25% of damage when Closed
-## [Epoch](aseadragon)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/aseadragon.png)
-
-Take 1% of damage when Closed
-## [Black Hydra](corblackhy)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corblackhy.png)
-
-Take 1% of damage when Closed
 ## [High Tech Construction Plant](tllhtcp)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png)
 
@@ -370,10 +278,6 @@ Take 0.75% of damage when Closed
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllaap.png)
 
 Take 0.85000002384186% of damage when Closed
-## [Orcone](armorco)
-![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png)
-
-Take 1% of damage when Closed
 ## [Protector](armamd)
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png)
 
