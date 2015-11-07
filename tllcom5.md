@@ -25,7 +25,7 @@ Tech :- assault commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|11000|100000|300000|8000|5000|
+|11733|106667|300000|8000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -35,7 +35,7 @@ Tech :- assault commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1000|500|10.9375|0|0|
+|1000|500|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -81,15 +81,15 @@ Tech :- assault commander
  
 ![tlldtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldtns.png)  [[tlldtns]]
  
-![tlllft](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllft.png)  [[tlllft]]
+![tllllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png)  [[tllllt]]
+ 
+![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
  
 ![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
  
 ![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
  
 ![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
- 
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
  
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
@@ -108,7 +108,7 @@ Tech :- assault commander
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|198|1066.5|51|222.15032958984|
+|198|1066.5|51|222.15033|
 #### Weapons 1
 ####Weapon Name : Commander Lightning Beam
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -117,8 +117,8 @@ Tech :- assault commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|434.78262329102|
-|Subs|5|7.246376991272|
+|Default|300|434.782623|
+|Subs|5|7.24637699|
 #### Weapons 2
 ####Weapon Name : PersonalShield
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -146,14 +146,5 @@ Tech :- assault commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|225|252.80899047852|
-|Subs|135|151.68539428711|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|
+|Default|225|252.80899|
+|Subs|135|151.685394|

@@ -14,31 +14,32 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|6100|32000|74001|19800|6100|
+|7020|46800|74001|23500|6550|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2.0999999046326|0|2.5999999046326|0|0|
+|0|2.5999999|0|2.5999999|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|11.25|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81|121.50000762939|42|47.791984558105|
+|81|121.500008|39|47.7919846|
 #### Weapons 1
-####Weapon Name : Disruptor Phaser
+####Weapon Name : MINI ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|750|10|9|1|1|
+|950|10|5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|650|72.222221374512|
-|Subs|5|0.55555558204651|
+|Default|3000|600|
+|Subs|5|1|
+|Commanders|1500|300|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -52,9 +53,9 @@ Tech :- advanced t2 unit research centre
 ####Weapon Name : Burst Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|750|55|4.80|2|1|
+|700|85|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|850|354.16665649414|
-|Subs|5|2.0833332538605|
+|Default|500|250|
+|Subs|5|2.5|

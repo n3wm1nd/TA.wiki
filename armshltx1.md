@@ -14,7 +14,7 @@ Tech :- t4 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|85000|560000|340000|104400|85000|
+|90667|597333|340000|104400|85000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t4 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.265625|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |

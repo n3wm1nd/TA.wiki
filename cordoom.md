@@ -11,8 +11,8 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|cordoom1|
-|time|140|
-|xp|1.0700000524521|
+|time|120|
+|xp|1.07000005|
 
 
 ![cordoom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom1.png)  [[cordoom1]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2978|42599|55276|11200|2978|
+|3177|45439|55276|11200|2978|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1200|0|12.1875|0|0|
+|1200|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -40,9 +40,9 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|7600|894.11767578125|
-|Subs|5|0.58823531866074|
-|Commanders|999|117.52941131592|
+|Default|7600|894.117676|
+|Subs|5|0.588235319|
+|Commanders|999|117.529411|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -52,7 +52,7 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|275|500|
-|Subs|5|9.0909090042114|
+|Subs|5|9.090909|
 #### Weapons 3
 ####Weapon Name : L2DeckLaser
 | Range | Aoe | Reload | Burst | Projectiles |

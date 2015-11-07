@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|154|2771|4576|1341|223.5|
+|164|2956|4576|1341|223.5|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|11|0.10999999940395|11|75|75|
+|0|11|0.109999999|11|75|75|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|5.28125|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -120,4 +120,4 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|108|334.79998779297|69|67.567977905273|
+|216|669.600037|69|67.5679779|

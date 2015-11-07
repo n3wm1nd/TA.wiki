@@ -7,11 +7,21 @@ Description :Plasma Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|tllplasma|
+|time|30|
+|xp|0.5|
+
+
+![tllplasma](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllplasma.png)  [[tllplasma]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2179|3431|15843|3452|2179|
+|2324|3660|15843|3452|2179|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,11 +40,11 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|263|80.923080444336|
-|Ships|394.5|121.38461303711|
-|Subs|5|1.5384615659714|
-|Experimental Ships|526|161.84616088867|
-|Commanders|526|161.84616088867|
+|Default|260|80|
+|Ships|400|123.07692|
+|Subs|5|1.53846157|
+|Experimental Ships|520|160|
+|Commanders|520|160|
 #### Weapons 2
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -43,8 +53,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|461|65.857139587402|
-|Ships|691.5|98.785713195801|
-|Subs|5|0.71428573131561|
-|Experimental Ships|922|131.7142791748|
-|Commanders|922|131.7142791748|
+|Default|450|64.2857132|
+|Ships|650|92.8571396|
+|Subs|5|0.714285731|
+|Experimental Ships|900|128.571426|
+|Commanders|900|128.571426|

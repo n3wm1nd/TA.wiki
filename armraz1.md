@@ -11,21 +11,21 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|11577|333286|388566|111500|18583.333984375|
+|12350|325000|388000|111500|18583|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0|0|0|
+|0|7.5|0|7.5|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|185.39999389648|707.40002441406|72|88.003173828125|
+|185.399994|707.400024|72|88.0031738|
 #### Weapons 1
 ####Weapon Name : MechRapidLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -35,4 +35,4 @@ ArmorClass :experimental_land
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|210|3000|
-|Subs|5|71.428573608398|
+|Subs|5|71.4285736|

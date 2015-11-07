@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4712|25311|47303|14880|4712|
+|7600|81000|65000|18000|4712|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,38 +21,39 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|15.625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81|486.00003051758|74.099998474121|50.593585968018|
+|81|486.000031|60|50.593586|
 #### Weapons 1
 ####Weapon Name : BattleshipCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1090|48|0.40|1|1|
+|1400|48|0.80|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|750|
-|Subs|5|12.5|
+|Default|300|375|
+|Subs|5|6.25|
+|Commanders|150|187.5|
 #### Weapons 2
 ####Weapon Name : CruiserCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|740|8|1.20|1|1|
+|1050|8|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|220|183.33332824707|
-|Subs|5|4.1666665077209|
+|Default|150|150|
+|Subs|5|5|
 #### Weapons 3
-####Weapon Name : HighEnergyLaser
+####Weapon Name : CruiserCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|785|4|0.89|1|1|
+|1050|8|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|180|202.24719238281|
-|Subs|5|5.6179776191711|
+|Default|150|150|
+|Subs|5|5|

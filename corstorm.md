@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.30000001192093|
+|xp|0.0500000007|
 |energy|3000|
 |into|cortermite|
 
@@ -28,26 +28,26 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.60000002384186|
+|xp|0.600000024|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|81|853|1722|670|111.66666412354|
+|86|910|1722|670|111.666656|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|0|0|
+|0|0.600000024|0|0.600000024|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.3828125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|97.200004577637|507.60000610352|49.5|181.77435302734|
+|97.2000046|507.600006|49.5|181.774353|
 #### Weapons 1
 ####Weapon Name : Rockets
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -56,5 +56,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|137|36.147758483887|
-|Subs|5|1.3192611932755|
+|Default|137|36.1477585|
+|Subs|5|1.31926119|

@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|987|5671|13391|2575|987|
+|1045|6048|13391|2575|980|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|400|7.65625|0|0|
+|0|400|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|48.600002288818|351|100.19999694824|32.795188903809|
+|48.6000023|351|100.199997|32.7951889|
 #### Weapons 1
 ####Weapon Name : HeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,8 +34,8 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|160|115.10791778564|
-|Subs|5|3.5971224308014|
+|Default|160|115.107918|
+|Subs|5|3.59712243|
 #### Weapons 2
 ####Weapon Name : DepthCharge
 | Range | Aoe | Reload | Burst | Projectiles |

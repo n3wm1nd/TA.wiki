@@ -11,29 +11,29 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|6000|40000|89500|850|6000|
+|6100|100000|89500|1850|6000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|20|0|1|0|50|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.09375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|180|1080|24|62.62398147583|
+|180|1080|24|62.6239815|
 #### Weapons 1
 ####Weapon Name : Chemical Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|3000|240|2|1|1|
+|2750|300|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|2000|1000|
-|Subs|5|2.5|
-|Commanders|250|125|
+|Default|2000|200|
+|Subs|5|0.5|
+|Commanders|200|20|

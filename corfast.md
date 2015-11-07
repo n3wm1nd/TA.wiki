@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|192|3583|6488|750|192|
+|208|3819|6488|750|195|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|15|0.15000000596046|15|100|100|
+|0|15|0.150000006|15|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|92|false|150|150|150|150|150|92|
+|110|false|150|150|150|150|150|110|
 ###Can Build
 ![corsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsolar.png)  [[corsolar]]
  
@@ -51,13 +51,15 @@ ArmorClass :default
  
 ![corvipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvipe.png)  [[corvipe]]
  
-![corboucher](https://github.com/n3wm1nd/TA/raw/master/unitpics/corboucher.png)  [[corboucher]]
- 
 ![cortoast](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png)  [[cortoast]]
+ 
+![cordoom](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom.png)  [[cordoom]]
  
 ![madsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/madsam.png)  [[madsam]]
  
 ![corflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflak.png)  [[corflak]]
+ 
+![screamer](https://github.com/n3wm1nd/TA/raw/master/unitpics/screamer.png)  [[screamer]]
  
 ![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
@@ -65,11 +67,13 @@ ArmorClass :default
  
 ![corroach](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)  [[corroach]]
  
-![corsumo](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo.png)  [[corsumo]]
+![corsktl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)  [[corsktl]]
+ 
+![cormort](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormort.png)  [[cormort]]
  
 ![corcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcan.png)  [[corcan]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|216|1350|90|199.4079284668|
+|432|2700|90|199.407928|

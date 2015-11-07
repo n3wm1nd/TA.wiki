@@ -11,28 +11,29 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|642|1370|5519|655|642|
+|790|4500|5519|655|642|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.80000001192093|0|0|
+|0|0.800000012|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.25|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|99|405.00003051758|57|108.43836975098|
+|99|405|45|108.43837|
 #### Weapons 1
 ####Weapon Name : Vpulse Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1420|30|7|1|1|
+|1350|30|7|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|900|128.5714263916|
-|Subs|5|0.71428573131561|
+|Default|700|100|
+|Subs|5|0.714285731|
+|Commanders|350|50|

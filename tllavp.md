@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4345|23650|20000|4575|4345|
+|4635|44000|36440|4575|4345|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.40625|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -32,9 +32,9 @@ Tech :- t2 factory
 ###Can Build
 ![tllacv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacv.png)  [[tllacv]]
  
-![tllthumper](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllthumper.png)  [[tllthumper]]
- 
 ![tllcoyote](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcoyote.png)  [[tllcoyote]]
+ 
+![tllthumper](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllthumper.png)  [[tllthumper]]
  
 ![tllconvincer](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconvincer.png)  [[tllconvincer]]
  

@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|401|2793|4302|1200|401|
+|310|3100|4302|740|401|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|12|0.11999999731779|12|25|25|
+|0|12|0.119999997|12|25|25|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|5.890625|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|112|false|300|300|300|300|300|112|
+|112|false|150|150|150|150|150|112|
 ###Can Build
 ![arm_immolator](https://github.com/n3wm1nd/TA/raw/master/unitpics/arm_immolator.png)  [[arm_immolator]]
  
@@ -46,4 +46,4 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|194.40000915527|2025|79.200004577637|181.27995300293|
+|194.400009|2025|79.2000046|181.279953|

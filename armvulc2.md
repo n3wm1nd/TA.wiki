@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|42890|563644|972961|28440|42890|
+|46000|601000|850000|28440|42890|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,12 +21,12 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.265625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : RapidfireLRPC
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|7150|112|0.5|1|1|
+|7250|112|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

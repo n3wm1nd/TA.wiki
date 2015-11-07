@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|299|3219|3954|850|299|
+|290|3500|3954|850|299|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,18 +21,18 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.671875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|9.8999996185303|26.729999542236|68.099998474121|76.796783447266|
+|9.89999962|26.7299995|68.0999985|76.7967834|
 #### Weapons 1
 ####Weapon Name : LightArtillery
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|740|49|2.09|1|1|
+|800|45|1.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|95.693786621094|
-|Subs|5|2.3923447132111|
+|Default|120|80|
+|Subs|5|3.33333325|

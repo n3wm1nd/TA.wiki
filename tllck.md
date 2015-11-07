@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|140|2610|5977|780|140|
+|150|2750|6000|780|140|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.10000000149012|0.20000000298023|5|50|50|
+|0|0.100000001|0.200000003|5|50|50|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.3125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -79,8 +79,6 @@ ArmorClass :default
  
 ![tllsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsam.png)  [[tllsam]]
  
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
- 
 ![tlljam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljam.png)  [[tlljam]]
  
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
@@ -90,4 +88,4 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|342|2376|42|168.09596252441|
+|684|4752|42|168.095963|

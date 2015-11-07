@@ -11,21 +11,21 @@ ArmorClass :bombers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|145|5075|4778|560|145|
+|155|5413|4778|560|145|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.1000000238419|0|1.1000000238419|0|0|
+|0|1.10000002|0|1.10000002|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.046875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|44.999996185303|251.99998474121|136.61915588379|
+|58.4999962|45|251.999985|136.619156|
 #### Weapons 1
 ####Weapon Name : Bombs
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -39,5 +39,5 @@ ArmorClass :bombers
 |Bombers|5|7.5|
 |Flak Resistant|5|7.5|
 |Unclassed Air|5|7.5|
-|Bomb Resistant|48.333301544189|72.499954223633|
+|Bomb Resistant|48.3333015|72.4999542|
 |Commanders|72.5|108.75|

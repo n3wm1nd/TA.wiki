@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.25|
+|xp|0.0500000007|
 |into|cormort|
 
 
@@ -27,26 +27,26 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.60000002384186|
+|xp|0.600000024|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|132|1061|1971|900|150|
+|140|1100|1900|900|150|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|0|0|
+|0|0.600000024|0|0.600000024|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.9375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|101.69999694824|607.49993896484|45|181.11514282227|
+|101.699997|607.5|45|181.115143|
 #### Weapons 1
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -55,5 +55,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|104|59.428569793701|
-|Subs|5|2.8571429252625|
+|Default|105|60|
+|Subs|5|2.85714293|

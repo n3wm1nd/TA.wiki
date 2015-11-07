@@ -14,7 +14,7 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|6810|80342|105337|22000|6810|
+|7264|85698|105337|22000|6810|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t3 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.25|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|40.5|255|35.431987762451|
+|58.4999962|40.5|255|35.4319878|
 #### Weapons 1
 ####Weapon Name : ClusterBombs
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,10 +37,10 @@ Tech :- advanced t3 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|2400|914.28570556641|
-|Fighters|5|1.9047619104385|
-|Bombers|5|1.9047619104385|
-|Flak Resistant|5|1.9047619104385|
-|Unclassed Air|5|1.9047619104385|
-|Bomb Resistant|800|304.76190185547|
-|Commanders|800|304.76190185547|
+|Default|2400|914.285706|
+|Fighters|5|1.90476191|
+|Bombers|5|1.90476191|
+|Flak Resistant|5|1.90476191|
+|Unclassed Air|5|1.90476191|
+|Bomb Resistant|800|304.761902|
+|Commanders|800|304.761902|

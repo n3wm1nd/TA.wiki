@@ -14,7 +14,7 @@ Tech :- t3 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|15200|320000|70500|13910|15200|
+|16450|295000|70500|13910|15200|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t3 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.59375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -36,9 +36,9 @@ Tech :- t3 factory
  
 ![armmcv](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmcv.png)  [[armmcv]]
  
-![corbt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbt.png)  [[corbt]]
- 
 ![armtigre2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtigre2.png)  [[armtigre2]]
+ 
+![corbt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbt.png)  [[corbt]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

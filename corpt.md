@@ -11,21 +11,21 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|95|917|1877|228|95|
+|101|978|1877|228|95|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.23000000417233|0|0.23000000417233|0|0|
+|0|0.230000004|0|0.230000004|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.140625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|86.400001525879|67.5|151.80000305176|102.50556945801|
+|86.4000015|67.5|151.800003|102.505569|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,8 +34,8 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|55|61.797752380371|
-|Subs|5|5.6179776191711|
+|Default|55|61.7977524|
+|Subs|5|5.61797762|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

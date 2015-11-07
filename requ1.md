@@ -14,21 +14,21 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3901|43467|98945|2500|3901|
+|4100|45000|98945|2500|3901|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0|2|10|
+|0|0.800000012|0|0|2|10|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1800|0|6.09375|0|0|
+|1800|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|21.60000038147|21.60000038147|24.89999961853|27.19199180603|
+|21.6000004|21.6000004|25.5|27.1919918|
 #### Weapons 1
 ####Weapon Name : TacticalNuke
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -39,4 +39,4 @@ Tech :- advanced t2 unit research centre
 | :---------- | :----- | :-- |
 |Default|2500|1250|
 |Subs|5|2.5|
-|Commanders|499|249.5|
+|Commanders|1250|625|

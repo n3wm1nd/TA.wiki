@@ -1,4 +1,4 @@
-#Tech Annihilation v2.31.5
+#Tech Annihilation v2.37.5
 | Unit Pic | UnitName | Name | Side |
 | :------- | :--- | :--------- | :---------- |
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png) | [[armcom]] |Commander|Arm|
@@ -27,7 +27,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ametalmakerlvl2.png) | ametalmakerlvl2 |T3 Metal Maker|Converts upto 16000 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/amgeo.png) | amgeo |Moho Geothermal Powerplant|Hazardous Energy Source|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/amortor.png) | amortor |Land Slide|Range Mortar Cannon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png) | ananotower |Hardened Nanotower|Hardened Nanotower|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png) | ananotower |Hardened Nanotower|Experimental Nanotower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/anvil.png) | anvil |Anvil|Ultimate Unit Paralyser|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/apache.png) | apache |Apache|Flak Resistant Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/arm_big_bertha.png) | arm_big_bertha |Big Bertha Paralizer|Long Range EMP Paralizer|
@@ -37,7 +37,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaak.png) | armaak |Archangel|Advanced Amphibious Anti-Air Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaap.png) | armaap |Advanced Aircraft Plant|Produces T2 Aircraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaas.png) | armaas |Archer|Anti-Air Ship|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaaspd.png) | armaaspd |Ra|All-terrain Anti-Air Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaaspd.png) | armaaspd |Ra|All-terrain Anti-Air Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaca.png) | armaca |Advanced Construction Aircraft|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armack.png) | armack |Advanced Construction Kbot|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armacsub.png) | armacsub |Advanced Construction Sub|Tech Level 2|
@@ -49,15 +49,15 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamaker.png) | armamaker |Advanced Metal Maker|Converts upto 200 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png) | armamb |Ambusher|Cloakable Heavy Plasma Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png) | armamd |Protector|Anti-Nuke System|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png) | armamd1 |Advanced Protector|Fast Anti-Nuke System|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png) | armamd1 |Advanced Protector|Long Range Anti-Nuke System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamd.png) | armamd2 |T3 Protector|T3  Anti-Nuke System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamex.png) | armamex |Twilight|Stealthy Cloakable Metal Extractor|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamph.png) | armamph |Pelican|Amphibious Kbot|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamspd.png) | armamspd |Namor|All-Terrain Battle Amphibious Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamspd.png) | armamspd |Namor|All-Terrain Fast Assault Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanac.png) | armanac |Anaconda|Hovertank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png) | armanni |Annihilator|Tachyon Accelerator|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png) | armanni1 |Advanced Annihilator|Super Tachyon Accelerator|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png) | armantar |Antarion|Heavy Assault Tank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png) | armantar |Antarion|Experimantal Tank - Anti T3/T4|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png) | armap |Aircraft Plant|Produces T1 Aircraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armarad.png) | armarad |Advanced Radar Tower|Long-Range Radar|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armarty.png) | armarty |Gladius|Level 1 Artillery|
@@ -72,7 +72,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armawac.png) | armawac |Eagle|Radar/Sonar Plane|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armawin.png) | armawin |Advanced Wind Generator|Produces Energy|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth.png) | armbanth |Bantha|Assault Mech|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth.png) | armbanth1 |Super Bantha|Heavy Assault Mech|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth.png) | armbanth1 |Super Bantha|Very Heavy Assault Mech|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbats.png) | armbats |Millennium|Battleship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png) | armbc |Nemo|Heavy Artillery Battleship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbeaver.png) | armbeaver |Beaver|Amphibious Construction Vehicle|
@@ -108,7 +108,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcrus.png) | armcrus |Conqueror|Cruiser|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcs.png) | armcs |Construction Ship|Tech Level 1|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcsa.png) | armcsa |Construction Seaplane|Tech Level 2|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcspid.png) | armcspid |All-Terrain Construction Kbot|Tech Level 1|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcspid.png) | armcspid |All-Terrain Construction Spider|Tech Level 1|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcv.png) | armcv |Construction Vehicle|Tech Level 1|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png) | armcybr |Liche|Atomic Bomber|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcyclone.png) | armcyclone |Arm Cyclone|Cyclone Precise Bomber|
@@ -143,7 +143,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflea.png) | armflea |Flea|Fast Scout Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflea.png) | armflea1 |Pulcina|Fast Scout Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflosh.png) | armflosh |Saint|Floating Plasma Deflector|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflspd.png) | armflspd |Migala|All-Terrain Anti-Air Flak Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflspd.png) | armflspd |Migala|All-Terrain Anti-Air Flak Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmine3.png) | armfmine3 |Mega NS|Heavy Mine - Naval Series|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png) | armfmkr |Floating Metal Maker|Converts upto 100 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfnanotc.png) | armfnanotc |Nano Turret Level 1|Repairs and builds in large radius|
@@ -167,13 +167,14 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armham.png) | armham |Hammer|Light Plasma Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armham1.png) | armham1 |Heavy Hammer|Light Plasma Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhawk.png) | armhawk |Hawk|Stealth Fighter|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhcar.png) | armhcar |Atlantis|Command Carrier|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhcar.png) | armhcar |Atlantis|Aircraft Carrier with Advanced Nuclear ICBM|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhdpw.png) | armhdpw |Hell Diver|The Hunter Hell|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhevsenan.png) | armhevsenan |Floating Nano Turret|Repairs and builds on big radius|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhls.png) | armhls |Century|Antiswarm Hover Cruiser|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhlt.png) | armhlt |Sentinel|Heavy Laser Tower|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhorg.png) | armhorg |Horgue|Long Range Missile Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhp.png) | armhp |Hovercraft Platform|Builds Hovercraft|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhplasma.png) | armhplasma |Mamba|Hover Plasma Tank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhplasma.png) | armhplasma |Mamba|Heavy Plasma HoverTank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhys.png) | armhys |Hysteric|Very Heavy Anti-Air Flak Gun|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armiguana.png) | armiguana |Iguana|Heavy Flak Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjade.png) | armjade |Jade Eagle|Laser Gunship|
@@ -182,16 +183,16 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjamt.png) | armjamt |Sneaky Pete|Cloakable Jammer Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus.png) | armjanus |Janus|Twin Medium Rocket Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png) | armjanus1 |Ruinous Janus|Twin Heavy Rocket Launcher (Boost)|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjaspd.png) | armjaspd |Difuser|All-Terrain Jammer Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjaspd.png) | armjaspd |Difuser|All-Terrain Jammer Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjeth.png) | armjeth |Jethro|Amphibious Anti-air Kbot|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjugg.png) | armjugg |Juggernaught|Experimental Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjugg.png) | armjugg |Juggernaught|Fast Experimental Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkam.png) | armkam |Banshee|Light Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkamo.png) | armkamo |kamovas|Advanced Heavy Flak Resistant Gunship|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkrmi.png) | armkrmi |Krally|Fast Assault Experimental Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkrmi.png) | armkrmi |Krally|Fast & Jump Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png) | armlab |Kbot Lab|Produces T1 Kbots|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlance.png) | armlance |Lancet|Torpedo Bomber|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlashover.png) | armlashover |Python|Lightning Hovercraft|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlaspd.png) | armlaspd |Hobo|All-terrain Assault Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlaspd.png) | armlaspd |Hobo|All-terrain Assault Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlatnk.png) | armlatnk |Panther|Lightning Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlightfus.png) | armlightfus |Light Fusion Power Plant|Produces Energy / Storage|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt.png) | armllt |LLT|Light Laser Tower|
@@ -203,7 +204,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmarv.png) | armmarv |Marvin|Advanced T1  Amphibious Construction Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmas.png) | armmas |Mass Extractor|Deep Core Metal Extractor, Amphibious|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmav.png) | armmav |Maverick|Skirmish Kbot (Combat Auto-Repair)|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmcv.png) | armmcv |Titan|Mobile Command Vehicle|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmcv.png) | armmcv |Kronos|Mobile Command Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmech.png) | armmech |Killer|Heavy Assault Mech|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmedt.png) | armmedt |Hound|Medium Battle Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmerl.png) | armmerl |Merl|Mobile Rocket Launcher|
@@ -217,9 +218,9 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine5.png) | armmine5 |Stopper|EMP Mine|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine6.png) | armmine6 |Mininuke mine|Camouflaged Nuke Warhead|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmine7.png) | armmine7 |Singularity Bomb|Singularity Bomb|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png) | armmlrs |M270 MLRS|Multi Launch Rocket System|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmls.png) | armmls |Valiant|Naval Engineer|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlspd.png) | armmlspd |All-Terrain Construction Kbot|Tech level 1|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png) | armmlrs |MLRS|Multi Launch Rocket System|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmls.png) | armmls |Steadfast|Naval Engineer|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlspd.png) | armmlspd |All-Terrain Construction Spider|Tech level 1|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlv.png) | armmlv |Podger|Stealthy Minelayer/Minesweeper|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmmkr.png) | armmmkr |Moho Metal Maker|Converts upto 800 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmoho.png) | armmoho |Moho Mine|Advanced Metal Extractor / Storage|
@@ -233,7 +234,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorca.png) | armorca |Orca|Amphibious Siege Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png) | armorco |Orcone|Experimental Assault Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorion.png) | armorion |Orion|Heavy Carpet Bomber|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png) | armpaspd |Wolf|Paralysis Sniper|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpaspd.png) | armpaspd |Wolf|All-Terrain Paralysis Sniper Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png) | armpb |Pit Bull|Pop-Up Gauss Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png) | armpcan |PeeWee Cannon|PeeWee Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpeep.png) | armpeep |Peeper|Scout Plane|
@@ -257,7 +258,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech.png) | armrech3 |Advanced T1 Research Center|Unlocks Advanced Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrecl.png) | armrecl |Grim Reaper|Ressurection Sub|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrectr.png) | armrectr |Rector|Stealthy Rez Kbot|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrezspd.png) | armrezspd |Mother|All-Terrain Resurrection Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrezspd.png) | armrezspd |Mother|All-Terrain Resurrection Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png) | armrl |Defender|Anti-Air Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png) | armrl1 |Boosted Defender|Boosted Anti-Air Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrock.png) | armrock |Rocko|Rocket Kbot|
@@ -269,7 +270,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsam1.png) | armsam1 |Godlike Samson|Missile Truck|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsb.png) | armsb |Tsunami|Seaplane Bomber|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png) | armscab |Scarab|Mobile Anti-Missile Defense|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png) | armscab1 |Fast Scarab|Mobile Fast Anti-Missile Defense|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscab.png) | armscab1 |Long Range Scarab|Mobile Long Range Anti-Missile Defense|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscar.png) | armscar |Scar|Fusilage Combat Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armscpion.png) | armscpion |Scorpion|Very Heavy Stealth Amphibious Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsd.png) | armsd |Tracer|Intrusion Countermeasure System|
@@ -284,16 +285,16 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx.png) | armshltx1 |Prototype Gantry|Produces T4 Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png) | armshock |Vanguard|All-Terrain Heavy Plasma Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png) | armshock1 |Medium Vanguard|Heavy Plasma Cannon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsiege.png) | armsiege |Demolisher|Mobile Siege Vehicle|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsiege.png) | armsiege |Demolisher|Mobile Artillery Siege Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo.png) | armsilo |Retaliator|Nuclear ICBM Launcher|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo.png) | armsilo1 |Speedy Retaliator|Advanced Nuclear ICBM Launcher|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo.png) | armsilo1 |Enriched Retaliator|Enriched Nuclear ICBM Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsjam.png) | armsjam |Escort|Radar Jammer Ship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsl.png) | armsl |Seahook|Assault Transport|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsnipe.png) | armsnipe |Sharpshooter|Sniper Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png) | armsolar |Solar Collector|Produces Energy|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsonar.png) | armsonar |Sonar Station|Locates Water Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsonic.png) | armsonic |RaTastrophe|Sonic Riot Tank|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armspid.png) | armspid |Spider|All-Terrain EMP Bot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armspid.png) | armspid |Spider|All-Terrain EMP Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsptk.png) | armsptk |Recluse|All-Terrain Rocket Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armspy.png) | armspy |Infiltrator|Radar-Invisible Spy Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armst.png) | armst |Gremlin|Stealth Tank|
@@ -304,10 +305,10 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png) | armsy |Shipyard|Produces T1 Ships|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtabi.png) | armtabi |Tabitha|Total Annihilation TSAR bomber (ARMS)|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtarg.png) | armtarg |Targeting Facility|Enhanced Radar Targeting, more facilities enhance accuracy|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtem.png) | armtem |Tempest|Heavy Battle Hovertank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtem.png) | armtem |Tempest|Very Heavy Battle Hovertank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armthovr.png) | armthovr |Bear|Transport Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armthund.png) | armthund |Thunder|Bomber|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtick.png) | armtick |Tick|All-Terrain Resurrection Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtick.png) | armtick |Tick|All-Terrain Resurrection Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtide.png) | armtide |Tidal Generator|Produces Energy|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtigre2.png) | armtigre2 |Black Tiger|All-Terrain Assault evo Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png) | armtl |Harpoon|Torpedo Launcher|
@@ -327,7 +328,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvader.png) | armvader |Invader|Crawling Bomb|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armveil.png) | armveil |Veil|Long-Range Jamming Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvhlt.png) | armvhlt |High-Energy Sentinel|Very Heavy Laser Tower|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvisit.png) | armvisit |Visitor|Assault Hovercraft|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvisit.png) | armvisit |Visitor|Fast Assault Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png) | armvp |Vehicle Plant|Produces T1 Vehicles|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc.png) | armvulc |Vulcan|Medium-Fire Long-Range Plasma Cannon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc.png) | armvulc1 |Super Vulcan|T3 Rapid-Fire Long-Range Plasma Cannon|
@@ -358,7 +359,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ccovertopscentre.png) | ccovertopscentre |OPS Center T4|Produces T4 Con|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cdevastator.png) | cdevastator |DEVASTATOR|Hero (Core)|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cfusionplant.png) | cfusionplant |Mega Fusion Reactor|Produces Energy|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/champ.png) | champ |Champion|Very Heavy Gauss Tank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/champ.png) | champ |Champion|Assault Tank - Anti T3/T4|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/chopper.png) | chopper |Chopper|Heavy Flak Resistant Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cjuno.png) | cjuno |Core Juno|Anti Minefield Weapon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/clb.png) | clb |Mauler|Mobile LRPC|
@@ -366,7 +367,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmetalmakerlvl2.png) | cmetalmakerlvl2 |T3 Metal Maker|Converts upto 20480 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmgeo.png) | cmgeo |Moho Geothermal Powerplant|Hazardous Energy Source|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmortor.png) | cmortor |Avalanche|Range Mortar Cannon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png) | cnanotower |Hardened Nanotower|Hardened Nanotower|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png) | cnanotower |Hardened Nanotower|Experimental Nanotower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/commando.png) | commando |Commando|Stealthy Capture Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/concealer.png) | concealer |Concealer|Radar-Jamming Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/consul.png) | consul |Consul|Combat Engineer|
@@ -393,7 +394,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasp.png) | corasp |Air Repair Pad|Automatically Repairs Aircraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasship.png) | corasship |Specter|Antiswarm Hover Cruiser|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corassis.png) | corassis |Mole|Combat Engineer|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png) | corasy |Advanced Shipyard|Produces Advanced Ships|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png) | corasy |Advanced Shipyard|Produces T2 Ships|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratidal.png) | coratidal |Advanced Tidal Generator|Produces Energy|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png) | coratl |Lamprey|Advanced Torpedo Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/coravp.png) | coravp |Advanced Vehicle Plant|Produces T2 Vehicles|
@@ -468,7 +469,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflosh.png) | corflshd |Cerebus|Floating Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflu.png) | corflu |Influence|Total Annihilation TSAR Bomber (CORE)|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd.png) | corfmd |Fortitude|Anti-Nuke System|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd.png) | corfmd1 |Advanced Fortitude|Fast Anti-Nuke System|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd.png) | corfmd1 |Long Range Fortitude|Long Range Anti-Nuke System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd.png) | corfmd2 |T3 Defensor|T3 Anti-Nuke System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmine3.png) | corfmine3 |1100 NS|Heavy Mine|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png) | corfmkr |Floating Metal Maker|Converts upto 128 Energy to Metal|
@@ -483,7 +484,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png) | corfrt |Stinger|Floating Anti-Air Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfsilo.png) | corfsilo |Remover|Ultimate Nuclear Missile Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfus.png) | corfus |Fusion Reactor|Produces Energy / Storage|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgala.png) | corgala |Galacticus|Very Heavy Demolition Mech|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgala.png) | corgala |Galacticus|Anti T3/T4 Very Heavy Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant.png) | corgant |Experimental Gantry|Produces Heavy T3 Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant.png) | corgant1 |Prototype Gantry|Produces T4 Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgarp.png) | corgarp |Garpike|Light Amphibious Tank|
@@ -498,7 +499,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png) | corgol |Goliath|Very Heavy Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol1.png) | corgol1 |Reinforced Goliath|Master Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgripn.png) | corgripn |Stiletto|EMP Bomber|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png) | corhcar |Nexus|Command Carrier|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png) | corhcar |Nexus|Aircraft Carrier with Advanced Nuclear ICBM|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhelo.png) | corhelo |Harrier|Scout helicopter|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhevsenan.png) | corhevsenan |Floating Nano Turret|Repairs and builds in big radius|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhind.png) | corhind |Hind|Advanced Heavy Flak  Gunship|
@@ -526,14 +527,14 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt.png) | corllt |LLT|Light Laser Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt.png) | corllt1 |Rapid-Fire LLT|Rapid-fire Light Laser Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm.png) | cormabm |Hedgehog|Mobile Anti-missile Defense|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm.png) | cormabm1 |Fast Hedgehog|Mobile Fast Anti-missile Defense|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormabm.png) | cormabm1 |Long Range Hedgehog|Mobile Long Range Anti-missile Defense|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormakr.png) | cormakr |Metal Maker|Converts upto 64 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormart.png) | cormart |Pillager|Mobile Artillery|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormas.png) | cormas |Dildo|Planet Crust Deep Penetration Mine, Amphibious|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormatch.png) | cormatch |Matcher|Flamethrower Hovertank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormaw.png) | cormaw |Dragon's Maw|Pop-Up Flamethrower Turret|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormddm.png) | cormddm |Gargoyle|Mobile Energy Weapon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png) | cormena |Menacer|All-Terrain Long Range Plasma Cannon Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png) | cormena |Menacer|All-Terrain LRPC Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex.png) | cormex |Metal Extractor|Extracts Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex1.png) | cormex1 |Metal Extractor|Overcharged Metal Extractor, Amphibious|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormexp.png) | cormexp |Moho Exploiter|Convertible Metal Extractor|
@@ -551,7 +552,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormlv.png) | cormlv |Spoiler|Stealthy Minelayer/Minesweeper|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormmkr.png) | cormmkr |Moho Metal Maker|Converts upto 1024 Energy to Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormoho.png) | cormoho |Moho Mine|Advanced Metal Extractor / Storage|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormonsta.png) | cormonsta |Defiler|Defiler Assault|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormonsta.png) | cormonsta |Defiler|All-Terrain Assault Unit|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormort.png) | cormort |Morty|Mobile Mortar Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormship.png) | cormship |Messenger|Cruise Missile Ship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormstor.png) | cormstor |Metal Storage|Increases Metal Storage (3000)|
@@ -600,7 +601,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen_static.png) | corshieldgen_static |Oust Static|Small Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshroud.png) | corshroud |Shroud|Long-Range Jamming Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png) | corsilo |Silencer|Nuclear ICBM Launcher|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png) | corsilo1 |Silencer 2|Advanced Nuclear ICBM Launcher|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png) | corsilo1 |Enriched Silencer|Enriched Nuclear ICBM Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsjam.png) | corsjam |Phantom|Radar Jammer Ship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png) | corsktl |Skuttle|Advanced Crawling Bomb|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsnap.png) | corsnap |Snapper|Hovertank|
@@ -616,7 +617,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png) | corsumo1 |Heavy Sumo|Very Heavily Armored Assault Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png) | corsy |Shipyard|Produces T1 Ships|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortarg.png) | cortarg |Targeting Facility|Enhanced Radar Targeting, more facilities enhance accuracy|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortermite.png) | cortermite |Termite|All-Terrain Assault Vehicle|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortermite.png) | cortermite |Termite|All-Terrain Assault Spider|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corthovr.png) | corthovr |Turtle|Transport Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corthud.png) | corthud |Thud|Light Plasma Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corthud1.png) | corthud1 |Massive Thud|Light Plasma Kbot|
@@ -624,7 +625,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortitan.png) | cortitan |Titan|Torpedo Bomber|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png) | cortl |Urchin|Torpedo Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png) | cortoast |Toaster|Heavy Plasma Cannon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png) | cortotal |Totalitarian|Salvo Fire Artillery|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png) | cortotal |Totalitarian|Long Range Plasma Artillery|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortron.png) | cortron |Catalyst|Tactical Nuke Launcher|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortship.png) | cortship |Envoy|Armored Transport|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortyrnt.png) | cortyrnt |Tyrant|Super Battleship|
@@ -661,7 +662,6 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/gladiator.png) | gladiator |Gladiator|Medium Infantry Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/gorg.png) | gorg |Juggernaut|(barely) Mobile Heavy Turret|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/heavyimpact.png) | heavyimpact |Heavy Impact|Heavy Artillery Mech|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/helepolis.png) | helepolis |Helepolis|Mini Mobile Fortress|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png) | hllt |HLLT|Anti-Swarm Double LLT|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/hyperion.png) | hyperion |Hyperion|Gigantic Siege Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/intruder.png) | intruder |Intruder|Amphibious Heavy Assault Transport|
@@ -680,12 +680,12 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsaclash.png) | nsaclash |Halberd|Assault Hovertank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacskv.png) | nsacskv |Absolutor|Skirmish Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png) | packo |Pack0 Anticombomb|Pop-Up Missile Battery|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/r75-v.png) | r75-v |Detector|Battlefield Intelligence Hover Radar and Sonar|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/r75v.png) | r75v |Detector|Battlefield Intelligence Hover Radar and Sonar|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png) | requ1 |Aegis|Tactical Mobile Nuclear Tank|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/rockblack.png) | rockblack |KR 270MS|Crusade Missile Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/screamer.png) | screamer |Screamer|Long-Range Missile Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shiva.png) | shiva |Shiva|Amphibious Siege Mech|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/shrike.png) | shrike |Shrike|Stealth Fighter|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/skykrogoth.png) | skykrogoth |Black Dragon|The Sky Krogoth|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/smasher.png) | smasher |AH-309 smasher|Flak Resistant Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/speeder.png) | speeder |Long Tom|Heavy Laser Hovertank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/spiderlab.png) | spiderlab |Spider Lab ARM|Produces All-terrain Kbots|
@@ -693,10 +693,8 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tankanotor.png) | tankanotor |Tankanotor|Heavy Rocket Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf001.png) | tawf001 |Beamer|Beam Laser Turret|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf009.png) | tawf009 |Serpent|Battle Submarine|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf010.png) | tawf010 |Enforcer|Heavy Rocket Defense Weapon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf013.png) | tawf013 |Shellshocker|Light Artillery Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf0131.png) | tawf0131 |Precise Shellshocker |Light Artillery Vehicle|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png) | tawf014 |Terroriser|Very Heavy Missile Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf015.png) | tawf015 |Liberty|Anti-Air/Universal Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf114.png) | tawf114 |Banisher|Heavy Missile Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf116.png) | tawf116 |Separator|Extended Armour Assault Vehicle|
@@ -708,7 +706,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacid.png) | tllacid |Acidic Rain|Long Range Vertical Missile Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllack.png) | tllack |Advanced Construction Kbot|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacs.png) | tllacs |Advanced Construction Ship|Tech Level 2|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacsub.png) | tllacsub |Advanced Construction Sub|Build Underwater Structures|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacsub.png) | tllacsub |Advanced Construction Sub|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacv.png) | tllacv |Advanced Construction Vehicle|Tech Level 2|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladt.png) | tlladt |Fortification Wall|Perimeter Defense|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladvfight.png) | tlladvfight |Falcon|Stealth Fighter|
@@ -720,7 +718,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamphibot.png) | tllamphibot |Seagull|Amphibious Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllannouncer.png) | tllannouncer |Announcer|Missile Truck|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllantinuke.png) | tllantinuke |Peacemaker|Anti-Nuke System|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllantinuke.png) | tllantinuke1 |Advanced Peacemaker|Fast Anti-Nuke System|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllantinuke.png) | tllantinuke1 |Long Range Peacemaker|Long Range Anti-Nuke System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllap.png) | tllap |Aircraft Plant|Produces Aircraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarad.png) | tllarad |Advanced Radar Tower|Long Range Radar Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarchnano.png) | tllarchnano |Archnano|Ampibious Repair Kbot|
@@ -753,7 +751,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | tllcom6 |Star Commander|Commander|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png) | tllcom7 |Supreme Commander|Commander|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconfuser.png) | tllconfuser |Confuser|Radar Jammer Kbot|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconvincer.png) | tllconvincer |Convincer|Mobile Rocket Launcher|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllconvincer.png) | tllconvincer |Convincer|Mobile Heavy Rocket Vehicle|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcop1.png) | tllcop1 |Wasp|Fast Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcopter.png) | tllcopter |Dark Crow|Flak Resistant Gunship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcoyote.png) | tllcoyote |Coyote|Heavy Assault Tank|
@@ -764,7 +762,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcv.png) | tllcv |Construction Vehicle|Tech Level 1|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldb.png) | tlldb |Dragons Breath|Very Heavy Anti-Air Hybrid Gun|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png) | tlldcsta |Depth Charge Station|Depth Charge Launcher|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldemon.png) | tlldemon |Demon Slayer Mark II|Heavy Prototype Anti-Kbot Assault Tank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldemon.png) | tlldemon |Demon Slayer Mark II|Prototype Tank - Anti T3/T4|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldischarge.png) | tlldischarge |Discharge|JetPack Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldivine.png) | tlldivine |Divine|Mobile Radar|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldmc.png) | tlldmc |DMC|Dark Matter Cannon|
@@ -774,7 +772,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllemstor.png) | tllemstor |Super Storage|Increases Energy & Metal Storage [250000/50000|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllequalizer.png) | tllequalizer |Equalizer|Cruiser|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllestor.png) | tllestor |Energy Storage|Increases Energy Storage (20000)|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllevp.png) | tllevp |EVP|Expermental Vechile Plant|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllevp.png) | tllevp |EVP|Produces T3 Vehicles|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfflak.png) | tllfflak |Flakker NS|Anti-Air Flak Gun - Naval Series|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfgate.png) | tllfgate |Saint|Floating Plasma Deflector|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfight.png) | tllfight |Sparrow|Fighter|
@@ -804,14 +802,14 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhpns.png) | tllhpns |Hovercraft Platform - NS|Builds Hovercraft|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhrk.png) | tllhrk |Rlik|All-Terrain Heavy Rocket Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcb.png) | tllhtcb |High Tech Construction Vehicle|Tech Level 3|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png) | tllhtcp |High Tech Construction Plant|Produces High Tech Units|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png) | tllhtcp |High Tech Construction Plant|Produces Heavy T3 Units|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtml.png) | tllhtml |Bumblebee|Heavy Combat Mechbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png) | tllion |Command Center|Control station for the orbital Ion Cannon - 600,000 E / Shot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljam.png) | tlljam |Jammer|Radar Jammer|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png) | tlljuno |Arm Juno|Anti Minefield Weapon|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png) | tlljuno |Tll Juno|Anti Minefield Weapon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllkrak.png) | tllkrak |KrakeN|Floating Plasma Battery|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllab.png) | tlllab |Kbot Lab|Produces Kbots|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllasbot.png) | tlllasbot |Iguana|Laser Raider Kbot|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllasbot.png) | tlllasbot |Lizard|Laser Raider Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllbt.png) | tlllbt |Reliser|Plasma Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllft.png) | tlllft |L.F.T.|Blazing Flame Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png) | tllllt |LLT|Light Lightning Tower|
@@ -819,14 +817,14 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt.png) | tlllmt1 |Boosted Besom|Boosted Light Anti-Air Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png) | tlllmtns |NS Besom|Light Anti-Air Tower - Naval Series|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllloki.png) | tllloki |Loki|Mobile Artillery|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllongshot.png) | tlllongshot |Longshot|Medium Artillary Assault Tank|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllongshot.png) | tlllongshot |Longshot|Long Range EMP Paralizer Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllrpt.png) | tlllrpt |L.R.P.T.|Long Range Plasma Canon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmanta.png) | tllmanta |Manta|Submarine Killer|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmedfusion.png) | tllmedfusion |Heavy Elemental Reactor|Produces Metal and Energy/ Storage|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmegacoldfus.png) | tllmegacoldfus |Dark Matter Converter|Produces Metal and Energy/ Storage|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmex.png) | tllmex |Metal Extractor|Extracts Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine1.png) | tllmine1 |Stopper|EMP Mine|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine2.png) | tllmine2 |Shockwave|Low Damage High Impulse Mine|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine2.png) | tllmine2 |Medium Mine|Low Damage High Impulse Mine|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine3.png) | tllmine3 |Mega|Heavy Mine|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine4.png) | tllmine4 |Thermite Mine|Thermite Mine|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmine5.png) | tllmine5 |Stopper|EMP Mine|
@@ -859,14 +857,15 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllradarns.png) | tllradarns |Floating Radar Tower|Early Warning System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrichter.png) | tllrichter |Richter |Seismic System|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png) | tllriot |Pacifier|Medium Riot Tank|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrlrpc.png) | tllrlrpc |Barret|Rapid-Fire Long Range Laser Cannon|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrlrpc.png) | tllrlrpc |Barret|Rapid-Fire Long Range Lighting Beam|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllroaster.png) | tllroaster |Roaster|Mobile Energy Weapon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrobber.png) | tllrobber |Robber|Heavy Armored Air Transport|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrsplane.png) | tllrsplane |EC-33|Radar/Sonar Stealth Plane|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsalamander.png) | tllsalamander |Salamander|Medium Amphibious Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsam.png) | tllsam |Wiper|SAM Tower|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseab.png) | tllseab |Osprey|Torpedo Seaplane|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseab.png) | tllseab |Osprey|Torpedo & Fighter Seaplane|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllseaf.png) | tllseaf |Gull|Seaplane Fighter|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshaker.png) | tllshaker |Earth Shaker|Light Mobile Artillery|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsham.png) | tllsham |Shaman|Resurrection Kbot|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshark.png) | tllshark |Shark|Kamikaze Sub|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png) | tllshoretorp |Fish Hook|Shore Torpedo Launcher|
@@ -880,19 +879,19 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsr.png) | tllsr |SoulRaiZer|Ressurection Sub|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsting.png) | tllsting |Stinger|Anti-Air Ship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllstuner.png) | tllstuner |Sleeper|Stuner Cannon|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsubpen.png) | tllsubpen |Sub Pen|Produces Subs|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsubpen.png) | tllsubpen |Sub Pen|Produces T2 Subs|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsy.png) | tllsy |Shipyard|Produces T1 Ships|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltarg.png) | tlltarg |Center Station|Automatic Targeting, Very Long Range Radar/Sonar|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltelsatnk.png) | tlltelsatnk |Telsa Tank|Telsa Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllthumper.png) | tllthumper |Thumper|Very Heavy Assault Tank|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltide.png) | tlltide |Tidal Generator|Produces Energy|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png) | tlltorp |Torpedo Launcher|Torpedo Launcher|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpcop.png) | tlltorpcop |Fisher|Anti Sub Copter|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpcop.png) | tlltorpcop |Fisher|Gunship Copter|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorpp.png) | tlltorpp |Trawler|Torpedo Bomber|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltower.png) | tlltower |Hasseloff|Watch Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltplane.png) | tlltplane |Zergon|Air Transport|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltraq.png) | tlltraq |Tracker|Inflitration Kbot|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltrid.png) | tlltrid |Trident|Floating Plasma Battery|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltrid.png) | tlltrid |Trident|Energy weapon|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllturtle.png) | tllturtle |Turtle|Mobile Anti-Missile Defense|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllweb.png) | tllupgweb |Charged Tesla|High-Voltage Lightning Tower|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwestorage.png) | tlluwestorage |Underwater Energy Storage|Increases Energy Storage (21000)|
@@ -900,7 +899,7 @@
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwjam.png) | tlluwjam |UW Sonar Jammer|Sonar Jammer|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwmex.png) | tlluwmex |Underwater Metal Extractor|Extracts Metal|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwmstorage.png) | tlluwmstorage |Underwater Metal Storage|Increases Metal Storage (4100)|
-| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png) | tllvaliant |Valiant|tllvaliant|
+| ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png) | tllvaliant |Valiant|Hero (TLL)|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllviking.png) | tllviking |Viking|Battleship|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllviolator.png) | tllviolator |Violator|Destroyer|
 | ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvisitor.png) | tllvisitor |Visitor|Missile Ship|

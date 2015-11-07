@@ -11,30 +11,30 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|31|112|1350|75|31|
+|33|119|1350|75|31|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0.400000006|0|0.400000006|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.8125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|360|1080|135|214.23992919922|
+|360|1080|135|214.239929|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|150|4|0.69|1|1|
+|150|4|0.89|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|434.78262329102|
-|Subs|5|7.246376991272|
-|Raider Resistant|270|391.30435180664|
-|Commanders|20|28.985507965088|
+|Default|300|337.078644|
+|Subs|5|5.61797762|
+|Raider Resistant|270|303.370789|
+|Commanders|20|22.4719105|

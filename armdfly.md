@@ -11,21 +11,21 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|298|6250|16022|1050|298|
+|318|6667|16022|1050|298|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|0|0|
+|0|0.600000024|0|0.600000024|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.96875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|180|562.5|241.5|69.215980529785|
+|180|562.5|241.5|69.2159805|
 #### Weapons 1
 ####Weapon Name : Paralyzer
 | Range | Aoe | Reload | Burst | Projectiles |

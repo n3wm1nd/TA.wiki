@@ -11,35 +11,35 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2320|17455|41029|2440|2320|
+|2475|18619|41029|2440|2320|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2|0.60000002384186|21|100|160|
+|0|0|0.5|20|100|160|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.21875|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|182|false|560|560|560|560|560|182|
+|225|false|560|560|560|560|560|225|
 ###Can Build
+![corfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfus.png)  [[corfus]]
+ 
 ![coruwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwfus.png)  [[coruwfus]]
  
 ![crnns](https://github.com/n3wm1nd/TA/raw/master/unitpics/crnns.png)  [[crnns]]
  
-![corfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfus.png)  [[corfus]]
+![cormoho](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormoho.png)  [[cormoho]]
  
 ![coruwmme](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmme.png)  [[coruwmme]]
  
-![coruwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmmm.png)  [[coruwmmm]]
- 
-![cormoho](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormoho.png)  [[cormoho]]
- 
 ![cormmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormmkr.png)  [[cormmkr]]
+ 
+![coruwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmmm.png)  [[coruwmmm]]
  
 ![coruwadves](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadves.png)  [[coruwadves]]
  
@@ -100,4 +100,4 @@ ArmorClass :default
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|216|129.59999084473|48|35.431987762451|
+|432|259.199982|48|35.4319878|

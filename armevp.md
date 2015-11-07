@@ -14,7 +14,7 @@ Tech :- t3 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|15300|310000|69990|12820|15300|
+|16000|300000|70000|12820|15300|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t3 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.59375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -36,9 +36,9 @@ Tech :- t3 factory
  
 ![corerex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerex.png)  [[corerex]]
  
-![armmlrs](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png)  [[armmlrs]]
- 
 ![armantar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png)  [[armantar]]
+ 
+![armmlrs](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png)  [[armmlrs]]
  
 ![nsaagriz](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsaagriz.png)  [[nsaagriz]]
  

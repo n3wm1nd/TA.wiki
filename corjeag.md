@@ -7,6 +7,16 @@ Description :Anti-Air Vehicle
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corsent|
+|time|30|
+|xp|0.200000003|
+
+
+![corsent](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsent.png)  [[corsent]]
+ 
 ## Required Tech
 Tech :- advanced t1 unit research centre
  
@@ -14,31 +24,31 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|122|2150|5145|1412|235.33332824707|
+|187|2293|5145|1110|185|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|5|10|
+|0|0.600000024|0|0.600000024|5|10|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|12.65625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|25.200000762939|32.399997711182|66.599998474121|88.33277130127|
+|25.2000008|32.3999977|66.5999985|88.3327713|
 #### Weapons 1
 ####Weapon Name : Jeager-Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|950|32|0.89|1|1|
+|850|32|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.6179776191711|
-|Fighters|120|134.8314666748|
-|Bombers|120|134.8314666748|
-|Flak Resistant|120|134.8314666748|
-|Unclassed Air|120|134.8314666748|
+|Default|5|5|
+|Fighters|120|120|
+|Bombers|120|120|
+|Flak Resistant|120|120|
+|Unclassed Air|120|120|

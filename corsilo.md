@@ -13,7 +13,7 @@ ArmorClass :default
 |tech|2|
 |into|corsilo1|
 |time|30|
-|xp|0.15000000596046|
+|xp|0.150000006|
 
 
 ![corsilo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo1.png)  [[corsilo1]]
@@ -22,7 +22,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|8210|79200|181243|5560|8210|
+|8757|84480|181243|5560|8210|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -32,7 +32,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|7.109375|0|0|
+|50|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : CoreNuclearMissile
 | Range | Aoe | Reload | Burst | Projectiles |

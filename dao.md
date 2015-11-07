@@ -14,21 +14,21 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|373|2848|4530|2443|407.16665649414|
+|398|3038|4530|2443|407.166656|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0.80000001192093|0|0|
+|0|0.800000012|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.3125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|27.89999961853|20.599367141724|75|65.919975280762|
+|27.8999996|20.6009998|75|65.9199753|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,5 +37,5 @@ Tech :- advanced t1 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|95|141.79104614258|
-|Subs|5|7.4626865386963|
+|Default|95|141.791046|
+|Subs|5|7.46268654|

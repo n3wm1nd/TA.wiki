@@ -11,25 +11,25 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1250|6024|15002|1114|1250|
+|1333|25013|15002|1115|1250|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.10000000149012|0.5|21|100|100|
+|0|0|0.5|21|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.890625|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|192|false|240|240|240|240|240|192|
+|225|false|240|240|240|240|240|225|
 ###Can Build
 ![tllmedfusion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmedfusion.png)  [[tllmedfusion]]
  
-![tllhtcp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png)  [[tllhtcp]]
+![tllmohogeo](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmohogeo.png)  [[tllmohogeo]]
  
 ![tllamex](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamex.png)  [[tllamex]]
  
@@ -41,7 +41,7 @@ ArmorClass :default
  
 ![tllarad](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarad.png)  [[tllarad]]
  
-![tllasp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllasp.png)  [[tllasp]]
+![tllrichter](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrichter.png)  [[tllrichter]]
  
 ![tlltarg](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltarg.png)  [[tlltarg]]
  
@@ -51,9 +51,9 @@ ArmorClass :default
  
 ![tllobliterator](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobliterator.png)  [[tllobliterator]]
  
-![tllgate](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgate.png)  [[tllgate]]
- 
 ![tllflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllflak.png)  [[tllflak]]
+ 
+![tllgate](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgate.png)  [[tllgate]]
  
 ![tllhmt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhmt.png)  [[tllhmt]]
  
@@ -67,17 +67,15 @@ ArmorClass :default
  
 ![tllrlrpc](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrlrpc.png)  [[tllrlrpc]]
  
+![tlldmc](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldmc.png)  [[tlldmc]]
+ 
 ![tlllab](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllab.png)  [[tlllab]]
  
 ![tllalab](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllalab.png)  [[tllalab]]
  
-![tllmohogeo](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmohogeo.png)  [[tllmohogeo]]
- 
-![tllrichter](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrichter.png)  [[tllrichter]]
- 
-![tlldmc](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldmc.png)  [[tlldmc]]
+![tllhtcp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcp.png)  [[tllhtcp]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|864|3240.0002441406|25.5|131.83995056152|
+|1728|6480|25.5|131.839951|

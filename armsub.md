@@ -11,21 +11,21 @@ ArmorClass :subs
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|651|3724|9894|835|651|
+|694|3972|9894|835|651|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0.400000006|0|0.400000006|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|450|5.6875|0|0|
+|0|450|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|16.199998855591|607.49993896484|83.099998474121|42.023990631104|
+|16.1999989|607.5|83.0999985|42.0239906|
 #### Weapons 1
 ####Weapon Name : Torpedo
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -13,7 +13,7 @@ ArmorClass :default
 |tech|2|
 |into|armsilo1|
 |time|30|
-|xp|0.15000000596046|
+|xp|0.150000006|
 
 
 ![armsilo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo1.png)  [[armsilo1]]
@@ -22,7 +22,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|7625|84268|178453|5300|7625|
+|8133|89886|178453|5300|7625|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -32,7 +32,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|7.109375|0|0|
+|50|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : NuclearMissile
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -43,5 +43,5 @@ ArmorClass :default
 | :---------- | :----- | :-- |
 |Default|9500|4750|
 |Subs|5|2.5|
-|Bomb Resistant|3166.6667480469|1583.3333740234|
+|Bomb Resistant|3166.66675|1583.33337|
 |Commanders|2500|1250|

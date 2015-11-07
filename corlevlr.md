@@ -18,7 +18,7 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.30000001192093|
+|xp|0.100000001|
 |energy|2000|
 |into|corgfbt|
 
@@ -28,26 +28,26 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.60000002384186|
+|xp|0.600000024|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|258|2387|3009|1275|258|
+|275|2546|3009|1275|258|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.30000001192093|0|0.30000001192093|0|0|
+|0|0.300000012|0|0.300000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.46875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|32.76000213623|976.85998535156|42.794998168945|60.349746704102|
+|32.7600021|976.859985|42.7949982|60.3497467|
 #### Weapons 1
 ####Weapon Name : RiotCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -56,6 +56,6 @@ ArmorClass :raider_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|290|111.96911621094|
-|Subs|5|1.9305019378662|
-|Commanders|197|76.06177520752|
+|Default|290|111.969116|
+|Subs|5|1.93050194|
+|Commanders|197|76.0617752|

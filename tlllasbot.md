@@ -1,4 +1,4 @@
-#Iguana
+#Lizard
 #####Also Known As: tlllasbot
 Description :Laser Raider Kbot
  
@@ -11,29 +11,28 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|255|1251|3500|860|255|
+|275|1330|3500|860|255|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0.400000006|0|0.400000006|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.8125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|189|486.00003051758|66|134.47676086426|
+|189|486.000031|66|134.476761|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|280|6|0.44|1|1|
+|280|6|0.75|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|80|181.81817626953|
-|Subs|5|11.363636016846|
-|Raider Resistant|40|90.909088134766|
+|Default|120|160|
+|Subs|5|6.66666651|

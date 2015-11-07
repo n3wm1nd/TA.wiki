@@ -22,7 +22,7 @@ ArmorClass :raider_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|248|2944|3828|1300|248|
+|265|3140|3828|1300|248|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -32,11 +32,11 @@ ArmorClass :raider_resistant
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|64.799995422363|642.59997558594|45|126.89596557617|
+|64.7999954|642.599976|45|126.895966|
 #### Weapons 1
 ####Weapon Name : MediumLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -45,5 +45,5 @@ ArmorClass :raider_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|55|183.33332824707|
-|Subs|5|16.666666030884|
+|Default|55|183.333328|
+|Subs|5|16.666666|

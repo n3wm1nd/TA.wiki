@@ -14,7 +14,7 @@ Tech :- assault commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|252|3146|5846|1025|252|
+|269|3356|5846|1025|252|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- assault commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.8125|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : FlameThrower
 | Range | Aoe | Reload | Burst | Projectiles |

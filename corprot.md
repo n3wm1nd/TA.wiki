@@ -14,30 +14,39 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1834|16641|39523|1900|1834|
+|1750|30000|38000|1800|1690|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0.40000000596046|0|0|
+|0|5|0|5|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.9375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|450|405.00003051758|57|167.93115234375|
+|450|405|37.5|167.931152|
 #### Weapons 1
 ####Weapon Name : Ball
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1200|8|10|1|1|
+|1100|8|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|4995|499.5|
+|Default|4600|460|
 |Subs|5|0.5|
-|Sniper Resistant|1665|166.5|
-|Commanders|1600|160|
+|Sniper Resistant|1600|160|
+|Commanders|2100|210|
+#### Weapons 2
+####Weapon Name : BeamLaser
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1100|4|0.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|10|

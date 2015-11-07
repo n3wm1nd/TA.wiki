@@ -11,7 +11,7 @@ ArmorClass :subs
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|323|3175|13408|480|323|
+|345|3387|13408|480|323|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,8 +21,8 @@ ArmorClass :subs
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|100|120|2.34375|475|240|
+|100|120|0|475|240|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|162|891|73.5|95.583969116211|
+|162|891|73.5|95.5839691|

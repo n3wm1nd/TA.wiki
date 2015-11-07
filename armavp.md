@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3670|78584|36440|4296|3670|
+|3915|83823|36440|4296|3670|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.4281249046326|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -39,10 +39,6 @@ Tech :- t2 factory
 ![armlatnk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlatnk.png)  [[armlatnk]]
  
 ![armbull](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)  [[armbull]]
- 
-![armbull2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull2.png)  [[armbull2]]
- 
-![tawf014](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)  [[tawf014]]
  
 ![armst](https://github.com/n3wm1nd/TA/raw/master/unitpics/armst.png)  [[armst]]
  
@@ -59,6 +55,8 @@ Tech :- t2 factory
 ![armjam](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjam.png)  [[armjam]]
  
 ![armorca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorca.png)  [[armorca]]
+ 
+![armhorg](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhorg.png)  [[armhorg]]
  
 ![tankanotor](https://github.com/n3wm1nd/TA/raw/master/unitpics/tankanotor.png)  [[tankanotor]]
  

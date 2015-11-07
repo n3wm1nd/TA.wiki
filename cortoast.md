@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2318|16115|25717|3840|2318|
+|2464|17184|25717|3840|2310|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,29 +21,29 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.5|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PopupCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1520|82|2.09|1|1|
+|1520|80|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|346|165.55024719238|
-|Ships|519|248.32536315918|
-|Subs|5|2.3923447132111|
-|Experimental Ships|692|331.10049438477|
+|Default|330|165|
+|Ships|480|240|
+|Subs|5|2.5|
+|Experimental Ships|700|350|
 #### Weapons 2
 ####Weapon Name : PopupCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1520|120|7|1|1|
+|1520|120|6|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|807|115.2857131958|
-|Ships|1210.5|172.9285736084|
-|Subs|5|0.71428573131561|
-|Experimental Ships|1614|230.5714263916|
-|Commanders|1402|200.2857208252|
+|Default|800|133.333328|
+|Ships|1200|200|
+|Subs|5|0.833333313|
+|Experimental Ships|1600|266.666656|
+|Commanders|1400|233.333328|

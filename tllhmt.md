@@ -11,7 +11,7 @@ ArmorClass :bomb_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2157|16219|13341|4725|2157|
+|1973|58880|13341|4725|1850|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :bomb_resistant
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : ADVSAM
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -31,7 +31,7 @@ ArmorClass :bomb_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|5|0.5|
-|Fighters|2100|210|
-|Bombers|2100|210|
-|Flak Resistant|2100|210|
-|Unclassed Air|2100|210|
+|Fighters|2400|240|
+|Bombers|2400|240|
+|Flak Resistant|2400|240|
+|Unclassed Air|2400|240|

@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2485|8054|22754|1310|2485|
+|2864|10724|22754|1310|2685|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,21 +21,22 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.828125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|37.799999237061|324|28.5|48.121585845947|
+|37.7999992|324|28.5|48.1215858|
 #### Weapons 1
 ####Weapon Name : Vpulse Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1300|63|5.5|1|1|
+|1550|63|5.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|700|127.27272796631|
-|Subs|5|0.90909093618393|
+|Default|800|145.454544|
+|Subs|5|0.909090936|
+|Commanders|500|90.9090881|
 #### Weapons 2
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|134|524|2146|785|134|
+|143|559|2146|785|134|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.640625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,8 +30,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|2.9411764144897|
-|Fighters|230|135.29411315918|
-|Bombers|230|135.29411315918|
-|Flak Resistant|230|135.29411315918|
-|Unclassed Air|230|135.29411315918|
+|Default|5|2.94117641|
+|Fighters|230|135.294113|
+|Bombers|230|135.294113|
+|Flak Resistant|230|135.294113|
+|Unclassed Air|230|135.294113|

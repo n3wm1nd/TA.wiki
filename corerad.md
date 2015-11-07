@@ -10,8 +10,9 @@ ArmorClass :bomb_resistant
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|time|60|
 |into|corerad1|
+|time|60|
+|xp|0.0500000007|
 
 
 ![corerad1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corerad1.png)  [[corerad1]]
@@ -20,7 +21,7 @@ ArmorClass :bomb_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|748|8723|19958|2600|748|
+|843|8688|19000|2600|790|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,17 +31,17 @@ ArmorClass :bomb_resistant
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.59375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : ExplosiveRockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1250|72|3.20|5|1|
+|1250|72|0.80|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|7.8125|
-|Fighters|570|890.625|
-|Bombers|855|1335.9375|
-|Flak Resistant|570|890.625|
-|Unclassed Air|570|890.625|
+|Default|5|25|
+|Fighters|110|550|
+|Bombers|140|700|
+|Flak Resistant|80|400|
+|Unclassed Air|110|550|

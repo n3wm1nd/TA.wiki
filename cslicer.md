@@ -14,21 +14,21 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|190|2567|2017|1300|216.66667175293|
+|203|2738|2017|1300|216.666672|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.30000001192093|0|0.30000001192093|0|0|
+|0|0.300000012|0|0.300000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|450|513|75|135.13595581055|
+|450|513|75|135.135956|
 #### Weapons 1
 ####Weapon Name : E.M.G.
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2270|13510|20988|7655|2270|
+|2421|14411|20988|7655|2270|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|120|410|5|0|0|
+|120|410|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|225.89999389648|410.39996337891|36|168.09596252441|
+|225.899994|410.399994|36|168.095963|
 #### Weapons 1
 ####Weapon Name : Heavy Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -47,8 +47,8 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|90|264.70587158203|
-|Subs|5|14.705882072449|
+|Default|90|264.705872|
+|Subs|5|14.7058821|
 #### Weapons 3
 ####Weapon Name : Guided Torpedo
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -57,4 +57,4 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|310|94.801223754883|
+|Default|310|94.8012238|

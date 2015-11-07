@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armanni1|
 |time|120|
-|xp|1.0700000524521|
+|xp|1.07000005|
 
 
 ![armanni1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)  [[armanni1]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3685|82563|52071|8950|3685|
+|3931|88067|52071|8950|3685|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1500|0|12.1875|0|0|
+|1500|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : ATA
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -40,6 +40,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|9000|833.33331298828|
-|Subs|5|0.46296295523643|
-|Commanders|2400|222.22221374512|
+|Default|9000|833.333313|
+|Subs|5|0.462962955|
+|Commanders|2400|222.222214|

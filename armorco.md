@@ -14,49 +14,50 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|24467|341957|319801|172000|28666.666015625|
+|25920|375400|320000|148000|24666.666|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|35.099998474121|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|14.21875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|97.200004577637|642.59997558594|37.200000762939|65.260780334473|
+|97.2000046|642.599976|37.5|65.2607803|
 #### Weapons 1
 ####Weapon Name : GaussCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|590|24|0.89|1|1|
+|590|24|0.80|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|250|280.89889526367|
-|Subs|5|5.6179776191711|
+|Default|240|300|
+|Subs|5|6.25|
 #### Weapons 2
 ####Weapon Name : ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|6|6|1|1|
+|800|6|2.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5000|833.33331298828|
-|Subs|5|0.83333331346512|
-|Commanders|999|166.5|
+|Default|2500|1000|
+|Subs|5|2|
+|Commanders|1000|400|
 #### Weapons 3
 ####Weapon Name : HeavyRockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|48|2.75|1|1|
+|1050|48|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|360|130.90908813477|
-|Subs|5|1.8181818723679|
+|Default|700|700|
+|Subs|5|5|
+|Commanders|350|350|

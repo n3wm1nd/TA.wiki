@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2010|80874|15609|15800|2633.3332519531|
+|3467|86187|15609|12800|3250|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.671875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|54|642.59997558594|66.300003051758|101.51676940918|
+|54|642.599976|60|101.516769|
 #### Weapons 1
 ####Weapon Name : HeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -35,7 +35,8 @@ ArmorClass :experimental_land
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|900|300|
-|Subs|5|1.6666666269302|
+|Subs|5|1.66666663|
+|Commanders|600|200|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -49,9 +50,10 @@ ArmorClass :experimental_land
 ####Weapon Name : HeavyRockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|30|7|1|1|
+|1050|75|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|750|107.1428604126|
-|Subs|5|0.71428573131561|
+|Default|1200|120|
+|Subs|5|0.5|
+|Commanders|800|80|

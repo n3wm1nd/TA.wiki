@@ -5,37 +5,38 @@ Description :Experimental Siege Unit
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/ml_rampage_wotan.png)
  
  
-ArmorClass :default
+ArmorClass :experimental_land
  
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|16100|230039|444423|96000|16100|
+|19200|280000|444423|85000|18000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0.60000002384186|0|10000|
+|0|0|0|0|0|10000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|14.0625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|108|2673|29.700000762939|37.079986572266|
+|108|2673|30|37.0799866|
 #### Weapons 1
 ####Weapon Name : Cybran_Monkeylord_Beam
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|46.5|0|1|1|
+|1000|46.5|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1550|+inf|
-|Subs|5|+inf|
+|Default|1800|1800|
+|Subs|5|5|
+|Commanders|900|900|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -46,11 +47,12 @@ ArmorClass :default
 | :---------- | :----- | :-- |
 |Default|1|1|
 #### Weapons 3
-####Weapon Name : Monkeylord_Shield
+####Weapon Name : PlasmaRepulsor
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|340|4|1|1|1|
+|10|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|100|100|
+|Subs|5|5|

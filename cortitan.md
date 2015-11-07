@@ -11,7 +11,7 @@ ArmorClass :bombers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|318|6788|22072|1760|318|
+|360|7800|22072|1900|318|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :bombers
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|65.25|317.39999389648|74.159973144531|
+|58.4999962|64.7999954|317.399994|74.1599731|
 #### Weapons 1
 ####Weapon Name : TorpedoLauncher
 | Range | Aoe | Reload | Burst | Projectiles |

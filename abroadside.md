@@ -11,82 +11,88 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|276600|1610000|2300000|1000000|276600|
+|295000|1750000|2300000|1000000|276600|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|140|1000|3000|
+|0|150|0|150|1000|10000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|12.5|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|8.378999710083|35.909999847412|29.85000038147|14.246955871582|
+|8.09999943|36|28.5|14.2469559|
 #### Weapons 1
 ####Weapon Name : Heavy plasma cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1600|130|0.80|1|1|
+|1500|60|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|9000|11250|
-|Subs|5|6.25|
-|Commanders|1100|1375|
+|Default|10000|10000|
+|Subs|5|5|
+|Commanders|1000|1000|
 #### Weapons 2
 ####Weapon Name : Heavy plasma cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1600|130|0.80|1|1|
+|1500|60|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|9000|11250|
-|Subs|5|6.25|
-|Commanders|1100|1375|
+|Default|10000|10000|
+|Subs|5|5|
+|Commanders|1000|1000|
 #### Weapons 3
 ####Weapon Name : Heavy plasma cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1600|130|0.80|1|1|
+|1500|60|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|9000|11250|
-|Subs|5|6.25|
-|Commanders|1100|1375|
+|Default|10000|10000|
+|Subs|5|5|
+|Commanders|1000|1000|
 #### Weapons 4
 ####Weapon Name : Capital Ship Minigun
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|40|0.30|2|1|
+|1000|40|0.30|2|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|32|213.33332824707|
-|Subs|5|33.333332061768|
+|Default|5|33.3333321|
+|Fighters|300|1999.99988|
+|Bombers|300|1999.99988|
+|Flak Resistant|150|999.999939|
+|Unclassed Air|300|1999.99988|
 #### Weapons 5
 ####Weapon Name : Capital Ship Minigun
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|40|0.30|2|1|
+|1000|40|0.30|2|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|32|213.33332824707|
-|Subs|5|33.333332061768|
+|Default|5|33.3333321|
+|Fighters|300|1999.99988|
+|Bombers|300|1999.99988|
+|Flak Resistant|150|999.999939|
+|Unclassed Air|300|1999.99988|
 #### Weapons 6
 ####Weapon Name : Heavy plasma cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1600|130|0.80|1|1|
+|1500|60|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|9000|11250|
-|Subs|5|6.25|
-|Commanders|1100|1375|
+|Default|10000|10000|
+|Subs|5|5|
+|Commanders|1000|1000|

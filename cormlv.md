@@ -11,7 +11,7 @@ ArmorClass :minelayers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|57|1217|3640|155|57|
+|61|1298|3640|155|57|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :minelayers
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|2.9375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -46,7 +46,7 @@ ArmorClass :minelayers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|63|1485.0001220703|73.73999786377|95.583969116211|
+|63|1485|73.7399979|95.5839691|
 #### Weapons 1
 ####Weapon Name : MineSweep
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -55,5 +55,5 @@ ArmorClass :minelayers
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1|0.33333334326744|
-|Subs|5|1.6666666269302|
+|Default|1|0.333333343|
+|Subs|5|1.66666663|

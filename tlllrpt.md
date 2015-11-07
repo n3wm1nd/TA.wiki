@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|5142|18951|91851|5211|5142|
+|5500|95000|125000|5000|5142|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,14 +21,18 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.28125|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : BerthaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|6200|96|11|1|1|
+|6200|96|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1625|147.72727966309|
-|Subs|5|0.45454546809196|
+|Default|1600|200|
+|Ships|2400|300|
+|Subs|5|0.625|
+|Experimental Ships|3200|400|
+|Experimental Land|2400|300|
+|Commanders|800|100|

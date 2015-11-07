@@ -11,21 +11,21 @@ ArmorClass :subs
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3190|37911|57228|3700|3190|
+|3400|40400|57228|3700|3190|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|30|0.30000001192093|30|150|150|
+|0|0|0.300000012|30|150|150|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|2.4375|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|312|false|450|450|450|450|450|312|
+|310|false|450|450|450|450|450|310|
 ###Can Build
 ![coruwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwfus.png)  [[coruwfus]]
  
@@ -41,21 +41,21 @@ ArmorClass :subs
  
 ![corfatf](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfatf.png)  [[corfatf]]
  
-![corplat](https://github.com/n3wm1nd/TA/raw/master/unitpics/corplat.png)  [[corplat]]
+![corason](https://github.com/n3wm1nd/TA/raw/master/unitpics/corason.png)  [[corason]]
+ 
+![corflshd](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)  [[corflshd]]
  
 ![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
  
-![corasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)  [[corasy]]
- 
 ![csubpen](https://github.com/n3wm1nd/TA/raw/master/unitpics/csubpen.png)  [[csubpen]]
  
-![corason](https://github.com/n3wm1nd/TA/raw/master/unitpics/corason.png)  [[corason]]
+![corplat](https://github.com/n3wm1nd/TA/raw/master/unitpics/corplat.png)  [[corplat]]
+ 
+![corasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)  [[corasy]]
  
 ![corenaa](https://github.com/n3wm1nd/TA/raw/master/unitpics/corenaa.png)  [[corenaa]]
  
 ![coratl](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png)  [[coratl]]
- 
-![corflshd](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflshd.png)  [[corflshd]]
  
 ![coresy](https://github.com/n3wm1nd/TA/raw/master/unitpics/coresy.png)  [[coresy]]
  
@@ -64,4 +64,4 @@ ArmorClass :subs
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|31.5|572.39996337891|62.099998474121|59.987182617188|
+|31.5|572.399963|60|59.9871826|

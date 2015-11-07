@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3902|19602|26784|5800|3902|
+|4162|20909|26784|5800|3902|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|11.71875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|10.800000190735|27|39|74.159973144531|
+|10.8000002|27|39|74.1599731|
 #### Weapons 1
 ####Weapon Name : Heavy Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,8 +37,8 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1000|285.71429443359|
-|Subs|5|1.4285714626312|
+|Default|1000|285.714294|
+|Subs|5|1.42857146|
 #### Weapons 2
 ####Weapon Name : Heavy Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -47,5 +47,5 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1000|285.71429443359|
-|Subs|5|1.4285714626312|
+|Default|1000|285.714294|
+|Subs|5|1.42857146|

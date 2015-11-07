@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|14|322|789|50|14|
+|15|343|789|50|14|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0.400000006|0|0.400000006|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.59375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|450|1350|132|275.54553222656|
+|450|1350|132|275.545532|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -35,5 +35,5 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|24|40|
-|Subs|5|8.3333330154419|
+|Subs|5|8.33333302|
 |Raider Resistant|12|20|

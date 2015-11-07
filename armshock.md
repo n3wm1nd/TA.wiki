@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3120|54739|61218|15000|3120|
+|3250|62000|61218|15000|3120|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.765625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|20.700000762939|270|33|38.068790435791|
+|20.7000008|270|33|38.0687904|
 #### Weapons 1
 ####Weapon Name : ShockerHeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,5 +34,6 @@ ArmorClass :experimental_land
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1250|208.33332824707|
-|Subs|5|0.83333331346512|
+|Default|1200|200|
+|Subs|5|0.833333313|
+|Commanders|600|100|

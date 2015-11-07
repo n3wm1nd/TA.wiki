@@ -11,7 +11,7 @@ ArmorClass :bombers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|162|16366|30522|1300|216.66667175293|
+|173|17457|30522|1300|216.666672|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :bombers
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.09375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|36|362.39999389648|65.260780334473|
+|58.4999962|36|362.399994|65.2607803|
 #### Weapons 1
 ####Weapon Name : EMPbomb
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,10 +34,10 @@ ArmorClass :bombers
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|4000|2857.1428222656|
-|Fighters|5|3.5714285373688|
-|Bombers|5|3.5714285373688|
-|Flak Resistant|5|3.5714285373688|
-|Unclassed Air|5|3.5714285373688|
-|Bomb Resistant|1333.3332519531|952.380859375|
-|Commanders|2000|1428.5714111328|
+|Default|4000|2857.14282|
+|Fighters|5|3.57142854|
+|Bombers|5|3.57142854|
+|Flak Resistant|5|3.57142854|
+|Unclassed Air|5|3.57142854|
+|Bomb Resistant|1333.33325|952.380859|
+|Commanders|2000|1428.57141|

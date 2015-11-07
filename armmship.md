@@ -11,21 +11,21 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2648|9804|22317|2200|2648|
+|2825|10458|22317|2200|2648|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0.80000001192093|0|0|
+|0|0.800000012|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1400|0|4.9765625|0|0|
+|1400|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|21.60000038147|75.600006103516|86.400001525879|57.185585021973|
+|21.6000004|75.5999985|86.4000015|57.185585|
 #### Weapons 1
 ####Weapon Name : Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,9 +34,9 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|800|133.33332824707|
-|Subs|5|0.83333331346512|
-|Commanders|500|83.333335876465|
+|Default|800|133.333328|
+|Subs|5|0.833333313|
+|Commanders|500|83.3333359|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

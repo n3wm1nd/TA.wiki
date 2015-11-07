@@ -14,7 +14,7 @@ Tech :- t1 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1938|10986|15930|2120|1938|
+|980|4160|11900|2120|935|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t1 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|3.4375|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -36,15 +36,15 @@ Tech :- t1 factory
  
 ![armjaspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjaspd.png)  [[armjaspd]]
  
-![armlaspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlaspd.png)  [[armlaspd]]
- 
 ![armaaspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaaspd.png)  [[armaaspd]]
- 
-![armsptk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsptk.png)  [[armsptk]]
  
 ![armspid](https://github.com/n3wm1nd/TA/raw/master/unitpics/armspid.png)  [[armspid]]
  
-![armvader](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvader.png)  [[armvader]]
+![armsptk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsptk.png)  [[armsptk]]
+ 
+![armlaspd](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlaspd.png)  [[armlaspd]]
+ 
+![armcav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcav.png)  [[armcav]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

@@ -11,48 +11,53 @@ ArmorClass :experimental_ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|7604|69731|89730|21420|7604|
+|9500|145000|90000|11500|7604|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|48|0|50|0|0|
+|0|0|0|0|0|500|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|4.5|40.5|45|9.8879976272583|
+|4.5|40.5|54|9.88799763|
 #### Weapons 1
 ####Weapon Name : Bertha Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|2500|75|0.69|1|1|
+|2500|75|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|490|710.14495849609|
-|Subs|5|7.246376991272|
+|Default|350|700|
+|Subs|5|10|
+|Commanders|175|350|
 #### Weapons 2
 ####Weapon Name : CruiserCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|740|8|1.20|1|1|
+|1400|8|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|220|183.33332824707|
-|Subs|5|4.1666665077209|
+|Default|250|500|
+|Subs|5|10|
+|Commanders|125|250|
 #### Weapons 3
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|24|0.18|1|1|
+|900|24|0.25|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|130|722.22216796875|
-|Subs|5|27.77777671814|
+|Default|5|20|
+|Fighters|300|1200|
+|Bombers|300|1200|
+|Flak Resistant|200|800|
+|Unclassed Air|300|1200|

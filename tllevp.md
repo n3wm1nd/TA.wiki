@@ -1,6 +1,6 @@
 #EVP
 #####Also Known As: tllevp
-Description :Expermental Vechile Plant
+Description :Produces T3 Vehicles
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllevp.png)
  
@@ -14,22 +14,24 @@ Tech :- t3 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|14600|47000|62000|10500|14600|
+|17900|145000|80000|10500|14600|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0.5|100|250|2500|
+|0|0|0.5|0|250|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.4375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|850|850|850|850|850|128|
 ###Can Build
+![tllhtcb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhtcb.png)  [[tllhtcb]]
+ 
 ![tlltelsatnk](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltelsatnk.png)  [[tlltelsatnk]]
  
 ![tllmlrpc](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmlrpc.png)  [[tllmlrpc]]

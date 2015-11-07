@@ -11,29 +11,29 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1970|14550|22397|15000|2500|
+|2250|25500|22400|11000|2500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|5|0|5.0999999046326|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.5|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|108|337.5|39|52.735984802246|
+|108|337.5|30|52.7359848|
 #### Weapons 1
 ####Weapon Name : HeavyPlasma
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|170|11.7|1|1|
+|900|160|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1780|152.13674926758|
-|Subs|5|0.42735043168068|
-|Commanders|400|34.188034057617|
+|Default|1600|200|
+|Subs|5|0.625|
+|Commanders|800|100|

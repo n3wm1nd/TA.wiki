@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2103|40371|76203|3600|2103|
+|2243|43062|76203|3600|2103|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|44.999996185303|310.5|88.16796875|
+|58.4999962|45|310.5|88.1679688|
 #### Weapons 1
 ####Weapon Name : PlasmaImplosionDumpRocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -42,5 +42,5 @@ Tech :- advanced t2 unit research centre
 |Bombers|200|25|
 |Flak Resistant|200|25|
 |Unclassed Air|200|25|
-|Bomb Resistant|2541.6667480469|317.70834350586|
+|Bomb Resistant|2541.66675|317.708344|
 |Commanders|1750|218.75|

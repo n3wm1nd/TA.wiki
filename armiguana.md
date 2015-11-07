@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1500|14007|25575|4500|1500|
+|1600|14941|25575|4500|1500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0.30000001192093|0|100|
+|0|0.800000012|0|0.300000012|0|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.0625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|36|270|48.299999237061|80.587173461914|
+|36|270|48.2999992|80.5871735|
 #### Weapons 1
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |

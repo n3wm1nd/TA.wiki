@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|614|7921|9791|2450|614|
+|1035|11787|9791|2450|970|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,47 +21,47 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|860|0|7.265625|0|0|
+|860|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|37.799999237061|167.39999389648|79.200004577637|65.919975280762|
+|37.7999992|162|79.2000046|65.9199753|
 #### Weapons 1
-####Weapon Name : Missiles
+####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|24|0.5|1|1|
+|850|32|0.20|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|10|
-|Fighters|90|180|
-|Bombers|90|180|
-|Flak Resistant|30|60|
-|Unclassed Air|90|180|
+|Default|5|25|
+|Fighters|20|100|
+|Bombers|20|100|
+|Flak Resistant|20|100|
+|Unclassed Air|20|100|
 #### Weapons 2
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|840|32|0.80|2|1|
+|850|32|0.20|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|12.5|
-|Fighters|40|100|
-|Bombers|40|100|
-|Flak Resistant|40|100|
-|Unclassed Air|40|100|
+|Default|5|25|
+|Fighters|20|100|
+|Bombers|20|100|
+|Flak Resistant|20|100|
+|Unclassed Air|20|100|
 #### Weapons 3
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|775|70|0.75|1|1|
+|775|75|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|6.6666665077209|
-|Fighters|262.5|350|
-|Bombers|262.5|350|
-|Flak Resistant|87.5|116.66666412354|
-|Unclassed Air|262.5|350|
+|Default|5|10|
+|Fighters|200|400|
+|Bombers|200|400|
+|Flak Resistant|80|160|
+|Unclassed Air|200|400|

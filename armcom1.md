@@ -20,17 +20,17 @@ ArmorClass :commanders
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3000|5000|100000|3000|5000|
+|3200|5333|100000|3000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|4.0999999046326|100|5000|5000|
+|0|0|4.0999999|100|5000|5000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|760|340|7.8125|0|0|
+|760|340|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -58,6 +58,8 @@ ArmorClass :commanders
  
 ![armfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)  [[armfmkr]]
  
+![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
+ 
 ![armlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png)  [[armlab]]
  
 ![armvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)  [[armvp]]
@@ -65,6 +67,8 @@ ArmorClass :commanders
 ![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
  
 ![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+ 
+![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
  
 ![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
  
@@ -80,22 +84,18 @@ ArmorClass :commanders
  
 ![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
  
+![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
+ 
 ![armrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png)  [[armrl]]
  
 ![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
  
-![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
- 
 ![abuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl2.png)  [[abuilderlvl2]]
- 
-![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
- 
-![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|162|1012.5|39|189.19035339355|
+|162|1012.5|39|189.190353|
 #### Weapons 1
 ####Weapon Name : J7Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -139,12 +139,3 @@ ArmorClass :commanders
 | :---------- | :----- | :-- |
 |Default|125|125|
 |Subs|75|75|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

@@ -10,7 +10,7 @@ ArmorClass :commanders
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|energy|0|
+|energy|12000|
 |into|corcom3|
 
 
@@ -19,8 +19,8 @@ ArmorClass :commanders
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|metal|0|
-|energy|0|
+|metal|1350|
+|energy|24500|
 |into|corcom1|
 
 
@@ -29,12 +29,12 @@ ArmorClass :commanders
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|metal|0|
+|metal|1100|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2500|2500|75000|3000|5000|
+|2667|2667|75000|3000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -44,7 +44,7 @@ ArmorClass :commanders
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|700|300|7.03125|0|0|
+|700|300|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -94,16 +94,16 @@ ArmorClass :commanders
  
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
  
+![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
+ 
 ![corrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl.png)  [[corrl]]
  
 ![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
-![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
- 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|162|1012.5|37.5|186.7183380127|
+|162|1012.5|37.5|186.718338|
 #### Weapons 1
 ####Weapon Name : J7Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -174,12 +174,3 @@ ArmorClass :commanders
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1|+inf|
-#### Weapons 8
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

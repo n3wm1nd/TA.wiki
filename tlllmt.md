@@ -7,11 +7,21 @@ Description :Light Anti-Air Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|tlllmt1|
+|time|10|
+|xp|0.00999999978|
+
+
+![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|87|264|1646|456|87|
+|93|282|1646|456|87|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.640625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,8 +40,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|2.9411764144897|
-|Fighters|150|88.235290527344|
-|Bombers|150|88.235290527344|
-|Flak Resistant|150|88.235290527344|
-|Unclassed Air|150|88.235290527344|
+|Default|5|2.94117641|
+|Fighters|150|88.2352905|
+|Bombers|150|88.2352905|
+|Flak Resistant|150|88.2352905|
+|Unclassed Air|150|88.2352905|

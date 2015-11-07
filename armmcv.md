@@ -1,4 +1,4 @@
-#Titan
+#Kronos
 #####Also Known As: armmcv
 Description :Mobile Command Vehicle
  
@@ -11,28 +11,28 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|7851|184765|172624|66495|11082.5|
+|9600|185000|179600|52000|11082.5|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|40|0|0.5|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81|216|39|21.094394683838|
+|81|216|36|21.0943947|
 #### Weapons 1
 ####Weapon Name : BattleShipCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1400|24|0.89|1|1|
+|1400|24|0.40|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|650|730.33709716797|
-|Subs|5|5.6179776191711|
+|Default|250|625|
+|Subs|5|12.5|

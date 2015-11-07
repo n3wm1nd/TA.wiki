@@ -20,17 +20,17 @@ ArmorClass :commanders
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3000|5000|100000|3000|5000|
+|3200|5333|100000|3000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|4.0999999046326|100|5000|5000|
+|0|0|4.0999999|100|5000|5000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|760|340|7.8125|0|0|
+|760|340|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -58,6 +58,8 @@ ArmorClass :commanders
  
 ![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
  
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
 ![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
  
 ![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
@@ -65,6 +67,8 @@ ArmorClass :commanders
 ![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
  
 ![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
  
@@ -80,22 +84,18 @@ ArmorClass :commanders
  
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
  
+![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
+ 
 ![corrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl.png)  [[corrl]]
  
 ![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
-![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
- 
 ![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
- 
-![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
- 
-![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|162|1012.5|39|189.19035339355|
+|162|1012.5|39|189.190353|
 #### Weapons 1
 ####Weapon Name : J7Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -139,12 +139,3 @@ ArmorClass :commanders
 | :---------- | :----- | :-- |
 |Default|125|125|
 |Subs|75|75|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

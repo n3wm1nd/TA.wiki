@@ -14,17 +14,17 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4250|38135|34521|5205|4250|
+|4630|40500|34521|5205|4250|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|50|0|0|300|300|
+|0|0|0|0|300|300|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|3.4375|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -34,17 +34,17 @@ Tech :- t2 factory
  
 ![cormatch](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormatch.png)  [[cormatch]]
  
+![nsacanglr](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacanglr.png)  [[nsacanglr]]
+ 
 ![corhover3g](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhover3g.png)  [[corhover3g]]
  
-![nsacanglr](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacanglr.png)  [[nsacanglr]]
+![nsacbehe](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacbehe.png)  [[nsacbehe]]
  
 ![corfrog](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrog.png)  [[corfrog]]
  
 ![watcher](https://github.com/n3wm1nd/TA/raw/master/unitpics/watcher.png)  [[watcher]]
  
 ![blotter](https://github.com/n3wm1nd/TA/raw/master/unitpics/blotter.png)  [[blotter]]
- 
-![nsacbehe](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacbehe.png)  [[nsacbehe]]
  
 ![coradon](https://github.com/n3wm1nd/TA/raw/master/unitpics/coradon.png)  [[coradon]]
  

@@ -7,21 +7,31 @@ Description :Lightning Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|tllupgweb|
+|time|30|
+|xp|0.5|
+
+
+![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|292|3233|5912|1425|292|
+|260|2100|5912|1425|292|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|6|0|200|
+|0|0|0|0|0|200|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Spray Lightning
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,6 +40,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|150|300|
+|Default|225|450|
 |Subs|5|10|
-|Commanders|200|400|
+|Commanders|300|600|

@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|13560|334764|350609|91000|15166.666992188|
+|17050|358000|350609|91000|15166|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.953125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|86.400001525879|642.59997558594|54|87.014373779297|
+|86.4000015|630|54|87.0143738|
 #### Weapons 1
 ####Weapon Name : KarganethMissiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,29 +34,29 @@ ArmorClass :experimental_land
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|140|933.33331298828|
-|Subs|5|33.333332061768|
+|Default|140|933.333313|
+|Subs|5|33.3333321|
 #### Weapons 2
 ####Weapon Name : Banisher
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|100|6|1|1|
+|1250|60|8|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|4000|666.66668701172|
-|Subs|5|0.83333331346512|
-|Commanders|1000|166.66667175293|
+|Default|1000|500|
+|Subs|5|2.5|
+|Commanders|500|250|
 #### Weapons 3
 ####Weapon Name : ExplosiveRockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1700|42|0.20|8|1|
+|1200|42|1|3|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|200|
-|Fighters|100|4000|
-|Bombers|100|4000|
-|Flak Resistant|100|4000|
-|Unclassed Air|100|4000|
+|Default|5|15|
+|Fighters|350|1050|
+|Bombers|350|1050|
+|Flak Resistant|250|750|
+|Unclassed Air|350|1050|

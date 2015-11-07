@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2560|17000|37500|7500|2560|
+|2891|18667|37500|12000|2710|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,41 +24,40 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.21875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|5.4000000953674|108|39|32.959987640381|
+|5.4000001|108|33|32.9599876|
 #### Weapons 1
 ####Weapon Name : MINI ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|6|4|1|1|
+|950|6|6|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1100|275|
-|Subs|5|1.25|
-|Commanders|500|125|
+|Default|2500|416.666656|
+|Subs|5|0.833333313|
+|Commanders|1000|166.666672|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|620|7|1.20|1|1|
+|620|7|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|261|217.49998474121|
-|Subs|5|4.1666665077209|
-|Commanders|470|391.66665649414|
+|Default|240|240|
+|Subs|5|5|
 #### Weapons 3
-####Weapon Name : HighEnergyLaser
+####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|620|7|1.20|1|1|
+|460|6|0.30|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|261|217.49998474121|
-|Subs|5|4.1666665077209|
-|Commanders|470|391.66665649414|
+|Default|85|283.333313|
+|Subs|5|16.666666|
+|Commanders|150|499.999969|

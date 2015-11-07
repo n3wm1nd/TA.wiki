@@ -10,7 +10,6 @@ ArmorClass :default
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|xp|0.30000001192093|
 |into|corvhlt|
 
 
@@ -19,8 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|20|
-|metal|260|
-|xp|0.60000002384186|
+|xp|0.300000012|
 |into|corvipe|
 
 
@@ -29,12 +27,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|metal|420|
+|xp|0.600000024|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|449|4443|9622|2475|449|
+|480|4740|9622|2275|449|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -44,7 +42,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -53,6 +51,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|350|291.66665649414|
-|Subs|5|4.1666665077209|
-|Commanders|550|458.33331298828|
+|Default|360|300|
+|Subs|5|4.16666651|
+|Commanders|550|458.333313|

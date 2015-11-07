@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|910|19534|28957|7000|1166.6666259766|
+|1440|27200|28957|7000|1350|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|198|642.59997558594|90|174.02874755859|
+|198|642.599976|82.5|174.028748|
 #### Weapons 1
 ####Weapon Name : MechPlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -49,9 +49,9 @@ ArmorClass :experimental_land
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|600|24|2|1|1|
+|600|24|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|85|42.5|
-|Subs|5|2.5|
+|Default|125|125|
+|Subs|5|5|

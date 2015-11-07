@@ -11,17 +11,17 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|110|4580|9286|145|110|
+|117|4885|9286|145|110|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|5|0.050000000745058|5|25|25|
+|0|5|0.0500000007|5|25|25|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|5.484375|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -89,11 +89,9 @@ ArmorClass :unclassed_air
  
 ![cjuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/cjuno.png)  [[cjuno]]
  
-![cmortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmortor.png)  [[cmortor]]
- 
 ![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|54|371.25|231|15.491194725037|
+|54|371.25|231|15.4911947|

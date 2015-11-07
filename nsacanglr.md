@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|354|3103|7016|733|354|
+|378|3310|7016|733|354|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.6000000238419|0|1.6000000238419|0|0|
+|0|1.60000002|0|1.60000002|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|1805|4.375|0|0|
+|0|1805|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|36|621|48|27.851190567017|
+|36|621|48|27.8511906|
 #### Weapons 1
 ####Weapon Name : Depth Charge
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|199|1480|1963|820|199|
+|212|1579|1963|820|199|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.984375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|135|270|129|118.65596008301|
+|135|270|129|118.65596|
 #### Weapons 1
 ####Weapon Name : flash
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,6 +34,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|12|193.54838562012|
-|Subs|5|80.645156860352|
-|Raider Resistant|6|96.774192810059|
+|Default|12|193.548386|
+|Subs|5|80.6451569|
+|Raider Resistant|6|96.7741928|

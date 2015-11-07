@@ -7,25 +7,35 @@ Description :Hovertank
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|nsacbehe|
+|time|60|
+|xp|0.75|
+
+
+![nsacbehe](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacbehe.png)  [[nsacbehe]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|296|3106|3791|1462|296|
+|316|3313|3791|1462|296|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2.0999999046326|0|2.0999999046326|0|0|
+|0|2.0999999|0|2.0999999|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.671875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|70.200004577637|270|69|82.399978637695|
+|70.2000046|270|69|82.3999786|
 #### Weapons 1
 ####Weapon Name : MediumPlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,5 +44,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|98|70.503601074219|
-|Subs|5|3.5971224308014|
+|Default|98|70.5036011|
+|Subs|5|3.59712243|

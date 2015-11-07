@@ -11,17 +11,17 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|946.17498779297|2660.8950195312|10207.125|705.59997558594|946.17498779297|
+|368|13504|10207|705.599976|345|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.1000000238419|0.20000000298023|25|50|100|
+|0|1.10000002|0.200000003|25|50|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.21875|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -51,13 +51,15 @@ ArmorClass :unclassed_air
  
 ![corvipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvipe.png)  [[corvipe]]
  
-![corboucher](https://github.com/n3wm1nd/TA/raw/master/unitpics/corboucher.png)  [[corboucher]]
- 
 ![cortoast](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortoast.png)  [[cortoast]]
+ 
+![cordoom](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom.png)  [[cordoom]]
  
 ![madsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/madsam.png)  [[madsam]]
  
 ![corflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflak.png)  [[corflak]]
+ 
+![screamer](https://github.com/n3wm1nd/TA/raw/master/unitpics/screamer.png)  [[screamer]]
  
 ![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
@@ -72,4 +74,4 @@ ArmorClass :unclassed_air
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|35.909999847412|360|323.19000244141|58.302925109863|
+|36|360|300|58.1743813|

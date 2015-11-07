@@ -14,21 +14,21 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|267|4994|14223|1600|267|
+|285|5327|14223|1600|267|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0.80000001192093|0|0|
+|0|0.800000012|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.96875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|9|20.599367141724|33|49.439987182617|
+|9|20.6009998|33|49.4399872|
 #### Weapons 1
 ####Weapon Name : Guided Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -38,4 +38,4 @@ Tech :- advanced t1 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|315|52.5|
-|Subs|5|0.83333331346512|
+|Subs|5|0.833333313|

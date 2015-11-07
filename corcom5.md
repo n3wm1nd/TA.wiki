@@ -25,7 +25,7 @@ Tech :- assault commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|11000|100000|300000|8000|5000|
+|11733|106667|300000|8000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -35,7 +35,7 @@ Tech :- assault commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1000|500|10.9375|0|0|
+|1000|500|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -63,6 +63,8 @@ Tech :- assault commander
  
 ![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
  
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
 ![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
  
 ![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
@@ -70,6 +72,8 @@ Tech :- assault commander
 ![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
  
 ![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
  
@@ -83,32 +87,28 @@ Tech :- assault commander
  
 ![corllt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt1.png)  [[corllt1]]
  
+![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
+ 
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
+ 
+![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
 ![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]
  
 ![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
-![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
- 
-![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
- 
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
 ![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
  
-![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
- 
 ![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
- 
-![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
  
 ![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|198|1066.5|51|222.15032958984|
+|198|1066.5|51|222.15033|
 #### Weapons 1
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -117,8 +117,8 @@ Tech :- assault commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|666.66662597656|
-|Subs|5|16.666666030884|
+|Default|200|666.666626|
+|Subs|5|16.666666|
 #### Weapons 2
 ####Weapon Name : PersonalShield
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -146,14 +146,5 @@ Tech :- assault commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|225|252.80899047852|
-|Subs|135|151.68539428711|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|
+|Default|225|252.80899|
+|Subs|135|151.685394|

@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1757|11940|23007|2320|1757|
+|1867|12736|23007|2320|1750|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|550|8.125|0|0|
+|0|550|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|25.200000762939|507.60000610352|77.699996948242|65.095985412598|
+|25.2000008|507.600006|78|65.0959854|
 #### Weapons 1
 ####Weapon Name : advTorpedo
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,4 +37,4 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|650|433.33334350586|
+|Default|650|433.333344|

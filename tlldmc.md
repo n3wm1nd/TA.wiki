@@ -14,7 +14,7 @@ Tech :- star commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|55000|150000|150000|65000|55000|
+|23467|272000|150000|80000|22000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,17 +24,30 @@ Tech :- star commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|23.4375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Dark Matter Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1620|195|16|1|1|
+|1820|200|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|12500|781.25|
-|Subs|5|0.3125|
-|Experimental Ships|65000|4062.5|
-|Experimental Land|65000|4062.5|
-|Commanders|3500|218.75|
+|Default|35000|3500|
+|Subs|5|0.5|
+|Experimental Ships|70000|7000|
+|Experimental Land|70000|7000|
+|Commanders|3500|350|
+#### Weapons 2
+####Weapon Name : Dark Matter Cannon
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1820|90|5|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|17500|3500|
+|Subs|5|1|
+|Experimental Ships|35000|7000|
+|Experimental Land|35000|7000|
+|Commanders|3100|620|

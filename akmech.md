@@ -14,48 +14,50 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|8850|113247|54000|48779|8850|
+|9440|120800|64000|39023|8850|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.7999999523163|0|1.7999999523163|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.5|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|63|486.00003051758|30|73.171173095703|
+|63|486.000031|30|73.1711731|
 #### Weapons 1
-####Weapon Name : Light Laser
+####Weapon Name : Juggernaught Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|700|4|0.58|1|1|
+|600|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|345|594.82757568359|
-|Subs|5|8.6206903457642|
+|Default|375|375|
+|Subs|5|5|
+|Commanders|150|150|
 #### Weapons 2
 ####Weapon Name : AK-Gauss
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|750|24|1|1|1|
+|500|24|1.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|510|510|
-|Subs|5|5|
+|Default|525|350|
+|Subs|5|3.33333325|
 #### Weapons 3
 ####Weapon Name : Pyro Type MLRS rockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|600|64|10|1|1|
+|850|96|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|2000|200|
+|Default|1200|120|
 |Subs|5|0.5|
+|Commanders|600|60|

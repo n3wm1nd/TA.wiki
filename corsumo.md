@@ -12,7 +12,7 @@ ArmorClass :raider_resistant
 | :---------  | :---------- |
 |into|corsumo1|
 |time|60|
-|xp|0.30000001192093|
+|xp|0.200000003|
 
 
 ![corsumo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png)  [[corsumo1]]
@@ -21,21 +21,21 @@ ArmorClass :raider_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2020|33562|50975|14000|2333.3332519531|
+|2155|33000|50975|14000|2333|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|17.5|0|100|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.96875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|43.200000762939|337.5|22.5|52.735984802246|
+|43.2000008|337.5|22.5|52.7359848|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -45,4 +45,5 @@ ArmorClass :raider_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|275|500|
-|Subs|5|9.0909090042114|
+|Subs|5|9.090909|
+|Commanders|150|272.727264|

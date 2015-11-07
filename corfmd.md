@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1908|94321|126450|3280|1908|
+|2035|100609|126450|3280|1908|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|3.046875|0|0|
+|50|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Rocket
 | Range | Aoe | Reload | Burst | Projectiles |

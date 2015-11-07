@@ -11,30 +11,39 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1410|6135|31007|440|1410|
+|1250|11500|22500|850|1350|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.89999997615814|0|5|0|0|
+|0|5|0|5|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.78125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|90|405.00003051758|33|200.39674377441|
+|90|405|37.5|200.396744|
 #### Weapons 1
 ####Weapon Name : Ball
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|8|10|1|1|
+|1000|8|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|3000|300|
+|Default|3500|350|
 |Subs|5|0.5|
-|Sniper Resistant|1000|100|
-|Commanders|1100|110|
+|Sniper Resistant|1150|115|
+|Commanders|1350|135|
+#### Weapons 2
+####Weapon Name : BeamLaser
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|1000|4|0.10|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|10|

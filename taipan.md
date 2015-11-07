@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|464|20234|23659|1798|464|
+|495|21583|23659|1798|464|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|450|0|3.90625|0|0|
+|450|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|54|567|57|165.62394714355|
+|54|567|57|165.623947|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,8 +37,9 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|135|168.75|
+|Default|160|200|
 |Subs|5|6.25|
+|Commanders|175|218.75|
 #### Weapons 2
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -47,15 +48,16 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|135|168.75|
+|Default|160|200|
 |Subs|5|6.25|
+|Commanders|175|218.75|
 #### Weapons 3
-####Weapon Name : Rockets
+####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|400|24|3.70|1|1|
+|500|32|1|3|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|81.081077575684|
-|Subs|5|1.3513513803482|
+|Default|50|150|
+|Subs|5|15|

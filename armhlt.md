@@ -10,7 +10,6 @@ ArmorClass :default
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|xp|0.30000001192093|
 |into|armvhlt|
 
 
@@ -19,8 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|20|
-|metal|250|
-|xp|0.60000002384186|
+|xp|0.300000012|
 |into|armpb|
 
 
@@ -29,12 +27,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|metal|400|
+|xp|0.600000024|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|414|4398|9575|2325|414|
+|445|4600|9575|2325|415|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -44,7 +42,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.71875|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -53,6 +51,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|550|307.26257324219|
-|Subs|5|2.7932960987091|
-|Commanders|800|446.92739868164|
+|Default|540|301.675995|
+|Subs|5|2.7932961|
+|Commanders|800|446.927399|

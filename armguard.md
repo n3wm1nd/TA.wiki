@@ -10,20 +10,18 @@ ArmorClass :default
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
+|into|armamb|
 |time|30|
-|xp|0.60000002384186|
-|into|amortor|
-|energy|9000|
-|metal|900|
+|xp|0.5|
 
 
-![amortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/amortor.png)  [[amortor]]
+![armamb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)  [[armamb]]
  
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1400|11687|21377|2760|1400|
+|1493|12466|21377|2760|1400|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -33,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -42,11 +40,11 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|263|80.923080444336|
-|Ships|394.5|121.38461303711|
-|Subs|5|1.5384615659714|
-|Experimental Ships|526|161.84616088867|
-|Commanders|526|161.84616088867|
+|Default|263|80.9230804|
+|Ships|394.5|121.384613|
+|Subs|5|1.53846157|
+|Experimental Ships|526|161.846161|
+|Commanders|526|161.846161|
 #### Weapons 2
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -55,8 +53,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|461|65.857139587402|
-|Ships|691.5|98.785713195801|
-|Subs|5|0.71428573131561|
-|Experimental Ships|922|131.7142791748|
-|Commanders|922|131.7142791748|
+|Default|461|65.8571396|
+|Ships|691.5|98.7857132|
+|Subs|5|0.714285731|
+|Experimental Ships|922|131.714279|
+|Commanders|922|131.714279|

@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|187|3501|6780|711|187|
+|199|3734|6780|711|187|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1|0.30000001192093|14|50|80|
+|0|1|0.300000012|14|50|80|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.84375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -57,6 +57,8 @@ ArmorClass :default
  
 ![tllhp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhp.png)  [[tllhp]]
  
+![tlljam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljam.png)  [[tlljam]]
+ 
 ![tllradar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllradar.png)  [[tllradar]]
  
 ![tlltower](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltower.png)  [[tlltower]]
@@ -81,7 +83,7 @@ ArmorClass :default
  
 ![tlljuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png)  [[tlljuno]]
  
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
+![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
 ![tlltide](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltide.png)  [[tlltide]]
  
@@ -113,13 +115,9 @@ ArmorClass :default
  
 ![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
  
-![tlljam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljam.png)  [[tlljam]]
- 
-![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
- 
 ![tllsolarns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)  [[tllsolarns]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|40.5|216|63.599998474121|65.919975280762|
+|40.5|216|63.5999985|65.9199753|

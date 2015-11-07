@@ -11,21 +11,21 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|5436|29448|67242|2124|5436|
+|12500|150000|90000|3600|5436|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.10000000149012|0.55000001192093|25|100|100|
+|0|0.100000001|0.899999976|50|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.59375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|197|false|320|320|320|320|320|197|
+|250|false|320|320|320|320|320|250|
 ###Can Build
 ![tllmegacoldfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmegacoldfus.png)  [[tllmegacoldfus]]
  
@@ -36,4 +36,4 @@ ArmorClass :experimental_land
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|32.399997711182|1944.0001220703|49.5|90.639976501465|
+|64.7999954|3888.00024|49.5|90.6399765|

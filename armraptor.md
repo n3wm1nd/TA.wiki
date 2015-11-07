@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|13450|364500|356483|84000|14000|
+|14500|390000|356483|95000|14000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|40|0|11.125|0|0|
+|40|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|189|567|51|177.98394775391|
+|189|567|51|177.983948|
 #### Weapons 1
 ####Weapon Name : MechRapidLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -35,7 +35,7 @@ ArmorClass :experimental_land
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|210|3000|
-|Subs|5|71.428573608398|
+|Subs|5|71.4285736|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -49,10 +49,10 @@ ArmorClass :experimental_land
 ####Weapon Name : Banisher
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|100|6|1|1|
+|1200|100|3|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|4000|666.66668701172|
-|Subs|5|0.83333331346512|
-|Commanders|1000|166.66667175293|
+|Default|3000|1000|
+|Subs|5|1.66666663|
+|Commanders|1000|333.333344|

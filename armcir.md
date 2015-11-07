@@ -10,8 +10,9 @@ ArmorClass :bomb_resistant
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|time|60|
 |into|armcir1|
+|time|60|
+|xp|0.0500000007|
 
 
 ![armcir1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcir1.png)  [[armcir1]]
@@ -20,7 +21,7 @@ ArmorClass :bomb_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|702|8145|19004|2500|702|
+|832|8688|19000|2500|780|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,17 +31,17 @@ ArmorClass :bomb_resistant
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.90625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : ExplosiveRockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1250|72|4.22|10|1|
+|1250|72|0.80|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|11.848341941833|
-|Fighters|350|829.38391113281|
-|Bombers|525|1244.0759277344|
-|Flak Resistant|350|829.38391113281|
-|Unclassed Air|350|829.38391113281|
+|Default|5|25|
+|Fighters|110|550|
+|Bombers|140|700|
+|Flak Resistant|80|400|
+|Unclassed Air|110|550|

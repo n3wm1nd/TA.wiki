@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|272|1961|2571|1768|294.66665649414|
+|290|2092|2571|1768|294.666656|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|0|0|
+|0|0.600000024|0|0.600000024|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.9375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|101.69999694824|607.49993896484|39|181.11514282227|
+|101.699997|607.5|39|181.115143|
 #### Weapons 1
 ####Weapon Name : PlasmaCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,5 +34,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|184|105.1428604126|
-|Subs|5|2.8571429252625|
+|Default|184|105.14286|
+|Subs|5|2.85714293|

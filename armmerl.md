@@ -10,20 +10,21 @@ ArmorClass :default
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|time|60|
-|energy|10000|
-|into|requ1|
-|xp|0.60000002384186|
-|metal|2000|
+|time|120|
+|energy|20000|
+|tech|3|
+|into|armmlrs|
+|xp|0.600000024|
+|metal|3000|
 
 
-![requ1](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png)  [[requ1]]
+![armmlrs](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmlrs.png)  [[armmlrs]]
  
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|862|6146|15592|1100|862|
+|919|6556|15592|1100|862|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -33,11 +34,11 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.859375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|17.819999694824|100.97999572754|29.039999008179|85.745414733887|
+|17.8199997|100.979996|29.039999|85.7454147|
 #### Weapons 1
 ####Weapon Name : Rocket
 | Range | Aoe | Reload | Burst | Projectiles |

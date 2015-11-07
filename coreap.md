@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|18700|150000|96525|12000|18700|
+|19947|160000|96525|12000|18700|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.7734375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -31,13 +31,11 @@ ArmorClass :default
  
 ![blackdawn](https://github.com/n3wm1nd/TA/raw/master/unitpics/blackdawn.png)  [[blackdawn]]
  
-![corrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrag.png)  [[corrag]]
+![corbtrans](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbtrans.png)  [[corbtrans]]
  
 ![corsbomb](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsbomb.png)  [[corsbomb]]
  
 ![coreclipse](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreclipse.png)  [[coreclipse]]
- 
-![corbtrans](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbtrans.png)  [[corbtrans]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

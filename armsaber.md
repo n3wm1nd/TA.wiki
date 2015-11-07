@@ -11,32 +11,32 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|192|5984|11016|515|192|
+|350|7200|20000|1250|192|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|0.80000001192093|0|0|
+|0|0.800000012|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.296875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|259.19998168945|415.16998291016|156.89999389648|153.42875671387|
+|259.199982|415.169983|156|153.428757|
 #### Weapons 1
-####Weapon Name : HighEnergyLaser
+####Weapon Name : E.M.G.
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|420|4|1.04|1|1|
+|380|4|0.30|3|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|90|86.538467407227|
-|Fighters|5|4.807692527771|
-|Bombers|5|4.807692527771|
-|Flak Resistant|5|4.807692527771|
-|Unclassed Air|5|4.807692527771|
-|Commanders|45|43.269233703613|
+|Default|12|119.999992|
+|Fighters|5|49.9999962|
+|Bombers|5|49.9999962|
+|Flak Resistant|5|49.9999962|
+|Unclassed Air|5|49.9999962|
+|Commanders|6|59.9999962|

@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1745|8805|19901|4310|1745|
+|1861|14720|19901|4310|1745|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,31 +21,31 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|435|8.140625|0|0|
+|0|435|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|99|675|73.5|54.054382324219|
+|99|675|73.5|54.0543823|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|785|4|0.73|1|1|
+|785|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|185|253.42465209961|
-|Subs|5|6.8493146896362|
+|Default|165|165|
+|Subs|5|5|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|785|4|0.73|1|1|
+|785|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|185|253.42465209961|
-|Subs|5|6.8493146896362|
+|Default|165|165|
+|Subs|5|5|
 #### Weapons 3
 ####Weapon Name : guided torpedo pack
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -54,7 +54,7 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|280|112|
+|Default|140|56|
 #### Weapons 4
 ####Weapon Name : guided torpedo pack
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -63,4 +63,4 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|280|112|
+|Default|140|56|

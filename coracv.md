@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2852|55012|20882|3930|2852|
+|3040|58677|20882|3930|2850|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|20|0.20000000298023|20|100|100|
+|0|0|0.200000003|20|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.6109375953674|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|107|false|350|350|350|350|350|107|
+|225|false|350|350|350|350|350|225|
 ###Can Build
 ![corfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfus.png)  [[corfus]]
  
@@ -34,8 +34,6 @@ ArmorClass :default
 ![cmgeo](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmgeo.png)  [[cmgeo]]
  
 ![corbhmth](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth.png)  [[corbhmth]]
- 
-![corevp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corevp.png)  [[corevp]]
  
 ![cormoho](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormoho.png)  [[cormoho]]
  
@@ -49,25 +47,13 @@ ArmorClass :default
  
 ![coruwadvms](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadvms.png)  [[coruwadvms]]
  
-![corarad](https://github.com/n3wm1nd/TA/raw/master/unitpics/corarad.png)  [[corarad]]
- 
-![corshroud](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshroud.png)  [[corshroud]]
- 
-![corfort](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfort.png)  [[corfort]]
- 
-![corasp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasp.png)  [[corasp]]
- 
 ![cortarg](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortarg.png)  [[cortarg]]
  
 ![corsd](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsd.png)  [[corsd]]
  
+![corech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)  [[corech18]]
+ 
 ![corgate](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgate.png)  [[corgate]]
- 
-![cordoom](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordoom.png)  [[cordoom]]
- 
-![corflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflak.png)  [[corflak]]
- 
-![screamer](https://github.com/n3wm1nd/TA/raw/master/unitpics/screamer.png)  [[screamer]]
  
 ![cortron](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortron.png)  [[cortron]]
  
@@ -75,21 +61,21 @@ ArmorClass :default
  
 ![corsilo](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsilo.png)  [[corsilo]]
  
+![core_intimidator](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_intimidator.png)  [[core_intimidator]]
+ 
 ![corint](https://github.com/n3wm1nd/TA/raw/master/unitpics/corint.png)  [[corint]]
  
 ![corbuzz](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz.png)  [[corbuzz]]
  
-![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
+![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
  
-![coralab](https://github.com/n3wm1nd/TA/raw/master/unitpics/coralab.png)  [[coralab]]
+![coravp](https://github.com/n3wm1nd/TA/raw/master/unitpics/coravp.png)  [[coravp]]
  
-![core_intimidator](https://github.com/n3wm1nd/TA/raw/master/unitpics/core_intimidator.png)  [[core_intimidator]]
+![corevp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corevp.png)  [[corevp]]
  
 ![corboucher](https://github.com/n3wm1nd/TA/raw/master/unitpics/corboucher.png)  [[corboucher]]
- 
-![corech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)  [[corech18]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|59.400001525879|742.50006103516|52.799999237061|59.822380065918|
+|108|1485|51|59.8223801|

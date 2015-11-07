@@ -11,7 +11,7 @@ ArmorClass :subs
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4500|21407|41765|3500|4500|
+|3733|22400|41765|3500|3500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :subs
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|720|2.96875|0|0|
+|0|750|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|36|51.299995422363|52.5|12.359996795654|
+|36|51.2999992|52.5|12.3599968|
 #### Weapons 1
 ####Weapon Name : advTorpedo
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,4 +34,4 @@ ArmorClass :subs
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1600|1066.6666259766|
+|Default|1300|866.666687|

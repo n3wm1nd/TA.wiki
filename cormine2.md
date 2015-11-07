@@ -11,7 +11,7 @@ ArmorClass :mines
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|15|1000|100|10|15|
+|16|1067|100|10|15|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :mines
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|1.2999999523163|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -11,28 +11,17 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armjanus1|
+|time|10|
+|xp|0.100000001|
 
 
 ![armjanus1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png)  [[armjanus1]]
  
-| Requirement |  Cost      |
-| :---------  | :---------- |
-|time|10|
-|xp|0.30000001192093|
-|into|armorca|
-
-
-![armorca](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorca.png)  [[armorca]]
- 
-| Requirement |  Cost      |
-| :---------  | :---------- |
-|time|30|
-|xp|0.60000002384186|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|271|2361|3545|880|271|
+|289|2518|3545|880|271|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -42,11 +31,11 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.078125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|17.819999694824|148.5|58.73999786377|55.83422088623|
+|17.8199997|148.5|58.7399979|55.8342209|
 #### Weapons 1
 ####Weapon Name : HeavyRocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -55,8 +44,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|35.294116973877|
-|Subs|5|0.58823531866074|
+|Default|300|35.294117|
+|Subs|5|0.588235319|
 |Commanders|204|24|
 #### Weapons 2
 ####Weapon Name : HeavyRocket
@@ -66,6 +55,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|35.294116973877|
-|Subs|5|0.58823531866074|
+|Default|300|35.294117|
+|Subs|5|0.588235319|
 |Commanders|204|24|

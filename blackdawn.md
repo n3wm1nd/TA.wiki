@@ -11,34 +11,34 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3289|8276|18657|6092|3289|
+|4107|29440|18657|6590|3850|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.89999997615814|0|0.80000001192093|0|0|
+|0|0.899999976|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.5|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|100.88999938965|189.89999389648|143.46899414062|97.231971740723|
+|100.889999|189.899994|159|97.2319717|
 #### Weapons 1
-####Weapon Name : Sabot rocket
+####Weapon Name : Sabotrocket
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|570|8|1|1|1|
+|600|16|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|300|
-|Fighters|5|5|
-|Bombers|5|5|
-|Flak Resistant|5|5|
-|Unclassed Air|5|5|
-|Experimental Ships|1400|1400|
-|Experimental Land|1400|1400|
-|Commanders|140|140|
+|Default|245|490|
+|Fighters|5|10|
+|Bombers|5|10|
+|Flak Resistant|5|10|
+|Unclassed Air|5|10|
+|Experimental Ships|490|980|
+|Experimental Land|490|980|
+|Commanders|145|290|

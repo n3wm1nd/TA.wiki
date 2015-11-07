@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4200|11240|13590|2901|4200|
+|4480|37589|13590|4500|4200|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.828125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -32,15 +32,9 @@ Tech :- t2 factory
 ###Can Build
 ![tllacs](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacs.png)  [[tllacs]]
  
-![tllacsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacsub.png)  [[tllacsub]]
- 
-![tllcsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcsub.png)  [[tllcsub]]
- 
-![tllorc](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllorc.png)  [[tllorc]]
+![tllmanta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmanta.png)  [[tllmanta]]
  
 ![tllasship](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllasship.png)  [[tllasship]]
- 
-![tllbats2](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllbats2.png)  [[tllbats2]]
  
 ![tllsting](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsting.png)  [[tllsting]]
  

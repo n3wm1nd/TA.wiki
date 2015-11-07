@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|980|19140|19035|2789|980|
+|1045|20415|19035|2789|980|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.53125|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Sabot
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -31,4 +31,4 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|900|600|
-|Subs|5|3.3333332538605|
+|Subs|5|3.33333325|

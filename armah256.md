@@ -11,7 +11,7 @@ ArmorClass :flak_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|875|12165|19800|2380|875|
+|933|12976|19800|2380|875|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :flak_resistant
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|180|180|135|168.7551574707|
+|180|180|135|168.755157|
 #### Weapons 1
 ####Weapon Name : Axe Missile
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,13 +34,13 @@ ArmorClass :flak_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|50|38.759689331055|
-|Fighters|5|3.875969171524|
-|Bombers|5|3.875969171524|
-|Flak Resistant|5|3.875969171524|
-|Unclassed Air|5|3.875969171524|
-|Subs|5|3.875969171524|
-|Commanders|25|19.379844665527|
+|Default|50|38.7596893|
+|Fighters|5|3.87596917|
+|Bombers|5|3.87596917|
+|Flak Resistant|5|3.87596917|
+|Unclassed Air|5|3.87596917|
+|Subs|5|3.87596917|
+|Commanders|25|19.3798447|
 #### Weapons 2
 ####Weapon Name : Axe Missile
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -49,13 +49,13 @@ ArmorClass :flak_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|50|38.759689331055|
-|Fighters|5|3.875969171524|
-|Bombers|5|3.875969171524|
-|Flak Resistant|5|3.875969171524|
-|Unclassed Air|5|3.875969171524|
-|Subs|5|3.875969171524|
-|Commanders|25|19.379844665527|
+|Default|50|38.7596893|
+|Fighters|5|3.87596917|
+|Bombers|5|3.87596917|
+|Flak Resistant|5|3.87596917|
+|Unclassed Air|5|3.87596917|
+|Subs|5|3.87596917|
+|Commanders|25|19.3798447|
 #### Weapons 3
 ####Weapon Name : E.M.G.
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -64,9 +64,9 @@ ArmorClass :flak_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|25|159.57446289062|
-|Fighters|5|31.914894104004|
-|Bombers|5|31.914894104004|
-|Flak Resistant|5|31.914894104004|
-|Unclassed Air|5|31.914894104004|
-|Commanders|12.5|79.787231445312|
+|Default|25|159.574463|
+|Fighters|5|31.9148941|
+|Bombers|5|31.9148941|
+|Flak Resistant|5|31.9148941|
+|Unclassed Air|5|31.9148941|
+|Commanders|12.5|79.7872314|

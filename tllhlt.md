@@ -7,11 +7,21 @@ Description :Heavy Laser Tower
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|tllpulaser|
+|time|30|
+|xp|0.5|
+
+
+![tllpulaser](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpulaser.png)  [[tllpulaser]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|622|2724|9911|3080|622|
+|675|5950|9911|3080|622|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.9375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,6 +40,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|530|353.33334350586|
-|Subs|5|3.3333332538605|
-|Commanders|800|533.33331298828|
+|Default|525|350|
+|Subs|5|3.33333325|
+|Commanders|675|450|

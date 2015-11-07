@@ -7,25 +7,28 @@ Description :Rapid Assault Flak Resistant Gunship
  
 ArmorClass :flak_resistant
  
+## Required Tech
+Tech :- advanced t2 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1192|20315|30964|1800|1192|
+|951|17403|30964|2400|892|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.89999997615814|0|0.80000001192093|0|0|
+|0|0.899999976|0|0.800000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|9.75|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|540|315|240|118.65596008301|
+|540|315|240|118.65596|
 #### Weapons 1
 ####Weapon Name : Sabotrocket
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,9 +37,9 @@ ArmorClass :flak_resistant
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|400|363.63635253906|
-|Fighters|5|4.5454545021057|
-|Bombers|5|4.5454545021057|
-|Flak Resistant|5|4.5454545021057|
-|Unclassed Air|5|4.5454545021057|
-|Commanders|200|181.81817626953|
+|Default|400|363.636353|
+|Fighters|5|4.5454545|
+|Bombers|5|4.5454545|
+|Flak Resistant|5|4.5454545|
+|Unclassed Air|5|4.5454545|
+|Commanders|200|181.818176|

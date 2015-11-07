@@ -11,7 +11,7 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3925|12523|29826|6840|3925|
+|4400|31627|29826|6840|4125|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,24 +21,25 @@ ArmorClass :unclassed_air
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.59375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|207|180|234|82.399978637695|
+|207|180|159|82.3999786|
 #### Weapons 1
-####Weapon Name : Axe Missile
+####Weapon Name : Electro-Magnetic Compression Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|650|49|1.5|1|1|
+|600|4|0.20|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|450|300|
-|Fighters|5|3.3333332538605|
-|Bombers|5|3.3333332538605|
-|Flak Resistant|5|3.3333332538605|
-|Unclassed Air|5|3.3333332538605|
-|Experimental Ships|1200|800|
-|Experimental Land|1200|800|
-|Commanders|120|80|
+|Default|23|460|
+|Fighters|1|20|
+|Bombers|1|20|
+|Flak Resistant|15|300|
+|Unclassed Air|1|20|
+|Subs|5|100|
+|Experimental Ships|50|1000|
+|Experimental Land|50|1000|
+|Commanders|15|300|

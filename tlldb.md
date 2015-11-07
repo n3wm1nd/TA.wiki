@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|10800|54000|262240|9500|10800|
+|10453|270933|262240|9500|9800|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,43 +21,43 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.25|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Dragon Breath Flak Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1150|96|0.40|1|1|
+|1050|96|0.25|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|12.5|
-|Fighters|600|1500|
-|Bombers|600|1500|
-|Flak Resistant|200|500|
-|Unclassed Air|600|1500|
+|Default|5|20|
+|Fighters|600|2400|
+|Bombers|600|2400|
+|Flak Resistant|200|800|
+|Unclassed Air|600|2400|
 #### Weapons 2
 ####Weapon Name : Dragons Breath Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1800|70|1.70|1|1|
+|1700|70|2|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|2.9411764144897|
-|Fighters|1700|1000|
-|Bombers|2200|1294.1175537109|
-|Flak Resistant|2200|1294.1175537109|
-|Unclassed Air|1400|823.52941894531|
+|Default|5|10|
+|Fighters|750|1500|
+|Bombers|750|1500|
+|Flak Resistant|375|750|
+|Unclassed Air|750|1500|
 #### Weapons 3
 ####Weapon Name : Dragons Breath Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1800|70|1.70|1|1|
+|1700|70|2|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|2.9411764144897|
-|Fighters|1700|1000|
-|Bombers|2200|1294.1175537109|
-|Flak Resistant|2200|1294.1175537109|
-|Unclassed Air|1400|823.52941894531|
+|Default|5|10|
+|Fighters|750|1500|
+|Bombers|750|1500|
+|Flak Resistant|375|750|
+|Unclassed Air|750|1500|

@@ -14,7 +14,7 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|291|6537|17814|562|291|
+|310|6973|17814|562|291|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t1 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.03125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|3.1499998569489|384|64.271980285645|
+|58.4999962|3.60000014|384|64.2719803|
 #### Weapons 1
 ####Weapon Name : Advanced Bombs
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,10 +37,10 @@ Tech :- advanced t1 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|182|198.54545593262|
-|Fighters|5|5.4545454978943|
-|Bombers|5|5.4545454978943|
-|Flak Resistant|5|5.4545454978943|
-|Unclassed Air|5|5.4545454978943|
-|Bomb Resistant|60|65.454544067383|
-|Commanders|91|99.272727966309|
+|Default|182|198.545456|
+|Fighters|5|5.4545455|
+|Bombers|5|5.4545455|
+|Flak Resistant|5|5.4545455|
+|Unclassed Air|5|5.4545455|
+|Bomb Resistant|60|65.4545441|
+|Commanders|91|99.272728|

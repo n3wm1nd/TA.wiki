@@ -14,7 +14,7 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|21746|120687|231000|80000|21746|
+|22123|128725|231000|80000|20740|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- advanced t3 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|31.25|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Cartouche Aluminium
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -33,7 +33,7 @@ Tech :- advanced t3 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|7000|1400|
+|Default|14000|2800|
 |Subs|5|1|
 |Experimental Ships|28000|5600|
 |Experimental Land|28000|5600|

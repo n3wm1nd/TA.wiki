@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|163|2822|3298|477|163|
+|174|3010|3298|477|163|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2.5999999046326|0|2.5999999046326|0|0|
+|0|2.5999999|0|2.5999999|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.953125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|64.799995422363|302.40002441406|72.600006103516|77.45597076416|
+|64.7999954|302.399994|72.6000061|77.4559708|
 #### Weapons 1
 ####Weapon Name : RocketArtillery
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -35,4 +35,4 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|300|50|
-|Subs|5|0.83333331346512|
+|Subs|5|0.833333313|

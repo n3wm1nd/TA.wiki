@@ -1,4 +1,4 @@
-#All-Terrain Construction Kbot
+#All-Terrain Construction Spider
 #####Also Known As: armmlspd
 Description :Tech level 1
  
@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|152|1389|1865|906|152|
+|160|1440|1865|906|152|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.89999997615814|0|1|0|0|
+|0|0.899999976|0|1|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|2.578125|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -87,11 +87,9 @@ ArmorClass :default
  
 ![ajuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/ajuno.png)  [[ajuno]]
  
-![amortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/amortor.png)  [[amortor]]
- 
 ![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|135|405.00003051758|36.900001525879|168.09596252441|
+|135|405|36.9000015|168.095963|

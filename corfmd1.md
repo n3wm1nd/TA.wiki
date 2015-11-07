@@ -1,6 +1,6 @@
-#Advanced Fortitude
+#Long Range Fortitude
 #####Also Known As: corfmd1
-Description :Fast Anti-Nuke System
+Description :Long Range Anti-Nuke System
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmd.png)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3108|204321|196450|8280|3108|
+|3315|217942|196450|8280|3108|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|3.046875|0|0|
+|50|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Rocket
 | Range | Aoe | Reload | Burst | Projectiles |

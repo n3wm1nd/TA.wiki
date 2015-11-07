@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armvulc2|
 |time|30|
-|xp|0.14000000059605|
+|xp|0.140000001|
 
 
 ![armvulc2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)  [[armvulc2]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|26890|203644|505961|14440|26890|
+|28700|220000|505000|14440|26890|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,12 +31,12 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.265625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : RapidfireLRPC
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|7000|112|1|1|1|
+|6550|112|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

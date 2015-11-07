@@ -1,6 +1,6 @@
 #Longshot
 #####Also Known As: tlllongshot
-Description :Medium Artillary Assault Tank
+Description :Long Range EMP Paralizer Tank
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllongshot.png)
  
@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|8000|280000|200000|2400|8000|
+|5050|79000|200000|2400|8000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,18 +21,18 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.78125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|450|1350|36|53.559982299805|
+|450|1350|36|53.5599823|
 #### Weapons 1
 ####Weapon Name : Emp Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|6750|120|8|1|1|
+|5750|125|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1800|225|
+|Default|2500|312.5|
 |Subs|5|0.625|

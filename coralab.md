@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3860|67355|45519|4072|3860|
+|4117|71845|45519|4072|3860|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.5093750953674|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -54,6 +54,8 @@ Tech :- t2 factory
  
 ![corspec](https://github.com/n3wm1nd/TA/raw/master/unitpics/corspec.png)  [[corspec]]
  
+![corshieldgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)  [[corshieldgen]]
+ 
 ![corprot](https://github.com/n3wm1nd/TA/raw/master/unitpics/corprot.png)  [[corprot]]
  
 ![coredauber](https://github.com/n3wm1nd/TA/raw/master/unitpics/coredauber.png)  [[coredauber]]
@@ -62,11 +64,9 @@ Tech :- t2 factory
  
 ![armkrmi](https://github.com/n3wm1nd/TA/raw/master/unitpics/armkrmi.png)  [[armkrmi]]
  
-![krogtaar](https://github.com/n3wm1nd/TA/raw/master/unitpics/krogtaar.png)  [[krogtaar]]
- 
 ![corpyrox](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)  [[corpyrox]]
  
-![corshieldgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshieldgen.png)  [[corshieldgen]]
+![krogtaar](https://github.com/n3wm1nd/TA/raw/master/unitpics/krogtaar.png)  [[krogtaar]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

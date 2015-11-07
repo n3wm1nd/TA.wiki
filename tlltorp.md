@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|324|1988|4204|2190|365|
+|346|2121|4204|2190|365|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.10000000149012|0|0.10000000149012|0|0|
+|0|0.100000001|0|0.100000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|450|2.34375|0|0|
+|0|450|0|0|0|
 #### Weapons 1
 ####Weapon Name : Level1TorpedoLauncher
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,5 +30,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|280|148.14814758301|
-|Commanders|260|137.5661315918|
+|Default|280|148.148148|
+|Commanders|260|137.566132|

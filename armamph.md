@@ -7,25 +7,35 @@ Description :Amphibious Kbot
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|marauder|
+|time|60|
+|xp|0.5|
+
+
+![marauder](https://github.com/n3wm1nd/TA/raw/master/unitpics/marauder.png)  [[marauder]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|245|2468|5182|910|245|
+|260|2600|5200|910|245|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0.400000006|0|0.400000006|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.890625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|108|507.60000610352|90|100.52796936035|
+|108|507.600006|90|100.527969|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,8 +44,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|70|93.333335876465|
-|Subs|5|6.6666665077209|
+|Default|90|120|
+|Subs|5|6.66666651|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -53,5 +63,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|85|42.5|
-|Subs|5|2.5|
+|Default|5|2.5|
+|Fighters|105|52.5|
+|Bombers|105|52.5|
+|Flak Resistant|75|37.5|
+|Unclassed Air|105|52.5|

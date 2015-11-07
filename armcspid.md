@@ -1,4 +1,4 @@
-#All-Terrain Construction Kbot
+#All-Terrain Construction Spider
 #####Also Known As: armcspid
 Description :Tech Level 1
  
@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|117|2865|1896|879|146.5|
+|125|3056|1896|879|146.5|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.69999998807907|0|0.69999998807907|65|65|
+|0|0.699999988|0|0.699999988|65|65|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|3.671875|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -87,11 +87,9 @@ ArmorClass :default
  
 ![cjuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/cjuno.png)  [[cjuno]]
  
-![cmortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmortor.png)  [[cmortor]]
- 
 ![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|135|405.00003051758|43.5|168.09596252441|
+|135|405|43.5|168.095963|

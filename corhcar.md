@@ -1,6 +1,6 @@
 #Nexus
 #####Also Known As: corhcar
-Description :Command Carrier
+Description :Aircraft Carrier with Advanced Nuclear ICBM
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhcar.png)
  
@@ -11,32 +11,32 @@ ArmorClass :experimental_ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|16278|45269|354322|15500|16278|
+|15000|220000|355000|15500|16278|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|105|0|1050|2000|3000|
+|0|0|0|250|0|3000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|3500|0|16|0|0|
+|3500|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|13.5|54|52.5|10.547197341919|
+|13.5|54|52.5|10.5471973|
 #### Weapons 1
 ####Weapon Name : Heavy Rockets
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|40|1.25|1|1|
+|1400|40|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|500|400|
-|Subs|5|4|
-|Commanders|10|8|
+|Default|500|250|
+|Subs|5|2.5|
+|Commanders|50|25|
 #### Weapons 2
 ####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -50,11 +50,11 @@ ArmorClass :experimental_ships
 ####Weapon Name : Operational Nuclear Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|72000|1145|3|1|1|
+|72000|825|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|27000|9000|
-|Subs|5|1.6666666269302|
-|Bomb Resistant|9000|3000|
-|Commanders|4000|1333.3333740234|
+|Default|27000|13500|
+|Subs|5|2.5|
+|Bomb Resistant|9000|4500|
+|Commanders|4000|2000|

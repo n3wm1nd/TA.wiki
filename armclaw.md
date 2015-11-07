@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|250|1546|4638|1200|250|
+|267|1649|4638|1200|250|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.875|8|0|
+|0|0|0|8|0|
 #### Weapons 1
 ####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,6 +30,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|210|184.2105255127|
-|Subs|5|4.3859648704529|
-|Commanders|390|342.10525512695|
+|Default|210|184.210526|
+|Subs|5|4.38596487|
+|Commanders|390|342.105255|

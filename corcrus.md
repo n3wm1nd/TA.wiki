@@ -11,21 +11,21 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1794|13551|19950|4649|1794|
+|1914|14454|19950|4649|1794|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2.2000000476837|0|2.2000000476837|0|0|
+|0|2.20000005|0|2.20000005|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|375|8.328125|0|0|
+|0|375|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|37.799999237061|167.39999389648|79.200004577637|73.830375671387|
+|37.7999992|167.400009|79.2000046|73.8303757|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,8 +34,8 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|180|202.24719238281|
-|Subs|5|5.6179776191711|
+|Default|180|202.247192|
+|Subs|5|5.61797762|
 #### Weapons 2
 ####Weapon Name : L2DeckLaser
 | Range | Aoe | Reload | Burst | Projectiles |

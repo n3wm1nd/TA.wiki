@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|420|824|5135|1455|420|
+|448|879|5135|1455|420|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|950|0|5.46875|0|0|
+|950|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,8 +30,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.8823528289795|
-|Fighters|525|617.64703369141|
-|Bombers|350|411.76470947266|
-|Flak Resistant|350|411.76470947266|
-|Unclassed Air|350|411.76470947266|
+|Default|5|5.88235283|
+|Fighters|525|617.647034|
+|Bombers|350|411.764709|
+|Flak Resistant|350|411.764709|
+|Unclassed Air|350|411.764709|

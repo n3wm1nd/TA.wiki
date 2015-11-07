@@ -20,7 +20,7 @@ Tech :- supreme commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|90000|1000000|350000|16000|5000|
+|96000|1066667|350000|16000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,7 +30,7 @@ Tech :- supreme commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1120|600|14.0625|0|0|
+|1120|600|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -76,17 +76,15 @@ Tech :- supreme commander
  
 ![tlldtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldtns.png)  [[tlldtns]]
  
-![tllllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png)  [[tllllt]]
- 
 ![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
+ 
+![tllhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhlt.png)  [[tllhlt]]
  
 ![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
  
-![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
+![tllsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsam.png)  [[tllsam]]
  
 ![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
- 
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
  
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
@@ -100,18 +98,18 @@ Tech :- supreme commander
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
-![tllion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)  [[tllion]]
- 
-![tllvaliant](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png)  [[tllvaliant]]
- 
 ![tllpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpcan.png)  [[tllpcan]]
  
 ![irritator](https://github.com/n3wm1nd/TA/raw/master/unitpics/irritator.png)  [[irritator]]
  
+![tllvaliant](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png)  [[tllvaliant]]
+ 
+![tllion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)  [[tllion]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|216|1093.5|57|238.63032531738|
+|216|1093.5|57|238.630325|
 #### Weapons 1
 ####Weapon Name : Commander Lightning Beam
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -151,12 +149,3 @@ Tech :- supreme commander
 | :---------- | :----- | :-- |
 |Default|225|450|
 |Subs|135|270|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

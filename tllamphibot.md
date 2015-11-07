@@ -11,31 +11,32 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|680|1680|5982|1800|680|
+|535|9000|5980|2200|680|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.40000000596046|0|0.40000000596046|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|500|7.03125|0|0|
+|0|500|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|90|405.00003051758|45|65.919975280762|
+|90|405|49.5|65.9199753|
 #### Weapons 1
-####Weapon Name : HighEnergyLaser
+####Weapon Name : Sabot
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|300|6|1.14|1|1|
+|425|15|4|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|150|131.57894897461|
-|Subs|5|4.3859648704529|
+|Default|450|112.5|
+|Subs|5|1.25|
+|Commanders|225|56.25|
 #### Weapons 2
 ####Weapon Name : Torpedo
 | Range | Aoe | Reload | Burst | Projectiles |

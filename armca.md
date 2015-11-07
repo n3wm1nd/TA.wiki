@@ -11,17 +11,17 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|105|4320|8844|140|105|
+|112|4608|8844|140|105|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|5|0.050000000745058|5|25|25|
+|0|5|0.0500000007|5|25|25|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.09375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -89,11 +89,11 @@ ArmorClass :unclassed_air
  
 ![ajuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/ajuno.png)  [[ajuno]]
  
-![amortor](https://github.com/n3wm1nd/TA/raw/master/unitpics/amortor.png)  [[amortor]]
- 
 ![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
+ 
+![armasp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armasp.png)  [[armasp]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|64.799995422363|384.75|238.19999694824|18.127994537354|
+|64.7999954|384.75|238.199997|18.1279945|

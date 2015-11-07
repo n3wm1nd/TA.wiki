@@ -11,51 +11,55 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|6540|45875|243145|33900|6540|
+|7650|104000|160000|38000|6540|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.80000001192093|0|1.7999999523163|0|0|
+|0|0.800000012|0|1.79999995|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.515625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|54|405.00003051758|29.700000762939|156.55995178223|
+|54|405|33|156.559952|
 #### Weapons 1
 ####Weapon Name : HeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|600|146|1.70|1|1|
+|750|162.5|3|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|825|485.29409790039|
-|Subs|5|2.9411764144897|
+|Default|1200|400|
+|Subs|5|1.66666663|
+|Commanders|600|200|
 #### Weapons 2
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|8|1.10|2|1|
+|650|8|2|3|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|9.0909090042114|
-|Fighters|100|181.81817626953|
-|Bombers|100|181.81817626953|
-|Flak Resistant|100|181.81817626953|
-|Unclassed Air|100|181.81817626953|
+|Default|5|7.5|
+|Fighters|100|150|
+|Bombers|100|150|
+|Flak Resistant|100|150|
+|Unclassed Air|100|150|
 #### Weapons 3
-####Weapon Name : High Energy Laser
+####Weapon Name : High Energy Laser Anti T3/T4
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|450|5|1.95|1|1|
+|500|5|1.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|805|412.82049560547|
-|Subs|5|2.5641024112701|
+|Default|600|400|
+|Subs|5|3.33333325|
+|Experimental Ships|1200|800|
+|Experimental Land|1200|800|
+|Commanders|300|200|

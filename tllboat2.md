@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|552|4607|16022|1901|552|
+|416|3093|16022|1700|390|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,32 +21,31 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|305|7.03125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|90|297|91.5|56.855983734131|
+|90|297|90|56.8559837|
 #### Weapons 1
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|320|6|0.70|1|1|
+|320|6|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|105|150|
-|Subs|5|7.1428570747375|
-|Commanders|70|100|
+|Default|75|150|
+|Subs|5|10|
 #### Weapons 2
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|8|1.70|2|1|
+|750|8|1.70|2|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.8823528289795|
-|Fighters|350|411.76470947266|
-|Bombers|350|411.76470947266|
-|Flak Resistant|350|411.76470947266|
-|Unclassed Air|350|411.76470947266|
+|Default|5|5.88235283|
+|Fighters|150|176.470581|
+|Bombers|150|176.470581|
+|Flak Resistant|150|176.470581|
+|Unclassed Air|150|176.470581|

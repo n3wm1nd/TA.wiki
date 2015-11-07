@@ -14,7 +14,7 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|420|9500|8129|1350|420|
+|448|10133|8129|1350|420|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t1 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.484375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|729|513|49.200000762939|36.255989074707|
+|729|513|49.2000008|36.2559891|
 #### Weapons 1
 ####Weapon Name : Sonic Wave Projector
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,5 +37,5 @@ Tech :- advanced t1 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|20|10.582010269165|
-|Subs|5|2.6455025672913|
+|Default|20|10.5820103|
+|Subs|5|2.64550257|

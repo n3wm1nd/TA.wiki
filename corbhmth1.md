@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|9000|120000|140000|7500|9000|
+|9600|128000|140000|9000|9000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,17 +21,16 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.15625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaBattery
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|2580|96|0.75|1|1|
+|2250|96|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1100|1466.6666259766|
-|Ships|1650|2200|
-|Subs|5|6.6666665077209|
-|Experimental Ships|2200|2933.3332519531|
-|Commanders|900|1200|
+|Default|900|1800|
+|Ships|1300|2600|
+|Subs|5|10|
+|Experimental Ships|1800|3600|

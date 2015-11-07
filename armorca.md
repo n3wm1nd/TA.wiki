@@ -14,7 +14,7 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|567|4130|10112|5190|865|
+|605|4405|10112|5190|865|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t2 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|230|3.75|0|0|
+|0|230|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|8.0999994277954|27|39|57.679981231689|
+|8.09999943|27|39|57.6799812|
 #### Weapons 1
 ####Weapon Name : HeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,5 +37,5 @@ Tech :- advanced t2 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|160|115.10791778564|
-|Subs|5|3.5971224308014|
+|Default|160|115.107918|
+|Subs|5|3.59712243|

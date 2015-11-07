@@ -14,38 +14,40 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|5181|20731|58730|12460|5181|
+|7000|79000|58730|15000|5181|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|48|0|100|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|32.399997711182|83.699996948242|86.400001525879|51.087985992432|
+|32.3999977|83.7000046|60|51.087986|
 #### Weapons 1
 ####Weapon Name : BattleshipCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1090|48|0.40|1|1|
+|1400|48|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|750|
-|Subs|5|12.5|
+|Default|250|500|
+|Subs|5|10|
+|Commanders|125|250|
 #### Weapons 2
 ####Weapon Name : BattleshipCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1090|48|0.40|1|1|
+|1400|48|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|750|
-|Subs|5|12.5|
+|Default|250|500|
+|Subs|5|10|
+|Commanders|125|250|

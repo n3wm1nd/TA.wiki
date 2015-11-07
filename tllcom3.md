@@ -23,7 +23,7 @@ Tech :- battle commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3500|7500|300000|5000|5000|
+|3733|8000|300000|5000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -33,7 +33,7 @@ Tech :- battle commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|940|460|10.15625|0|0|
+|940|460|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -81,13 +81,13 @@ Tech :- battle commander
  
 ![tllllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png)  [[tllllt]]
  
+![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
+ 
 ![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
  
-![tlllmt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt.png)  [[tlllmt]]
+![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
  
 ![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
- 
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
  
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
@@ -102,7 +102,7 @@ Tech :- battle commander
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|189|1053|39|213.91033935547|
+|189|1053|39|213.910339|
 #### Weapons 1
 ####Weapon Name : Commander Lightning Beam
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -173,12 +173,3 @@ Tech :- battle commander
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1|+inf|
-#### Weapons 8
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

@@ -11,21 +11,21 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1050|35500|22000|2500|1050|
+|1120|37867|22000|2500|1050|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.60000002384186|0|0.60000002384186|0|0|
+|0|0.600000024|0|0.600000024|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.59375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|180|450|150|118.65596008301|
+|180|450|150|118.65596|
 #### Weapons 1
 ####Weapon Name : RiotCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -45,8 +45,8 @@ ArmorClass :unclassed_air
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|11.363636016846|
-|Fighters|200|454.54547119141|
-|Bombers|200|454.54547119141|
-|Flak Resistant|400|909.09094238281|
-|Unclassed Air|400|909.09094238281|
+|Default|5|11.363636|
+|Fighters|200|454.545471|
+|Bombers|200|454.545471|
+|Flak Resistant|400|909.090942|
+|Unclassed Air|400|909.090942|

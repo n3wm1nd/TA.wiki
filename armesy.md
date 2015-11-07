@@ -14,7 +14,7 @@ Tech :- t3 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|22000|82000|65400|10829|22000|
+|15900|190000|65400|10829|22000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,21 +24,21 @@ Tech :- t3 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|100|0|5.0625|0|0|
+|100|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|400|400|400|400|400|128|
 ###Can Build
-![armtrmph](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtrmph.png)  [[armtrmph]]
+![armbc](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)  [[armbc]]
+ 
+![uppercut](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)  [[uppercut]]
  
 ![armhcar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhcar.png)  [[armhcar]]
  
 ![aseadragon](https://github.com/n3wm1nd/TA/raw/master/unitpics/aseadragon.png)  [[aseadragon]]
  
-![uppercut](https://github.com/n3wm1nd/TA/raw/master/unitpics/uppercut.png)  [[uppercut]]
- 
-![armbc](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbc.png)  [[armbc]]
+![armtrmph](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtrmph.png)  [[armtrmph]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

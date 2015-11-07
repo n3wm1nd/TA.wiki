@@ -20,7 +20,7 @@ Tech :- supreme commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|90000|1000000|350000|16000|5000|
+|96000|1066667|350000|16000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,7 +30,7 @@ Tech :- supreme commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1120|600|14.0625|0|0|
+|1120|600|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -58,6 +58,8 @@ Tech :- supreme commander
  
 ![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
  
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
 ![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
  
 ![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
@@ -65,6 +67,8 @@ Tech :- supreme commander
 ![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
  
 ![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
  
@@ -76,38 +80,34 @@ Tech :- supreme commander
  
 ![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
  
-![hllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png)  [[hllt]]
+![corhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhlt.png)  [[corhlt]]
+ 
+![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
  
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
  
-![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]
- 
-![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
- 
 ![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
-![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
+![madsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/madsam.png)  [[madsam]]
+ 
+![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
 ![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
  
-![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
- 
 ![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
- 
-![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
- 
-![corgant1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)  [[corgant1]]
  
 ![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
  
-![monkeylord](https://github.com/n3wm1nd/TA/raw/master/unitpics/monkeylord.png)  [[monkeylord]]
+![cnanotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png)  [[cnanotower]]
+ 
+![corgant1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)  [[corgant1]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|216|1093.5|57|238.63032531738|
+|216|1093.5|57|238.630325|
 #### Weapons 1
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -147,12 +147,3 @@ Tech :- supreme commander
 | :---------- | :----- | :-- |
 |Default|225|450|
 |Subs|135|270|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

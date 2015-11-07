@@ -27,7 +27,7 @@ Tech :- star commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|30000|400000|325000|12000|5000|
+|32000|426667|325000|12000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -37,7 +37,7 @@ Tech :- star commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1060|540|13.28125|0|0|
+|1060|540|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -65,6 +65,8 @@ Tech :- star commander
  
 ![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
  
+![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
+ 
 ![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
  
 ![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
@@ -72,6 +74,8 @@ Tech :- star commander
 ![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
  
 ![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+ 
+![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
  
 ![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
  
@@ -85,34 +89,30 @@ Tech :- star commander
  
 ![hllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png)  [[hllt]]
  
+![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
+ 
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
+ 
+![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
 ![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]
  
 ![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
-![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
- 
-![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
- 
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
 ![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
  
-![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
- 
 ![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
- 
-![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
  
 ![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
  
-![monkeylord](https://github.com/n3wm1nd/TA/raw/master/unitpics/monkeylord.png)  [[monkeylord]]
+![cnanotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png)  [[cnanotower]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|207|1080|54|230.39031982422|
+|207|1080|54|230.39032|
 #### Weapons 1
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -150,14 +150,5 @@ Tech :- star commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|250|280.89889526367|
-|Subs|150|168.53932189941|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|
+|Default|250|280.898895|
+|Subs|150|168.539322|

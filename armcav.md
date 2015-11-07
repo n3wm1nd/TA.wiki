@@ -14,38 +14,40 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2177|14328|16520|6175|2177|
+|1850|15040|16520|6150|1750|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|20|0|30|0|0|
+|0|25|0|5|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|640|0|4.6875|0|0|
+|640|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|225|1350|22.5|90.639976501465|
+|585|1350|36|90.6399765|
 #### Weapons 1
 ####Weapon Name : High Energy Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|550|8|3.29|1|1|
+|750|4|3|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|600|182.3708190918|
-|Subs|5|1.5197569131851|
+|Default|600|200|
+|Subs|5|1.66666663|
+|Commanders|300|100|
 #### Weapons 2
-####Weapon Name : Missiles
+####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|450|48|5|1|1|
+|280|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1500|300|
-|Subs|5|1|
+|Default|220|220|
+|Subs|5|5|
+|Commanders|110|110|

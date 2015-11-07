@@ -14,49 +14,50 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|35089|486664|502193|188788|35089|
+|37500|560000|502193|240000|47500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.1000000238419|0|1.1000000238419|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.578125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81|540|33|92.287971496582|
+|81|540|30|92.2879715|
 #### Weapons 1
 ####Weapon Name : MINI ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|4|9|1|1|
+|950|4|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5000|555.55554199219|
-|Subs|5|0.55555558204651|
-|Commanders|2100|233.33332824707|
+|Default|5000|625|
+|Subs|5|0.625|
+|Commanders|1500|187.5|
 #### Weapons 2
 ####Weapon Name : Gauss Cannon2
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|4|0.10|1|1|
+|850|4|0.10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|150|1500|
 |Subs|5|50|
+|Commanders|75|750|
 #### Weapons 3
 ####Weapon Name : Heavy Rockets2
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|40|1.10|1|1|
+|1050|40|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|700|636.36364746094|
-|Subs|5|4.5454545021057|
+|Default|700|700|
+|Subs|5|5|

@@ -7,6 +7,16 @@ Description :Anti-Air Misile tank
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armyork|
+|time|30|
+|xp|0.200000003|
+
+
+![armyork](https://github.com/n3wm1nd/TA/raw/master/unitpics/armyork.png)  [[armyork]]
+ 
 ## Required Tech
 Tech :- advanced t1 unit research centre
  
@@ -14,7 +24,7 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|122|1710|5141|1310|218.33332824707|
+|160|1920|5141|1000|166.666672|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,21 +34,21 @@ Tech :- advanced t1 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.078125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|27|32.399997711182|72|86.519973754883|
+|27|32.3999977|72|86.5199738|
 #### Weapons 1
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|840|32|0.80|2|1|
+|850|32|1|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|12.5|
-|Fighters|50|125|
-|Bombers|50|125|
-|Flak Resistant|50|125|
-|Unclassed Air|50|125|
+|Default|5|20|
+|Fighters|25|100|
+|Bombers|25|100|
+|Flak Resistant|25|100|
+|Unclassed Air|25|100|

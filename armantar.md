@@ -1,20 +1,17 @@
 #Antarion
 #####Also Known As: armantar
-Description :Heavy Assault Tank
+Description :Experimantal Tank - Anti T3/T4
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armantar.png)
  
  
 ArmorClass :experimental_land
  
-## Required Tech
-Tech :- advanced t3 unit research centre
- 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|9215|63547|120000|52000|9215|
+|16587|150987|120000|56000|15550|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,38 +21,45 @@ Tech :- advanced t3 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1200|0|7.1875|10|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|9|151.99366760254|48|46.143985748291|
+|9|151.983002|48|46.1439857|
 #### Weapons 1
-####Weapon Name : High Energy Laser
+####Weapon Name : Antarion Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|4|0.89|1|1|
+|600|4|0.60|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|500|561.79779052734|
-|Subs|5|5.6179776191711|
+|Default|375|625|
+|Subs|5|8.33333302|
+|Experimental Ships|500|833.333313|
+|Experimental Land|500|833.333313|
+|Commanders|150|249.999985|
 #### Weapons 2
-####Weapon Name : High Energy Laser
+####Weapon Name : Antarion Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|4|0.89|1|1|
+|600|4|0.60|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|500|561.79779052734|
-|Subs|5|5.6179776191711|
+|Default|375|625|
+|Subs|5|8.33333302|
+|Experimental Ships|500|833.333313|
+|Experimental Land|500|833.333313|
+|Commanders|150|249.999985|
 #### Weapons 3
-####Weapon Name : Missiles
+####Weapon Name : Heavy Rocket
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|900|60|0.69|1|1|
+|1050|60|15|6|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|289.85507202148|
-|Subs|5|7.246376991272|
+|Default|1300|520|
+|Subs|5|2|
+|Commanders|650|260|

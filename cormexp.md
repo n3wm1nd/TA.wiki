@@ -11,17 +11,17 @@ ArmorClass :raider_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2219|12121|32500|2000|2219|
+|2350|21000|32500|3500|2219|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|12|0|0|500|0|
+|0|50|0|0|500|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.5625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -31,7 +31,7 @@ ArmorClass :raider_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|275|500|
-|Subs|5|9.0909090042114|
+|Subs|5|9.090909|
 #### Weapons 2
 ####Weapon Name : RocketBattery
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -42,4 +42,3 @@ ArmorClass :raider_resistant
 | :---------- | :----- | :-- |
 |Default|375|1875|
 |Subs|5|25|
-|Commanders|750|3750|

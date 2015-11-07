@@ -27,7 +27,7 @@ Tech :- star commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|30000|400000|325000|12000|5000|
+|32000|426667|325000|12000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -37,7 +37,7 @@ Tech :- star commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1060|540|13.28125|0|0|
+|1060|540|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -65,6 +65,8 @@ Tech :- star commander
  
 ![armfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)  [[armfmkr]]
  
+![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
+ 
 ![armlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png)  [[armlab]]
  
 ![armvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)  [[armvp]]
@@ -72,6 +74,8 @@ Tech :- star commander
 ![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
  
 ![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+ 
+![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
  
 ![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
  
@@ -85,34 +89,30 @@ Tech :- star commander
  
 ![tawf001](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf001.png)  [[tawf001]]
  
+![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
+ 
 ![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
+ 
+![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
  
 ![armrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl1.png)  [[armrl1]]
  
 ![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
  
-![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
- 
-![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
- 
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
 ![armfark1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark1.png)  [[armfark1]]
  
-![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
- 
 ![abuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl2.png)  [[abuilderlvl2]]
- 
-![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
  
 ![armpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png)  [[armpcan]]
  
-![armpraet](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpraet.png)  [[armpraet]]
+![ananotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)  [[ananotower]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|207|1080|54|230.39031982422|
+|207|1080|54|230.39032|
 #### Weapons 1
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -150,14 +150,5 @@ Tech :- star commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|250|280.89889526367|
-|Subs|150|168.53932189941|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|
+|Default|250|280.898895|
+|Subs|150|168.539322|

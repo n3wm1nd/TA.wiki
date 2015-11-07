@@ -1,6 +1,6 @@
 #Trident
 #####Also Known As: tlltrid
-Description :Floating Plasma Battery
+Description :Energy weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltrid.png)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2600|20000|9705|4200|2600|
+|3650|35000|9705|14200|2600|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,15 +21,15 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.9375|0|0|
+|0|0|0|0|0|
 #### Weapons 1
-####Weapon Name : MINI ATAD
+####Weapon Name : ATAD
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|6|2|1|1|
+|1200|6|8.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1500|750|
-|Subs|5|2.5|
-|Commanders|500|250|
+|Default|7600|894.117676|
+|Subs|5|0.588235319|
+|Commanders|1000|117.647057|

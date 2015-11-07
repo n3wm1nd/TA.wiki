@@ -11,17 +11,17 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|236|4028|6793|975|236|
+|245|4280|6800|975|230|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|15|0.15000000596046|15|100|100|
+|0|15|0.150000006|15|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.8125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -51,25 +51,25 @@ ArmorClass :default
  
 ![armpb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)  [[armpb]]
  
-![nebraska](https://github.com/n3wm1nd/TA/raw/master/unitpics/nebraska.png)  [[nebraska]]
- 
 ![armamb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)  [[armamb]]
+ 
+![armanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)  [[armanni]]
  
 ![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
  
 ![armflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflak.png)  [[armflak]]
  
+![mercury](https://github.com/n3wm1nd/TA/raw/master/unitpics/mercury.png)  [[mercury]]
+ 
 ![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
  
 ![armcv](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcv.png)  [[armcv]]
  
-![armbull](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)  [[armbull]]
- 
-![tawf014](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf014.png)  [[tawf014]]
- 
 ![armlatnk](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlatnk.png)  [[armlatnk]]
+ 
+![armbull](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull.png)  [[armbull]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|148.5|742.50006103516|83.48999786377|104.64796447754|
+|288|1485|81|104.647964|

@@ -23,7 +23,7 @@ Tech :- battle commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3500|7500|300000|5000|5000|
+|3733|8000|300000|5000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -33,7 +33,7 @@ Tech :- battle commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|940|460|10.15625|0|0|
+|940|460|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -79,24 +79,24 @@ Tech :- battle commander
  
 ![armfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfdrag.png)  [[armfdrag]]
  
-![armllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt.png)  [[armllt]]
+![armllt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armllt1.png)  [[armllt1]]
+ 
+![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
  
 ![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
  
-![armrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl.png)  [[armrl]]
+![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
+ 
+![armrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl1.png)  [[armrl1]]
  
 ![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
  
-![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
- 
 ![armfark1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark1.png)  [[armfark1]]
- 
-![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|189|1053|39|213.91033935547|
+|189|1053|39|213.910339|
 #### Weapons 1
 ####Weapon Name : J11Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -167,12 +167,3 @@ Tech :- battle commander
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1|+inf|
-#### Weapons 8
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

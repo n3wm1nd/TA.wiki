@@ -14,7 +14,7 @@ Tech :- t1 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|690|790|6090|2510|690|
+|736|843|6090|2510|690|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,13 +24,15 @@ Tech :- t1 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.328125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|210|210|210|210|210|128|
 ###Can Build
 ![tllcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcs.png)  [[tllcs]]
+ 
+![tllcsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcsub.png)  [[tllcsub]]
  
 ![tllsr](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsr.png)  [[tllsr]]
  

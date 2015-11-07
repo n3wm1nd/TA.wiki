@@ -7,11 +7,21 @@ Description :Anti-Air Flak Gun
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corpre|
+|time|120|
+|xp|1.07000005|
+
+
+![corpre](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpre.png)  [[corpre]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|969|38995|20112|5655|969|
+|1029|41595|20112|2800|965|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +31,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.203125|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,8 +40,8 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|16.666666030884|
-|Fighters|600|1999.9998779297|
-|Bombers|600|1999.9998779297|
-|Flak Resistant|200|666.66662597656|
-|Unclassed Air|600|1999.9998779297|
+|Default|5|16.666666|
+|Fighters|600|1999.99988|
+|Bombers|600|1999.99988|
+|Flak Resistant|200|666.666626|
+|Unclassed Air|600|1999.99988|

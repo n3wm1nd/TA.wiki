@@ -1,6 +1,6 @@
 #Advanced Construction Sub
 #####Also Known As: tllacsub
-Description :Build Underwater Structures
+Description :Tech Level 2
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllacsub.png)
  
@@ -11,21 +11,21 @@ ArmorClass :subs
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2224|7986|17151|365|2224|
+|1350|26500|17151|3550|2224|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.89999997615814|0.89999997615814|18|50|50|
+|0|0.899999976|0.899999976|18|50|50|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|450|1.875|0|0|
+|0|450|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|122|false|510|510|510|510|510|122|
+|312|false|510|510|510|510|510|312|
 ###Can Build
 ![tlluwfusion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwfusion.png)  [[tlluwfusion]]
  
@@ -40,8 +40,6 @@ ArmorClass :subs
 ![tllasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllasy.png)  [[tllasy]]
  
 ![tllsubpen](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsubpen.png)  [[tllsubpen]]
- 
-![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
  
 ![tllnssam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllnssam.png)  [[tllnssam]]
  
@@ -64,4 +62,4 @@ ArmorClass :subs
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81|324|60|56.031982421875|
+|81|324|60|56.0319824|

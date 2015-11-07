@@ -14,21 +14,21 @@ Tech :- advanced t1 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|85|897|1420|580|96.666664123535|
+|91|957|1420|580|96.6666565|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.30000001192093|0|0.30000001192093|0|0|
+|0|0.300000012|0|0.300000012|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.703125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|324|540|78|174.02874755859|
+|324|540|78|174.028748|
 #### Weapons 1
 ####Weapon Name : peewee
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -37,6 +37,6 @@ Tech :- advanced t1 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|12|116.12902832031|
-|Subs|5|48.387096405029|
-|Raider Resistant|6|58.064514160156|
+|Default|12|116.129028|
+|Subs|5|48.3870964|
+|Raider Resistant|6|58.0645142|

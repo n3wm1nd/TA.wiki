@@ -14,7 +14,7 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|31705|681165|529630|540000|90000|
+|36267|624000|500000|540000|90000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,11 +24,11 @@ Tech :- advanced t3 unit research centre
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|11.25|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|43.200000762939|337.5|28.5|17.963195800781|
+|43.2000008|337.5|28.5|17.9631958|
 #### Weapons 1
 ####Weapon Name : GaussCannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -47,8 +47,8 @@ Tech :- advanced t3 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|75|159.57446289062|
-|Subs|5|10.638298034668|
+|Default|75|159.574463|
+|Subs|5|10.638298|
 #### Weapons 3
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -57,8 +57,8 @@ Tech :- advanced t3 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|75|159.57446289062|
-|Subs|5|10.638298034668|
+|Default|75|159.574463|
+|Subs|5|10.638298|
 #### Weapons 4
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -67,5 +67,5 @@ Tech :- advanced t3 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|100|212.76596069336|
-|Subs|5|10.638298034668|
+|Default|100|212.765961|
+|Subs|5|10.638298|

@@ -11,44 +11,40 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|217|4237|3565|959|217|
+|229|4160|3565|950|215|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|2.5999999046326|0|2.5999999046326|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|350|7.953125|0|0|
+|0|350|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|86.400001525879|302.40002441406|100.19999694824|80.751976013184|
+|86.4000015|302.399994|96|80.751976|
 #### Weapons 1
-####Weapon Name : Missiles
+####Weapon Name : Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|24|0.5|1|1|
+|0|4|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|10|
-|Fighters|90|180|
-|Bombers|90|180|
-|Flak Resistant|30|60|
-|Unclassed Air|90|180|
+|Default|1|1|
 #### Weapons 2
 ####Weapon Name : Missiles
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|700|24|2.20|3|1|
+|800|24|2|3|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|6.81818151474|
-|Fighters|50|68.181816101074|
-|Bombers|50|68.181816101074|
-|Flak Resistant|50|68.181816101074|
-|Unclassed Air|50|68.181816101074|
+|Default|5|7.5|
+|Fighters|80|120|
+|Bombers|80|120|
+|Flak Resistant|80|120|
+|Unclassed Air|80|120|

@@ -11,7 +11,7 @@ ArmorClass :fighters
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|125|16000|11685|650|125|
+|140|17000|11685|650|125|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :fighters
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|8.75|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|101.25|358.79998779297|234.83993530273|
+|58.4999962|100.800003|358.799988|234.839935|
 #### Weapons 1
 ####Weapon Name : GuidedMissiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,11 +34,11 @@ ArmorClass :fighters
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.8823528289795|
-|Fighters|120|141.17646789551|
-|Bombers|360|423.52938842773|
-|Flak Resistant|180|211.76469421387|
-|Unclassed Air|180|211.76469421387|
+|Default|5|5.88235283|
+|Fighters|120|141.176468|
+|Bombers|360|423.529388|
+|Flak Resistant|180|211.764694|
+|Unclassed Air|180|211.764694|
 #### Weapons 2
 ####Weapon Name : GuidedMissiles
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -47,8 +47,8 @@ ArmorClass :fighters
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5|5.8823528289795|
-|Fighters|120|141.17646789551|
-|Bombers|360|423.52938842773|
-|Flak Resistant|180|211.76469421387|
-|Unclassed Air|180|211.76469421387|
+|Default|5|5.88235283|
+|Fighters|120|141.176468|
+|Bombers|360|423.529388|
+|Flak Resistant|180|211.764694|
+|Unclassed Air|180|211.764694|

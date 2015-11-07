@@ -20,7 +20,7 @@ Tech :- supreme commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|90000|1000000|350000|16000|5000|
+|96000|1066667|350000|16000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,7 +30,7 @@ Tech :- supreme commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1120|600|14.0625|0|0|
+|1120|600|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -58,6 +58,8 @@ Tech :- supreme commander
  
 ![armfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)  [[armfmkr]]
  
+![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
+ 
 ![armlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png)  [[armlab]]
  
 ![armvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)  [[armvp]]
@@ -65,6 +67,8 @@ Tech :- supreme commander
 ![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
  
 ![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+ 
+![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
  
 ![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
  
@@ -76,38 +80,34 @@ Tech :- supreme commander
  
 ![armfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfdrag.png)  [[armfdrag]]
  
-![tawf001](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf001.png)  [[tawf001]]
+![armhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhlt.png)  [[armhlt]]
+ 
+![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
  
 ![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
  
-![armrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl1.png)  [[armrl1]]
- 
-![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
- 
 ![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
  
-![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
+![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
+ 
+![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
 ![armfark1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark1.png)  [[armfark1]]
  
-![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
- 
 ![abuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl2.png)  [[abuilderlvl2]]
- 
-![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
- 
-![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
  
 ![armpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png)  [[armpcan]]
  
-![armpraet](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpraet.png)  [[armpraet]]
+![ananotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)  [[ananotower]]
+ 
+![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|216|1093.5|57|238.63032531738|
+|216|1093.5|57|238.630325|
 #### Weapons 1
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -147,12 +147,3 @@ Tech :- supreme commander
 | :---------- | :----- | :-- |
 |Default|225|450|
 |Subs|135|270|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

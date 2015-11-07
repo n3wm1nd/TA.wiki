@@ -1,6 +1,6 @@
 #Barret
 #####Also Known As: tllrlrpc
-Description :Rapid-Fire Long Range Laser Cannon
+Description :Rapid-Fire Long Range Lighting Beam
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllrlrpc.png)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|43584|233949|615189|41980|43584|
+|46490|249546|615189|41980|43584|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.28125|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Ultra lightning Weapon2
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,6 +30,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1600|2666.6665039062|
-|Subs|5|8.3333330154419|
-|Commanders|600|999.99993896484|
+|Default|1600|2666.6665|
+|Subs|5|8.33333302|
+|Commanders|600|999.999939|

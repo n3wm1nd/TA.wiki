@@ -14,7 +14,7 @@ Tech :- t1 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|820|1150|5850|2818|820|
+|848|1349|5850|2818|795|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t1 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.28125|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -42,11 +42,13 @@ Tech :- t1 factory
  
 ![tllariman](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllariman.png)  [[tllariman]]
  
+![tllriot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png)  [[tllriot]]
+ 
+![tllshaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshaker.png)  [[tllshaker]]
+ 
 ![tllannouncer](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllannouncer.png)  [[tllannouncer]]
  
 ![tllhoplit](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhoplit.png)  [[tllhoplit]]
- 
-![tllriot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllriot.png)  [[tllriot]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

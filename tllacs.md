@@ -11,21 +11,21 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1996|7951|15585|2105|1996|
+|1240|28480|15585|2105|1996|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.10000000149012|0.94999998807907|18|50|50|
+|0|0.100000001|0.949999988|18|50|50|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.75|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|222|false|550|550|550|550|550|222|
+|312|false|550|550|550|550|550|312|
 ###Can Build
 ![tlluwfusion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlluwfusion.png)  [[tlluwfusion]]
  
@@ -64,4 +64,4 @@ ArmorClass :ships
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|99|810.00006103516|60|74.159973144531|
+|99|810|60|74.1599731|

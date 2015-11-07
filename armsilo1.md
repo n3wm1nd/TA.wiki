@@ -1,6 +1,6 @@
-#Speedy Retaliator
+#Enriched Retaliator
 #####Also Known As: armsilo1
-Description :Advanced Nuclear ICBM Launcher
+Description :Enriched Nuclear ICBM Launcher
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo.png)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|12500|195000|178453|7100|12500|
+|13333|208000|178453|7100|12500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,16 +21,18 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|7.109375|0|0|
+|50|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : NuclearMissile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|72000|640|1|1|1|
+|72000|640|1.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|12000|12000|
-|Subs|5|5|
-|Bomb Resistant|4000|4000|
-|Commanders|2500|2500|
+|Default|12000|8000|
+|Subs|5|3.33333325|
+|Experimental Ships|36000|24000|
+|Experimental Land|36000|24000|
+|Bomb Resistant|4000|2666.66675|
+|Commanders|2500|1666.66663|

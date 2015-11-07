@@ -23,7 +23,7 @@ Tech :- battle commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3300|8500|300000|5000|5000|
+|3520|9067|300000|5000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -33,7 +33,7 @@ Tech :- battle commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|880|420|9.375|0|0|
+|880|420|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -79,24 +79,24 @@ Tech :- battle commander
  
 ![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
  
-![corllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt.png)  [[corllt]]
+![corllt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corllt1.png)  [[corllt1]]
+ 
+![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
  
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
  
-![corrl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl.png)  [[corrl]]
- 
-![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
+![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]
  
 ![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
  
-![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
+![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
  
-![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
+![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|180|1039.5|45|205.67034912109|
+|180|1039.5|45|205.670349|
 #### Weapons 1
 ####Weapon Name : J10Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -167,12 +167,3 @@ Tech :- battle commander
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1|+inf|
-#### Weapons 8
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|

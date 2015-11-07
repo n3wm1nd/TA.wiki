@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4015|22764|20000|3311|4015|
+|4550|42000|45000|3311|4015|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.4375|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -32,9 +32,9 @@ Tech :- t2 factory
 ###Can Build
 ![tllack](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllack.png)  [[tllack]]
  
-![tllburner](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllburner.png)  [[tllburner]]
- 
 ![tllarchnano](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllarchnano.png)  [[tllarchnano]]
+ 
+![tllburner](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllburner.png)  [[tllburner]]
  
 ![tllamphibot](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllamphibot.png)  [[tllamphibot]]
  
@@ -52,9 +52,9 @@ Tech :- t2 factory
  
 ![tlltraq](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltraq.png)  [[tlltraq]]
  
-![tllturtle](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllturtle.png)  [[tllturtle]]
- 
 ![tlldischarge](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldischarge.png)  [[tlldischarge]]
+ 
+![tllturtle](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllturtle.png)  [[tllturtle]]
  
 ![tllobserver](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllobserver.png)  [[tllobserver]]
  

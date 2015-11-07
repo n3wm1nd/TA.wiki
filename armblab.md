@@ -14,17 +14,17 @@ Tech :- t1 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1955|9707|14004|2234|1955|
+|950|4800|12000|2234|945|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0|80|80|
+|0|0|0|0|80|200|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|3.15625|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -44,9 +44,7 @@ Tech :- t1 factory
  
 ![cormena](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormena.png)  [[cormena]]
  
-![corroach](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)  [[corroach]]
- 
-![corsktl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)  [[corsktl]]
+![cormonsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormonsta.png)  [[cormonsta]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

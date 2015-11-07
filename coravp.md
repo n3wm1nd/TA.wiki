@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3640|78962|36492|4628|3640|
+|3883|84226|36492|4628|3640|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.46875|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -43,8 +43,6 @@ Tech :- t2 factory
 ![corgol](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgol.png)  [[corgol]]
  
 ![tawf114](https://github.com/n3wm1nd/TA/raw/master/unitpics/tawf114.png)  [[tawf114]]
- 
-![cortotal](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png)  [[cortotal]]
  
 ![intruder](https://github.com/n3wm1nd/TA/raw/master/unitpics/intruder.png)  [[intruder]]
  
@@ -65,6 +63,8 @@ Tech :- t2 factory
 ![nsacskv](https://github.com/n3wm1nd/TA/raw/master/unitpics/nsacskv.png)  [[nsacskv]]
  
 ![requ1](https://github.com/n3wm1nd/TA/raw/master/unitpics/requ1.png)  [[requ1]]
+ 
+![cortotal](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortotal.png)  [[cortotal]]
  
 ![cormddm](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormddm.png)  [[cormddm]]
  

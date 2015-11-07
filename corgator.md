@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corgator1|
 |time|10|
-|xp|0.050000000745058|
+|xp|0.0500000007|
 
 
 ![corgator1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgator1.png)  [[corgator1]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|118|1042|1761|693|118|
+|126|1111|1761|693|118|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,11 +31,11 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.265625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|49.5|148.5|90|79.763175964355|
+|49.5|148.5|90|79.763176|
 #### Weapons 1
 ####Weapon Name : Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -44,6 +44,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|75|98.684211730957|
-|Subs|5|6.5789475440979|
-|Raider Resistant|37.5|49.342105865479|
+|Default|75|98.6842117|
+|Subs|5|6.57894754|
+|Raider Resistant|37.5|49.3421059|

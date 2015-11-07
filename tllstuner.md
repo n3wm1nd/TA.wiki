@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|662|3872|11528|2288|662|
+|560|4550|11528|2350|550|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,17 +21,15 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|6.40625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : Stuner Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|660|14|2|1|1|
+|900|14|3.29|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1800|900|
-|Ships|2700|1350|
-|Subs|5|2.5|
-|Experimental Ships|3600|1800|
-|Commanders|300|150|
+|Default|1500|455.927063|
+|Subs|5|1.51975691|
+|Commanders|500|151.975693|

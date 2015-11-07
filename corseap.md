@@ -11,21 +11,21 @@ ArmorClass :bombers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|234|6785|13698|1660|276.66665649414|
+|265|7250|13698|1700|276.666656|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.69999998807907|0|0.69999998807907|0|0|
+|0|0.699999988|0|0.699999988|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.109375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|42.75|266.10000610352|94.759971618652|
+|58.4999962|42.2999992|266.100006|94.7599716|
 #### Weapons 1
 ####Weapon Name : TorpedoLauncher
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,6 +34,6 @@ ArmorClass :bombers
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|960|120|
-|Bomb Resistant|320|40|
-|Commanders|480|60|
+|Default|1040|130|
+|Bomb Resistant|360|45|
+|Commanders|520|65|

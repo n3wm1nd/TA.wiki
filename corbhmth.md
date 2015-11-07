@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corbhmth1|
 |time|110|
-|xp|0.30000001192093|
+|xp|0.300000012|
 
 
 ![corbhmth1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)  [[corbhmth1]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|5000|50000|90000|7500|5000|
+|5250|53000|80000|7500|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,17 +31,16 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.15625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaBattery
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1780|96|0.5|1|1|
+|1750|96|0.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|450|900|
-|Ships|675|1350|
+|Ships|650|1300|
 |Subs|5|10|
 |Experimental Ships|900|1800|
-|Commanders|900|1800|

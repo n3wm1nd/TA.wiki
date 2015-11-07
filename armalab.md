@@ -14,7 +14,7 @@ Tech :- t2 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|3850|67937|45524|3808|3850|
+|4107|72466|45524|3808|3850|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t2 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.46875|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -58,15 +58,15 @@ Tech :- t2 factory
  
 ![armmark](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmark.png)  [[armmark]]
  
-![armcav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcav.png)  [[armcav]]
- 
 ![taipan](https://github.com/n3wm1nd/TA/raw/master/unitpics/taipan.png)  [[taipan]]
  
-![akmech](https://github.com/n3wm1nd/TA/raw/master/unitpics/akmech.png)  [[akmech]]
+![armcav](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcav.png)  [[armcav]]
  
 ![armhdpw](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhdpw.png)  [[armhdpw]]
  
 ![armmech](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmech.png)  [[armmech]]
+ 
+![akmech](https://github.com/n3wm1nd/TA/raw/master/unitpics/akmech.png)  [[akmech]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

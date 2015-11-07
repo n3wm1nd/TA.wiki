@@ -11,17 +11,17 @@ ArmorClass :unclassed_air
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|940.70001220703|2595.6450195312|10219.522460938|949.59997558594|940.70001220703|
+|373|13435|10219|949.599976|350|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.1000000238419|0.20000000298023|15|50|100|
+|0|1.10000002|0.200000003|15|50|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.21875|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -51,13 +51,15 @@ ArmorClass :unclassed_air
  
 ![armpb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)  [[armpb]]
  
-![nebraska](https://github.com/n3wm1nd/TA/raw/master/unitpics/nebraska.png)  [[nebraska]]
- 
 ![armamb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamb.png)  [[armamb]]
+ 
+![armanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)  [[armanni]]
  
 ![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
  
 ![armflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflak.png)  [[armflak]]
+ 
+![mercury](https://github.com/n3wm1nd/TA/raw/master/unitpics/mercury.png)  [[mercury]]
  
 ![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
  
@@ -72,4 +74,4 @@ ArmorClass :unclassed_air
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|35.909999847412|360|323.19000244141|84.604995727539|
+|27|360|300|84.5423737|

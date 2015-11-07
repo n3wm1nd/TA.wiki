@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1126|15112|23300|1899|1126|
+|1333|16107|23300|1700|1250|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|650|4.21875|0|0|
+|0|690|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|81.449996948242|351|62.999996185303|63.447982788086|
+|81.4499969|351|62.9999962|63.4479828|
 #### Weapons 1
 ####Weapon Name : guided torpedo pack
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,4 +34,5 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|350|700|
+|Default|250|500|
+|Subs|500|1000|

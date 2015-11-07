@@ -11,7 +11,7 @@ ArmorClass :ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|5181|27540|49640|7210|5181|
+|5526|29376|49640|7210|5181|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,11 +21,11 @@ ArmorClass :ships
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|5.46875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|13.5|324|61.5|59.657581329346|
+|13.5|324|61.5|59.6575813|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,8 +34,8 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|272.7272644043|
-|Subs|5|4.5454545021057|
+|Default|300|272.727264|
+|Subs|5|4.5454545|
 #### Weapons 2
 ####Weapon Name : Ship Light Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -44,5 +44,5 @@ ArmorClass :ships
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|90|97.82608795166|
-|Subs|5|5.4347825050354|
+|Default|90|97.826088|
+|Subs|5|5.43478251|

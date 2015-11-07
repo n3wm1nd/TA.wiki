@@ -11,8 +11,8 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|armfboy1|
-|time|30|
-|xp|0.30000001192093|
+|time|60|
+|xp|0.200000003|
 
 
 ![armfboy1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy1.png)  [[armfboy1]]
@@ -21,28 +21,29 @@ ArmorClass :raider_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1418|11193|22397|7000|1418|
+|1550|14000|22397|7000|1418|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|5|0|5.0999999046326|0|0|
+|0|0|0|0|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.96875|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|108|337.5|30|52.735984802246|
+|108|337.5|30|52.7359848|
 #### Weapons 1
 ####Weapon Name : HeavyPlasma
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|700|120|6.75|1|1|
+|700|120|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|800|118.51851654053|
-|Subs|5|0.74074071645737|
+|Default|1000|125|
+|Subs|5|0.625|
+|Commanders|500|62.5|

@@ -11,21 +11,21 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|764|11234|23659|1798|764|
+|850|12000|19000|1800|764|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|5|0|51|0|500|
+|0|5|0|5|0|200|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|450|0|3.90625|0|0|
+|450|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|54|567|45|165.62394714355|
+|54|567|45|165.623947|
 #### Weapons 1
 ####Weapon Name : High Energy Laser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -34,5 +34,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|330|412.5|
+|Default|300|375|
 |Subs|5|6.25|
+|Commanders|150|187.5|

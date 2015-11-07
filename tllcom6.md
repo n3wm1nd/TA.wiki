@@ -27,7 +27,7 @@ Tech :- star commander
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|30000|400000|325000|12000|5000|
+|32000|426667|325000|12000|5000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -37,7 +37,7 @@ Tech :- star commander
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|1060|540|13.28125|0|0|
+|1060|540|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -93,8 +93,6 @@ Tech :- star commander
  
 ![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
  
-![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
- 
 ![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
  
 ![tllsolarns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)  [[tllsolarns]]
@@ -114,7 +112,7 @@ Tech :- star commander
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|207|1080|54|230.39031982422|
+|207|1080|54|230.39032|
 #### Weapons 1
 ####Weapon Name : Commander Lightning Beam
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -123,8 +121,8 @@ Tech :- star commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|400|727.27270507812|
-|Subs|5|9.0909090042114|
+|Default|400|727.272705|
+|Subs|5|9.090909|
 #### Weapons 2
 ####Weapon Name : PersonalShield
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -152,14 +150,5 @@ Tech :- star commander
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|250|280.89889526367|
-|Subs|150|168.53932189941|
-#### Weapons 5
-####Weapon Name : Missiles
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|200|24|6.40|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|0.15625|
+|Default|250|280.898895|
+|Subs|150|168.539322|

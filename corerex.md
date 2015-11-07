@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|6596|95156|64500|25400|6596|
+|5850|100250|64500|19500|4770|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,29 +21,30 @@ ArmorClass :experimental_land
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.03125|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|45|108|34.200000762939|42.188789367676|
+|45|108|33|42.1887894|
 #### Weapons 1
 ####Weapon Name : Plutonium Shell
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|780|52.5|1.10|1|1|
+|800|47.5|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|700|636.36364746094|
-|Subs|5|4.5454545021057|
+|Default|600|600|
+|Subs|5|5|
+|Commanders|300|300|
 #### Weapons 2
 ####Weapon Name : LaZeR
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|440|6|1|1|1|
+|500|6|0.25|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|220|220|
-|Subs|5|5|
-|Commanders|280|280|
+|Default|75|300|
+|Subs|5|20|
+|Commanders|100|400|

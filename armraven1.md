@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armraven|
 |time|150|
-|xp|0.69999998807907|
+|xp|0.699999988|
 
 
 ![armraven](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven.png)  [[armraven]]
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1551|45625|45522|3250|1551|
+|1654|48667|45522|3250|1551|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,11 +31,11 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|10.9375|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|97.200004577637|507.60000610352|33|161.3391418457|
+|97.2000046|507.600006|33|161.339142|
 #### Weapons 1
 ####Weapon Name : RavenCatapultRockets
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -14,7 +14,7 @@ Tech :- t1 factory
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|723|1772|5651|2650|723|
+|770|1890|5651|2650|723|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -24,7 +24,7 @@ Tech :- t1 factory
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|50|0|4.359375|0|0|
+|50|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -54,13 +54,11 @@ Tech :- t1 factory
  
 ![corjeag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corjeag.png)  [[corjeag]]
  
-![cslicer](https://github.com/n3wm1nd/TA/raw/master/unitpics/cslicer.png)  [[cslicer]]
- 
-![corgfbt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgfbt.png)  [[corgfbt]]
- 
 ![dao](https://github.com/n3wm1nd/TA/raw/master/unitpics/dao.png)  [[dao]]
  
 ![cbrutus](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbrutus.png)  [[cbrutus]]
+ 
+![corgfbt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgfbt.png)  [[corgfbt]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

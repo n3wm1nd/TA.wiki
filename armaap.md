@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4405|64986|40851|3360|4405|
+|4699|69318|40851|3360|4405|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,7 +21,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.875|0|0|
+|0|0|0|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -43,9 +43,9 @@ ArmorClass :default
  
 ![armdfly](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdfly.png)  [[armdfly]]
  
-![blade](https://github.com/n3wm1nd/TA/raw/master/unitpics/blade.png)  [[blade]]
- 
 ![corgripn](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgripn.png)  [[corgripn]]
+ 
+![blade](https://github.com/n3wm1nd/TA/raw/master/unitpics/blade.png)  [[blade]]
  
 ![armcybr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcybr.png)  [[armcybr]]
  

@@ -22,7 +22,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|81|637|2662|560|93.333335876465|
+|86|679|2662|560|93.3333435|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -32,7 +32,7 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|7.71875|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : LightLaser
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -41,6 +41,6 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|75|159.57446289062|
-|Subs|5|10.638298034668|
-|Commanders|140|297.8723449707|
+|Default|75|159.574463|
+|Subs|5|10.638298|
+|Commanders|140|297.872345|

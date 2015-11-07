@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|19328|152520|193237|16600|19328|
+|18000|200000|185000|16600|19328|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -21,17 +21,17 @@ ArmorClass :default
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.265625|0|0|
+|0|0|0|0|0|
 #### Weapons 1
 ####Weapon Name : IntimidatorCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|8600|162|6.5|1|1|
+|7100|146|8|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|5400|830.76922607422|
-|Ships|8100|1246.1538085938|
-|Subs|5|0.76923078298569|
-|Experimental Ships|10800|1661.5384521484|
-|Commanders|2700|415.38461303711|
+|Default|6600|825|
+|Ships|8400|1050|
+|Subs|5|0.625|
+|Experimental Ships|13200|1650|
+|Commanders|2800|350|

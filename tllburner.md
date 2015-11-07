@@ -11,30 +11,30 @@ ArmorClass :flamethrowers
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|375|2400|6500|1250|375|
+|400|5850|6500|1650|375|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.2000000476837|0|1.1000000238419|0|0|
+|0|1.20000005|0|1.10000002|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
-|0|0|4.515625|0|0|
+|0|0|0|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|315|494.384765625|55.5|189.5199432373|
+|315|494.397003|60|189.519943|
 #### Weapons 1
-####Weapon Name : FlameThroDwer
+####Weapon Name : Flame
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|255|24|0.89|22|1|
+|255|24|1.10|22|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|30|741.57305908203|
-|Subs|5|123.59550476074|
-|Flamethrowers|10|247.19100952148|
-|Raider Resistant|15|370.78652954102|
+|Default|24|480|
+|Subs|5|100|
+|Flamethrowers|8|160|
+|Raider Resistant|12|240|
