@@ -19,6 +19,6 @@ ArmorClass :default
 |0|150|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.19921875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.265625|0|0|

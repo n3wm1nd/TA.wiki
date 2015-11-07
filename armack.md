@@ -19,9 +19,9 @@ ArmorClass :default
 |0|14|0.14000000059605|14|100|100|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|50|0|3.7933595180511|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|50|0|5.0578126907349|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |

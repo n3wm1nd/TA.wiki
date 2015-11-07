@@ -10,11 +10,9 @@ ArmorClass :default
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|time|60|
-|energy|5000|
 |into|corhowie|
-|xp|0.75|
-|metal|1500|
+|time|150|
+|xp|0.69999998807907|
 
 
 ![corhowie](https://github.com/n3wm1nd/TA/raw/master/unitpics/corhowie.png)  [[corhowie]]
@@ -31,9 +29,9 @@ ArmorClass :default
 |0|0.60000002384186|0|0.60000002384186|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.341796875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|5.7890625|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |

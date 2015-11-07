@@ -7,6 +7,9 @@ Description :Antiswarm Hover Cruiser
  
 ArmorClass :ships
  
+## Required Tech
+Tech :- advanced t1 unit research centre
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -19,9 +22,9 @@ ArmorClass :ships
 |0|2|0|2|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|305|6.2109375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|305|8.28125|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -30,10 +33,10 @@ ArmorClass :ships
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|580|7|1.10|1|1|
+|580|7|0.69|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|112|101.81817626953|
-|Subs|5|4.5454545021057|
-|Commanders|60|54.54545211792|
+|Default|187|271.01449584961|
+|Subs|5|7.246376991272|
+|Commanders|75|108.69565582275|

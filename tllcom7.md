@@ -28,9 +28,9 @@ Tech :- supreme commander
 |0|0|20|1500|5000|15000|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|1120|600|10.546875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|1120|600|14.0625|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -100,6 +100,14 @@ Tech :- supreme commander
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
+![tllion](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)  [[tllion]]
+ 
+![tllvaliant](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllvaliant.png)  [[tllvaliant]]
+ 
+![tllpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllpcan.png)  [[tllpcan]]
+ 
+![irritator](https://github.com/n3wm1nd/TA/raw/master/unitpics/irritator.png)  [[irritator]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -143,3 +151,12 @@ Tech :- supreme commander
 | :---------- | :----- | :-- |
 |Default|225|450|
 |Subs|135|270|
+#### Weapons 5
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|24|6.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.15625|

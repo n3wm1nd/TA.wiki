@@ -19,9 +19,9 @@ ArmorClass :raider_resistant
 |0|12|0|0|500|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|7.921875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|10.5625|0|0|
 #### Weapons 1
 ####Weapon Name : HighEnergyLaser
 | Range | Aoe | Reload | Burst | Projectiles |

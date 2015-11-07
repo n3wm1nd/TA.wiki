@@ -29,9 +29,9 @@ ArmorClass :default
 |0|0|0|1024|0|2048|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|7.6171875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|10.15625|0|0|
 #### Weapons 1
 ####Weapon Name : PlasmaBattery
 | Range | Aoe | Reload | Burst | Projectiles |

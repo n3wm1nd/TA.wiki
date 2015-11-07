@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|100|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|5.56640625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|7.421875|0|0|
 #### Weapons 1
 ####Weapon Name : BeamLaser
 | Range | Aoe | Reload | Burst | Projectiles |

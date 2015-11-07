@@ -33,9 +33,9 @@ Tech :- assault commander
 |0|0|12|500|5000|7500|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|1000|500|8.203125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|1000|500|10.9375|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -103,6 +103,8 @@ Tech :- assault commander
  
 ![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
  
+![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -146,3 +148,12 @@ Tech :- assault commander
 | :---------- | :----- | :-- |
 |Default|225|252.80899047852|
 |Subs|135|151.68539428711|
+#### Weapons 5
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|24|6.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.15625|

@@ -10,10 +10,10 @@ ArmorClass :commanders
 # Morph Stats
 | Requirement |  Cost      |
 | :---------  | :---------- |
-|energy|12000|
+|energy|0|
 |into|tllcom3|
 |time|30|
-|metal|1350|
+|metal|0|
 
 
 ![tllcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom3.png)  [[tllcom3]]
@@ -30,9 +30,9 @@ ArmorClass :commanders
 |0|0|2|30|1000|1000|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|900|400|6.4453125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|900|400|8.59375|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -166,3 +166,12 @@ ArmorClass :commanders
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1|+inf|
+#### Weapons 8
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|24|6.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.15625|

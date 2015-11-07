@@ -19,9 +19,9 @@ ArmorClass :unclassed_air
 |0|30|3.75|50|100|750|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.6875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|6.25|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -42,6 +42,8 @@ ArmorClass :unclassed_air
 ![armvulc1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc1.png)  [[armvulc1]]
  
 ![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
+ 
+![armtabi](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtabi.png)  [[armtabi]]
  
 ![armanni1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni1.png)  [[armanni1]]
  

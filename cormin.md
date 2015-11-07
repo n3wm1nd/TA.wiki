@@ -19,14 +19,18 @@ ArmorClass :unclassed_air
 |0|0.10000000149012|0.10000000149012|5|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|2.9296875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|3.90625|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |160|false|10|10|10|10|10|160|
 ###Can Build
+![cordrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)  [[cordrag]]
+ 
+![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
+ 
 ![cormine1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine1.png)  [[cormine1]]
  
 ![cormine2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine2.png)  [[cormine2]]
@@ -35,22 +39,18 @@ ArmorClass :unclassed_air
  
 ![cormine5](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine5.png)  [[cormine5]]
  
-![cordrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)  [[cordrag]]
- 
-![corfmine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmine3.png)  [[corfmine3]]
- 
-![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
- 
-![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
- 
 ![cormine6](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine6.png)  [[cormine6]]
  
 ![cormine7](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormine7.png)  [[cormine7]]
  
+![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
+ 
+![corfmine3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmine3.png)  [[corfmine3]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.499996185303|10.800000190735|120|42.188789367676|
+|14.850001335144|10.800000190735|120|42.188789367676|
 #### Weapons 1
 ####Weapon Name : MineSweeper
 | Range | Aoe | Reload | Burst | Projectiles |

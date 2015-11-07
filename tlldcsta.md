@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0.10000000149012|0|0.10000000149012|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|450|1.7578125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|450|2.34375|0|0|
 #### Weapons 1
 ####Weapon Name : DepthCharge
 | Range | Aoe | Reload | Burst | Projectiles |

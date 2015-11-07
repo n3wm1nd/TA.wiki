@@ -1,6 +1,6 @@
-#Big Bertha
+#PeeWee Cannon
 #####Also Known As: armpcan
-Description :Long Range Plasma Cannon
+Description :PeeWee Cannon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|4184|60680|85185|4200|4184|
+|900|7500|85185|4200|900|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -19,14 +19,14 @@ ArmorClass :default
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.19921875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.265625|0|0|
 #### Weapons 1
 ####Weapon Name : PeeWee Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|6800|0.5|7|1|1|
+|2400|10|7|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

@@ -7,6 +7,9 @@ Description :Produces Advanced Ships
  
 ArmorClass :default
  
+## Provided Tech
+Tech :- t2 factory
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -19,9 +22,9 @@ ArmorClass :default
 |0|0|1|0|200|200|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|50|0|3.5343751907349|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|50|0|4.7125000953674|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -30,8 +33,6 @@ ArmorClass :default
 ![coracsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/coracsub.png)  [[coracsub]]
  
 ![cormls](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormls.png)  [[cormls]]
- 
-![correcl](https://github.com/n3wm1nd/TA/raw/master/unitpics/correcl.png)  [[correcl]]
  
 ![corshark](https://github.com/n3wm1nd/TA/raw/master/unitpics/corshark.png)  [[corshark]]
  

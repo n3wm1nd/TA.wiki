@@ -28,9 +28,9 @@ Tech :- supreme commander
 |0|0|20|1500|5000|15000|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|1120|600|10.546875|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|1120|600|14.0625|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -100,6 +100,10 @@ Tech :- supreme commander
  
 ![corgant1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgant1.png)  [[corgant1]]
  
+![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
+ 
+![monkeylord](https://github.com/n3wm1nd/TA/raw/master/unitpics/monkeylord.png)  [[monkeylord]]
+ 
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -143,3 +147,12 @@ Tech :- supreme commander
 | :---------- | :----- | :-- |
 |Default|225|450|
 |Subs|135|270|
+#### Weapons 5
+####Weapon Name : Missiles
+| Range | Aoe | Reload | Burst | Projectiles |
+| :----------- | :-------- | :---------- | :---------- | :----------|
+|200|24|6.40|1|1|
+
+| Armor Class | Damage | Dps |
+| :---------- | :----- | :-- |
+|Default|1|0.15625|

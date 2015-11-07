@@ -19,9 +19,9 @@ ArmorClass :default
 |0|1|0.30000001192093|14|50|80|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.6328125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.84375|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
@@ -78,6 +78,8 @@ ArmorClass :default
 ![tlllmt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt.png)  [[tlllmt]]
  
 ![tllsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsam.png)  [[tllsam]]
+ 
+![tlljuno](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png)  [[tlljuno]]
  
 ![tlldcsta](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldcsta.png)  [[tlldcsta]]
  

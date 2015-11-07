@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|4.306640625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|5.7421875|0|0|
 #### Weapons 1
 ####Weapon Name : Bertha Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -30,5 +30,5 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1900|121.79486846924|
+|Default|5000|320.51281738281|
 |Subs|5|0.32051280140877|

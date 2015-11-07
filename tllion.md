@@ -1,6 +1,6 @@
 #Command Center
 #####Also Known As: tllion
-Description :Control station for the orbital Ion Cannon - 200,000 E / Shot
+Description :Control station for the orbital Ion Cannon - 600,000 E / Shot
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllion.png)
  
@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0|0|0|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|3.515625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|4.6875|0|0|
 #### Weapons 1
 ####Weapon Name : Ion Cannon
 | Range | Aoe | Reload | Burst | Projectiles |

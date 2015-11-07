@@ -11,7 +11,7 @@ ArmorClass :experimental_ships
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|21852|594934|349755|15280|21852|
+|16389|446200|349755|15280|16389|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -19,9 +19,9 @@ ArmorClass :experimental_ships
 |0|100|0|1000|2000|3000|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|3500|0|15.515625|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|3500|0|20.6875|0|0|
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
@@ -50,10 +50,11 @@ ArmorClass :experimental_ships
 ####Weapon Name : Operational Nuclear Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|5120|384|2|1|1|
+|72000|1145|3|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|4800|2400|
-|Subs|5|2.5|
-|Commanders|1600|800|
+|Default|27000|9000|
+|Subs|5|1.6666666269302|
+|Bomb Resistant|9000|3000|
+|Commanders|4000|1333.3333740234|

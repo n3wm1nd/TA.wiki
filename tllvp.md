@@ -7,6 +7,9 @@ Description :Produces T1 Vehicles
  
 ArmorClass :default
  
+## Provided Tech
+Tech :- t1 factory
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -19,15 +22,17 @@ ArmorClass :default
 |0|0|0|0|100|100|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|0|2.4609375|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|0|3.28125|0|0|
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |128|false|220|220|220|220|220|128|
 ###Can Build
 ![tllcv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcv.png)  [[tllcv]]
+ 
+![tllmlv](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmlv.png)  [[tllmlv]]
  
 ![tllgladius](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgladius.png)  [[tllgladius]]
  

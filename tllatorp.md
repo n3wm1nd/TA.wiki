@@ -19,9 +19,9 @@ ArmorClass :default
 |0|0.20000000298023|0|0.20000000298023|0|0|
  
 ## Sensors
-| Radar Distance | Sonar Distance | Air LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
-| :------------- | :------------- | :--------------- | :--------------------  | :--------------------  |
-|0|750|1.7578125|0|0|
+| Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
+| :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
+|0|750|2.34375|0|0|
 #### Weapons 1
 ####Weapon Name : Torpedo Launcher
 | Range | Aoe | Reload | Burst | Projectiles |
