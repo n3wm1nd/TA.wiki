@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|tllcom5|
 
 
-![tllcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom5.png)  [[tllcom5]]
+![tllcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png)  [[tllcom5]]
  
 ## Provided Tech
 Tech :- battle commander

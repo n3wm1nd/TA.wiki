@@ -16,7 +16,7 @@ ArmorClass :commanders
 |metal|1350|
 
 
-![tllcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom3.png)  [[tllcom3]]
+![tllcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllcom.png)  [[tllcom3]]
  
  
 ## Unit Cost

@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|corcom7|
 
 
-![corcom7](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom7.png)  [[corcom7]]
+![corcom7](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png)  [[corcom7]]
  
 ## Provided Tech
 Tech :- battle commander

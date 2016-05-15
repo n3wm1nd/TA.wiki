@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|corcom3|
 
 
-![corcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom3.png)  [[corcom3]]
+![corcom3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png)  [[corcom3]]
  
 | Requirement |  Cost      |
 | :---------  | :---------- |
@@ -24,7 +24,7 @@ ArmorClass :commanders
 |into|corcom1|
 
 
-![corcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom1.png)  [[corcom1]]
+![corcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png)  [[corcom1]]
  
 | Requirement |  Cost      |
 | :---------  | :---------- |

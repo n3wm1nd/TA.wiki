@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|armcom6|
 
 
-![armcom6](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom6.png)  [[armcom6]]
+![armcom6](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png)  [[armcom6]]
  
 ## Provided Tech
 Tech :- battle commander

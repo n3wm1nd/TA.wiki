@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|corcom5|
 
 
-![corcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom5.png)  [[corcom5]]
+![corcom5](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcom.png)  [[corcom5]]
  
  
 ## Unit Cost

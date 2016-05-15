@@ -14,7 +14,7 @@ ArmorClass :commanders
 |into|armcom4|
 
 
-![armcom4](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom4.png)  [[armcom4]]
+![armcom4](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png)  [[armcom4]]
  
 | Requirement |  Cost      |
 | :---------  | :---------- |
@@ -24,7 +24,7 @@ ArmorClass :commanders
 |into|armcom1|
 
 
-![armcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom1.png)  [[armcom1]]
+![armcom1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcom.png)  [[armcom1]]
  
 | Requirement |  Cost      |
 | :---------  | :---------- |
