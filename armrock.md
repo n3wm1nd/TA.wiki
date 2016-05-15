@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.0500000007|
+|xp|0.05|
 |into|armfark|
 
 
@@ -37,7 +37,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.600000024|
+|xp|0.60000002|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -47,7 +47,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.600000024|0|0.600000024|0|0|
+|0|0.60000002|0|0.60000002|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

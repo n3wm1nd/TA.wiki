@@ -16,7 +16,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|15|0.150000006|15|100|100|
+|0|15|0.15000001|15|100|100|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -25,7 +25,7 @@ ArmorClass :default
 ##Construction
 | buildDistance | buildRange3D | Build Speed | repairSpeed |reclaimSpeed | resurrectSpeed | captureSpeed | terraformSpeed |
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
-|92|false|150|150|150|150|150|92|
+|136|false|150|150|150|150|150|136|
 ###Can Build
 ![corsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsolar.png)  [[corsolar]]
  

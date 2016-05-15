@@ -35,7 +35,7 @@ ArmorClass :ships
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|800|145.454544|
-|Subs|5|0.909090936|
+|Subs|5|0.90909094|
 |Commanders|500|90.9090881|
 #### Weapons 2
 ####Weapon Name : AA2Missile

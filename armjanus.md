@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armjanus1|
 |time|10|
-|xp|0.100000001|
+|xp|0.1|
 
 
 ![armjanus1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armjanus1.png)  [[armjanus1]]
@@ -45,7 +45,7 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|300|35.294117|
-|Subs|5|0.588235319|
+|Subs|5|0.58823532|
 |Commanders|204|24|
 #### Weapons 2
 ####Weapon Name : HeavyRocket
@@ -56,5 +56,5 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|300|35.294117|
-|Subs|5|0.588235319|
+|Subs|5|0.58823532|
 |Commanders|204|24|

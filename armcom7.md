@@ -36,73 +36,65 @@ Tech :- supreme commander
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |362|false|650|650|650|650|650|362|
 ###Can Build
-![armsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsolar.png)  [[armsolar]]
- 
-![armtide](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtide.png)  [[armtide]]
- 
-![armwin](https://github.com/n3wm1nd/TA/raw/master/unitpics/armwin.png)  [[armwin]]
- 
-![armmstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmstor.png)  [[armmstor]]
- 
-![armestor](https://github.com/n3wm1nd/TA/raw/master/unitpics/armestor.png)  [[armestor]]
- 
-![armuwms](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwms.png)  [[armuwms]]
- 
-![armuwes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwes.png)  [[armuwes]]
- 
-![armmex1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmex1.png)  [[armmex1]]
- 
-![armuwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmex.png)  [[armuwmex]]
- 
-![armamaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/armamaker.png)  [[armamaker]]
- 
-![armfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfmkr.png)  [[armfmkr]]
- 
 ![armgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/armgen.png)  [[armgen]]
  
-![armlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armlab.png)  [[armlab]]
+![armfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfus.png)  [[armfus]]
  
-![armvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvp.png)  [[armvp]]
+![armuwfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwfus.png)  [[armuwfus]]
  
-![armap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armap.png)  [[armap]]
+![armatidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatidal.png)  [[armatidal]]
  
-![armsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsy.png)  [[armsy]]
+![armmmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmmkr.png)  [[armmmkr]]
  
-![armrech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech3.png)  [[armrech3]]
+![armuwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmmm.png)  [[armuwmmm]]
  
-![armeyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/armeyes.png)  [[armeyes]]
+![armuwadves](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwadves.png)  [[armuwadves]]
  
-![armrad1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrad1.png)  [[armrad1]]
+![armuwadvms](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwadvms.png)  [[armuwadvms]]
  
-![armsonar](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsonar.png)  [[armsonar]]
+![armmoho](https://github.com/n3wm1nd/TA/raw/master/unitpics/armmoho.png)  [[armmoho]]
  
-![armdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdrag.png)  [[armdrag]]
+![armuwmme](https://github.com/n3wm1nd/TA/raw/master/unitpics/armuwmme.png)  [[armuwmme]]
  
-![armfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfdrag.png)  [[armfdrag]]
+![armalab](https://github.com/n3wm1nd/TA/raw/master/unitpics/armalab.png)  [[armalab]]
  
-![armhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armhlt.png)  [[armhlt]]
+![armavp](https://github.com/n3wm1nd/TA/raw/master/unitpics/armavp.png)  [[armavp]]
+ 
+![armaap](https://github.com/n3wm1nd/TA/raw/master/unitpics/armaap.png)  [[armaap]]
+ 
+![armasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/armasy.png)  [[armasy]]
+ 
+![ananotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)  [[ananotower]]
+ 
+![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
+ 
+![armrech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrech18.png)  [[armrech18]]
+ 
+![armfort](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfort.png)  [[armfort]]
+ 
+![armarad](https://github.com/n3wm1nd/TA/raw/master/unitpics/armarad.png)  [[armarad]]
+ 
+![armason](https://github.com/n3wm1nd/TA/raw/master/unitpics/armason.png)  [[armason]]
+ 
+![armpb](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpb.png)  [[armpb]]
+ 
+![armanni](https://github.com/n3wm1nd/TA/raw/master/unitpics/armanni.png)  [[armanni]]
  
 ![armfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfhlt.png)  [[armfhlt]]
  
-![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
+![armatl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatl.png)  [[armatl]]
  
-![armdl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armdl.png)  [[armdl]]
+![armflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armflak.png)  [[armflak]]
  
-![packo](https://github.com/n3wm1nd/TA/raw/master/unitpics/packo.png)  [[packo]]
- 
-![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
- 
-![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
+![armfflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfflak.png)  [[armfflak]]
  
 ![armfark1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfark1.png)  [[armfark1]]
  
 ![abuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/abuilderlvl2.png)  [[abuilderlvl2]]
  
+![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
+ 
 ![armpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpcan.png)  [[armpcan]]
- 
-![ananotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/ananotower.png)  [[ananotower]]
- 
-![armshltx1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshltx1.png)  [[armshltx1]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
@@ -112,7 +104,7 @@ Tech :- supreme commander
 ####Weapon Name : J12Laser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|450|6|0.20|1|1|
+|450|6|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

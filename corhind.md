@@ -19,7 +19,7 @@ Tech :- advanced t2 unit research centre
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -38,10 +38,7 @@ Tech :- advanced t2 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|400|800|
-|Fighters|5|10|
-|Bombers|5|10|
-|Flak Resistant|5|10|
-|Unclassed Air|5|10|
+|Subs|5|10|
 |Commanders|200|400|
 #### Weapons 2
 ####Weapon Name : RiotCannon
@@ -52,6 +49,7 @@ Tech :- advanced t2 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|300|150|
+|Subs|5|2.5|
 |Commanders|200|100|
 #### Weapons 3
 ####Weapon Name : Axe Missile

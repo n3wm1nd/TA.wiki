@@ -30,7 +30,7 @@ ArmorClass :default
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|6000|12000|
+|Default|6200|12400|
 |Ships|10000|20000|
 |Subs|5|10|
 |Experimental Ships|10000|20000|

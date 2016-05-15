@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armpw1|
 |time|10|
-|xp|0.00999999978|
+|xp|0.01|
 
 
 ![armpw1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armpw1.png)  [[armpw1]]
@@ -26,7 +26,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.300000012|0|0.300000012|0|0|
+|0|0.30000001|0|0.30000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

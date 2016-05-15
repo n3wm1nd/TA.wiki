@@ -8,7 +8,7 @@ Description :Dark Matter Cannon
 ArmorClass :default
  
 ## Required Tech
-Tech :- star commander
+Tech :- t3 factory
  
  
 ## Unit Cost

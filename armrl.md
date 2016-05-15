@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armrl1|
 |time|10|
-|xp|0.00999999978|
+|xp|0.01|
 
 
 ![armrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armrl1.png)  [[armrl1]]

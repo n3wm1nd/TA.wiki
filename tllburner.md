@@ -25,7 +25,7 @@ ArmorClass :flamethrowers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|315|494.397003|60|189.519943|
+|387|494.397003|72|205.999939|
 #### Weapons 1
 ####Weapon Name : Flame
 | Range | Aoe | Reload | Burst | Projectiles |

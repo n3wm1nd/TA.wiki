@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|20|
-|xp|0.300000012|
+|xp|0.30000001|
 |into|armpb|
 
 
@@ -27,12 +27,12 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.600000024|
+|xp|0.60000002|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|445|4600|9575|2325|415|
+|445|4600|14362|2325|415|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |

@@ -7,6 +7,16 @@ Description :Heavy Weapons Mech
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corkrog|
+|time|120|
+|xp|0.5|
+
+
+![corkrog](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog.png)  [[corkrog]]
+ 
 ## Required Tech
 Tech :- advanced t2 unit research centre
  

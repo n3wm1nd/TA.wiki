@@ -12,9 +12,8 @@ ArmorClass :default
 | :---------  | :---------- |
 |time|120|
 |energy|20000|
-|tech|3|
 |into|armmlrs|
-|xp|0.600000024|
+|xp|0.60000002|
 |metal|3000|
 
 

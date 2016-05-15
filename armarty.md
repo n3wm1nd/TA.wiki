@@ -19,7 +19,7 @@ Tech :- advanced t1 unit research centre
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.300000012|0|0.300000012|0|0|
+|0|0.30000001|0|0.30000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -37,5 +37,5 @@ Tech :- advanced t1 unit research centre
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|80|45.7142868|
+|Default|60|34.2857132|
 |Subs|5|2.85714293|

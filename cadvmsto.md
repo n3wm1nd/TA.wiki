@@ -1,6 +1,6 @@
 #T3 Metal Storage
 #####Also Known As: cadvmsto
-Description :Increase Metal Storage (100000)
+Description :Increase Metal Storage (350000)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/cadvmsto.png)
  
@@ -11,12 +11,12 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|2341|44503|66125|66104|11017.333|
+|8000|65500|66125|66000|11017|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0|100000|0|
+|0|0|0|0|350000|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

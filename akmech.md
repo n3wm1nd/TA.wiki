@@ -7,6 +7,16 @@ Description :AK X-1 General Heavy Assault Vengence
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armorco|
+|time|120|
+|xp|0.5|
+
+
+![armorco](https://github.com/n3wm1nd/TA/raw/master/unitpics/armorco.png)  [[armorco]]
+ 
 ## Required Tech
 Tech :- advanced t2 unit research centre
  

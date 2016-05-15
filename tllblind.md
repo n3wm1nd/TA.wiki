@@ -16,7 +16,7 @@ ArmorClass :experimental_land
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|1.79999995|0|0|
+|0|0.80000001|0|1.79999995|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -30,7 +30,7 @@ ArmorClass :experimental_land
 ####Weapon Name : HeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|750|162.5|3|1|1|
+|650|162.5|3|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -54,12 +54,12 @@ ArmorClass :experimental_land
 ####Weapon Name : High Energy Laser Anti T3/T4
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|500|5|1.5|1|1|
+|500|5|2.5|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|600|400|
-|Subs|5|3.33333325|
-|Experimental Ships|1200|800|
-|Experimental Land|1200|800|
-|Commanders|300|200|
+|Default|600|240|
+|Subs|5|2|
+|Experimental Ships|1200|480|
+|Experimental Land|1200|480|
+|Commanders|300|120|

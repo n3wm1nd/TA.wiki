@@ -12,7 +12,7 @@ ArmorClass :bomb_resistant
 | :---------  | :---------- |
 |into|armcir1|
 |time|60|
-|xp|0.0500000007|
+|xp|0.05|
 
 
 ![armcir1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcir1.png)  [[armcir1]]

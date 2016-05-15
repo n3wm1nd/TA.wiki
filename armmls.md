@@ -51,7 +51,11 @@ ArmorClass :ships
  
 ![armtl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtl.png)  [[armtl]]
  
+![armatl](https://github.com/n3wm1nd/TA/raw/master/unitpics/armatl.png)  [[armatl]]
+ 
 ![armfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfrt.png)  [[armfrt]]
+ 
+![armfflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfflak.png)  [[armfflak]]
  
 ![armcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/armcs.png)  [[armcs]]
  

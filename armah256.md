@@ -65,8 +65,5 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|25|159.574463|
-|Fighters|5|31.9148941|
-|Bombers|5|31.9148941|
-|Flak Resistant|5|31.9148941|
-|Unclassed Air|5|31.9148941|
+|Subs|5|31.9148941|
 |Commanders|12.5|79.7872314|

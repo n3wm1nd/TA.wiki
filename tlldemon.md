@@ -11,7 +11,7 @@ ArmorClass :experimental_land
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|8400|147000|33000|6500|6000|
+|8250|147000|33000|6500|6000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,7 +30,7 @@ ArmorClass :experimental_land
 ####Weapon Name : Anti-Dreadnaught Heavy Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1300|250|10|1|1|
+|1150|240|10|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

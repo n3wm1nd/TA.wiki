@@ -43,71 +43,61 @@ Tech :- star commander
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |312|false|600|600|600|600|600|312|
 ###Can Build
-![corsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsolar.png)  [[corsolar]]
- 
-![cortide](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortide.png)  [[cortide]]
- 
-![corwin](https://github.com/n3wm1nd/TA/raw/master/unitpics/corwin.png)  [[corwin]]
- 
-![cormstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormstor.png)  [[cormstor]]
- 
-![corestor](https://github.com/n3wm1nd/TA/raw/master/unitpics/corestor.png)  [[corestor]]
- 
-![coruwms](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwms.png)  [[coruwms]]
- 
-![coruwes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwes.png)  [[coruwes]]
- 
-![cormex1](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormex1.png)  [[cormex1]]
- 
-![coruwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmex.png)  [[coruwmex]]
- 
-![coramaker](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramaker.png)  [[coramaker]]
- 
-![corfmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfmkr.png)  [[corfmkr]]
- 
 ![corgen](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgen.png)  [[corgen]]
  
-![corlab](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlab.png)  [[corlab]]
+![corlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlightfus.png)  [[corlightfus]]
  
-![corvp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvp.png)  [[corvp]]
+![coruwlightfus](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwlightfus.png)  [[coruwlightfus]]
  
-![corap](https://github.com/n3wm1nd/TA/raw/master/unitpics/corap.png)  [[corap]]
+![coratidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratidal.png)  [[coratidal]]
  
-![corsy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsy.png)  [[corsy]]
+![cormmkr](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormmkr.png)  [[cormmkr]]
  
-![corech3](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech3.png)  [[corech3]]
+![coruwmmm](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmmm.png)  [[coruwmmm]]
  
-![coreyes](https://github.com/n3wm1nd/TA/raw/master/unitpics/coreyes.png)  [[coreyes]]
+![coruwadvms](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadvms.png)  [[coruwadvms]]
  
-![corrad1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrad1.png)  [[corrad1]]
+![coruwadves](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwadves.png)  [[coruwadves]]
  
-![corsonar](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsonar.png)  [[corsonar]]
+![cormoho](https://github.com/n3wm1nd/TA/raw/master/unitpics/cormoho.png)  [[cormoho]]
  
-![cordrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordrag.png)  [[cordrag]]
+![coruwmme](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmme.png)  [[coruwmme]]
  
-![corfdrag](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfdrag.png)  [[corfdrag]]
+![coralab](https://github.com/n3wm1nd/TA/raw/master/unitpics/coralab.png)  [[coralab]]
  
-![hllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/hllt.png)  [[hllt]]
+![coravp](https://github.com/n3wm1nd/TA/raw/master/unitpics/coravp.png)  [[coravp]]
+ 
+![coraap](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraap.png)  [[coraap]]
+ 
+![corasy](https://github.com/n3wm1nd/TA/raw/master/unitpics/corasy.png)  [[corasy]]
+ 
+![cnanotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png)  [[cnanotower]]
+ 
+![corech18](https://github.com/n3wm1nd/TA/raw/master/unitpics/corech18.png)  [[corech18]]
+ 
+![corfort](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfort.png)  [[corfort]]
+ 
+![corarad](https://github.com/n3wm1nd/TA/raw/master/unitpics/corarad.png)  [[corarad]]
+ 
+![corason](https://github.com/n3wm1nd/TA/raw/master/unitpics/corason.png)  [[corason]]
+ 
+![corvipe](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvipe.png)  [[corvipe]]
  
 ![corfhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfhlt.png)  [[corfhlt]]
  
-![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
+![coratl](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png)  [[coratl]]
  
-![cordl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordl.png)  [[cordl]]
+![corflak](https://github.com/n3wm1nd/TA/raw/master/unitpics/corflak.png)  [[corflak]]
  
-![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]
- 
-![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
- 
-![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
+![corenaa](https://github.com/n3wm1nd/TA/raw/master/unitpics/corenaa.png)  [[corenaa]]
  
 ![corfast1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfast1.png)  [[corfast1]]
  
 ![cbuilderlvl2](https://github.com/n3wm1nd/TA/raw/master/unitpics/cbuilderlvl2.png)  [[cbuilderlvl2]]
  
-![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
+![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  
-![cnanotower](https://github.com/n3wm1nd/TA/raw/master/unitpics/cnanotower.png)  [[cnanotower]]
+![corpcan](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpcan.png)  [[corpcan]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

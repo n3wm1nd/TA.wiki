@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|978|5637|11402|2500|917|
+|1005|6750|11400|2500|917|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -31,19 +31,25 @@ ArmorClass :default
  
 ![corfred](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfred.png)  [[corfred]]
  
+![corsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsub.png)  [[corsub]]
+ 
+![corcrash](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcrash.png)  [[corcrash]]
+ 
+![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]
+ 
+![corroach](https://github.com/n3wm1nd/TA/raw/master/unitpics/corroach.png)  [[corroach]]
+ 
+![corsktl](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsktl.png)  [[corsktl]]
+ 
+![coramph](https://github.com/n3wm1nd/TA/raw/master/unitpics/coramph.png)  [[coramph]]
+ 
 ![corgarp](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgarp.png)  [[corgarp]]
  
 ![corseal](https://github.com/n3wm1nd/TA/raw/master/unitpics/corseal.png)  [[corseal]]
  
 ![corparrow](https://github.com/n3wm1nd/TA/raw/master/unitpics/corparrow.png)  [[corparrow]]
  
-![corcrash](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcrash.png)  [[corcrash]]
- 
-![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]
- 
 ![intruder](https://github.com/n3wm1nd/TA/raw/master/unitpics/intruder.png)  [[intruder]]
- 
-![corsub](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsub.png)  [[corsub]]
  
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |

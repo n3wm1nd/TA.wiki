@@ -26,12 +26,12 @@ ArmorClass :default
 ####Weapon Name : AdvancedFlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1050|128|0.20|1|1|
+|1200|128|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|5|25|
 |Fighters|1600|8000|
-|Bombers|1600|8000|
+|Bombers|2200|11000|
 |Flak Resistant|550|2750|
 |Unclassed Air|1600|8000|

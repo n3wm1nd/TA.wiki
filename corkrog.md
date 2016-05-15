@@ -7,6 +7,16 @@ Description :Experimental Assault Kbot
  
 ArmorClass :experimental_land
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corkrog1|
+|time|240|
+|xp|0.60000002|
+
+
+![corkrog1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkrog1.png)  [[corkrog1]]
+ 
 ## Required Tech
 Tech :- advanced t3 unit research centre
  
@@ -65,7 +75,7 @@ Tech :- advanced t3 unit research centre
 ####Weapon Name : KrogCrush
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|125|62.5|0.10|1|1|
+|125|62.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -75,7 +85,7 @@ Tech :- advanced t3 unit research centre
 ####Weapon Name : KrogCrush
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|125|62.5|0.10|1|1|
+|125|62.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

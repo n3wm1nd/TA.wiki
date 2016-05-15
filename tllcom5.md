@@ -41,11 +41,9 @@ Tech :- assault commander
 | :------------ | :----------- | :---------- | :---------- | :---------- | :------------- | :----------- | :------------- |
 |212|false|550|550|550|550|550|212|
 ###Can Build
-![tllsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolar.png)  [[tllsolar]]
+![tlladvsolar](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlladvsolar.png)  [[tlladvsolar]]
  
-![tlltide](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltide.png)  [[tlltide]]
- 
-![tllwindtrap](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllwindtrap.png)  [[tllwindtrap]]
+![tllatidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllatidal.png)  [[tllatidal]]
  
 ![tllmstor](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmstor.png)  [[tllmstor]]
  
@@ -81,25 +79,23 @@ Tech :- assault commander
  
 ![tlldtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlldtns.png)  [[tlldtns]]
  
-![tllllt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllllt.png)  [[tllllt]]
- 
 ![tllupgweb](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllupgweb.png)  [[tllupgweb]]
  
-![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
- 
-![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]
- 
-![tlllmtns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmtns.png)  [[tlllmtns]]
- 
-![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
- 
-![tllsolarns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsolarns.png)  [[tllsolarns]]
+![tllhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhlt.png)  [[tllhlt]]
  
 ![tllhltns](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhltns.png)  [[tllhltns]]
  
-![tllck](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllck.png)  [[tllck]]
+![tlltorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlltorp.png)  [[tlltorp]]
  
-![tllfireraiser](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllfireraiser.png)  [[tllfireraiser]]
+![tllshoretorp](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllshoretorp.png)  [[tllshoretorp]]
+ 
+![tllsam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllsam.png)  [[tllsam]]
+ 
+![tllnssam](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllnssam.png)  [[tllnssam]]
+ 
+![tllack](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllack.png)  [[tllack]]
+ 
+![tllburner](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllburner.png)  [[tllburner]]
  
 ![corupmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/corupmex.png)  [[corupmex]]
  

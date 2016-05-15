@@ -11,7 +11,7 @@ ArmorClass :sniper_resistant
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|600|9500|10000|5000|829.166687|
+|600|9500|10000|5300|829|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -30,10 +30,10 @@ ArmorClass :sniper_resistant
 ####Weapon Name : LightningGun
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|300|4|1.5|1|1|
+|320|4|1.20|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|200|
-|Subs|5|3.33333325|
-|Commanders|150|100|
+|Default|300|249.999985|
+|Subs|5|4.16666651|
+|Commanders|150|124.999992|

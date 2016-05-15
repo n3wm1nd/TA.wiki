@@ -38,6 +38,8 @@ Tech :- t3 factory
  
 ![tllgrim](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllgrim.png)  [[tllgrim]]
  
+![tllhailstorm](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllhailstorm.png)  [[tllhailstorm]]
+ 
 ![hyperion](https://github.com/n3wm1nd/TA/raw/master/unitpics/hyperion.png)  [[hyperion]]
  
 ## Movement Info

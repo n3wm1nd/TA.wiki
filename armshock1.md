@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armshock|
 |time|150|
-|xp|0.699999988|
+|xp|0.69999999|
 
 
 ![armshock](https://github.com/n3wm1nd/TA/raw/master/unitpics/armshock.png)  [[armshock]]
@@ -40,7 +40,7 @@ ArmorClass :default
 ####Weapon Name : ShockerHeavyCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|720|70|5.40|1|1|
+|790|70|5.40|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

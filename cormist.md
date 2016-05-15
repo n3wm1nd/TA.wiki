@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.0500000007|
+|xp|0.05|
 |energy|2500|
 |into|tawf114|
 

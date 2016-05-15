@@ -7,6 +7,16 @@ Description :Battle Mech
  
 ArmorClass :experimental_land
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armraz1|
+|time|120|
+|xp|0.5|
+
+
+![armraz1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraz1.png)  [[armraz1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

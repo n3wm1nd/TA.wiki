@@ -52,7 +52,7 @@ ArmorClass :experimental_ships
 ####Weapon Name : RapidSamMissile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|32|0.20|1|1|
+|800|32|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -87,7 +87,7 @@ ArmorClass :experimental_ships
 ####Weapon Name : RapidSamMissile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|32|0.20|1|1|
+|800|32|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

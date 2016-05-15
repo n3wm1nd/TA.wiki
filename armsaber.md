@@ -16,7 +16,7 @@ ArmorClass :unclassed_air
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -35,8 +35,5 @@ ArmorClass :unclassed_air
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|12|119.999992|
-|Fighters|5|49.9999962|
-|Bombers|5|49.9999962|
-|Flak Resistant|5|49.9999962|
-|Unclassed Air|5|49.9999962|
+|Subs|5|49.9999962|
 |Commanders|6|59.9999962|

@@ -13,7 +13,7 @@ ArmorClass :default
 |time|120|
 |energy|10000|
 |into|avtr|
-|xp|0.600000024|
+|xp|0.60000002|
 |metal|1500|
 
 
@@ -28,7 +28,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.400000006|0|0.400000006|0|0|
+|0|0.40000001|0|0.40000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

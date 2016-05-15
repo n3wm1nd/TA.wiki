@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|coraak|
 |time|30|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![coraak](https://github.com/n3wm1nd/TA/raw/master/unitpics/coraak.png)  [[coraak]]

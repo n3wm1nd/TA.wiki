@@ -14,12 +14,12 @@ Tech :- advanced t3 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|37500|560000|502193|240000|47500|
+|37500|560000|500000|270000|47500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0|0|0|0|0|
+|0|50|0|50|0|10000|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -44,7 +44,7 @@ Tech :- advanced t3 unit research centre
 ####Weapon Name : Gauss Cannon2
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|850|4|0.10|1|1|
+|850|4|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

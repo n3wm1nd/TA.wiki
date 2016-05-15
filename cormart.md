@@ -7,6 +7,18 @@ Description :Mobile Artillery
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|120|
+|energy|10000|
+|into|clb|
+|xp|0.60000002|
+|metal|1500|
+
+
+![clb](https://github.com/n3wm1nd/TA/raw/master/unitpics/clb.png)  [[clb]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

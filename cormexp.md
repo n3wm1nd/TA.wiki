@@ -36,7 +36,7 @@ ArmorClass :raider_resistant
 ####Weapon Name : RocketBattery
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|650|64|0.20|1|1|
+|650|64|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

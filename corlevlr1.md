@@ -5,7 +5,7 @@ Description :Riot Tank
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/corlevlr1.png)
  
  
-ArmorClass :default
+ArmorClass :raider_resistant
  
  
 ## Unit Cost
@@ -16,7 +16,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.300000012|0|0.300000012|0|0|
+|0|0.30000001|0|0.30000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

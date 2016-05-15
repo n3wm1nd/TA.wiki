@@ -12,9 +12,8 @@ ArmorClass :default
 | :---------  | :---------- |
 |time|120|
 |energy|20000|
-|tech|3|
 |into|corhowie|
-|xp|0.600000024|
+|xp|0.60000002|
 |metal|3000|
 
 
@@ -29,7 +28,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.600000024|0|0.600000024|0|0|
+|0|0.60000002|0|0.60000002|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -48,5 +47,5 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|750|107.14286|
-|Subs|5|0.714285731|
+|Subs|5|0.71428573|
 |Commanders|350|50|

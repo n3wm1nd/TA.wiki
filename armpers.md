@@ -30,15 +30,11 @@ ArmorClass :unclassed_air
 ####Weapon Name : Electro-Magnetic Compression Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|600|4|0.20|4|1|
+|600|4|0.2|4|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|23|460|
-|Fighters|1|20|
-|Bombers|1|20|
-|Flak Resistant|15|300|
-|Unclassed Air|1|20|
 |Subs|5|100|
 |Experimental Ships|50|1000|
 |Experimental Land|50|1000|

@@ -30,7 +30,7 @@ ArmorClass :ships
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|850|32|0.20|1|1|
+|850|32|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -43,7 +43,7 @@ ArmorClass :ships
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|850|32|0.20|1|1|
+|850|32|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

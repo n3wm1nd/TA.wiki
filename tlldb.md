@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|10453|270933|262240|9500|9800|
+|13500|90000|262240|9500|9800|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -26,15 +26,15 @@ ArmorClass :default
 ####Weapon Name : Dragon Breath Flak Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1050|96|0.25|1|1|
+|1150|96|0.25|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|5|20|
-|Fighters|600|2400|
-|Bombers|600|2400|
-|Flak Resistant|200|800|
-|Unclassed Air|600|2400|
+|Fighters|1200|4800|
+|Bombers|1600|6400|
+|Flak Resistant|400|1600|
+|Unclassed Air|1200|4800|
 #### Weapons 2
 ####Weapon Name : Dragons Breath Missile
 | Range | Aoe | Reload | Burst | Projectiles |

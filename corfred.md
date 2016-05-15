@@ -19,7 +19,7 @@ Tech :- advanced t1 unit research centre
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|15|0.150000006|15|0|0|
+|0|15|0.15000001|15|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -49,8 +49,6 @@ Tech :- advanced t1 unit research centre
 ![cornanotc](https://github.com/n3wm1nd/TA/raw/master/unitpics/cornanotc.png)  [[cornanotc]]
  
 ![corvhlt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corvhlt.png)  [[corvhlt]]
- 
-![coruwmex](https://github.com/n3wm1nd/TA/raw/master/unitpics/coruwmex.png)  [[coruwmex]]
  
 ![coratidal](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratidal.png)  [[coratidal]]
  

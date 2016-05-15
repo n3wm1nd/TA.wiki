@@ -36,7 +36,7 @@ ArmorClass :experimental_land
 | :---------- | :----- | :-- |
 |Default|4000|400|
 |Subs|5|0.5|
-|Sniper Resistant|2000|200|
+|Sniper Resistant|1840|184|
 |Commanders|1000|100|
 #### Weapons 2
 ####Weapon Name : GaussCannon
@@ -48,12 +48,3 @@ ArmorClass :experimental_land
 | :---------- | :----- | :-- |
 |Default|250|250|
 |Subs|5|5|
-#### Weapons 3
-####Weapon Name : BeamLaser
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|4|0.10|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|10|

@@ -16,7 +16,7 @@ ArmorClass :experimental_land
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|1.10000002|0|0.400000006|0|0|
+|0|1.10000002|0|0.40000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -38,7 +38,7 @@ ArmorClass :experimental_land
 |Subs|5|0.5|
 |Experimental Ships|40000|4000|
 |Experimental Land|40000|4000|
-|Sniper Resistant|7500|750|
+|Sniper Resistant|9200|920|
 |Commanders|3000|300|
 #### Weapons 2
 ####Weapon Name : Wolf Missile
@@ -50,12 +50,3 @@ ArmorClass :experimental_land
 | :---------- | :----- | :-- |
 |Default|500|250|
 |Subs|5|2.5|
-#### Weapons 3
-####Weapon Name : BeamLaser
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|1550|4|0.10|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|10|

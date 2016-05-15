@@ -55,5 +55,5 @@ ArmorClass :minelayers
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1|0.333333343|
+|Default|1|0.33333334|
 |Subs|5|1.66666663|

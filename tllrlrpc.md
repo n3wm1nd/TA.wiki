@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|46490|249546|615189|41980|43584|
+|34867|164700|615189|41980|43584|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
@@ -23,13 +23,13 @@ ArmorClass :default
 | :------------- | :------------- | :---------------| :--------------- | :--------------------  | :--------------------  |
 |0|0|0|0|0|
 #### Weapons 1
-####Weapon Name : Ultra lightning Weapon2
+####Weapon Name : Ultra lightning Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|3700|90|0.60|1|1|
+|2650|45|0.60|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|1600|2666.6665|
+|Default|1440|2400|
 |Subs|5|8.33333302|
 |Commanders|600|999.999939|

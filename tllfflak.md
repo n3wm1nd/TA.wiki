@@ -26,7 +26,7 @@ ArmorClass :default
 ####Weapon Name : FlakCannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|96|0.20|1|1|
+|1000|96|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

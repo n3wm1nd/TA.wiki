@@ -12,13 +12,10 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corsent|
 |time|30|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![corsent](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsent.png)  [[corsent]]
- 
-## Required Tech
-Tech :- advanced t1 unit research centre
  
  
 ## Unit Cost
@@ -29,7 +26,7 @@ Tech :- advanced t1 unit research centre
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.600000024|0|0.600000024|5|10|
+|0|0.60000002|0|0.60000002|5|10|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

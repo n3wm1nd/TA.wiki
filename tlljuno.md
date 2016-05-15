@@ -1,6 +1,6 @@
 #Tll Juno
 #####Also Known As: tlljuno
-Description :Anti Minefield Weapon
+Description :Anti Minefield Energy Pulse Weapon
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlljuno.png)
  

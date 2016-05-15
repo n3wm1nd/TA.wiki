@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armvulc2|
 |time|30|
-|xp|0.140000001|
+|xp|0.14|
 
 
 ![armvulc2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armvulc2.png)  [[armvulc2]]
@@ -36,7 +36,7 @@ ArmorClass :default
 ####Weapon Name : RapidfireLRPC
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|6550|112|1|1|1|
+|5567|112|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

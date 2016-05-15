@@ -13,7 +13,7 @@ ArmorClass :default
 |tech|2|
 |into|armsilo1|
 |time|30|
-|xp|0.150000006|
+|xp|0.15000001|
 
 
 ![armsilo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armsilo1.png)  [[armsilo1]]

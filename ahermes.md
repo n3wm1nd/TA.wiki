@@ -12,13 +12,10 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armyork|
 |time|30|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![armyork](https://github.com/n3wm1nd/TA/raw/master/unitpics/armyork.png)  [[armyork]]
- 
-## Required Tech
-Tech :- advanced t1 unit research centre
  
  
 ## Unit Cost

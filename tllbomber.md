@@ -25,7 +25,7 @@ ArmorClass :bombers
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|58.4999962|6.30000019|189|58.6687851|
+|58.4999962|54|240|152.439957|
 #### Weapons 1
 ####Weapon Name : Bombs
 | Range | Aoe | Reload | Burst | Projectiles |

@@ -26,10 +26,10 @@ ArmorClass :default
 ####Weapon Name : Spray Lightning
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|530|8.5|0.5|1|1|
+|530|8.5|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|275|550|
-|Subs|5|10|
-|Commanders|375|750|
+|Default|275|275|
+|Subs|5|5|
+|Commanders|375|375|

@@ -7,6 +7,17 @@ Description :Hell Fire General
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|2|
+|into|cordem|
+|time|60|
+|xp|0.60000002|
+
+
+![cordem](https://github.com/n3wm1nd/TA/raw/master/unitpics/cordem.png)  [[cordem]]
+ 
 ## Required Tech
 Tech :- advanced t2 unit research centre
  

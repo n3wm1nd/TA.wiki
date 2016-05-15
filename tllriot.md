@@ -16,7 +16,7 @@ ArmorClass :raider_resistant
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -36,4 +36,4 @@ ArmorClass :raider_resistant
 | :---------- | :----- | :-- |
 |Default|80|44.6927376|
 |Subs|5|2.7932961|
-|Commanders|20|11.1731844|
+|Commanders|40|22.3463688|

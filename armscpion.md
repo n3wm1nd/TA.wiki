@@ -14,12 +14,12 @@ Tech :- advanced t2 unit research centre
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|1600|10660|26675|9002|1500.33337|
+|1600|10660|24000|9750|1500|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.5|0|0.5|0|0|
+|0|5|0|5|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -28,17 +28,17 @@ Tech :- advanced t2 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|9|20.6009998|32.7000008|57.6799812|
+|27|206.009995|48|57.6799812|
 #### Weapons 1
 ####Weapon Name : Plasma Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|620|24|2.09|1|1|
+|620|24|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|200|95.6937866|
-|Subs|5|2.39234471|
+|Default|250|125|
+|Subs|5|2.5|
 #### Weapons 2
 ####Weapon Name : Lightning Gun
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -49,12 +49,14 @@ Tech :- advanced t2 unit research centre
 | :---------- | :----- | :-- |
 |Default|200|100|
 |Subs|5|2.5|
+|Commanders|100|50|
 #### Weapons 3
 ####Weapon Name : Guided Torpedo
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|400|8|3|1|1|
+|450|8|2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
-|Default|300|100|
+|Default|300|150|
+|Commanders|150|75|

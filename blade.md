@@ -19,7 +19,7 @@ Tech :- advanced t2 unit research centre
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.899999976|0|0.800000012|0|0|
+|0|0.89999998|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -38,8 +38,5 @@ Tech :- advanced t2 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|400|363.636353|
-|Fighters|5|4.5454545|
-|Bombers|5|4.5454545|
-|Flak Resistant|5|4.5454545|
-|Unclassed Air|5|4.5454545|
+|Subs|5|4.5454545|
 |Commanders|200|181.818176|

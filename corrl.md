@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corrl1|
 |time|10|
-|xp|0.00999999978|
+|xp|0.01|
 
 
 ![corrl1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corrl1.png)  [[corrl1]]

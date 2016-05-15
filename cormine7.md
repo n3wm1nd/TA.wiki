@@ -8,7 +8,7 @@ Description :Singularity Bomb
 ArmorClass :mines
  
 ## Required Tech
-Tech :- t2 factory
+Tech :- advanced t2 unit research centre
  
  
 ## Unit Cost
@@ -29,7 +29,7 @@ Tech :- t2 factory
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|64|0|0.10|1|1|
+|64|0|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -38,7 +38,7 @@ Tech :- t2 factory
 ####Weapon Name : Mine Detonator
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1|2.5|0.10|1|1|
+|1|2.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

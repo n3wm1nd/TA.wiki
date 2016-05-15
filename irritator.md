@@ -41,7 +41,7 @@ ArmorClass :experimental_land
 ####Weapon Name : Heavy Gauss Cannon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|500|25|0.20|1|1|
+|500|25|0.2|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

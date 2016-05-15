@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corgator1|
 |time|10|
-|xp|0.0500000007|
+|xp|0.05|
 
 
 ![corgator1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corgator1.png)  [[corgator1]]

@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|corbuzz2|
 |time|30|
-|xp|0.140000001|
+|xp|0.14|
 
 
 ![corbuzz2](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbuzz2.png)  [[corbuzz2]]
@@ -36,7 +36,7 @@ ArmorClass :default
 ####Weapon Name : RapidfireLRPC
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|6500|128|1|1|1|
+|5525|128|1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

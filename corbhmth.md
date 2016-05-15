@@ -11,8 +11,8 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |into|corbhmth1|
-|time|110|
-|xp|0.300000012|
+|time|90|
+|xp|0.30000001|
 
 
 ![corbhmth1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth1.png)  [[corbhmth1]]

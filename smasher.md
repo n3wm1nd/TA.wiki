@@ -16,7 +16,7 @@ ArmorClass :flak_resistant
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.699999988|0|0.699999988|0|0|
+|0|0.69999999|0|0.69999999|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -35,10 +35,6 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|120|187.5|
-|Fighters|5|7.8125|
-|Bombers|5|7.8125|
-|Flak Resistant|5|7.8125|
-|Unclassed Air|5|7.8125|
 |Subs|5|7.8125|
 |Commanders|60|93.75|
 #### Weapons 2
@@ -50,8 +46,5 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|40|255.319153|
-|Fighters|5|31.9148941|
-|Bombers|5|31.9148941|
-|Flak Resistant|5|31.9148941|
-|Unclassed Air|5|31.9148941|
+|Subs|5|31.9148941|
 |Commanders|20|127.659576|

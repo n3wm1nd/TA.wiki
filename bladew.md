@@ -30,7 +30,7 @@ ArmorClass :unclassed_air
 ####Weapon Name : Paralyzer
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|410|7.5|1.20|1|1|
+|350|7.5|1.20|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -39,4 +39,4 @@ ArmorClass :unclassed_air
 |Bombers|5|4.16666651|
 |Flak Resistant|5|4.16666651|
 |Unclassed Air|5|4.16666651|
-|Commanders|200|166.666656|
+|Commanders|30|24.9999981|

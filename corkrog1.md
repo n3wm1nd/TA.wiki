@@ -60,7 +60,7 @@ ArmorClass :experimental_land
 ####Weapon Name : KrogCrush
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|125|62.5|0.10|1|1|
+|125|62.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -70,7 +70,7 @@ ArmorClass :experimental_land
 ####Weapon Name : KrogCrush
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|125|62.5|0.10|1|1|
+|125|62.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

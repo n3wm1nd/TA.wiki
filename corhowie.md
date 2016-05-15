@@ -38,4 +38,4 @@ Tech :- advanced t3 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|2500|333.333344|
-|Subs|5|0.666666687|
+|Subs|5|0.66666669|

@@ -28,7 +28,7 @@ Tech :- advanced t2 unit research centre
 ## Movement Info
 | Acceleration | BrakeRate | MaxVelocity | TurnRate |
 | :----------- | :-------- | :---------- | :------- |
-|587.330994|951.993042|27|56.0319824|
+|585|944.999939|27|56.0319824|
 #### Weapons 1
 ####Weapon Name : Tanker Canon
 | Range | Aoe | Reload | Burst | Projectiles |
@@ -44,7 +44,7 @@ Tech :- advanced t2 unit research centre
 ####Weapon Name : AA2Missile
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|800|8|2|2|1|
+|650|8|2|2|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

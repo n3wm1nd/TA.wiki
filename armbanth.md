@@ -7,6 +7,16 @@ Description :Assault Mech
  
 ArmorClass :experimental_land
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|armbanth1|
+|time|240|
+|xp|0.60000002|
+
+
+![armbanth1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbanth1.png)  [[armbanth1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

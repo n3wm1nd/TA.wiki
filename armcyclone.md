@@ -38,9 +38,9 @@ Tech :- advanced t3 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|18000|857.142883|
-|Fighters|5|0.238095239|
-|Bombers|5|0.238095239|
-|Flak Resistant|5|0.238095239|
-|Unclassed Air|5|0.238095239|
+|Fighters|5|0.23809524|
+|Bombers|5|0.23809524|
+|Flak Resistant|5|0.23809524|
+|Unclassed Air|5|0.23809524|
 |Bomb Resistant|6000|285.714294|
 |Commanders|6000|285.714294|

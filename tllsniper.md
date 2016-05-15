@@ -36,14 +36,5 @@ ArmorClass :default
 | :---------- | :----- | :-- |
 |Default|3500|350|
 |Subs|5|0.5|
-|Sniper Resistant|1150|115|
+|Sniper Resistant|1610|161|
 |Commanders|1350|135|
-#### Weapons 2
-####Weapon Name : BeamLaser
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|1000|4|0.10|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|10|

@@ -26,7 +26,7 @@ ArmorClass :default
 ####Weapon Name : BeamLaser
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|530|4|0.10|1|1|
+|530|4|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

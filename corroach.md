@@ -16,7 +16,7 @@ ArmorClass :crawlingbombs
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.100000001|0|0.100000001|0|0|
+|0|0.1|0|0.1|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -30,7 +30,7 @@ ArmorClass :crawlingbombs
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|80|0|0.10|1|1|
+|80|0|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -39,7 +39,7 @@ ArmorClass :crawlingbombs
 ####Weapon Name : Mine Detonator
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1|2.5|0.10|1|1|
+|1|2.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

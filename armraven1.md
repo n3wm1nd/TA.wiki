@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armraven|
 |time|150|
-|xp|0.699999988|
+|xp|0.69999999|
 
 
 ![armraven](https://github.com/n3wm1nd/TA/raw/master/unitpics/armraven.png)  [[armraven]]

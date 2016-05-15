@@ -26,7 +26,7 @@ ArmorClass :mines
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|64|0|0.10|1|1|
+|64|0|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -35,7 +35,7 @@ ArmorClass :mines
 ####Weapon Name : Mine Detonator
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1|2.5|0.10|1|1|
+|1|2.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

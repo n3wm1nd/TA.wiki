@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|tlllmt1|
 |time|10|
-|xp|0.00999999978|
+|xp|0.01|
 
 
 ![tlllmt1](https://github.com/n3wm1nd/TA/raw/master/unitpics/tlllmt1.png)  [[tlllmt1]]

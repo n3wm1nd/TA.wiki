@@ -16,7 +16,7 @@ ArmorClass :ships
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -35,7 +35,7 @@ ArmorClass :ships
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|800|133.333328|
-|Subs|5|0.833333313|
+|Subs|5|0.83333331|
 |Commanders|500|83.3333359|
 #### Weapons 2
 ####Weapon Name : Weapon

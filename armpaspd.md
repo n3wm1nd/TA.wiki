@@ -36,5 +36,5 @@ ArmorClass :default
 | :---------- | :----- | :-- |
 |Default|2400|300|
 |Subs|5|0.625|
-|Sniper Resistant|800|100|
+|Sniper Resistant|1100|137.5|
 |Commanders|600|75|

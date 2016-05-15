@@ -1,6 +1,6 @@
 #Tabitha
 #####Also Known As: armtabi
-Description :Total Annihilation TSAR bomber (ARMS)
+Description :Total Annihilation TSAR bomber (ARM)
  
 ![](https://github.com/n3wm1nd/TA/raw/master/unitpics/armtabi.png)
  
@@ -31,4 +31,4 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|700200|5835|
-|Subs|5|0.0416666679|
+|Subs|5|0.04166667|

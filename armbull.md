@@ -12,7 +12,7 @@ ArmorClass :default
 | :---------  | :---------- |
 |into|armbull2|
 |time|60|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![armbull2](https://github.com/n3wm1nd/TA/raw/master/unitpics/armbull2.png)  [[armbull2]]
@@ -26,7 +26,7 @@ ArmorClass :default
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -45,4 +45,5 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|260|208|
+|Subs|5|4|
 |Commanders|130|104|

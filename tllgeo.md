@@ -7,6 +7,16 @@ Description :Produces Energy/Metal
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|1|
+|into|tllmohogeo|
+|time|120|
+
+
+![tllmohogeo](https://github.com/n3wm1nd/TA/raw/master/unitpics/tllmohogeo.png)  [[tllmohogeo]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

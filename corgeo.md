@@ -7,6 +7,27 @@ Description :Produces Energy / Storage
  
 ArmorClass :default
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|tech|1|
+|into|cmgeo|
+
+
+![cmgeo](https://github.com/n3wm1nd/TA/raw/master/unitpics/cmgeo.png)  [[cmgeo]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|120|
+|tech|1|
+|into|corbhmth|
+
+
+![corbhmth](https://github.com/n3wm1nd/TA/raw/master/unitpics/corbhmth.png)  [[corbhmth]]
+ 
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|time|90|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

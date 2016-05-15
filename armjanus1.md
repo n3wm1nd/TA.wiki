@@ -35,7 +35,7 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|470|39.1666679|
-|Subs|5|0.416666657|
+|Subs|5|0.41666666|
 |Commanders|319|26.583334|
 #### Weapons 2
 ####Weapon Name : HeavyRocket
@@ -46,5 +46,5 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|470|39.1666679|
-|Subs|5|0.416666657|
+|Subs|5|0.41666666|
 |Commanders|319|26.583334|

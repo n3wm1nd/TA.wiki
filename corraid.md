@@ -18,7 +18,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|15|
-|xp|0.100000001|
+|xp|0.1|
 |energy|2000|
 |into|correap|
 
@@ -28,7 +28,7 @@ ArmorClass :default
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.600000024|
+|xp|0.60000002|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

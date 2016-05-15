@@ -1,4 +1,4 @@
-#T4 Energy Storage
+#T3 Energy Storage
 #####Also Known As: corses
 Description :Increases Energy Storage (1.1M)
  
@@ -11,7 +11,7 @@ ArmorClass :default
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
 | :--------- | :---------- | :-------- | :-------- | :--- |
-|11733|544000|90000|1700|11000|
+|11500|544000|90000|11300|11000|
  
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |

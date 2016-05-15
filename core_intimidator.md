@@ -31,4 +31,4 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|1600|102.564102|
-|Subs|5|0.320512801|
+|Subs|5|0.3205128|

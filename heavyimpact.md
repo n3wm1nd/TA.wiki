@@ -35,5 +35,5 @@ ArmorClass :experimental_land
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|3000|500|
-|Subs|5|0.833333313|
+|Subs|5|0.83333331|
 |Commanders|1800|300|

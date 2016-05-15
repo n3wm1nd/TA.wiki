@@ -39,14 +39,5 @@ Tech :- advanced t2 unit research centre
 | :---------- | :----- | :-- |
 |Default|4600|460|
 |Subs|5|0.5|
-|Sniper Resistant|1600|160|
+|Sniper Resistant|2115|211.5|
 |Commanders|2100|210|
-#### Weapons 2
-####Weapon Name : BeamLaser
-| Range | Aoe | Reload | Burst | Projectiles |
-| :----------- | :-------- | :---------- | :---------- | :----------|
-|1100|4|0.10|1|1|
-
-| Armor Class | Damage | Dps |
-| :---------- | :----- | :-- |
-|Default|1|10|

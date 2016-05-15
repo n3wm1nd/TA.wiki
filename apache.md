@@ -35,10 +35,6 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|75|58.1395378|
-|Fighters|5|3.87596917|
-|Bombers|5|3.87596917|
-|Flak Resistant|5|3.87596917|
-|Unclassed Air|5|3.87596917|
 |Subs|5|3.87596917|
 |Commanders|37.5|29.0697689|
 #### Weapons 2
@@ -50,10 +46,6 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|75|58.1395378|
-|Fighters|5|3.87596917|
-|Bombers|5|3.87596917|
-|Flak Resistant|5|3.87596917|
-|Unclassed Air|5|3.87596917|
 |Subs|5|3.87596917|
 |Commanders|37.5|29.0697689|
 #### Weapons 3
@@ -65,8 +57,5 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|60|382.978729|
-|Fighters|5|31.9148941|
-|Bombers|5|31.9148941|
-|Flak Resistant|5|31.9148941|
-|Unclassed Air|5|31.9148941|
+|Subs|5|31.9148941|
 |Commanders|30|191.489365|

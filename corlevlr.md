@@ -18,7 +18,7 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|10|
-|xp|0.100000001|
+|xp|0.1|
 |energy|2000|
 |into|corgfbt|
 
@@ -28,7 +28,7 @@ ArmorClass :raider_resistant
 | Requirement |  Cost      |
 | :---------  | :---------- |
 |time|30|
-|xp|0.600000024|
+|xp|0.60000002|
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |
@@ -38,7 +38,7 @@ ArmorClass :raider_resistant
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.300000012|0|0.300000012|0|0|
+|0|0.30000001|0|0.30000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |

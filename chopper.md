@@ -16,7 +16,7 @@ ArmorClass :flak_resistant
 ## Energy/MetalCost
 | Metal Usage | Energy Usage | Metal Production | Energy Production | Metal Storage | Energy Storage |
 | :--------- | :---------- | :-------- | :-------- | :-------- | :-------- |
-|0|0.800000012|0|0.800000012|0|0|
+|0|0.80000001|0|0.80000001|0|0|
  
 ## Sensors
 | Radar Distance | Sonar Distance | LOS Distance | Radar Distance Jamming | Sonar Distance Jamming |
@@ -35,10 +35,7 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|25|159.574463|
-|Fighters|5|31.9148941|
-|Bombers|5|31.9148941|
-|Flak Resistant|5|31.9148941|
-|Unclassed Air|5|31.9148941|
+|Subs|5|31.9148941|
 |Commanders|12.5|79.7872314|
 #### Weapons 2
 ####Weapon Name : Axe Missile
@@ -49,10 +46,6 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|50|38.7596893|
-|Fighters|5|3.87596917|
-|Bombers|5|3.87596917|
-|Flak Resistant|5|3.87596917|
-|Unclassed Air|5|3.87596917|
 |Subs|5|3.87596917|
 |Commanders|25|19.3798447|
 #### Weapons 3
@@ -64,9 +57,5 @@ ArmorClass :flak_resistant
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|50|38.7596893|
-|Fighters|5|3.87596917|
-|Bombers|5|3.87596917|
-|Flak Resistant|5|3.87596917|
-|Unclassed Air|5|3.87596917|
 |Subs|5|3.87596917|
 |Commanders|25|19.3798447|

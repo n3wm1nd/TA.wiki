@@ -7,6 +7,16 @@ Description :All-Terrain Assault Mech
  
 ArmorClass :experimental_land
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corkarg1|
+|time|120|
+|xp|0.5|
+
+
+![corkarg1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corkarg1.png)  [[corkarg1]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

@@ -29,7 +29,7 @@ Tech :- advanced t1 unit research centre
 ####Weapon Name : Crawlingbomb Dummy Weapon
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|64|0|0.10|1|1|
+|64|0|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
@@ -38,7 +38,7 @@ Tech :- advanced t1 unit research centre
 ####Weapon Name : Mine Detonator
 | Range | Aoe | Reload | Burst | Projectiles |
 | :----------- | :-------- | :---------- | :---------- | :----------|
-|1|2.5|0.10|1|1|
+|1|2.5|0.1|1|1|
 
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |

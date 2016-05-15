@@ -7,6 +7,16 @@ Description :Fast Assault Kbot
  
 ArmorClass :flamethrowers
  
+# Morph Stats
+| Requirement |  Cost      |
+| :---------  | :---------- |
+|into|corpyrox|
+|time|20|
+|xp|0.44999999|
+
+
+![corpyrox](https://github.com/n3wm1nd/TA/raw/master/unitpics/corpyrox.png)  [[corpyrox]]
+ 
  
 ## Unit Cost
 | Metal Cost | Energy Cost | Buildtime | HitPoints | Mass |

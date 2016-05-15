@@ -12,7 +12,7 @@ ArmorClass :raider_resistant
 | :---------  | :---------- |
 |into|armfboy1|
 |time|60|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![armfboy1](https://github.com/n3wm1nd/TA/raw/master/unitpics/armfboy1.png)  [[armfboy1]]

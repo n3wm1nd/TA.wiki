@@ -51,7 +51,11 @@ ArmorClass :ships
  
 ![cortl](https://github.com/n3wm1nd/TA/raw/master/unitpics/cortl.png)  [[cortl]]
  
+![coratl](https://github.com/n3wm1nd/TA/raw/master/unitpics/coratl.png)  [[coratl]]
+ 
 ![corfrt](https://github.com/n3wm1nd/TA/raw/master/unitpics/corfrt.png)  [[corfrt]]
+ 
+![corenaa](https://github.com/n3wm1nd/TA/raw/master/unitpics/corenaa.png)  [[corenaa]]
  
 ![corcs](https://github.com/n3wm1nd/TA/raw/master/unitpics/corcs.png)  [[corcs]]
  

@@ -55,6 +55,6 @@ ArmorClass :default
 | :---------- | :----- | :-- |
 |Default|450|64.2857132|
 |Ships|650|92.8571396|
-|Subs|5|0.714285731|
+|Subs|5|0.71428573|
 |Experimental Ships|900|128.571426|
 |Commanders|900|128.571426|

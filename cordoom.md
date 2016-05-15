@@ -41,7 +41,7 @@ ArmorClass :default
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|7600|894.117676|
-|Subs|5|0.588235319|
+|Subs|5|0.58823532|
 |Commanders|999|117.529411|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser

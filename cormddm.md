@@ -38,7 +38,7 @@ Tech :- advanced t2 unit research centre
 | Armor Class | Damage | Dps |
 | :---------- | :----- | :-- |
 |Default|2500|416.666656|
-|Subs|5|0.833333313|
+|Subs|5|0.83333331|
 |Commanders|1000|166.666672|
 #### Weapons 2
 ####Weapon Name : HighEnergyLaser

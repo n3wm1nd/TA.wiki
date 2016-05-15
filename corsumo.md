@@ -12,7 +12,7 @@ ArmorClass :raider_resistant
 | :---------  | :---------- |
 |into|corsumo1|
 |time|60|
-|xp|0.200000003|
+|xp|0.2|
 
 
 ![corsumo1](https://github.com/n3wm1nd/TA/raw/master/unitpics/corsumo1.png)  [[corsumo1]]
